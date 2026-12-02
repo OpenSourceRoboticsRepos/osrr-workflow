@@ -1,0 +1,3 @@
+idx,title,website,final_url,status,candidates,best_repo
+5,Dex-Net 1.0: A cloud-based network of 3D objects for robust grasp planning using a Multi-Armed Bandit model with correlated rewards,http://berkeleyautomation.github.io/dex-net/,http://berkeleyautomation.github.io/dex-net/,ok,https://github.com/BerkeleyAutomation/gqcnn https://github.com/BerkeleyAutomation/dex-net https://github.com/jeffmahler/GPIS,https://github.com/BerkeleyAutomation/gqcnn
+8,TSC-DL: Unsupervised trajectory segmentation of multi-modal surgical demonstrations with Deep Learning,http://berkeleyautomation.github.io/tsc-dl/,http://berkeleyautomation.github.io/tsc-dl/,ok,https://github.com/BerkeleyAutomation/tsc-dl,https://github.com/BerkeleyAutomation/tsc-dl

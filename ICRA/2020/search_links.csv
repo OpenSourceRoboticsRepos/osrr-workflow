@@ -1,0 +1,4 @@
+doi,code_url,match,note
+10.1109/ICRA40945.2020.9197440,https://github.com/hku-mars/loam_livox,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA40945.2020.9196524,https://github.com/rpng/open_vins,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA40945.2020.9196621,https://github.com/Forrest-Z/LIRS-WCT,match,"title in README/description, author matched (similarity 1.00)"

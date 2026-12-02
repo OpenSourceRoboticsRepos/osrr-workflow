@@ -1,0 +1,6 @@
+doi,code_url,match,note
+10.1109/LRA.2019.2927947,https://github.com/WPI-AIM/dvrk_dynamics_identification,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/LRA.2019.2929986,https://github.com/HamlynRobotics/WSRender_V0.0,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/LRA.2019.2918689,https://github.com/uzh-rpg/vimo,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/LRA.2019.2894468,https://github.com/cirpote/AgriColMap,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/LRA.2018.2878920,https://github.com/d-vo/collab_orb_slam2,match,"title in README/description, author matched (similarity 1.00)"

@@ -1,0 +1,10 @@
+doi,code_url,candidates,websites,context,pdf,matched_by
+10.1109/ICRA.2015.7139223,https://github.com/tedsteiner/PoseGraphSimulation.jl,https://github.com/tedsteiner/PoseGraphSimulation.jl https://github.com/tedsteiner/OpenStreetMap.jl,,ariance matrix of a pose. Note that (7a) gives the standard deviation of the 2 Available at https://github.com/tedsteiner/OpenStreetMap.jl.git. 1 Available at https://github.com/tedsteiner/PoseGraphSimulation.jl.git. 483 Authorized licensed use limited to: Univ jaume I. Down,pdfs/7139223.pdf,file name
+10.1109/ICRA.2015.7139395,,,,,pdfs/7139395.pdf,file name
+10.1109/ICRA.2015.7139526,,,,,pdfs/7139526.pdf,file name
+10.1109/ICRA.2015.7139554,,,,,pdfs/7139554.pdf,file name
+10.1109/ICRA.2015.7139992,,,,,pdfs/7139992.pdf,file name
+10.1109/ICRA.2015.7140056,,,,,pdfs/7140056.pdf,file name
+10.1109/ICRA.2015.7140074,,,,,pdfs/7140074.pdf,file name
+10.1109/ICRA.2015.7140101,,,,,pdfs/7140101.pdf,file name
+10.1109/ICRA.2015.7140009,,https://github.com/GerhardR/kfusion,,"hyperlink in the PDF (page 8), not in its text; the only repository in the PDF",pdfs/7140009_arXiv.pdf,"file name, arXiv 1410.2167v2"

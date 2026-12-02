@@ -1,0 +1,68 @@
+"""Hand-reviewed corrections for ICRA 2026, read by the shared scripts in ../../pipeline/."""
+
+# Sentences declaring the paper's own system open-source (regexes), added to the evidence.
+OPEN_SOURCE_OWN = [
+    r'we propose RealMirror, a comprehensive, open-source', r'efficacy of our opensource package, Psychic',
+    r'We have open-sourced the entire project', r'We open-source our planner',
+    r'We present multipanda_ros2, a novel open-source', r'we open-source a robotic manipulation training library',
+    r'Our open-source framework is available at', r'Our open-source tools and annotated dataset',
+    r'we introduce an open-source custom-built simulator', r'The entire system is fully reproducible and open-sourced',
+    r'we introduce an open-source simulation benchmark', r'UCA-SLAM is open-sourced',
+    r'our open-source simulation environment', r'STLcBOT Planner will be released as an open-source package',
+    r'Open-source resources and project updates are available', r'we open-source image templates',
+    r'We also open-source a simulation benchmark', r'We also present I-FailSense, an open-source',
+]
+
+# Substrings of matched sentences that do not release the paper's code.
+EXCLUDE_SUBSTR = [
+    'presents the design, implementation, and validation of a comprehensive',  # paper outline
+    'We provide an implementation in assistive robotics',                     # implementation, not a release
+    'susceptible to failures such as software crashes',                       # 'software' in the motivation
+    'existing factor graph-based software libraries',                         # someone else's software
+    'We discuss an implementation of this algorithm',                         # implementation, not a release
+]
+
+# Typo'd (PDF extraction) or moved project-website URL -> corrected URL.
+WEBSITE_FIX = {'https://sites.google.com/bigraspformer': 'https://sites.google.com/view/bigraspformer'}  # '/view' lost
+
+# Garbled repository URL -> corrected URL (verified with git ls-remote).
+URL_FIX = {
+    'https://github.com/NightwatchFox11/DMTrack': 'https://github.com/Nightwatch-Fox11/DMTrack',  # promised paper; hyphen lost (same owner as CGTrack)
+    'https://github.com/BACKAI/Latent-RAG': 'https://github.com/BACKAI/Latent-RAG_ICRA26',  # repo since renamed (same owner)
+    'https://github.com/amirbelder/-Placement-Aria': 'https://github.com/amirbelder/-Placement-Aria---Benchmark-for-Egocentric-Placement-Assistance',  # em dash cut the URL
+    'https://github.com/lucywang720/MOVE5': 'https://github.com/lucywang720/MOVE',  # footnote digit glued to the URL
+    'https://github.com/smartslab': 'https://github.com/smartslab/Color-Pair-Guided-Zero-Shot-6D-Pose',  # space after 'smartslab/'
+}
+
+# Repo folder -> readme_docker, from a manual review of every README line mentioning Docker.
+DOCKER_MANUAL = {
+    'rirolab__DiSPo': 'no',                          # "tested ... with docker environment": no instructions
+    'RobotControlStack__robot-control-stack': 'no',  # "installed on your system/conda/docker": passing mention
+    'shaoyifei96__Symskill': 'no',                   # Docker section is inside an HTML comment
+    'priyasundaresan__homer': 'no',                  # only lists a docker/ folder in the file tree
+    'autofocus-il__autofocus-il': 'dependency',      # Docker only for the third-party bridge_data_robot server
+}
+
+# Repo folder -> readme_ros, from a manual review of every README matching ROS.
+ROS_MANUAL = {
+    'robot-learning-freiburg__real2gen': 'no',       # catkin_pkg only as a setuptools workaround
+    'RobotControlStack__robot-control-stack': 'no',  # describes itself as ROS-free
+    'YanjieZe__GMR': 'no',                           # link to a robot vendor's ROS repo in the license list
+    'hhcaz__e2vla': 'no',                            # "something like roscore": comparison only
+    'amathislab__Kinesis': 'no',                     # incidental match in a data citation
+    'LIAS-CUHKSZ__SonarSweep': 'data',               # rosbag recording to build the dataset
+    'hungdche__MUSE': 'data',                        # dataset shipped as ROS 1 bags
+    'jackzhy96__dvrk_multimodal_data_collection': 'data',  # ROS bag recording tool for the dataset
+    'Debojit-D__Consensus-DS': 'optional',           # ROS 1 only in the hardware scripts
+    'SimonSchwaiger__otas': 'optional',              # extra ROS 2 node for real-time mapping
+    'URLab-Sim__UnrealRoboticsLab': 'optional',      # ROS 2 bridge is one of several interfaces
+    'ogpoyrazoglu__cuniform_sampling': 'optional',   # ROS 2 only for real-world deployment
+    'johnzhang3__mujoco_mpc_deploy': 'optional',     # ROS only to read OptiTrack poses
+    'Antus8__WatchDog': 'optional',                  # ROS 1 packages for the robot; models run without ROS
+    'capy8ra__Tactile-Navigation': 'optional',       # ROS 2 only to drive the Stretch robot
+}
+
+# Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.
+ROS_VERSION = {
+    'robotics-upo__DB-TSDF': 'ROS2',                 # ROS 1 named only as the format of a downloaded dataset
+}

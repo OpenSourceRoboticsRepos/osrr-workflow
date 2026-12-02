@@ -1,0 +1,825 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OSRR Paper Browser</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<style>
+/* Layout: an index-card catalogue. Filter rail on the left, year chart + result list on the right; rail folds into a toggle on phones. */
+:root {
+  --bg: #f6f6f3;
+  --surface: #ffffff;
+  --ink: #18191d;
+  --ink-2: #565963;
+  --ink-3: #868993;
+  --line: #e4e4df;
+  --line-2: #cdcdc7;
+  --accent: #6a35a6;
+  --accent-soft: #f0e9f8;
+  --mark: #fdf0a6;
+  --ev: #e9f1fb;
+  --good: #1e7434; --good-bg: #e3f2e6;
+  --warn: #855600; --warn-bg: #fbefd3;
+  --bad: #b3261e;  --bad-bg: #fbe6e4;
+  --neutral-bg: #eeeeea;
+  --icra: #257de0; --iros: #f47230; --ral: #00b894;
+  --grid: #ebebe7; --axis: #c2c2bd;
+  --f-display: "IBM Plex Sans Condensed", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --f-body: "IBM Plex Sans", "Helvetica Neue", Arial, system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #15171a; --surface: #1c1f23; --ink: #ececea; --ink-2: #a8abb2; --ink-3: #7d8088;
+    --line: #2b2e33; --line-2: #3b3e44; --accent: #c49df0; --accent-soft: #2b2338;
+    --mark: #5b4b10; --ev: #1d2b3c;
+    --good: #72cf85; --good-bg: #17301e; --warn: #e8b85c; --warn-bg: #3a2c10; --bad: #f2897f; --bad-bg: #3e1a17;
+    --neutral-bg: #2a2d31; --icra: #338ced; --iros: #e76624; --ral: #00a888; --grid: #2a2d32; --axis: #474a50;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #15171a; --surface: #1c1f23; --ink: #ececea; --ink-2: #a8abb2; --ink-3: #7d8088;
+  --line: #2b2e33; --line-2: #3b3e44; --accent: #c49df0; --accent-soft: #2b2338;
+  --mark: #5b4b10; --ev: #1d2b3c;
+  --good: #72cf85; --good-bg: #17301e; --warn: #e8b85c; --warn-bg: #3a2c10; --bad: #f2897f; --bad-bg: #3e1a17;
+  --neutral-bg: #2a2d31; --icra: #338ced; --iros: #e76624; --ral: #00a888; --grid: #2a2d32; --axis: #474a50;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 14px; line-height: 1.5; }
+table { font-size: inherit; }
+a { color: var(--accent); text-underline-offset: 2px; }
+button, input, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+mark { background: var(--mark); color: inherit; border-radius: 2px; padding: 0 1px; }
+
+.wrap {
+  max-width: 1280px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+
+/* Masthead */
+header.top { border-bottom: 1px solid var(--line); background: var(--surface); }
+header.top .wrap { padding-block: 18px 16px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 20px; }
+h1 { font-family: var(--f-display); font-weight: 600; font-size: 1.55rem; letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.lede { color: var(--ink-2); margin: 0; max-width: 70ch; }
+.lede b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+
+/* Two-column body */
+.layout { display: grid; grid-template-columns: 264px minmax(0, 1fr); gap: 28px; padding-block: 22px 48px; }
+aside.rail { align-self: start; position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px); max-height: calc(100vh - 24px); overflow-y: auto; padding-right: 4px; display: flex; flex-direction: column; gap: 18px; }
+main { min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+
+.search { position: relative; }
+.search input {
+  width: 100%; padding: 9px 12px; border: 1px solid var(--line-2); border-radius: 6px; background: var(--surface);
+}
+.search input::placeholder { color: var(--ink-3); }
+.hint { color: var(--ink-3); font-size: 12px; margin: 4px 2px 0; }
+
+.facet h3, .label {
+  font-family: var(--f-display); font-weight: 600; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.07em;
+  color: var(--ink-2); margin: 0 0 6px;
+}
+.facet ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 1px; }
+.facet label { display: grid; grid-template-columns: 16px minmax(0, 1fr) auto; align-items: center; gap: 8px; padding: 3px 6px; border-radius: 4px; cursor: pointer; }
+.facet label:hover { background: var(--neutral-bg); }
+.facet input { margin: 0; accent-color: var(--accent); }
+.facet .n { font-family: var(--f-mono); font-size: 12px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.facet li.zero label { color: var(--ink-3); }
+.facet .toggle { margin-top: 4px; border-top: 1px dashed var(--line); padding-top: 4px; }
+.sw { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 6px; vertical-align: 0; }
+
+.years { display: flex; align-items: center; gap: 8px; }
+.years select { flex: 1; padding: 5px 6px; border: 1px solid var(--line-2); border-radius: 5px; background: var(--surface); font-variant-numeric: tabular-nums; }
+
+.btn {
+  border: 1px solid var(--line-2); background: var(--surface); border-radius: 6px; padding: 6px 12px; cursor: pointer;
+}
+.btn:hover { border-color: var(--ink-3); }
+.btn.quiet { border-color: transparent; background: transparent; color: var(--accent); padding-inline: 6px; }
+.btn.quiet:hover { text-decoration: underline; }
+.filters-toggle { display: none; }
+
+/* Summary + chart panel */
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px 12px; }
+.summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 22px; margin-bottom: 10px; }
+.summary .big { font-family: var(--f-display); font-weight: 600; font-size: 1.9rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.summary .big small { font-family: var(--f-body); font-weight: 400; font-size: 14px; color: var(--ink-2); margin-left: 4px; }
+.stat { color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.stat b { color: var(--ink); font-weight: 600; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; font-size: 12.5px; color: var(--ink-2); }
+.legend .hint { margin: 0 0 0 auto; }
+.chart { position: relative; margin-top: 6px; }
+.chart svg { display: block; width: 100%; height: 190px; overflow: visible; }
+.chart text { fill: var(--ink-3); font-family: var(--f-mono); font-size: 11px; font-variant-numeric: tabular-nums; }
+.chart .hit { fill: transparent; cursor: pointer; }
+.chart path, .chart rect:not(.hit), .chart text, .chart line { pointer-events: none; }
+.chart .hit:hover, .chart .hit:focus { fill: var(--neutral-bg); fill-opacity: 0.6; outline: none; }
+.tip {
+  position: absolute; pointer-events: none; background: var(--surface); border: 1px solid var(--line-2); border-radius: 6px;
+  padding: 8px 10px; font-size: 12.5px; box-shadow: 0 4px 16px rgba(0,0,0,0.12); min-width: 150px; z-index: 3;
+}
+.tip .row { display: flex; justify-content: space-between; gap: 14px; font-variant-numeric: tabular-nums; }
+.tip .yr { font-family: var(--f-display); font-weight: 600; margin-bottom: 2px; }
+
+/* Toolbar */
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.toolbar .grow { flex: 1; }
+.toolbar select { padding: 5px 8px; border: 1px solid var(--line-2); border-radius: 5px; background: var(--surface); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip-f { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line-2); background: var(--surface); border-radius: 999px; padding: 2px 4px 2px 10px; font-size: 12.5px; }
+.chip-f button { border: 0; background: none; cursor: pointer; color: var(--ink-3); padding: 0 6px; font-size: 14px; line-height: 1; }
+.chip-f button:hover { color: var(--ink); }
+
+/* Results */
+ol.results { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.paper { border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 4px 16px; padding: 14px 4px; }
+.paper.open { background: var(--surface); }
+.where { font-family: var(--f-mono); font-size: 12px; color: var(--ink-2); line-height: 1.35; padding-top: 2px; }
+.where .v { display: block; color: var(--ink); font-weight: 500; }
+.body { min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.ttl {
+  all: unset; cursor: pointer; font-family: var(--f-body); font-weight: 600; font-size: 15px; line-height: 1.35; color: var(--ink);
+  text-wrap: pretty;
+}
+.ttl:hover { color: var(--accent); }
+.ttl:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+.auth { color: var(--ink-2); font-size: 13px; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.badges { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 3px; align-items: center; }
+.b {
+  display: inline-flex; align-items: center; gap: 4px; font-size: 11.5px; line-height: 1; padding: 4px 7px; border-radius: 4px;
+  background: var(--neutral-bg); color: var(--ink-2); white-space: nowrap;
+}
+.b.good { background: var(--good-bg); color: var(--good); }
+.b.warn { background: var(--warn-bg); color: var(--warn); }
+.b.bad { background: var(--bad-bg); color: var(--bad); }
+.b.acc { background: var(--accent-soft); color: var(--accent); }
+.b .k { opacity: 0.75; }
+a.b { text-decoration: none; }
+a.b:hover { text-decoration: underline; color: var(--accent); }
+.repo { font-family: var(--f-mono); font-size: 12px; overflow-wrap: anywhere; }
+
+.detail { grid-column: 2; display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 20px 28px; margin-top: 10px; }
+.detail section { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.detail .abs { margin: 0; max-width: 72ch; line-height: 1.6; }
+.detail .abs .evh { background: var(--ev); border-radius: 2px; box-shadow: 0 0 0 2px var(--ev); }
+.detail blockquote { margin: 0; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--accent-soft); border-radius: 0 6px 6px 0; max-width: 72ch; }
+.side { display: flex; flex-direction: column; gap: 16px; }
+dl.kv { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 12px; font-size: 13px; }
+dl.kv dt { color: var(--ink-3); }
+dl.kv dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.files { font-family: var(--f-mono); font-size: 12px; color: var(--ink-2); }
+.links { display: flex; flex-wrap: wrap; gap: 8px 14px; }
+.terms { display: flex; flex-wrap: wrap; gap: 4px; }
+.terms span { font-size: 12px; padding: 2px 7px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-2); }
+.affs { margin: 0; padding-left: 18px; color: var(--ink-2); font-size: 13px; }
+
+.pager { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; padding-top: 14px; }
+.pager .range { color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.pager .pages { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.pager .pages button { min-width: 34px; padding: 5px 9px; font-variant-numeric: tabular-nums; }
+.pager .pages button[aria-current="page"] { background: var(--accent); border-color: var(--accent); color: var(--surface); font-weight: 600; cursor: default; }
+.pager .pages button:disabled:not([aria-current]) { opacity: 0.4; cursor: default; }
+.pager .gap { color: var(--ink-3); padding: 0 2px; }
+.pager[hidden] { display: none; }
+.empty, .loading { padding: 40px 8px; color: var(--ink-2); text-align: center; }
+.empty b { color: var(--ink); }
+footer { color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); padding-block: 16px 28px; }
+footer p { margin: 0 0 4px; max-width: 90ch; }
+
+@media (max-width: 900px) {
+  .detail { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 820px) {
+  .layout { grid-template-columns: minmax(0, 1fr); gap: 16px; padding-block: 14px 40px; }
+  aside.rail { position: static; max-height: none; overflow: visible; padding: 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+  aside.rail:not(.open) { display: none; }
+  .filters-toggle { display: inline-block; }
+  .paper { grid-template-columns: minmax(0, 1fr); }
+  .where { display: flex; gap: 8px; }
+  .where .v { display: inline; }
+  .detail { grid-column: 1; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .paper { transition: background-color 120ms ease; }
+}
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <h1>OSRR Paper Browser</h1>
+    <p class="lede" id="lede">Robotics papers from ICRA, IROS and RA-L whose authors say their source code is, or will be, available, with what was found in each repository.</p>
+  </div>
+</header>
+
+<div class="wrap layout">
+  <aside class="rail" id="rail" aria-label="Filters">
+    <div class="search">
+      <label class="label" for="q">Search</label>
+      <input id="q" type="search" placeholder="Title, author, abstract, repo…" autocomplete="off">
+      <p class="hint">All words must match. Use "quotes" for a phrase.</p>
+    </div>
+    <div class="facet">
+      <h3>Year</h3>
+      <div class="years">
+        <select id="yFrom" aria-label="From year"></select>
+        <span aria-hidden="true">–</span>
+        <select id="yTo" aria-label="To year"></select>
+      </div>
+    </div>
+    <div id="facets" style="display:flex;flex-direction:column;gap:18px"></div>
+    <button class="btn" id="reset" type="button">Clear all filters</button>
+  </aside>
+
+  <main>
+    <section class="panel" aria-label="Summary">
+      <div class="summary" id="summary"></div>
+      <div class="legend" id="legend"></div>
+      <div class="chart" id="chart"><div class="tip" id="tip" hidden></div></div>
+    </section>
+
+    <div class="toolbar">
+      <button class="btn filters-toggle" id="filtersToggle" type="button" aria-controls="rail" aria-expanded="false">Filters</button>
+      <div class="chips grow" id="chips"></div>
+      <label class="label" for="sort" style="margin:0">Sort</label>
+      <select id="sort">
+        <option value="year-desc">Newest first</option>
+        <option value="year-asc">Oldest first</option>
+        <option value="cit-desc">Most cited</option>
+        <option value="title">Title A–Z</option>
+      </select>
+      <label class="label" for="per" style="margin:0">Per page</label>
+      <select id="per">
+        <option value="10" selected>10</option>
+        <option value="25">25</option>
+        <option value="50">50</option>
+        <option value="100">100</option>
+      </select>
+      <button class="btn" id="copy" type="button">Copy DOIs</button>
+    </div>
+
+    <ol class="results" id="results"><li class="loading">Loading papers…</li></ol>
+    <nav class="pager" id="pager" aria-label="Result pages" hidden>
+      <span class="range" id="range"></span>
+      <div class="pages" id="pages"></div>
+    </nav>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>Data: <span class="repo">code_available_2015_2026.csv</span> from the OSRR pipeline (IEEE Xplore records, ICRA and IROS 2015–2026, RA-L 2016–2026). Citation counts are as exported from IEEE Xplore.</p>
+    <p>RA-L abstracts rarely carry links after mid-2022, so far fewer RA-L papers are detected from then on. Docker, ROS and pixi columns describe only the repositories that were downloaded and inspected. Forks are copies kept in the GitHub organization <a href="https://github.com/OpenSourceRoboticsRepos" target="_blank" rel="noopener">OpenSourceRoboticsRepos</a>, made on 2026-11-30 and 2026-12-01 and not kept in sync. A few repositories could not be copied (empty, or with no open license). Repositories linked from 2026-12-01 on (most found in the papers' arXiv versions) are forked but not downloaded, so their Docker, ROS and pixi fields are empty. Links marked "GitHub search" are not given by the paper: the repository was found by searching GitHub for the paper's title and authors, and checked by hand.</p>
+    <p>Page implemented by Claude (Anthropic), model Claude Opus 5.5 (<span class="repo">claude-opus-5-5</span>), following instructions from Enric Cervera · November 2026.</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  'use strict';
+
+  // Record keys (see build_data.py): v venue, y year, s code_status, t title, a authors, af affiliations,
+  // ab abstract, doi, ar arnumber, pg pages, vol, iss, kw author keywords, it IEEE terms, fu funding,
+  // c citations, rc references, u code_url, ev evidence, us code_url_source, rf repo_folder, cs clone_status, fk fork_url,
+  // rd readme_docker, df docker_files, od own_docker, rr readme_ros, rv ros_version, rp ros_packages,
+  // rx readme_pixi, pf pixi_files, pt pixi_text.
+
+  const VENUES = [['ICRA', 'ICRA', '--icra'], ['IROS', 'IROS', '--iros'], ['RAL', 'RA-L', '--ral']];
+  const VENUE_LABEL = Object.fromEntries(VENUES.map(v => [v[0], v[1]]));
+
+  const FACETS = [
+    { key: 'v', title: 'Venue', vals: VENUES.map(v => [v[0], v[1]]) },
+    { key: 's', title: 'Code status', vals: [['available', 'Available'], ['promised', 'Promised'], ['data_only', 'Data only']] },
+    { key: 'us', title: 'Repository link', vals: [['abstract', 'In the abstract'], ['website', 'On the project website'], ['pdf', 'In the paper (PDF)'], ['github_search', 'Found by GitHub search'], ['', 'No link found']] },
+    // fs is derived in load(): forked if a fork exists, otherwise the clone status (cloned -> not_forked).
+    { key: 'fs', title: 'Fork', vals: [['forked', 'Forked'], ['not_forked', 'Not forked'], ['not_cloned', 'Not forked (not downloaded)'], ['not_found', 'Repository not found'], ['invalid_url', 'Invalid URL'], ['not_attempted', 'Not attempted'], ['', 'No URL']] },
+    { key: 'rd', title: 'Docker in README', vals: [['yes', 'Yes'], ['dependency', 'Only for a dependency'], ['planned', 'Planned'], ['no', 'No'], ['no_readme', 'No README'], ['', 'Not inspected']],
+      toggle: { key: 'od', label: 'Own Docker files in repo' } },
+    { key: 'rr', title: 'ROS in README', vals: [['yes', 'Required'], ['optional', 'Optional'], ['data', 'Only for data'], ['no', 'No'], ['no_readme', 'No README'], ['', 'Not inspected']] },
+    { key: 'rv', title: 'ROS version', vals: [['ROS1', 'ROS 1'], ['ROS2', 'ROS 2'], ['ROS1+ROS2', 'ROS 1 + ROS 2'], ['unknown', 'Unknown'], ['', 'None']] },
+    { key: 'rx', title: 'pixi', vals: [['yes', 'Mentioned in README'], ['no', 'No'], ['no_readme', 'No README'], ['', 'Not inspected']],
+      toggle: { key: 'pf', label: 'Has a pixi manifest' } },
+  ];
+  const LABEL = Object.fromEntries(FACETS.map(f => [f.key, Object.fromEntries(f.vals)]));
+  const TOGGLES = FACETS.filter(f => f.toggle).map(f => f.toggle);
+  const PER_PAGE = [10, 25, 50, 100];
+
+  const $ = id => document.getElementById(id);
+  const fmt = n => n.toLocaleString('en-US');
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const safeUrl = u => /^https?:\/\//i.test(u || '') ? u : '';
+
+  let DATA = [], YEARS = [];
+  const state = {
+    q: '', tokens: [], yFrom: 0, yTo: 0, sort: 'year-desc', page: 1, per: PER_PAGE[0],
+    sel: Object.fromEntries(FACETS.map(f => [f.key, new Set()])),
+    tog: Object.fromEntries(TOGGLES.map(t => [t.key, false])),
+    open: new Set(),
+  };
+  let qMatch = null; // Uint8Array, 1 if the record matches the search
+  let filtered = [];
+
+  // ---------- Filtering ----------
+  function parseQuery(q) {
+    return (q.toLowerCase().match(/"[^"]+"|\S+/g) || []).map(t => t.replace(/^"|"$/g, '').trim()).filter(Boolean);
+  }
+  function computeQMatch() {
+    const toks = state.tokens;
+    qMatch = new Uint8Array(DATA.length);
+    for (let i = 0; i < DATA.length; i++) qMatch[i] = toks.every(t => DATA[i]._h.includes(t)) ? 1 : 0;
+  }
+  function passes(r, except) {
+    if (state.tokens.length && !qMatch[r._i]) return false;
+    if (except !== 'y' && (r.y < state.yFrom || r.y > state.yTo)) return false;
+    for (const f of FACETS) {
+      if (f.key === except) continue;
+      const s = state.sel[f.key];
+      if (s.size && !s.has(r[f.key] || '')) return false;
+    }
+    if (state.tog.od && !r.od) return false;
+    if (state.tog.pf && !r.pf) return false;
+    return true;
+  }
+
+  function sortRows(rows) {
+    const byTitle = (a, b) => a.t.localeCompare(b.t);
+    const vOrd = { ICRA: 0, IROS: 1, RAL: 2 };
+    const cmp = {
+      'year-desc': (a, b) => b.y - a.y || vOrd[a.v] - vOrd[b.v] || byTitle(a, b),
+      'year-asc': (a, b) => a.y - b.y || vOrd[a.v] - vOrd[b.v] || byTitle(a, b),
+      'cit-desc': (a, b) => (b.c || 0) - (a.c || 0) || b.y - a.y || byTitle(a, b),
+      'title': byTitle,
+    }[state.sort];
+    return rows.sort(cmp);
+  }
+
+  // ---------- Rendering: facets ----------
+  function renderFacets() {
+    const host = $('facets');
+    const parts = [];
+    for (const f of FACETS) {
+      const counts = new Map();
+      let togCount = 0;
+      for (const r of DATA) {
+        if (!passes(r, f.key)) continue;
+        const k = r[f.key] || '';
+        counts.set(k, (counts.get(k) || 0) + 1);
+      }
+      if (f.toggle) {
+        const tk = f.toggle.key;
+        for (const r of DATA) {
+          if (!r[tk]) continue;
+          const was = state.tog[tk]; state.tog[tk] = false;
+          if (passes(r)) togCount++;
+          state.tog[tk] = was;
+        }
+      }
+      const items = f.vals.map(([val, lab]) => {
+        const n = counts.get(val) || 0;
+        const on = state.sel[f.key].has(val);
+        const id = `f-${f.key}-${val || 'none'}`;
+        const sw = f.key === 'v' ? `<span class="sw" style="background:var(${VENUES.find(v => v[0] === val)[2]})"></span>` : '';
+        return `<li class="${n || on ? '' : 'zero'}"><label for="${id}"><input type="checkbox" id="${id}" data-f="${f.key}" data-val="${esc(val)}" ${on ? 'checked' : ''}><span>${sw}${esc(lab)}</span><span class="n">${fmt(n)}</span></label></li>`;
+      }).join('');
+      let tog = '';
+      if (f.toggle) {
+        const id = `t-${f.toggle.key}`;
+        tog = `<li class="toggle ${togCount || state.tog[f.toggle.key] ? '' : 'zero'}"><label for="${id}"><input type="checkbox" id="${id}" data-t="${f.toggle.key}" ${state.tog[f.toggle.key] ? 'checked' : ''}><span>${esc(f.toggle.label)}</span><span class="n">${fmt(togCount)}</span></label></li>`;
+      }
+      parts.push(`<div class="facet"><h3>${esc(f.title)}</h3><ul>${items}${tog}</ul></div>`);
+    }
+    const focused = document.activeElement && document.activeElement.id;
+    host.innerHTML = parts.join('');
+    if (focused && focused.startsWith('f-') || focused && focused.startsWith('t-')) {
+      const el = $(focused); if (el) el.focus();
+    }
+  }
+
+  // ---------- Rendering: summary + chart ----------
+  function renderSummary() {
+    const n = filtered.length;
+    const linked = filtered.filter(r => r.u).length;
+    const forked = filtered.filter(r => r.fk).length;
+    const inspected = filtered.filter(r => r.rd !== undefined).length; // denominator for Docker/ROS shares
+    const docker = filtered.filter(r => r.rd === 'yes').length;
+    const ros = filtered.filter(r => r.rr === 'yes').length;
+    const pct = (a, b) => b ? ` <span class="stat" title="Share of the ${fmt(b)} inspected repositories">(${Math.round(100 * a / b)}%)</span>` : '';
+    $('summary').innerHTML =
+      `<span class="big">${fmt(n)}<small>${n === 1 ? 'paper' : 'papers'}</small></span>` +
+      `<span class="stat"><b>${fmt(linked)}</b> with a repository link</span>` +
+      `<span class="stat"><b>${fmt(forked)}</b> forked</span>` +
+      `<span class="stat"><b>${fmt(docker)}</b> Docker in README${pct(docker, inspected)}</span>` +
+      `<span class="stat"><b>${fmt(ros)}</b> need ROS${pct(ros, inspected)}</span>`;
+  }
+
+  function niceStep(raw) {
+    const p = Math.pow(10, Math.floor(Math.log10(raw || 1)));
+    const m = raw / p;
+    return (m <= 1 ? 1 : m <= 2 ? 2 : m <= 5 ? 5 : 10) * p;
+  }
+
+  let chartCounts = {};
+  function renderChart() {
+    // Counts per year ignore the year filter, so the whole timeline stays visible.
+    chartCounts = Object.fromEntries(YEARS.map(y => [y, { ICRA: 0, IROS: 0, RAL: 0 }]));
+    const vt = { ICRA: 0, IROS: 0, RAL: 0 };
+    for (const r of DATA) {
+      if (!passes(r, 'y')) continue;
+      chartCounts[r.y][r.v]++;
+      if (r.y >= state.yFrom && r.y <= state.yTo) vt[r.v]++;
+    }
+    $('legend').innerHTML = VENUES.map(([k, lab, tok]) =>
+      `<span><span class="sw" style="background:var(${tok})"></span>${lab} <span class="stat">${fmt(vt[k])}</span></span>`).join('') +
+      `<p class="hint">Papers per year. Click a year to filter.</p>`;
+
+    const host = $('chart');
+    const W = Math.max(280, host.clientWidth || 700), H = 190;
+    const m = { l: 34, r: 4, t: 10, b: 22 };
+    const iw = W - m.l - m.r, ih = H - m.t - m.b;
+    const tot = y => chartCounts[y].ICRA + chartCounts[y].IROS + chartCounts[y].RAL;
+    const max = Math.max(1, ...YEARS.map(tot));
+    const step = niceStep(max / 4);
+    const top = Math.ceil(max / step) * step;
+    const sy = v => m.t + ih - (v / top) * ih;
+    const bw = iw / YEARS.length;
+    const barW = Math.min(38, bw * 0.62);
+    let s = '';
+    for (let v = 0; v <= top; v += step) {
+      const y = sy(v);
+      s += `<line x1="${m.l}" x2="${W - m.r}" y1="${y}" y2="${y}" stroke="var(${v === 0 ? '--axis' : '--grid'})" stroke-width="1"/>`;
+      s += `<text x="${m.l - 6}" y="${y + 4}" text-anchor="end">${fmt(v)}</text>`;
+    }
+    YEARS.forEach((yr, i) => {
+      const cx = m.l + bw * i + bw / 2;
+      const x = cx - barW / 2;
+      const inRange = yr >= state.yFrom && yr <= state.yTo;
+      const segs = VENUES.map(([k, , tok]) => [chartCounts[yr][k], tok]).filter(d => d[0] > 0);
+      let base = sy(0);
+      let g = '';
+      segs.forEach(([n, tok], j) => {
+        const h = (n / top) * ih;
+        const isTop = j === segs.length - 1;
+        const y0 = base - h;
+        const hh = isTop ? h : Math.max(0, h - 2); // 2px surface gap between stacked segments
+        const yy = isTop ? y0 : y0 + 2;
+        if (hh > 0) {
+          if (isTop) {
+            const r = Math.min(4, hh, barW / 2);
+            g += `<path fill="var(${tok})" d="M${x},${base} L${x},${yy + r} Q${x},${yy} ${x + r},${yy} L${x + barW - r},${yy} Q${x + barW},${yy} ${x + barW},${yy + r} L${x + barW},${base} Z"/>`;
+          } else {
+            g += `<rect fill="var(${tok})" x="${x}" y="${yy}" width="${barW}" height="${hh}"/>`;
+          }
+        }
+        base = y0;
+      });
+      s += `<g opacity="${inRange ? 1 : 0.28}">${g}</g>`;
+      const lab = bw < 36 ? `'${String(yr).slice(2)}` : yr;
+      s += `<text x="${cx}" y="${H - 6}" text-anchor="middle" ${inRange ? 'style="fill:var(--ink-2)"' : ''}>${lab}</text>`;
+      s += `<rect class="hit" data-year="${yr}" x="${m.l + bw * i}" y="${m.t}" width="${bw}" height="${ih}" tabindex="0" role="button" aria-label="${yr}: ${tot(yr)} papers. Filter to this year."/>`;
+    });
+    // Keep hit targets above bars: draw them last by moving into a final group.
+    let svg = host.querySelector('svg');
+    if (!svg) { svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); host.appendChild(svg); }
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    svg.setAttribute('preserveAspectRatio', 'none');
+    svg.setAttribute('role', 'img');
+    svg.setAttribute('aria-label', 'Papers per year by venue');
+    svg.innerHTML = s;
+    // Hit rects were interleaved; move them to the end so hover tint sits under nothing important.
+    svg.querySelectorAll('.hit').forEach(h => { svg.insertBefore(h, svg.firstChild); });
+  }
+
+  function showTip(el) {
+    const yr = +el.dataset.year;
+    const c = chartCounts[yr];
+    const tip = $('tip');
+    tip.innerHTML = `<div class="yr">${yr}</div>` +
+      VENUES.map(([k, lab, tok]) => `<div class="row"><span><span class="sw" style="background:var(${tok})"></span>${lab}</span><span>${fmt(c[k])}</span></div>`).join('') +
+      `<div class="row" style="border-top:1px solid var(--line);margin-top:4px;padding-top:4px"><span>Total</span><b>${fmt(c.ICRA + c.IROS + c.RAL)}</b></div>`;
+    tip.hidden = false;
+    const host = $('chart').getBoundingClientRect();
+    const b = el.getBoundingClientRect();
+    let left = b.left - host.left + b.width / 2 - tip.offsetWidth / 2;
+    left = Math.max(0, Math.min(left, host.width - tip.offsetWidth));
+    tip.style.left = left + 'px';
+    tip.style.top = (-tip.offsetHeight + 4) + 'px';
+  }
+
+  // ---------- Rendering: chips ----------
+  function renderChips() {
+    const chips = [];
+    if (state.q.trim()) chips.push([`Search: “${state.q.trim()}”`, () => { state.q = ''; $('q').value = ''; state.tokens = []; computeQMatch(); }]);
+    const [y0, y1] = [YEARS[0], YEARS[YEARS.length - 1]];
+    if (state.yFrom !== y0 || state.yTo !== y1) chips.push([state.yFrom === state.yTo ? `${state.yFrom}` : `${state.yFrom}–${state.yTo}`, () => { state.yFrom = y0; state.yTo = y1; }]);
+    for (const f of FACETS) {
+      for (const v of state.sel[f.key]) chips.push([`${f.title}: ${LABEL[f.key][v]}`, () => state.sel[f.key].delete(v)]);
+    }
+    for (const t of TOGGLES) if (state.tog[t.key]) chips.push([t.label, () => { state.tog[t.key] = false; }]);
+    chipActions = chips.map(c => c[1]);
+    $('chips').innerHTML = chips.map((c, i) => `<span class="chip-f">${esc(c[0])}<button type="button" data-chip="${i}" aria-label="Remove filter ${esc(c[0])}">×</button></span>`).join('');
+  }
+  let chipActions = [];
+
+  // ---------- Rendering: results ----------
+  function hl(text) {
+    let s = esc(text);
+    if (!state.tokens.length) return s;
+    const pats = state.tokens.map(t => esc(t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).filter(Boolean);
+    if (!pats.length) return s;
+    const re = new RegExp(`(${pats.join('|')})`, 'gi');
+    // Only replace outside of tags/entities.
+    return s.split(/(<[^>]*>|&[a-z#0-9]+;)/i).map(part => /^<|^&[a-z#0-9]+;$/i.test(part) ? part : part.replace(re, '<mark>$1</mark>')).join('');
+  }
+
+  function badge(cls, text, title) {
+    return `<span class="b ${cls}"${title ? ` title="${esc(title)}"` : ''}>${text}</span>`;
+  }
+
+  function badges(r) {
+    const out = [];
+    const s = r.s;
+    out.push(badge(s === 'available' ? 'good' : s === 'promised' ? 'warn' : '', s === 'available' ? 'Code available' : s === 'promised' ? 'Code promised' : 'Data only', 'Code status from the abstract'));
+    if (r.u) out.push(badge('', `Link: ${r.us === 'website' ? 'project website' : r.us === 'pdf' ? 'paper PDF' : r.us === 'github_search' ? 'GitHub search' : 'abstract'}`, r.us === 'github_search' ? 'Not given by the paper: a repository with the paper\'s title and an author, found by searching GitHub and checked by hand' : 'Where the repository URL was found'));
+    else out.push(badge('', 'No link'));
+    if (r.cs === 'not_found') out.push(badge('bad', 'Repo not found', 'Deleted, private, or a wrong URL'));
+    else if (r.cs === 'invalid_url') out.push(badge('bad', 'Invalid URL'));
+    else if (r.fk && safeUrl(r.fk)) out.push(`<a class="b" href="${esc(r.fk)}" target="_blank" rel="noopener" title="Copy in the OpenSourceRoboticsRepos organization">Forked</a>`);
+    if (r.rd === 'yes') out.push(badge('acc', 'Docker'));
+    else if (r.rd === 'dependency') out.push(badge('', 'Docker (dependency)'));
+    else if (r.rd === 'planned') out.push(badge('', 'Docker planned'));
+    if (r.rr === 'yes') out.push(badge('acc', r.rv && r.rv !== 'unknown' ? r.rv.replace('ROS', 'ROS ').replace('+ROS', ' + ROS ') : 'ROS'));
+    else if (r.rr === 'optional') out.push(badge('', `ROS optional${r.rv && r.rv !== 'unknown' ? ' · ' + r.rv : ''}`));
+    else if (r.rr === 'data') out.push(badge('', 'ROS for data'));
+    if (r.rx === 'yes' || r.pf) out.push(badge('acc', 'pixi'));
+    if (r.c) out.push(badge('', `<span class="k">Cited</span> ${fmt(r.c)}`, 'IEEE Xplore citation count'));
+    return out.join('');
+  }
+
+  function shortAuthors(a) {
+    if (!a) return '<em>No authors listed</em>';
+    const list = a.split(';').map(s => s.trim()).filter(Boolean);
+    return hl(list.length > 8 ? list.slice(0, 7).join(', ') + ` … ${list[list.length - 1]} (${list.length} authors)` : list.join(', '));
+  }
+
+  function abstractHtml(r) {
+    const ab = r.ab || '';
+    const ev = (r.ev || '').trim();
+    const i = ev ? ab.indexOf(ev) : -1;
+    if (i < 0) return hl(ab);
+    return hl(ab.slice(0, i)) + `<span class="evh" title="Sentence used to classify the code status">${hl(ev)}</span>` + hl(ab.slice(i + ev.length));
+  }
+
+  function detailHtml(r) {
+    const links = [];
+    if (r.doi) links.push(`<a href="https://doi.org/${esc(r.doi)}" target="_blank" rel="noopener">DOI ${esc(r.doi)}</a>`);
+    if (r.ar) links.push(`<a href="https://ieeexplore.ieee.org/document/${esc(r.ar)}" target="_blank" rel="noopener">IEEE Xplore</a>`);
+    const url = safeUrl(r.u);
+    if (url) links.push(`<a href="${esc(url)}" target="_blank" rel="noopener">Repository</a>`);
+    if (safeUrl(r.fk)) links.push(`<a href="${esc(r.fk)}" target="_blank" rel="noopener">Fork</a>`);
+
+    const evInAbs = r.ev && (r.ab || '').includes(r.ev.trim());
+    const evidence = r.ev && !evInAbs
+      ? `<section><h4 class="label">Evidence${r.us === 'website' ? ' (project website)' : ''}</h4><blockquote>${hl(r.ev)}</blockquote></section>` : '';
+
+    const affs = [...new Set((r.af || '').split(';').map(s => s.trim()).filter(s => s && s !== 'NA'))];
+    const terms = (r.it || '').split(';').map(s => s.trim()).filter(Boolean);
+    const kws = (r.kw || '').split(';').map(s => s.trim()).filter(Boolean);
+
+    const dash = '<span style="color:var(--ink-3)">—</span>';
+    const L = (k, v) => v ? esc(LABEL[k][v] || v) : dash;
+    const repo = `
+      <dl class="kv">
+        <dt>Code status</dt><dd>${L('s', r.s)}</dd>
+        <dt>Found in</dt><dd>${r.us ? L('us', r.us) : dash}</dd>
+      </dl>`;
+    const inspected = r.rd !== undefined || r.rr !== undefined || r.rx !== undefined;
+    const insp = inspected ? `
+      <dl class="kv">
+        <dt>Docker</dt><dd>${L('rd', r.rd)}${r.od ? ' · own files' : ''}${r.df ? `<div class="files">${r.df.map(esc).join('<br>')}</div>` : ''}</dd>
+        <dt>ROS</dt><dd>${L('rr', r.rr)}${r.rv ? ' · ' + esc(LABEL.rv[r.rv] || r.rv) : ''}${r.rp ? ` · ${r.rp} package.xml` : ''}</dd>
+        <dt>pixi</dt><dd>${L('rx', r.rx)}${r.pf ? `<div class="files">${r.pf.map(esc).join('<br>')}</div>` : ''}${r.pt ? `<div class="files">Mentioned in: ${r.pt.map(esc).join(', ')}</div>` : ''}</dd>
+      </dl>` : `<p class="hint" style="margin:0">Repository not inspected.</p>`;
+
+    const pub = [];
+    pub.push(`<dt>Venue</dt><dd>${esc(VENUE_LABEL[r.v])} ${r.y}${r.vol ? `, vol. ${esc(r.vol)}` : ''}${r.iss ? `, no. ${esc(r.iss)}` : ''}</dd>`);
+    if (r.pg) pub.push(`<dt>Pages</dt><dd>${esc(r.pg)}</dd>`);
+    pub.push(`<dt>Citations</dt><dd>${r.c ? fmt(r.c) : '0'}${r.rc ? ` · ${fmt(r.rc)} references` : ''}</dd>`);
+    if (r.fu) pub.push(`<dt>Funding</dt><dd>${esc(r.fu.replace(/;\s*$/, '').replace(/;\s*/g, '; '))}</dd>`);
+
+    return `<div class="detail">
+      <section>
+        ${r.ab ? `<h4 class="label">Abstract</h4>
+        <p class="abs">${abstractHtml(r)}</p>` : ''}
+        ${evidence}
+        ${r.a ? `<h4 class="label" style="margin-top:8px">Authors</h4><p style="margin:0">${hl(r.a.split(';').map(s => s.trim()).join(', '))}</p>` : ''}
+        ${affs.length ? `<ul class="affs">${affs.map(a => `<li>${hl(a)}</li>`).join('')}</ul>` : ''}
+        ${terms.length ? `<h4 class="label" style="margin-top:8px">IEEE terms</h4><div class="terms">${terms.map(t => `<span>${hl(t)}</span>`).join('')}</div>` : ''}
+        ${kws.length ? `<h4 class="label" style="margin-top:8px">Author keywords</h4><div class="terms">${kws.map(t => `<span>${hl(t)}</span>`).join('')}</div>` : ''}
+      </section>
+      <div class="side">
+        <section><h4 class="label">Links</h4><div class="links">${links.join('')}</div></section>
+        <section><h4 class="label">Code</h4>${repo}</section>
+        <section><h4 class="label">Repository contents</h4>${insp}</section>
+        <section><h4 class="label">Publication</h4><dl class="kv">${pub.join('')}</dl></section>
+      </div>
+    </div>`;
+  }
+
+  function paperHtml(r) {
+    const open = state.open.has(r._i);
+    return `<li class="paper${open ? ' open' : ''}" data-i="${r._i}">
+      <div class="where"><span class="v"><span class="sw" style="background:var(${VENUES.find(v => v[0] === r.v)[2]})"></span>${esc(VENUE_LABEL[r.v])}</span>${r.y}</div>
+      <div class="body">
+        <button class="ttl" type="button" aria-expanded="${open}">${hl(r.t)}</button>
+        <div class="auth">${shortAuthors(r.a)}</div>
+        <div class="badges">${badges(r)}${r.u && !open ? `<span class="repo" style="color:var(--ink-3)">${hl(r.u.replace(/^https?:\/\/(www\.)?/, ''))}</span>` : ''}</div>
+      </div>
+      ${open ? detailHtml(r) : ''}
+    </li>`;
+  }
+
+  function renderResults() {
+    const list = $('results');
+    if (!filtered.length) {
+      list.innerHTML = `<li class="empty"><b>No papers match these filters.</b><br>Remove a filter above or clear them all.</li>`;
+      $('pager').hidden = true;
+      return;
+    }
+    const pages = Math.ceil(filtered.length / state.per);
+    state.page = Math.min(Math.max(1, state.page), pages);
+    const from = (state.page - 1) * state.per;
+    list.innerHTML = filtered.slice(from, from + state.per).map(paperHtml).join('');
+    renderPager(pages, from);
+  }
+
+  // Page numbers: first, last, and two on each side of the current page, with gaps as "…".
+  function renderPager(pages, from) {
+    const cur = state.page;
+    $('pager').hidden = false;
+    $('range').textContent = `${fmt(from + 1)}–${fmt(Math.min(from + state.per, filtered.length))} of ${fmt(filtered.length)}`;
+    const nums = [...new Set([1, cur - 2, cur - 1, cur, cur + 1, cur + 2, pages])].filter(n => n >= 1 && n <= pages).sort((a, b) => a - b);
+    const btn = (n, label, aria, dis) => `<button class="btn" type="button" data-page="${n}" aria-label="${aria}"${dis ? ' disabled' : ''}${n === cur && !label ? ' aria-current="page"' : ''}>${label || fmt(n)}</button>`;
+    let h = btn(cur - 1, '‹ Prev', 'Previous page', cur === 1);
+    nums.forEach((n, i) => {
+      if (i && n - nums[i - 1] > 1) h += '<span class="gap" aria-hidden="true">…</span>';
+      h += btn(n, '', `Page ${n}`, n === cur);
+    });
+    h += btn(cur + 1, 'Next ›', 'Next page', cur === pages);
+    $('pages').innerHTML = h;
+  }
+
+  function update({ keepShown = false } = {}) {
+    if (!keepShown) state.page = 1;
+    filtered = sortRows(DATA.filter(r => passes(r)));
+    renderFacets();
+    renderSummary();
+    renderChart();
+    renderChips();
+    renderResults();
+  }
+
+  // ---------- Events ----------
+  function bind() {
+    let t;
+    $('q').addEventListener('input', e => {
+      clearTimeout(t);
+      t = setTimeout(() => { state.q = e.target.value; state.tokens = parseQuery(state.q); computeQMatch(); update(); }, 160);
+    });
+    $('facets').addEventListener('change', e => {
+      const el = e.target;
+      if (el.dataset.f !== undefined) {
+        const s = state.sel[el.dataset.f];
+        el.checked ? s.add(el.dataset.val) : s.delete(el.dataset.val);
+      } else if (el.dataset.t) {
+        state.tog[el.dataset.t] = el.checked;
+      }
+      update();
+    });
+    const yrChange = () => {
+      let a = +$('yFrom').value, b = +$('yTo').value;
+      if (a > b) [a, b] = [b, a];
+      state.yFrom = a; state.yTo = b; syncYears(); update();
+    };
+    $('yFrom').addEventListener('change', yrChange);
+    $('yTo').addEventListener('change', yrChange);
+    $('sort').addEventListener('change', e => { state.sort = e.target.value; update(); });
+    $('reset').addEventListener('click', () => {
+      state.q = ''; $('q').value = ''; state.tokens = []; computeQMatch();
+      for (const f of FACETS) state.sel[f.key].clear();
+      for (const k in state.tog) state.tog[k] = false;
+      state.yFrom = YEARS[0]; state.yTo = YEARS[YEARS.length - 1]; syncYears();
+      update();
+    });
+    $('chips').addEventListener('click', e => {
+      const b = e.target.closest('[data-chip]');
+      if (!b) return;
+      chipActions[+b.dataset.chip]();
+      syncYears(); update();
+    });
+    $('pages').addEventListener('click', e => {
+      const b = e.target.closest('[data-page]');
+      if (!b || b.disabled) return;
+      state.page = +b.dataset.page;
+      renderResults();
+      const tb = document.querySelector('.toolbar');
+      if (tb && tb.getBoundingClientRect().top < 0) tb.scrollIntoView({ block: 'start' });
+    });
+    $('per').addEventListener('change', e => {
+      const first = (state.page - 1) * state.per;          // keep the first visible paper on screen
+      state.per = +e.target.value;
+      state.page = Math.floor(first / state.per) + 1;
+      renderResults();
+    });
+    $('results').addEventListener('click', e => {
+      const b = e.target.closest('.ttl');
+      if (!b) return;
+      const li = b.closest('.paper');
+      const i = +li.dataset.i;
+      state.open.has(i) ? state.open.delete(i) : state.open.add(i);
+      li.outerHTML = paperHtml(DATA[i]);
+      const nb = document.querySelector(`.paper[data-i="${i}"] .ttl`);
+      if (nb) nb.focus();
+    });
+    $('filtersToggle').addEventListener('click', () => {
+      const r = $('rail');
+      const open = r.classList.toggle('open');
+      $('filtersToggle').setAttribute('aria-expanded', open);
+      $('filtersToggle').textContent = open ? 'Hide filters' : 'Filters';
+    });
+    $('copy').addEventListener('click', async () => {
+      const txt = filtered.map(r => r.doi).join('\n');
+      const btn = $('copy');
+      try {
+        await navigator.clipboard.writeText(txt);
+        btn.textContent = `Copied ${fmt(filtered.length)} DOIs`;
+      } catch {
+        const ta = document.createElement('textarea');
+        ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        let ok = false; try { ok = document.execCommand('copy'); } catch {}
+        ta.remove();
+        btn.textContent = ok ? `Copied ${fmt(filtered.length)} DOIs` : 'Copy failed';
+      }
+      setTimeout(() => { btn.textContent = 'Copy DOIs'; }, 1800);
+    });
+
+    const chart = $('chart');
+    const pickYear = el => {
+      const y = +el.dataset.year;
+      if (state.yFrom === y && state.yTo === y) { state.yFrom = YEARS[0]; state.yTo = YEARS[YEARS.length - 1]; }
+      else { state.yFrom = y; state.yTo = y; }
+      syncYears(); update();
+      $('tip').hidden = true;
+    };
+    chart.addEventListener('mouseover', e => { const h = e.target.closest('.hit'); if (h) showTip(h); });
+    chart.addEventListener('focusin', e => { const h = e.target.closest('.hit'); if (h) showTip(h); });
+    chart.addEventListener('mouseleave', () => { $('tip').hidden = true; });
+    chart.addEventListener('focusout', () => { $('tip').hidden = true; });
+    chart.addEventListener('click', e => { const h = e.target.closest('.hit'); if (h) pickYear(h); });
+    chart.addEventListener('keydown', e => {
+      const h = e.target.closest('.hit');
+      if (h && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); pickYear(h); }
+    });
+    let rt;
+    window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(renderChart, 120); });
+  }
+
+  function syncYears() {
+    $('yFrom').value = state.yFrom;
+    $('yTo').value = state.yTo;
+  }
+
+  async function load() {
+    try {
+      const res = await fetch('papers.json');
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      DATA = await res.json();
+    } catch (err) {
+      $('results').innerHTML = `<li class="empty"><b>Could not load papers.json</b> (${esc(err.message)}).<br>` +
+        `If you opened this file directly from disk, serve the folder instead: <span class="repo">python3 -m http.server -d web 8000</span>, then open http://localhost:8000.</li>`;
+      return;
+    }
+    DATA.forEach((r, i) => {
+      r._i = i;
+      r.fs = r.fk ? 'forked' : r.cs === 'cloned' ? 'not_forked' : (r.cs || '');
+      r._h = [r.t, r.a, r.af, r.ab, r.it, r.kw, r.u, r.doi, r.rf].filter(Boolean).join(' \u0001 ').toLowerCase();
+    });
+    YEARS = [...new Set(DATA.map(r => r.y))].sort((a, b) => a - b);
+    state.yFrom = YEARS[0]; state.yTo = YEARS[YEARS.length - 1];
+    const opts = YEARS.map(y => `<option value="${y}">${y}</option>`).join('');
+    $('yFrom').innerHTML = opts; $('yTo').innerHTML = opts;
+    syncYears();
+    $('lede').innerHTML = `<b>${fmt(DATA.length)}</b> robotics papers from ICRA, IROS and RA-L (${YEARS[0]}–${YEARS[YEARS.length - 1]}) whose authors say their source code is, or will be, available, with what was found in each repository: Docker, ROS and pixi.`;
+    computeQMatch();
+    bind();
+    update();
+  }
+
+  load();
+})();
+</script>

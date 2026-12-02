@@ -1,0 +1,11 @@
+doi,code_url,match,note
+10.1109/IROS.2018.8594003,https://github.com/lagadic/visp,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS.2018.8594178,https://github.com/SuzyZhou27/Equally-weighted-Focal-U-Net,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS.2018.8593936,https://github.com/HKUST-Aerial-Robotics/Pinhole-Fisheye-Mapping,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS.2018.8593603,https://github.com/HKUST-Aerial-Robotics/VINS-Mono,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS.2018.8594283,https://github.com/Breakend/SocraticSwarm,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS.2018.8593579,https://github.com/HKUST-Aerial-Robotics/TimeOptimizer,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS.2018.8593941,https://github.com/uzh-rpg/rpg_trajectory_evaluation,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS.2018.8593761,https://github.com/qcr/openseqslam2,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS.2018.8593636,https://github.com/ANRGUSC/iris-testbed,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS.2018.8593888,https://github.com/humanoid-path-planner/hpp-bezier-com-traj,match,"title in README/description, author matched (similarity 1.00)"

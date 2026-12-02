@@ -1,0 +1,8 @@
+doi,code_url,match,note
+10.1109/LRA.2020.3010721,https://github.com/leggedrobotics/perceptive_mpc,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/LRA.2020.3013913,https://github.com/leggedrobotics/vitruvio,match,"title in README/description, author matched (similarity 0.90)"
+10.1109/LRA.2020.3014639,https://github.com/LRMPUT/CameraLidarCalibrator,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/LRA.2020.3021374,https://github.com/ahandsomeperson/LiPMatch,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/LRA.2020.2969200,https://github.com/CORSMAL/Benchmark,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/LRA.2020.2976305,https://github.com/StanfordVL/STR-PIP,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/LRA.2020.2978456,https://github.com/rospix/rospix3,match,"title in README/description, author matched (similarity 1.00)"

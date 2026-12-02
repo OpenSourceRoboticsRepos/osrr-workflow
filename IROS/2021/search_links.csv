@@ -1,0 +1,10 @@
+doi,code_url,match,note
+10.1109/IROS51168.2021.9635905,https://github.com/jypjypjypjyp/lvio_fusion,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS51168.2021.9636290,https://github.com/BonJovi1/RTVS,title_only,"title in README/description (no author name), checked by hand (similarity 1.00)"
+10.1109/IROS51168.2021.9636345,https://github.com/newdexterity/FMGinterface,title_only,"title in README/description (no author name), checked by hand (similarity 1.00)"
+10.1109/IROS51168.2021.9636198,https://github.com/CASIA-RoboticFish/FBUS-EKF,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS51168.2021.9636655,https://github.com/wh200720041/floam,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS51168.2021.9636473,https://github.com/HongbiaoZ/dsv_planner,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS51168.2021.9636645,https://github.com/zju3dv/coxgraph,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS51168.2021.9635859,https://github.com/cursi36/Kalibrot,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS51168.2021.9636522,https://github.com/karnikram/rp-vio,match,"title in README/description, author matched (similarity 1.00)"

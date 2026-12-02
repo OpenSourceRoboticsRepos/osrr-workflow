@@ -1,0 +1,9 @@
+doi,code_url,match,note
+10.1109/IROS47612.2022.9981409,https://github.com/elegracer/savitzky-golay-filtering-on-so3,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS47612.2022.9981647,https://github.com/NMBURobotics/vox_nav,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS47612.2022.9981228,https://github.com/fourier-scan-matcher/fsm-lidar-odometry,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS47612.2022.9981397,https://github.com/xuhao1/TaichiSLAM,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS47612.2022.9981147,https://github.com/rvp-group/mdslam,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS47612.2022.9981921,https://github.com/lis-epfl/lis-vision-flight,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS47612.2022.9981500,https://github.com/chengchi-qy/PUA-MOS,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS47612.2022.9981922,https://github.com/rbdlabhaifa/Newton-PnP,match,"title in README/description, author matched (similarity 1.00)"

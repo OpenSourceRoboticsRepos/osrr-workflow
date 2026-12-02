@@ -1,0 +1,4 @@
+idx,title,website,final_url,status,candidates,best_repo
+1,Real-Time Edge Template Tracking via Homography Estimation,http://webdocs.cs.ualberta.ca/~xuebin/,https://apps.ualberta.ca/directory/person/xuebin/,HTTP 410,,
+12,Learning Synergies Between Pushing and Grasping with Self-Supervised Deep Reinforcement Learning,http://vpg.cs.princeton.edu/,https://vpg.cs.princeton.edu/,ok,https://github.com/andyzeng/visual-pushing-grasping,https://github.com/andyzeng/visual-pushing-grasping
+24,A Software Framework for Planning Under Partial Observability,http://robotics.itee.uq.edu.au/~oppt,https://eecs.uq.edu.au,ok,,

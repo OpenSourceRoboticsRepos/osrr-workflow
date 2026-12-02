@@ -1,0 +1,3 @@
+idx,title,website,final_url,status,candidates,best_repo
+0,Deep reinforcement learning for tensegrity robot locomotion,http://rll.berkeley.edu/drl_tensegrity,https://rll.berkeley.edu/drl_tensegrity/,ok,https://github.com/young-geng/gps_superball_public,https://github.com/young-geng/gps_superball_public
+2,Multi-view self-supervised deep learning for 6D pose estimation in the Amazon Picking Challenge,http://apc.cs.princeton.edu/,https://apc.cs.princeton.edu/,ok,https://github.com/andyzeng/apc-vision-toolbox,https://github.com/andyzeng/apc-vision-toolbox

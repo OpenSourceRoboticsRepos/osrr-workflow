@@ -1,0 +1,13 @@
+doi,code_url,match,note
+10.1109/LRA.2022.3181357,https://github.com/NeBula-Autonomy/LOCUS,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/LRA.2022.3192655,https://github.com/vibot-lab/PolaCalibration_RAL_2022,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/LRA.2022.3191942,https://github.com/chstetco/capsense,title_only,"title in README/description (no author name), checked by hand (similarity 1.00)"
+10.1109/LRA.2022.3193633,https://github.com/tu-darmstadt-ros-pkg/robo_trace,title_only,"title in README/description (no author name), checked by hand (similarity 1.00)"
+10.1109/LRA.2022.3158725,https://github.com/NVlabs/DefGraspSim,title_only,"title in README/description (no author name), checked by hand (similarity 0.90)"
+10.1109/LRA.2022.3180038,https://github.com/miguelcastillon/lnrr,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/LRA.2021.3133593,https://github.com/jac99/Egonn,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/LRA.2022.3142923,https://github.com/UnknownFreeOccupied/UFOExplorer,title_only,"title in README/description (no author name), checked by hand (similarity 1.00)"
+10.1109/LRA.2022.3145505,https://github.com/ZJU-FAST-Lab/Terrestrial-Aerial-Navigation,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/LRA.2022.3146900,https://github.com/surgical-robotics-ai/surgical_robotics_challenge,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/LRA.2022.3152318,https://github.com/samlaipolyu/ncc_motion_planning,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/LRA.2022.3154013,https://github.com/uzh-rpg/sb_min_time_quadrotor_planning,match,"title in README/description, author matched (similarity 1.00)"

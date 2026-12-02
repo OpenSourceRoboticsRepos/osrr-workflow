@@ -1,0 +1,8 @@
+doi,code_url,match,note
+10.1109/IROS55552.2023.10341961,https://github.com/DLR-RM/3DObjectTracking,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS55552.2023.10341668,https://github.com/HIRO-group/cat-rrt,match,"title in README/description, author matched (similarity 0.95)"
+10.1109/IROS55552.2023.10341836,https://github.com/LanrenzzzZ/DMCL,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS55552.2023.10341827,https://github.com/cshizhe/onav_rim,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS55552.2023.10342252,https://github.com/introlab/t-top,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS55552.2023.10342360,https://github.com/ZJU-FAST-Lab/Car-like-Robotic-swarm,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS55552.2023.10342397,https://github.com/KehanLong/RAMP,match,"title in README/description, author matched (similarity 1.00)"

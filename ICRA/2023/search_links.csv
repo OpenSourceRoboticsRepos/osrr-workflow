@@ -1,0 +1,5 @@
+doi,code_url,match,note
+10.1109/ICRA48891.2023.10160938,https://github.com/v4rl-ucy/covins,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA48891.2023.10160336,https://github.com/intelligent-soft-robots/aimy_target_shooting,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA48891.2023.10160519,https://github.com/constructor-robotics/fourier-soft-2d,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA48891.2023.10160783,https://github.com/tjr16/bathy_nn_learning,match,"title in README/description, author matched (similarity 1.00)"

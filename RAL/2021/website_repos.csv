@@ -1,0 +1,11 @@
+idx,title,website,final_url,status,candidates,best_repo
+5,DDGC: Generative Deep Dexterous Grasping in Clutter,https://irobotics.aalto.fi/ddgc/,https://irobotics.aalto.fi/ddgc/,ok,https://github.com/aalto-intelligent-robotics/DDGC,https://github.com/aalto-intelligent-robotics/DDGC
+10,Topo-Boundary: A Benchmark Dataset on Topological Road-Boundary Detection Using Aerial Images for Autonomous Driving,https://tonyxuqaq.github.io/Topo-boundary/,https://tonyxuqaq.github.io/Topo-boundary/,ok,https://github.com/TonyXuQAQ/Topo-boundary https://github.com/CityOfNewYork/nyc-planimetrics,https://github.com/TonyXuQAQ/Topo-boundary
+26,Virtual Radar: Real-Time Millimeter-Wave Radar Sensor Simulation for Perception-Driven Robotics,https://vira.aau.at/,https://www.aau.at/intelligente-systemtechnologien/sensors-and-actuators/downloads/vira/,ok,,
+30,Three-Filters-to-Normal: An Accurate and Ultrafast Surface Normal Estimator,https://sites.google.com/view/3f2n,https://sites.google.com/view/3f2n,ok,https://github.com/ruirangerfan/Three-Filters-to-Normal,https://github.com/ruirangerfan/Three-Filters-to-Normal
+47,BADGR: An Autonomous Self-Supervised Learning-Based Navigation System,https://sites.google.com/view/badgr,https://sites.google.com/view/badgr,ok,https://github.com/gkahn13/badgr,https://github.com/gkahn13/badgr
+54,LaND: Learning to Navigate From Disengagements,https://sites.google.com/view/sidewalk-learning,https://sites.google.com/view/sidewalk-learning,ok,https://github.com/gkahn13/LaND,https://github.com/gkahn13/LaND
+55,Adversarial Inverse Reinforcement Learning With Self-Attention Dynamics Model,https://decisionforce.github.io/MAIRL/,https://decisionforce.github.io/MAIRL/,ok,,
+56,In Defense of Knowledge Distillation for Task Incremental Learning and Its Application in 3D Object Detection,https://sites.google.com/view/c-kd/,https://sites.google.com/view/c-kd/,ok,https://github.com/pyun-ram/incdet3,https://github.com/pyun-ram/incdet3
+67,kPAM 2.0: Feedback Control for Category-Level Robotic Manipulation,https://sites.google.com/view/kpam2/home,https://sites.google.com/view/kpam2/home,ok,,
+72,Hyperparameter Auto-Tuning in Self-Supervised Robotic Learning,https://www.JuanRojas.net/autotune,https://www.juanrojas.net/autotune/,ok,https://github.com/birlrobotics/rlkit_autotune,https://github.com/birlrobotics/rlkit_autotune

@@ -1,0 +1,49 @@
+# OSRR workflow: source code in robotics papers (ICRA, IROS, RA-L, 2015–2026)
+
+This repository holds the workflow and the results of a survey of robotics papers whose abstract
+says their source code is, or will be, available: ICRA and IROS 2015–2026 and RA-L 2016–2026,
+3,344 papers in 35 venue/year folders. For each paper the workflow finds the code repository (in
+the abstract, on the project website, in the paper's PDF or its arXiv version, or, counted apart,
+by searching GitHub), and inspects the repositories for Docker, ROS and pixi.
+
+- **Browse the papers:** https://opensourceroboticsrepos.github.io/
+- **Copies of the repositories:** the forks and mirrors in this organization
+  ([OpenSourceRoboticsRepos](https://github.com/OpenSourceRoboticsRepos)), named
+  `<owner>__<repo>` and listed in `forks.tsv`; made from 2026-11-30 on, not kept in sync.
+
+## What is here
+
+| Path | Content |
+|---|---|
+| `pipeline/` | The shared scripts and `pipeline/README.md`: every step, the rules, and how each source of links was added |
+| `summary_2015_2026.md` | Combined results of the 35 folders, with notes and the known problems of the rules |
+| `<CONF>/<YEAR>/` | One folder per venue and year: `README.md` (hand corrections and results), `curation.py` (the hand-reviewed corrections the scripts read), the folder CSV, and the link lists (`website_repos.csv`, `pdf_links.csv`, `search_links.csv`) |
+| `database/` | All rows in one CSV (`code_available_2015_2026.csv`) and the static paper browser (`web/`) |
+| `forks.tsv` | Each repository and its copy in this organization |
+| `inbox/` | The lists of papers still without a link, the arXiv lookup and the GitHub search results |
+| `ICRA/2025/ICRA_2025_*`, `ICRA_vs_IROS_2025_*` | Hand-made reports on system requirements and research areas |
+| `CLAUDE.md` files | Working notes for the AI assistant (Claude Code) that ran most of the workflow under the author's supervision |
+
+Start with `pipeline/README.md` for the method and `ICRA/2025/README.md` for the meaning of every
+column. The workflow was run and every match reviewed by hand in November–December 2026.
+
+## What is not here, and why
+
+- **IEEE Xplore exports and abstracts.** The paper records come from IEEE Xplore exports
+  (`<CONF>/<YEAR>/export*.csv`), which hold IEEE's copyrighted abstracts. They are left out, and the
+  CSVs here have no `Abstract` column; titles, authors, DOIs and the short sentence that shows a
+  paper's code status (`evidence`) are kept. To rerun the pipeline from step 1, export the records
+  of each venue and year from IEEE Xplore into its folder.
+- **The papers' PDFs** (IEEE's and arXiv's), which were scanned for links (`pdf_links.csv` keeps
+  each link with a short excerpt around it).
+- **The saved project web pages** (`websites/`), which belong to their authors.
+- **The clones** of the repositories (`repos/`, over 200 GB of other people's code); the forks in
+  this organization are the public copies.
+
+## Notes
+
+- Links whose `code_url_source` is `github_search` were **not given by the paper**: the repository
+  has the paper's title in its README or description and is tied to an author, and was checked by
+  hand. They are counted apart from the authors' own links.
+- The data are as of the date in each file. Repositories change, move or disappear; the copies in
+  this organization are snapshots.

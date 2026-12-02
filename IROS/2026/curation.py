@@ -1,0 +1,49 @@
+"""Hand-reviewed corrections for IROS 2026, read by the shared scripts in ../../pipeline/."""
+
+# Sentences declaring the paper's own system open-source (regexes), added to the evidence.
+OPEN_SOURCE_OWN = [
+    r'LOTUSim, an open-source, real-time maritime simulator', r'released as an open-source ROS 1/2 package',
+    r'The design will be open-sourced on the project website', r'The open-source project can be found at',
+    r'More information and open-source materials are available', r'we present a novel open-source continuum robot design',
+    r'firmware of MVP-Tac are open-sourced', r'The full pipeline is open-source',
+    r'We release an open-source ROS2 stack', r'hand models and is open-sourced',
+    r'We present PropHand, an open-source', r'our open-source benchmark, CognitiveDroneBench',
+    r'We release GRACE as an open-source toolkit', r'RIX has been released as a public open-source project',
+]
+
+# Substrings of matched sentences that do not release the paper's code.
+EXCLUDE_SUBSTR = [
+    'prevent their simultaneous implementation',              # control 'implementation', not code
+    'enabling easy implementation and evaluation in future research',  # dataset paper (A2RL Vmax)
+    'We provide implementation and evaluation for off-the-shelf',      # baseline evaluation, not a release
+]
+
+# Typo'd (PDF extraction) or moved project-website URL -> corrected URL.
+WEBSITE_FIX = {}
+
+# Garbled repository URL -> corrected URL (verified with git ls-remote).
+URL_FIX = {
+    'http://github.com/HITSZ-NRSL/RefineNet': 'https://github.com/HITSZ-NRSL/RefineNet',  # http -> https so repo_root matches
+}
+
+# Repo folder -> readme_docker, from a manual review of every README line mentioning Docker.
+DOCKER_MANUAL = {
+    'jorge-a-mendez__llm-pddlstream': 'dependency',  # Drake installed through its Docker image
+    'samirahuber__humembr': 'dependency',            # pgvector database container
+    'TUM-AVS__chat2scenic': 'dependency',            # Milvus vector database (Docker Compose)
+    'fitz0401__tasc': 'no',                          # AM_I_DOCKER environment variable only
+}
+
+# Repo folder -> readme_ros, from a manual review of every README matching ROS.
+ROS_MANUAL = {
+    'kappel__qdtraj_public_source_code': 'optional',  # ROS 2 only for deployment; simulation runs without it
+    'Jonathan-Twz__tensegrity-gelfoot': 'optional',   # "ROS dependencies (optional)" for the arm and F/T sensor
+    'Zolkin1__robot_rl': 'optional',                  # "ROS2 is NOT a dependency"; only for hardware transfer
+    'fitz0401__tasc': 'optional',                     # ROS 2 / moveit_servo only for real-robot teleoperation
+    'RoboWorkshop__rl_for_curobo': 'optional',        # ROS only in the asynchronous mode and on hardware
+    'Sequor-Robotics-Research__RVN-Bench': 'no',      # ROS occupancy-map file format only
+}
+
+# Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.
+ROS_VERSION = {
+}

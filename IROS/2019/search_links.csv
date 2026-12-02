@@ -1,0 +1,7 @@
+doi,code_url,match,note
+10.1109/IROS40897.2019.8968152,https://github.com/mrsp/serow,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS40897.2019.8968553,https://github.com/talsperre/INFER,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS40897.2019.8967784,https://github.com/jhu-lcsr/costar_plan,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS40897.2019.8967564,https://github.com/caslabuiowa/BeBOT,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS40897.2019.8968465,https://github.com/tuw-robotics/tuw_multi_robot,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS40897.2019.8968241,https://github.com/ignaciotb/bathymetric_slam,match,"title in README/description, author matched (similarity 1.00)"

@@ -1,0 +1,50 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## What this is
+
+A data-analysis workspace (not a software project, not a git repo) that finds robotics-conference papers whose abstract says source code is available, then locates, clones and inspects each repository (Docker, ROS, pixi). One folder per venue and year (ICRA and IROS 2015–2026, RA-L 2016–2026: 35 folders such as `ICRA/2025` or `RAL/2022`), all processed by the shared scripts in `pipeline/`. `summary_2015_2026.md` combines them. No tests, linter or build.
+
+- `pipeline/README.md`: commands, the generic rules, and the `curation.py` keys.
+- `ICRA/2025/README.md`: the full description of the method and every column.
+- `<CONF>/<YEAR>/README.md`: that conference's hand corrections and results. Keep it in sync when numbers or classifications change.
+
+## Pipeline
+
+Run every step from a conference folder; each one reads and rewrites `<CONF>_<YEAR>_code_available.csv` (named after the folder):
+
+```bash
+python3 ../../pipeline/filter_code_available.py   # 1.  abstracts -> creates the CSV (code_url, code_status, evidence)
+python3 ../../pipeline/find_repos_on_websites.py  # 2.  project websites -> website_repos.csv; code_url, code_url_source
+python3 ../../pipeline/add_pdf_links.py           # 2b. links found in the papers' PDFs (pdf_links.csv from pipeline/scan_pdfs.py; see inbox/README.md)
+python3 ../../pipeline/add_search_links.py        # 2c. repositories found by searching GitHub (search_links.csv from pipeline/find_github.py; code_url_source github_search, not given by the paper)
+python3 ../../pipeline/list_repos.py              # 3a. repos/urls.txt
+../../pipeline/clone.sh                           # 3b. repos/<owner>__<repo>/, repos/clone_log.tsv (since 2026-12-01 new repositories are only checked, not cloned: not_cloned)
+python3 ../../pipeline/add_clone_status.py        # 4.  repo_folder, clone_status
+python3 ../../pipeline/check_docker.py            # 5.  readme_docker, docker_files, own_docker
+python3 ../../pipeline/check_ros.py               # 6.  readme_ros, ros_version, ros_packages
+python3 ../../pipeline/check_pixi.py              # 7.  readme_pixi, pixi_files, pixi_text
+python3 ../../pipeline/add_forks.py               # 8.  fork_url (from ../../forks.tsv: the copies in the GitHub organization OpenSourceRoboticsRepos)
+```
+
+- **Step 1 overwrites the CSV from scratch**; rerun steps 2–8 after it. Every step can be rerun on its own.
+- Step 2 saves every fetched page in `websites/` and reuses it, so reruns are reproducible offline; `--refresh` fetches the pages again (results can then drift as pages change). Step 3b needs network access for new repositories and skips existing ones; clones run 6 in parallel with a 1-hour timeout, failures are retried 2 at a time and then as a partial clone (logged `partial`), so run it in the background.
+- Before cloning new URLs, check them with `git ls-remote`; add corrections to `URL_FIX`. A failed clone leaves git's error in `repos/<folder>.err`.
+- `websites/` holds the saved project pages (up to about 1.5 MB per folder).
+- `repos/` folders hold the clones of the `available` and (since 2026-11-30) `promised` papers' repositories; `data_only` ones are not cloned. Up to 40 GB per folder, 228 GB in all, the early years almost nothing; not meant to be committed.
+
+## Where to change things
+
+- **One paper or repository is wrong** → that folder's `curation.py` (`OPEN_SOURCE_OWN`, `EXCLUDE_SUBSTR`, `WEBSITE_FIX`, `URL_FIX`, `DOCKER_MANUAL`, `ROS_MANUAL`, `ROS_VERSION`), with a comment saying why, and a note in that folder's README.
+- **A pattern is wrong in general** → the script in `pipeline/`. Since it affects every conference, back up all the CSVs, rerun every folder and compare every column before and after; then update `pipeline/README.md` and any README whose numbers change.
+- Every README keyword match for Docker and ROS was reviewed by hand. After adding repositories, review the new matches the same way rather than trusting the keyword result.
+
+## Other files
+
+- `pipeline/fork_new.py` (from the top level): forks new repositories into OpenSourceRoboticsRepos and adds them to `forks.tsv`; then rerun step 8. `pipeline/find_arxiv.py` downloads the arXiv versions of the papers in `inbox/wanted.csv` to `inbox/arxiv/` (scan them with `python3 pipeline/scan_pdfs.py --inbox inbox/arxiv`); `pipeline/find_github.py` searches GitHub for the papers still in `inbox/wanted.csv` (results in `inbox/github_search.csv`; every match checked by hand before it goes into a folder's `search_links.csv`). `pipeline/readme_pdf_section.py` rewrites each folder README's section on repositories found in PDFs and by the GitHub search.
+- `forks.tsv`: the 2,422 copies (2026-12-02) in the GitHub organization OpenSourceRoboticsRepos (forks, and mirrors of non-GitHub repositories) of the `available` papers' repositories, read by step 8; made from 2026-11-30 on (new repositories are forked as they are added), not kept in sync. How they were made and what was left out: `pipeline/README.md`.
+- `summary_2015_2026.md` (+ `.odt` copy, made with `pandoc summary_2015_2026.md -o summary_2015_2026.odt`): the combined table of all 35 folders (generated by `python3 pipeline/summarize.py`, run from the top level; paste its output into the file when numbers change), with hand-written notes and the list of known problems in the shared rules.
+- `database/`: all 3,344 rows of the 35 folder CSVs in one file (`code_available_2015_2026.csv`, made with `python3 pipeline/export_all.py database/code_available_2015_2026.csv`) and a static web browser for it (`database/web/`, rebuilt with `python3 database/web/build_data.py`, also published as a claude.ai artifact and, without abstracts, at https://opensourceroboticsrepos.github.io/ via `database/web/build_pages.py`). Built on another computer and copied here on 2026-11-30; regenerate both whenever a folder CSV changes. See `database/CLAUDE.md`.
+- `ICRA/2025` also has hand-made reports with no script: `ICRA_2025_system_requirements.csv` (+ `_summary.md`) and `ICRA_2025_research_areas.md`, each with an `.odt`/`.ods` copy. `ICRA_vs_IROS_2025_requirements_comparison.md` at the top level is another such report. They were written before the rules were merged and are not regenerated by the pipeline.
+- `*.odt`/`.ods` files are LibreOffice copies of the Markdown/CSV files; update both when editing (`.odt` with `pandoc file.md -o file.odt`, `.ods` with `soffice --headless --convert-to ods file.csv`).

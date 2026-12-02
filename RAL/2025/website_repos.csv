@@ -1,0 +1,6 @@
+idx,title,website,final_url,status,candidates,best_repo
+2,GeNIE: A Generalizable Navigation System for In-the-Wild Environments,https://clear-nus.github.io/genie/,https://clear-nus.github.io/genie/,ok,https://github.com/jiaming-ai/GENIE-SAMTP https://huggingface.co/jamiewjm/sam-tp,https://github.com/jiaming-ai/GENIE-SAMTP
+17,SoMaSLAM: 2D Graph SLAM for Sparse Range Sensing With Soft Manhattan World Constraints,https://SoMaSLAM.github.io/,https://somaslam.github.io/,ok,https://github.com/ugrm/somaslam,https://github.com/ugrm/somaslam
+19,Online Planning for Multi-UAV Pursuit-Evasion in Unknown Environments Using Deep Reinforcement Learning,https://sites.google.com/view/pursuit-evasion-rl,https://sites.google.com/view/pursuit-evasion-rl,ok,https://github.com/thu-uav/Multi-UAV-pursuit-evasion,https://github.com/thu-uav/Multi-UAV-pursuit-evasion
+31,FLoRA: A Framework for Learning Scoring Rules in Autonomous Driving Planning Systems,https://xiong.zikang.me/FLoRA/,https://xiong.zikang.me/FLoRA/,ok,https://github.com/ZikangXiong/FLoRA,https://github.com/ZikangXiong/FLoRA
+37,San Francisco World: Leveraging Structural Regularities of Slope for 3-DoF Visual Compass,https://SanFranciscoWorld.github.io/,https://sanfranciscoworld.github.io/,ok,https://github.com/Jungil-Ham/SanFranciscoWorld,https://github.com/Jungil-Ham/SanFranciscoWorld

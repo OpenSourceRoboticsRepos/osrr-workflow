@@ -1,0 +1,4 @@
+doi,code_url,match,note
+10.1109/ICRA.2017.7989459,https://github.com/MarianoJT88/Joint-VO-SF,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA.2017.7989529,https://github.com/dvorak0/VI-MEAN,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA.2017.7989618,https://github.com/ethz-asl/segmap,match,"title in README/description, author matched (similarity 1.00)"

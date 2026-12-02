@@ -1,0 +1,6 @@
+doi,code_url,match,note
+10.1109/ICRA.2016.7487234,https://github.com/ipa320/ipa_coverage_planning,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA.2016.7487247,https://github.com/emiliofidalgo/bimos,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA.2016.7487527,https://github.com/uzh-rpg/rpg_ig_active_reconstruction,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA.2016.7487613,https://github.com/team-vigir/flexbe_behavior_engine,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA.2016.7487647,https://github.com/MAPIRlab/rf2o_laser_odometry,match,"title in README/description, author matched (similarity 1.00)"

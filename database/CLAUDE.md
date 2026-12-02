@@ -1,0 +1,83 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## What this is
+
+A data-only folder (no code, no build, no tests, not a git repo) holding `code_available_2015_2026.csv`: 3,344 robotics papers (ICRA 1,482, IROS 1,416, RA-L 446; 2015–2026) whose abstract or project website says source code is, or will be, available, plus what was found in each linked repository (Docker, ROS, pixi). One row per paper; `DOI` is unique and is the record key.
+
+## Provenance: do not edit the CSV by hand
+
+The CSV is generated from the 35 per-venue/year CSVs of the parent folder (`../<CONF>/<YEAR>/<CONF>_<YEAR>_code_available.csv`) by `pipeline/export_all.py`. Corrections belong in `../<CONF>/<YEAR>/curation.py` or `../pipeline/`, never here. To regenerate it, from the top-level folder (`..`):
+
+```bash
+python3 pipeline/export_all.py database/code_available_2015_2026.csv
+python3 database/web/build_data.py
+```
+
+See `../CLAUDE.md` for the pipeline, `../pipeline/README.md` for the rules, and `../ICRA/2025/README.md` for the full method and column definitions. The paper corpus the rows were selected from (every ICRA/IROS/RA-L paper) is the IEEE Xplore exports `../<CONF>/<YEAR>/export*.csv`.
+
+## Reading the CSV
+
+- UTF-8 **without** a BOM, unlike the raw IEEE exports (`../<CONF>/<YEAR>/export*.csv`). Fields are quoted, and `Abstract` is long, so raise the parser limit (`csv.field_size_limit(10**9)`).
+- Columns: `venue`, `year`, `code_status`, then the 28 standard IEEE Xplore export fields (`Document Title` … `Document Identifier`), then the pipeline columns. Multi-valued fields (`Authors`, `Author Affiliations`, `IEEE Terms`, `Author Keywords`, `docker_files`, `pixi_files`, `pixi_text`) are `;`-separated.
+- Empty strings mean "not applicable" (for example no URL, or not cloned), not "no". Booleans (`own_docker`) are the strings `True`/`False`; counts such as `Article Citation Count` are floats like `8.0`.
+
+## Pipeline columns
+
+| Column | Values |
+|---|---|
+| `code_status` | `available` (released or linked), `promised` (future tense only), `data_only` (the repo hosts only a dataset or design files) |
+| `code_url`, `code_url_source` | repository URL; `abstract`, `website` (found on the project page) `pdf` (found in the paper's PDF, IEEE or arXiv version, since 2026-11-30; see `../inbox/README.md`) or `github_search` (found by searching GitHub for the paper's title and authors and checked by hand: **not given by the paper**; since 2026-12-01). Empty for 445 rows (2026-12-01), mostly `available` papers that say code is released without giving a link |
+| `evidence` | the sentence that triggered the classification |
+| `repo_folder`, `clone_status` | `<owner>__<repo>`; `cloned`, `not_cloned` (exists, but not cloned: repositories linked since 2026-12-01, mostly from arXiv versions; their Docker/ROS/pixi columns are empty), `not_found` (deleted, private or wrong URL), `invalid_url`, `not_attempted` (`data_only` papers, which are never cloned; `promised` papers are cloned since 2026-11-30), empty = no URL |
+| `readme_docker` | `yes`, `dependency` (Docker only for an outside tool), `planned`, `no`, `no_readme` |
+| `docker_files`, `own_docker` | every Dockerfile/compose/devcontainer file; `True` if one is at the root or in a top-level `docker*/`, `.devcontainer/` or `.github/` folder (the repo's own, not bundled third-party code) |
+| `readme_ros` | `yes` (setup/run needs ROS), `optional`, `data` (rosbags only), `no`, `no_readme` |
+| `ros_version`, `ros_packages` | `ROS1`, `ROS2`, `ROS1+ROS2`, `unknown` (from distro/tool names in the README); number of `package.xml` files |
+| `readme_pixi`, `pixi_files`, `pixi_text` | README mentions pixi; `pixi.toml`/`pixi.lock`/`pyproject.toml` with `[tool.pixi]`; other text files that mention pixi |
+| `fork_url` | the copy of the repository in the GitHub organization OpenSourceRoboticsRepos (filled for 2,443 papers on 2026-12-01, cloned or `not_cloned`; empty for `promised`/`data_only` papers, empty repositories and unlicensed non-GitHub ones). See `../pipeline/README.md` |
+
+- The repository columns (`readme_*`, `ros_packages`) are filled only for cloned repositories, so use cloned rows as the denominator for Docker/ROS/pixi shares. Since 2026-11-30 `promised` papers' repositories are cloned too; the READMEs and `../summary_2015_2026.md` report `available` papers' repositories separately from them, so filter on `code_status` to match their numbers.
+- A few repositories are shared by several papers (the 2,899 non-empty `code_url` values hold 2,876 distinct URLs on 2026-12-01), so dedupe on `repo_folder` when counting repositories rather than papers.
+- Every Docker and ROS keyword match was reviewed by hand, so the `readme_docker`/`readme_ros` values are curated, not raw keyword hits.
+- RA-L is not comparable with the conferences after 2022: IEEE Xplore strips the URLs from RA-L abstracts from 2023 on, so far fewer RA-L papers are detected (see `../summary_2015_2026.md`).
+
+## Layout on this machine (since 2026-11-30)
+
+This folder was built on another computer, where it sat next to `OSRR_repos/` (the pipeline) and `OSRR/` (the paper corpus). Here it lives inside the pipeline folder, `OSRR/database/`, and the parent folder holds everything:
+
+| Path | Content |
+|---|---|
+| `../<CONF>/<YEAR>/` | The 35 folders: IEEE Xplore exports, the per-folder CSV, `curation.py`, `websites/`, `repos/` |
+| `../<CONF>/<YEAR>/repos/` | The clones: one folder for each of the 2,239 `cloned` rows of this CSV (2,225 distinct repository names, 228 GB in all on 2026-12-01; 206 of the rows are `promised` papers), and no other folders (checked on 2026-11-30) |
+| `../pipeline/` | The shared scripts, including `export_all.py` |
+| `database/` | This CSV and the web browser |
+
+- On 2026-11-30 the CSV was checked against the 35 folder CSVs here (same 3,344 DOIs, every column identical; `export_all.py` reproduces it byte for byte) and `papers.json` against the CSV (identical). Later that day the repositories of `promised` papers were cloned (see `../pipeline/README.md`, "Revision of 2026-11-30") and the CSV and `papers.json` were regenerated.
+- Requirements: Python 3 with `pandas`, `requests`, `beautifulsoup4`; `git`. No other dependencies, not even for the web browser.
+- `resume_this_session_with.txt` in this folder names a Claude Code session from the other computer; it cannot be resumed here. The one in `../` is this computer's.
+- After the CSV changes, regenerate it and `papers.json` (commands above) and republish the artifact (below). The artifact URL works from any machine signed in to the same claude.ai account.
+
+## Web browser (`web/`)
+
+A static, dependency-free browser for the CSV: `web/index.html` (search, faceted filters with live counts, a per-year chart by venue, expandable paper details) loads `web/papers.json`.
+
+```bash
+python3 web/build_data.py              # regenerate papers.json from the CSV (rerun whenever the CSV changes)
+python3 -m http.server -d web 8000     # then open http://localhost:8000 (fetch() does not work from file://)
+```
+
+- `papers.json` uses short keys and drops empty fields; the key list is in `build_data.py` and at the top of the page's script. A facet value of `''` in the page means the field was empty (no link, not cloned, not inspected).
+- `index.html` has no `<html>`/`<head>`/`<body>` tags because it is also published as a claude.ai Artifact (https://claude.ai/artifact/62QY65TxkcKnB7yxWGSWjE), whose host wraps the page itself. Keep it that way, and republish together with `papers.json` after changes.
+
+## Public copy on GitHub Pages (`pages/`)
+
+https://opensourceroboticsrepos.github.io/ serves a public copy of the browser from the repository `OpenSourceRoboticsRepos/OpenSourceRoboticsRepos.github.io`; `pages/` is its git clone (commits use the account's GitHub no-reply address, not a personal email). `web/build_pages.py` makes it from `web/index.html` and `web/papers.json`: it wraps the page in `<!doctype html>`/`<html>`/`<head>`/`<body>` (the artifact host adds those, so `web/index.html` has none) and drops the abstracts (IEEE's copyrighted text) from `papers.json`; the page then shows the evidence sentence and the DOI/IEEE Xplore links. After a data change:
+
+```bash
+python3 web/build_data.py && python3 web/build_pages.py
+git -C pages add -A && git -C pages commit -m "Update data" && git -C pages push
+```
+
+Then republish the claude.ai artifact as well, so the two stay in step.

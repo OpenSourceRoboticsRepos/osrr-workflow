@@ -1,0 +1,7 @@
+doi,code_url,match,note
+10.1109/ICRA.2019.8794462,https://github.com/fabianschenk/RESLAM,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA.2019.8793737,https://github.com/tudo-cni-atlas/atlas_rtls,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA.2019.8793558,https://github.com/hmgoforth/gps-denied-uav-localization,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA.2019.8793883,https://github.com/ShaneTransue/generative_deformation,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA.2019.8793680,https://github.com/uzh-rpg/rpg_information_field,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA.2019.8794235,https://github.com/ProfFan/UnrealOpticalFlowDemo,match,"title in README/description, author matched (similarity 1.00)"

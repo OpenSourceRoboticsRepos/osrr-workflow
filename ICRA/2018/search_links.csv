@@ -1,0 +1,6 @@
+doi,code_url,match,note
+10.1109/ICRA.2018.8462878,https://github.com/HKUST-Aerial-Robotics/Btraj,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA.2018.8462926,https://github.com/BichenWuUCB/SqueezeSeg,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA.2018.8460799,https://github.com/TAMS-Group/bio_ik,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA.2018.8461044,https://github.com/andyzeng/arc-robot-vision,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA.2018.8461019,https://github.com/PRBonn/fast_change_detection,match,"title in README/description, author matched (similarity 1.00)"

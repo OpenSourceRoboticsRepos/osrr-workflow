@@ -1,0 +1,13 @@
+doi,code_url,match,note
+10.1109/ICRA48506.2021.9561902,https://github.com/ZJU-FAST-Lab/ego-planner-swarm,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA48506.2021.9560981,https://github.com/naturerobots/mesh_navigation,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA48506.2021.9562030,https://github.com/razayunus/ManhattanSLAM,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA48506.2021.9562087,https://github.com/Yuan-Fangming/ICRA2021-LocalSPED-SoftMP,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA48506.2021.9561890,https://github.com/Elenadar/Pose-Estimation-for-Vehicle-mounted-Cameras-via-Horizontal-and-Vertical-Planes,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA48506.2021.9561666,https://github.com/ToyotaResearchInstitute/simnet,title_only,"title in README/description (no author name), checked by hand (similarity 0.90)"
+10.1109/ICRA48506.2021.9562076,https://github.com/unl-nimbus-lab/Freyja,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA48506.2021.9561262,https://github.com/gogojjh/M-LOAM,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA48506.2021.9561366,https://github.com/petercorke/robotics-toolbox-python,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA48506.2021.9561877,https://github.com/NVlabs/contact_graspnet,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA48506.2021.9561148,https://github.com/sherrychen1120/MIDAS,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA48506.2021.9562096,https://github.com/robustrobotics/multi_view_stereonet,match,"title in README/description, author matched (similarity 1.00)"

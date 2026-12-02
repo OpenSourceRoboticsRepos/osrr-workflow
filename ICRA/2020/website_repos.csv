@@ -1,0 +1,9 @@
+idx,title,website,final_url,status,candidates,best_repo
+3,Beyond Top-Grasps Through Scene Completion,https://irobotics.aalto.fi/beyond-topgrasps-through-scene-completion/,https://irobotics.aalto.fi/beyond-topgrasps-through-scene-completion/,HTTP 404,,
+11,Motion2Vec: Semi-Supervised Representation Learning from Surgical Videos,https://sites.google.com/view/motion2vec,https://sites.google.com/view/motion2vec,ok,,
+16,"RoNIN: Robust Neural Inertial Navigation in the Wild: Benchmark, Evaluations, & New Methods",http://ronin.cs.sfu.ca,https://ronin.cs.sfu.ca/,ok,https://github.com/Sachini/ronin,https://github.com/Sachini/ronin
+21,Adversarial Skill Networks: Unsupervised Robot Skill Learning from Video,http://robotskills.cs.uni-freiburg.de,http://robotskills.cs.uni-freiburg.de/,ok,https://github.com/mees/Adversarial-Skill-Networks,https://github.com/mees/Adversarial-Skill-Networks
+23,Unsupervised Learning Methods for Visual Place Recognition in Discretely and Continuously Changing Environments,https://www.tu-chemnitz.de/etit/proaut/cont_changing_envs,https://www.tu-chemnitz.de/etit/proaut/en/research/contchanging-envs.html,ok,,
+39,Form2Fit: Learning Shape Priors for Generalizable Assembly from Disassembly,https://form2fit.github.io,https://form2fit.github.io/,ok,https://github.com/kevinzakka/form2fit,https://github.com/kevinzakka/form2fit
+43,6-PACK: Category-level 6D Pose Tracker with Anchor-Based Keypoints,https://sites.google.com/view/6packtracking,https://sites.google.com/view/6packtracking,ok,https://github.com/j96w/6-PACK,https://github.com/j96w/6-PACK
+46,Residual Reactive Navigation: Combining Classical and Learned Navigation Strategies For Deployment in Unknown Environments,https://sites.google.com/view/srrn/home,https://sites.google.com/view/srrn/home,ok,https://github.com/krishanrana/2D_SRRN,https://github.com/krishanrana/2D_SRRN

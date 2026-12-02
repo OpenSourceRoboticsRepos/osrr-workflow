@@ -1,0 +1,7 @@
+doi,code_url,match,note
+10.1109/ICRA55743.2025.11127301,https://github.com/mknock-ctl/nrf5340-cpuapp,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA55743.2025.11128697,https://github.com/PRBonn/digiforests,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA55743.2025.11128134,https://github.com/CHTiansweet/Topography-aware-Gas-Source-Localization,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA55743.2025.11128463,https://github.com/pearwpi/VizFlyt,match,"title in README/description, author matched (similarity 0.95)"
+10.1109/ICRA55743.2025.11128786,https://github.com/louhz/robogs,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA55743.2025.11128578,https://github.com/UNC-Robotics/eos,match,"title in README/description, author matched (similarity 1.00)"

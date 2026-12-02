@@ -1,0 +1,12 @@
+doi,code_url,match,note
+10.1109/LRA.2021.3093567,https://github.com/PRBonn/LiDAR-MOS,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/LRA.2021.3095515,https://github.com/hku-mars/r3live,match,"title in README/description, author matched (similarity 0.99)"
+10.1109/LRA.2021.3107024,https://github.com/iago-suarez/efficient-descriptors,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/LRA.2021.3115406,https://github.com/graspnet/suctionnet-baseline,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/LRA.2021.3068913,https://github.com/robot-motion/bench-mr,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/LRA.2021.3068916,https://github.com/chstetco/virtualradar,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/LRA.2021.3076957,https://github.com/ctu-vras/pose-consistency-KKT-loss,title_only,"title in README/description (no author name), checked by hand (similarity 0.91)"
+10.1109/LRA.2020.3043195,https://github.com/aau-cns/mars_lib,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/LRA.2020.3047728,https://github.com/ZJU-FAST-Lab/ego-planner,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/LRA.2021.3056347,https://github.com/alelab-upenn/ros-net-sim,title_only,"title in README/description (no author name), checked by hand (similarity 1.00)"
+10.1109/LRA.2021.3062315,https://github.com/weigao95/kPAM,match,"title in README/description, author matched (similarity 0.90)"

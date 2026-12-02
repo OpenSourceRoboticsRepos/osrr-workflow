@@ -1,0 +1,4 @@
+doi,code_url,match,note
+10.1109/ICRA.2015.7139395,https://github.com/RoboSherlock/robosherlock,match,"title in README/description, author matched (similarity 0.90)"
+10.1109/ICRA.2015.7140009,https://github.com/pamela-project/slambench,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/ICRA.2015.7140101,https://github.com/ethz-asl/StructuralInspectionPlanner,match,"title in README/description, author matched (similarity 1.00)"

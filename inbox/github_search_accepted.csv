@@ -1,0 +1,237 @@
+doi,venue,year,code_status,title,repo,result,similarity,author_match
+10.1109/ICRA.2015.7139395,ICRA,2015,available,RoboSherlock: Unstructured information processing for robot perception,https://github.com/RoboSherlock/robosherlock,match,0.90,True
+10.1109/ICRA.2015.7140009,ICRA,2015,available,"Introducing SLAMBench, a performance and accuracy benchmarking methodology for SLAM",https://github.com/pamela-project/slambench,match,1.00,True
+10.1109/ICRA.2015.7140101,ICRA,2015,available,Structural inspection path planning via iterative viewpoint resampling with application to aerial robotics,https://github.com/ethz-asl/StructuralInspectionPlanner,match,1.00,True
+10.1109/ICRA.2016.7487234,ICRA,2016,available,"Room segmentation: Survey, implementation, and analysis",https://github.com/ipa320/ipa_coverage_planning,match,1.00,True
+10.1109/ICRA.2016.7487247,ICRA,2016,available,Fast image mosaicing using incremental bags of binary words,https://github.com/emiliofidalgo/bimos,match,1.00,True
+10.1109/ICRA.2016.7487527,ICRA,2016,available,An information gain formulation for active volumetric 3D reconstruction,https://github.com/uzh-rpg/rpg_ig_active_reconstruction,match,1.00,True
+10.1109/ICRA.2016.7487613,ICRA,2016,available,Reactive high-level behavior synthesis for an Atlas humanoid robot,https://github.com/team-vigir/flexbe_behavior_engine,match,1.00,True
+10.1109/ICRA.2016.7487647,ICRA,2016,available,Planar odometry from a radial laser scanner. A range flow-based approach,https://github.com/MAPIRlab/rf2o_laser_odometry,match,1.00,True
+10.1109/ICRA.2017.7989459,ICRA,2017,available,Fast odometry and scene flow from RGB-D cameras based on geometric clustering,https://github.com/MarianoJT88/Joint-VO-SF,match,1.00,True
+10.1109/ICRA.2017.7989529,ICRA,2017,available,Real-time monocular dense mapping on aerial robots using visual-inertial fusion,https://github.com/dvorak0/VI-MEAN,match,1.00,True
+10.1109/ICRA.2017.7989618,ICRA,2017,available,SegMatch: Segment based place recognition in 3D point clouds,https://github.com/ethz-asl/segmap,match,1.00,True
+10.1109/ICRA.2018.8462878,ICRA,2018,available,Online Safe Trajectory Generation for Quadrotors Using Fast Marching Method and Bernstein Basis Polynomial,https://github.com/HKUST-Aerial-Robotics/Btraj,match,1.00,True
+10.1109/ICRA.2018.8462926,ICRA,2018,available,SqueezeSeg: Convolutional Neural Nets with Recurrent CRF for Real-Time Road-Object Segmentation from 3D LiDAR Point Cloud,https://github.com/BichenWuUCB/SqueezeSeg,match,1.00,True
+10.1109/ICRA.2018.8460799,ICRA,2018,available,Cost Functions to Specify Full-Body Motion and Multi-Goal Manipulation Tasks,https://github.com/TAMS-Group/bio_ik,match,1.00,True
+10.1109/ICRA.2018.8461044,ICRA,2018,available,Robotic Pick-and-Place of Novel Objects in Clutter with Multi-Affordance Grasping and Cross-Domain Image Matching,https://github.com/andyzeng/arc-robot-vision,match,1.00,True
+10.1109/ICRA.2018.8461019,ICRA,2018,available,Fast Image-Based Geometric Change Detection Given a 3D Model,https://github.com/PRBonn/fast_change_detection,match,1.00,True
+10.1109/ICRA.2019.8794462,ICRA,2019,available,RESLAM: A real-time robust edge-based SLAM system,https://github.com/fabianschenk/RESLAM,match,1.00,True
+10.1109/ICRA.2019.8793737,ICRA,2019,available,ATLAS FaST: Fast and Simple Scheduled TDOA for Reliable Ultra-Wideband Localization,https://github.com/tudo-cni-atlas/atlas_rtls,match,1.00,True
+10.1109/ICRA.2019.8793558,ICRA,2019,available,GPS-Denied UAV Localization using Pre-existing Satellite Imagery,https://github.com/hmgoforth/gps-denied-uav-localization,match,1.00,True
+10.1109/ICRA.2019.8793883,ICRA,2019,available,Generative Deformation: Procedural Perforation for Elastic Structures,https://github.com/ShaneTransue/generative_deformation,match,1.00,True
+10.1109/ICRA.2019.8793680,ICRA,2019,available,Beyond Point Clouds: Fisher Information Field for Active Visual Localization,https://github.com/uzh-rpg/rpg_information_field,match,1.00,True
+10.1109/ICRA.2019.8794235,ICRA,2019,available,Pavilion: Bridging Photo-Realism and Robotics,https://github.com/ProfFan/UnrealOpticalFlowDemo,match,1.00,True
+10.1109/ICRA40945.2020.9197440,ICRA,2020,available,"Loam livox: A fast, robust, high-precision LiDAR odometry and mapping package for LiDARs of small FoV",https://github.com/hku-mars/loam_livox,match,1.00,True
+10.1109/ICRA40945.2020.9196524,ICRA,2020,available,OpenVINS: A Research Platform for Visual-Inertial Estimation,https://github.com/rpng/open_vins,match,1.00,True
+10.1109/ICRA40945.2020.9196621,ICRA,2020,available,Automatic tool for Gazebo world construction: from a grayscale image to a 3D solid model,https://github.com/Forrest-Z/LIRS-WCT,match,1.00,True
+10.1109/ICRA48506.2021.9561902,ICRA,2021,available,EGO-Swarm: A Fully Autonomous and Decentralized Quadrotor Swarm System in Cluttered Environments,https://github.com/ZJU-FAST-Lab/ego-planner-swarm,match,1.00,True
+10.1109/ICRA48506.2021.9560981,ICRA,2021,available,Continuous Shortest Path Vector Field Navigation on 3D Triangular Meshes for Mobile Robots,https://github.com/naturerobots/mesh_navigation,match,1.00,True
+10.1109/ICRA48506.2021.9562030,ICRA,2021,promised,ManhattanSLAM: Robust Planar Tracking and Mapping Leveraging Mixture of Manhattan Frames,https://github.com/razayunus/ManhattanSLAM,match,1.00,True
+10.1109/ICRA48506.2021.9562087,ICRA,2021,available,SoftMP: Attentive feature pooling for joint local feature detection and description for place recognition in changing environments,https://github.com/Yuan-Fangming/ICRA2021-LocalSPED-SoftMP,match,1.00,True
+10.1109/ICRA48506.2021.9561890,ICRA,2021,available,Pose Estimation for Vehicle-mounted Cameras via Horizontal and Vertical Planes,https://github.com/Elenadar/Pose-Estimation-for-Vehicle-mounted-Cameras-via-Horizontal-and-Vertical-Planes,match,1.00,True
+10.1109/ICRA48506.2021.9561666,ICRA,2021,available,SimNet: Learning Reactive Self-driving Simulations from Real-world Observations,https://github.com/ToyotaResearchInstitute/simnet,title_only,0.90,False
+10.1109/ICRA48506.2021.9562076,ICRA,2021,available,Freyja: A Full Multirotor System for Agile & Precise Outdoor Flights,https://github.com/unl-nimbus-lab/Freyja,match,1.00,True
+10.1109/ICRA48506.2021.9561262,ICRA,2021,available,Greedy-Based Feature Selection for Efficient LiDAR SLAM,https://github.com/gogojjh/M-LOAM,match,1.00,True
+10.1109/ICRA48506.2021.9561366,ICRA,2021,promised,Not your grandmother’s toolbox – the Robotics Toolbox reinvented for Python,https://github.com/petercorke/robotics-toolbox-python,match,1.00,True
+10.1109/ICRA48506.2021.9561877,ICRA,2021,available,Contact-GraspNet: Efficient 6-DoF Grasp Generation in Cluttered Scenes,https://github.com/NVlabs/contact_graspnet,match,1.00,True
+10.1109/ICRA48506.2021.9561148,ICRA,2021,available,MIDAS: Multi-agent Interaction-aware Decision-making with Adaptive Strategies for Urban Autonomous Navigation,https://github.com/sherrychen1120/MIDAS,match,1.00,True
+10.1109/ICRA48506.2021.9562096,ICRA,2021,available,MultiViewStereoNet: Fast Multi-View Stereo Depth Estimation using Incremental Viewpoint-Compensated Feature Extraction,https://github.com/robustrobotics/multi_view_stereonet,match,1.00,True
+10.1109/ICRA46639.2022.9812405,ICRA,2022,available,Real-Time Trajectory Planning for Autonomous Driving with Gaussian Process and Incremental Refinement,https://github.com/jchengai/gpir,match,1.00,True
+10.1109/ICRA46639.2022.9811892,ICRA,2022,promised,Exploration with Global Consistency Using Real-Time Re-integration and Active Loop Closure,https://github.com/yzhangec/Exploration-with-Global-Consistency,match,1.00,True
+10.1109/ICRA48891.2023.10160938,ICRA,2023,available,COVINS-G: A Generic Back-end for Collaborative Visual-Inertial SLAM,https://github.com/v4rl-ucy/covins,match,1.00,True
+10.1109/ICRA48891.2023.10160336,ICRA,2023,available,AIMY: An Open-source Table Tennis Ball Launcher for Versatile and High-fidelity Trajectory Generation,https://github.com/intelligent-soft-robots/aimy_target_shooting,match,1.00,True
+10.1109/ICRA48891.2023.10160519,ICRA,2023,available,Using Registration with Fourier-SOFT in 2D (FS2D) for Robust Scan Matching of Sonar Range Data,https://github.com/constructor-robotics/fourier-soft-2d,match,1.00,True
+10.1109/ICRA48891.2023.10160783,ICRA,2023,available,Data-driven Loop Closure Detection in Bathymetric Point Clouds for Underwater SLAM,https://github.com/tjr16/bathy_nn_learning,match,1.00,True
+10.1109/ICRA57147.2024.10610192,ICRA,2024,promised,Real-time Whole-body Motion Planning for Mobile Manipulators Using Environment-adaptive Search and Spatial-temporal Optimization,https://github.com/Robotics-STAR-Lab/REMANI-Planner,match,1.00,True
+10.1109/ICRA57147.2024.10611694,ICRA,2024,available,RIC: Rotate-Inpaint-Complete for Generalizable Scene Reconstruction,https://github.com/submagr/RIC,match,1.00,True
+10.1109/ICRA57147.2024.10611045,ICRA,2024,available,"Learning Emergent Gaits with Decentralized Phase Oscillators: on the role of Observations, Rewards, and Feedback",https://github.com/mit-biomimetics/ORCAgym,title_only,1.00,False
+10.1109/ICRA57147.2024.10610399,ICRA,2024,available,RB5 Low-Cost Explorer: Implementing Autonomous Long-Term Exploration on Low-Cost Robotic Hardware,https://github.com/adamseew/rb5,title_only,1.00,False
+10.1109/ICRA57147.2024.10610118,ICRA,2024,available,Benchmarking Classical and Learning-Based Multibeam Point Cloud Registration,https://github.com/luxiya01/mbes-registration-data,match,1.00,True
+10.1109/ICRA57147.2024.10609997,ICRA,2024,promised,C2FDrone: Coarse-to-Fine Drone-to-Drone Detection using Vision Transformer Networks,https://github.com/sairamrebbapragada/C2FDrone,match,0.90,True
+10.1109/ICRA57147.2024.10610760,ICRA,2024,promised,CURL-MAP: Continuous Mapping and Positioning with CURL Representation†,https://github.com/SenseRoboticsLab/CURL-MAP,title_only,1.00,False
+10.1109/ICRA57147.2024.10610889,ICRA,2024,available,A Two-step Nonlinear Factor Sparsification for Scalable Long-term SLAM Backend,https://github.com/lewisjiang/ops,match,1.00,True
+10.1109/ICRA57147.2024.10610106,ICRA,2024,available,Gaussian Process-based Traversability Analysis for Terrain Mapless Navigation,https://github.com/abeleinin/gp-navigation,match,1.00,True
+10.1109/ICRA57147.2024.10610462,ICRA,2024,available,Heuristic-based Incremental Probabilistic Roadmap for Efficient UAV Exploration in Dynamic Environments,https://github.com/Zhefan-Xu/CERLAB-UAV-Autonomy,match,1.00,True
+10.1109/ICRA57147.2024.10610580,ICRA,2024,available,"Waverider: Leveraging Hierarchical, Multi-Resolution Maps for Efficient and Reactive Obstacle Avoidance",https://github.com/ethz-asl/waverider,title_only,0.90,False
+10.1109/ICRA57147.2024.10610290,ICRA,2024,available,Quadcopter Trajectory Time Minimization and Robust Collision Avoidance via Optimal Time Allocation,https://github.com/Zhefan-Xu/CERLAB-UAV-Autonomy,match,1.00,True
+10.1109/ICRA57147.2024.10610073,ICRA,2024,available,Tree-based Representation of Locally Shortest Paths for 2D k-Shortest Non-homotopic Path Planning,https://github.com/ZJUTongYang/raystar,match,1.00,True
+10.1109/ICRA57147.2024.10610574,ICRA,2024,available,STARK: A Unified Framework for Strongly Coupled Simulation of Rigid and Deformable Bodies with Frictional Contact,https://github.com/InteractiveComputerGraphics/stark,match,1.00,True
+10.1109/ICRA57147.2024.10610367,ICRA,2024,available,HIO-SDF: Hierarchical Incremental Online Signed Distance Fields,https://github.com/vvasilo/HIO-SDF,match,1.00,True
+10.1109/ICRA57147.2024.10611613,ICRA,2024,available,SPOTS: Stable Placement of Objects with Reasoning in Semi-Autonomous Teleoperation Systems,https://github.com/joonhyung-lee/spots,match,1.00,True
+10.1109/ICRA57147.2024.10610150,ICRA,2024,promised,APACE: Agile and Perception-aware Trajectory Generation for Quadrotor Flights,https://github.com/HKUST-Aerial-Robotics/APACE,match,1.00,True
+10.1109/ICRA57147.2024.10611008,ICRA,2024,promised,Observation Time Difference: an Online Dynamic Objects Removal Method for Ground Vehicles,https://github.com/NEU-REAL/OTD,title_only,1.00,False
+10.1109/ICRA57147.2024.10610343,ICRA,2024,available,"The New Dexterity Modular, Dexterous, Anthropomorphic, Open-Source, Bimanual Manipulation Platform: Combining Adaptive and Hybrid Actuation Systems with Lockable Joints",https://github.com/newdexterity/Open-Biomanual-Manipulation-System,title_only,1.00,False
+10.1109/ICRA57147.2024.10611449,ICRA,2024,promised,RCM-Fusion: Radar-Camera Multi-Level Fusion for 3D Object Detection,https://github.com/mjseong0414/RCM-Fusion,match,1.00,True
+10.1109/ICRA55743.2025.11127301,ICRA,2025,available,CapBot: Enabling Battery-Free Swarm Robotics,https://github.com/mknock-ctl/nrf5340-cpuapp,match,1.00,True
+10.1109/ICRA55743.2025.11128697,ICRA,2025,available,Digiforests: a Longitudinal Lidar Dataset for Forestry Robotics,https://github.com/PRBonn/digiforests,match,1.00,True
+10.1109/ICRA55743.2025.11128134,ICRA,2025,available,Deep Learning Based Topography Aware Gas Source Localization with Mobile Robot,https://github.com/CHTiansweet/Topography-aware-Gas-Source-Localization,match,1.00,True
+10.1109/ICRA55743.2025.11128463,ICRA,2025,available,VizFlyt: Perception-centric Pedagogical Framework For Autonomous Aerial Robots,https://github.com/pearwpi/VizFlyt,match,0.95,True
+10.1109/ICRA55743.2025.11128786,ICRA,2025,promised,Robo-GS: A Physics Consistent Spatial-Temporal Model for Robotic Arm with Hybrid Representation,https://github.com/louhz/robogs,match,1.00,True
+10.1109/ICRA55743.2025.11128578,ICRA,2025,available,The Experiment Orchestration System (EOS): Comprehensive Foundation for Laboratory Automation,https://github.com/UNC-Robotics/eos,match,1.00,True
+10.1109/ICRA57385.2026.11696463,ICRA,2026,available,CoPlanner: An Interactive Motion Planner with Contingency-Aware Diffusion for Autonomous Driving,https://github.com/ruiguoz/Contingency-Diffusion-Planner,title_only,1.00,False
+10.1109/ICRA57385.2026.11697231,ICRA,2026,available,CFEAR-Teach-and-Repeat: Fast and Accurate Radar-only Localization,https://github.com/TUM-PercInS/CFEAR-TR,match,1.00,True
+10.1109/ICRA57385.2026.11697301,ICRA,2026,available,SE(3)-LIO: Smooth IMU Propagation With Jointly Distributed Poses on SE(3) Manifold for Accurate and Robust LiDAR-Inertial Odometry,https://github.com/url-kaist/se3-lio,match,1.00,True
+10.1109/ICRA57385.2026.11696254,ICRA,2026,available,Towards Versatile Opti-Acoustic Sensor Fusion and Volumetric Mapping for Safe Underwater Navigation,https://github.com/ivanacollg/stereosonar_camera_mapping,match,1.00,True
+10.1109/ICRA57385.2026.11696672,ICRA,2026,promised,SRCF-UAV: Sparse Radar-Camera Fusion for 3D UAV Detection,https://github.com/zhaoyiming/SRCF-UAV,match,1.00,True
+10.1109/ICRA57385.2026.11696194,ICRA,2026,available,PinPoint3D: Fine-Grained 3D Part Segmentation from a Few Clicks,https://github.com/Quit123/PinPoint3D,match,1.00,True
+10.1109/ICRA57385.2026.11697598,ICRA,2026,available,Stream-to-Act: ROS 2 Native Token Streaming for Continuous Motion Execution of Vision-Language-Action Models,https://github.com/aveeslab/stream-to-act,match,0.90,True
+10.1109/ICRA57385.2026.11696896,ICRA,2026,available,"Twist2 : Scalable, Portable, and Holistic Humanoid Data Collection System",https://github.com/amazon-far/TWIST2,match,1.00,True
+10.1109/ICRA57385.2026.11697518,ICRA,2026,available,UCA-SLAM: Tightly Coupled Visual-LiDAR SLAM with DoF-wise Uncertainty-driven Constraint Analysis,https://github.com/NKU16y/UCA_SLAM_open,title_only,1.00,False
+10.1109/ICRA57385.2026.11696431,ICRA,2026,available,FineCycle: Towards a Full-Cycle Management Paradigm for Robotic Deployment and Development,https://github.com/FINS-Fines/FineCycle,match,1.00,True
+10.1109/ICRA57385.2026.11696309,ICRA,2026,available,CDF-Glove: A Cable-Driven Force Feedback Glove for Dexterous Teleoperation,https://github.com/CDF-Glove/CDF-Glove,match,0.90,True
+10.1109/ICRA57385.2026.11696015,ICRA,2026,available,FineNav: A Versatile Framework Enhancing Ground Robot Navigation in Unstructured Environment,https://github.com/FINS-Fines/FineNav,match,1.00,True
+10.1109/ICRA57385.2026.11696039,ICRA,2026,available,"Y-MAP-Net: Learning from Foundation Models for Real-Time, Multi-Task Scene Perception",https://github.com/FORTH-ICS-CVRL-HCCV/Y-MAP-Net,match,1.00,True
+10.1109/ICRA57385.2026.11696432,ICRA,2026,available,Onion-LO++: An Adaptive and Degradation-Resistant Continuous-Time LiDAR Odometry,https://github.com/huashu996/Onion-LO-Plus,title_only,1.00,False
+10.1109/ICRA57385.2026.11696104,ICRA,2026,promised,Relative Position Matters: Trajectory Prediction and Planning with Polar Representation,https://github.com/LogosIntelligenceLab/Polaris,match,1.00,True
+10.1109/IROS.2015.7353405,IROS,2015,available,COSΦ: Artificial pheromone system for robotic swarms research,https://github.com/gestom/CosPhi,match,1.00,True
+10.1109/IROS.2016.7759050,IROS,2016,available,Fast range image-based segmentation of sparse 3D laser scans for online operation,https://github.com/PRBonn/depth_clustering,match,1.00,True
+10.1109/IROS.2016.7759245,IROS,2016,available,Log-space harmonic function path planning,https://github.com/kylewray/epic,match,1.00,True
+10.1109/IROS.2016.7759465,IROS,2016,available,CASPR: A comprehensive cable-robot analysis and simulation platform for the research of cable-driven parallel robots,https://github.com/darwinlau/CASPR,match,1.00,True
+10.1109/IROS.2016.7759660,IROS,2016,available,OpenSwarm: An event-driven embedded operating system for miniature robots,https://github.com/OpenSwarm/OpenSwarm,match,0.90,True
+10.1109/IROS.2016.7759672,IROS,2016,available,Map2DFusion: Real-time incremental UAV image mosaicing based on monocular SLAM,https://github.com/zdzhaoyong/Map2DFusion,match,1.00,True
+10.1109/IROS.2017.8202315,IROS,2017,available,Voxblox: Incremental 3D Euclidean Signed Distance Fields for on-board MAV planning,https://github.com/ethz-asl/voxblox,match,1.00,True
+10.1109/IROS.2017.8206263,IROS,2017,available,RGBD-based robot localization in sewer networks,https://github.com/robotics-upo/siar_packages,match,1.00,True
+10.1109/IROS.2017.8206284,IROS,2017,available,Robust initialization of monocular visual-inertial estimation on aerial robots,https://github.com/HKUST-Aerial-Robotics/VINS-Mobile,match,1.00,True
+10.1109/IROS.2018.8594003,IROS,2018,available,"A modular framework for model-based visual tracking using edge, texture and depth features",https://github.com/lagadic/visp,match,1.00,True
+10.1109/IROS.2018.8594178,IROS,2018,available,Towards Automatic 3D Shape Instantiation for Deployed Stent Grafts: 2D Multiple-class and Class-imbalance Marker Segmentation with Equally-weighted Focal U-Net,https://github.com/SuzyZhou27/Equally-weighted-Focal-U-Net,match,1.00,True
+10.1109/IROS.2018.8593936,IROS,2018,available,Adaptive Baseline Monocular Dense Mapping with Inter-Frame Depth Propagation,https://github.com/HKUST-Aerial-Robotics/Pinhole-Fisheye-Mapping,match,1.00,True
+10.1109/IROS.2018.8593603,IROS,2018,available,Online Temporal Calibration for Monocular Visual-Inertial Systems,https://github.com/HKUST-Aerial-Robotics/VINS-Mono,match,1.00,True
+10.1109/IROS.2018.8594283,IROS,2018,available,Cost Adaptation for Robust Decentralized Swarm Behaviour,https://github.com/Breakend/SocraticSwarm,match,1.00,True
+10.1109/IROS.2018.8593579,IROS,2018,available,Optimal Time Allocation for Quadrotor Trajectory Generation,https://github.com/HKUST-Aerial-Robotics/TimeOptimizer,match,1.00,True
+10.1109/IROS.2018.8593941,IROS,2018,available,A Tutorial on Quantitative Trajectory Evaluation for Visual(-Inertial) Odometry,https://github.com/uzh-rpg/rpg_trajectory_evaluation,match,1.00,True
+10.1109/IROS.2018.8593761,IROS,2018,available,OpenSeqSLAM2.0: An Open Source Toolbox for Visual Place Recognition Under Changing Conditions,https://github.com/qcr/openseqslam2,match,1.00,True
+10.1109/IROS.2018.8593636,IROS,2018,available,Intelligent Robotic IoT System (IRIS)Testbed,https://github.com/ANRGUSC/iris-testbed,match,1.00,True
+10.1109/IROS.2018.8593888,IROS,2018,available,CROC: Convex Resolution of Centroidal Dynamics Trajectories to Provide a Feasibility Criterion for the Multi Contact Planning Problem,https://github.com/humanoid-path-planner/hpp-bezier-com-traj,match,1.00,True
+10.1109/IROS40897.2019.8968152,IROS,2019,available,Outlier-Robust State Estimation for Humanoid Robots,https://github.com/mrsp/serow,match,1.00,True
+10.1109/IROS40897.2019.8968553,IROS,2019,available,INFER: INtermediate representations for FuturE pRediction,https://github.com/talsperre/INFER,match,1.00,True
+10.1109/IROS40897.2019.8967784,IROS,2019,available,The CoSTAR Block Stacking Dataset: Learning with Workspace Constraints,https://github.com/jhu-lcsr/costar_plan,match,1.00,True
+10.1109/IROS40897.2019.8967564,IROS,2019,available,BeBOT: Bernstein Polynomial Toolkit for Trajectory Generation,https://github.com/caslabuiowa/BeBOT,match,1.00,True
+10.1109/IROS40897.2019.8968465,IROS,2019,available,Multi Robot Route Planning (MRRP): Extended Spatial-Temporal Prioritized Planning,https://github.com/tuw-robotics/tuw_multi_robot,match,1.00,True
+10.1109/IROS40897.2019.8968241,IROS,2019,available,Towards Autonomous Industrial-Scale Bathymetric Surveying,https://github.com/ignaciotb/bathymetric_slam,match,1.00,True
+10.1109/IROS45743.2020.9341790,IROS,2020,promised,UAV-AdNet: Unsupervised Anomaly Detection using Deep Neural Networks for Aerial Surveillance,https://github.com/bozcani/UAV-AdNet,match,0.94,True
+10.1109/IROS45743.2020.9341007,IROS,2020,promised,Design and Experiments with LoCO AUV: A Low Cost Open-Source Autonomous Underwater Vehicle,https://github.com/LoCO-AUV/loco_config,match,1.00,True
+10.1109/IROS45743.2020.9341042,IROS,2020,available,UWB-based System for UAV Localization in GNSS-Denied Environments: Characterization and Dataset,https://github.com/TIERS/uwb-drone-dataset,match,1.00,True
+10.1109/IROS45743.2020.9341222,IROS,2020,available,BARK: Open Behavior Benchmarking in Multi-Agent Environments,https://github.com/bark-simulator/bark,match,1.00,True
+10.1109/IROS45743.2020.9341724,IROS,2020,available,AutoLay: Benchmarking amodal layout estimation for autonomous driving,https://github.com/manila95/AutoLay,match,0.90,True
+10.1109/IROS45743.2020.9341689,IROS,2020,available,DR-SPAAM: A Spatial-Attention and Auto-regressive Model for Person Detection in 2D Range Data,https://github.com/RWTHVision/2D_lidar_person_detection,match,1.00,True
+10.1109/IROS45743.2020.9341791,IROS,2020,promised,CLOCs: Camera-LiDAR Object Candidates Fusion for 3D Object Detection,https://github.com/pangsu0613/CLOCs,match,1.00,True
+10.1109/IROS51168.2021.9635905,IROS,2021,available,Lvio-Fusion: A Self-adaptive Multi-sensor Fusion SLAM Framework Using Actor-critic Method,https://github.com/jypjypjypjyp/lvio_fusion,match,1.00,True
+10.1109/IROS51168.2021.9636290,IROS,2021,available,RTVS: A Lightweight Differentiable MPC Framework for Real-Time Visual Servoing,https://github.com/BonJovi1/RTVS,title_only,1.00,False
+10.1109/IROS51168.2021.9636345,IROS,2021,available,"A Wearable, Open-Source, Lightweight Forcemyography Armband: On Intuitive, Robust Muscle-Machine Interfaces",https://github.com/newdexterity/FMGinterface,title_only,1.00,False
+10.1109/IROS51168.2021.9636198,IROS,2021,available,"An Open-Source, Fiducial-Based, Underwater Stereo Visual-Inertial Localization Method with Refraction Correction",https://github.com/CASIA-RoboticFish/FBUS-EKF,match,1.00,True
+10.1109/IROS51168.2021.9636655,IROS,2021,available,F-LOAM : Fast LiDAR Odometry and Mapping,https://github.com/wh200720041/floam,match,1.00,True
+10.1109/IROS51168.2021.9636473,IROS,2021,available,DSVP: Dual-Stage Viewpoint Planner for Rapid Exploration by Dynamic Expansion,https://github.com/HongbiaoZ/dsv_planner,match,1.00,True
+10.1109/IROS51168.2021.9636645,IROS,2021,available,"Coxgraph: Multi-Robot Collaborative, Globally Consistent, Online Dense Reconstruction System",https://github.com/zju3dv/coxgraph,match,1.00,True
+10.1109/IROS51168.2021.9635859,IROS,2021,available,Kalibrot: A Simple-To-Use Matlab Package for Robot Kinematic Calibration,https://github.com/cursi36/Kalibrot,match,1.00,True
+10.1109/IROS51168.2021.9636522,IROS,2021,available,RP-VIO: Robust Plane-based Visual-Inertial Odometry for Dynamic Environments,https://github.com/karnikram/rp-vio,match,1.00,True
+10.1109/IROS47612.2022.9981409,IROS,2022,available,Geometric Savitzky-Golay Filtering of Noisy Rotations on SO(3) with Simultaneous Angular Velocity and Acceleration Estimation,https://github.com/elegracer/savitzky-golay-filtering-on-so3,match,1.00,True
+10.1109/IROS47612.2022.9981647,IROS,2022,available,Elevation State-Space: Surfel-Based Navigation in Uneven Environments for Mobile Robots,https://github.com/NMBURobotics/vox_nav,match,1.00,True
+10.1109/IROS47612.2022.9981228,IROS,2022,available,FSM: Correspondenceless scan-matching of panoramic 2D range scans,https://github.com/fourier-scan-matcher/fsm-lidar-odometry,match,1.00,True
+10.1109/IROS47612.2022.9981397,IROS,2022,promised,Fast 3D Sparse Topological Skeleton Graph Generation for Mobile Robot Global Planning,https://github.com/xuhao1/TaichiSLAM,match,1.00,True
+10.1109/IROS47612.2022.9981147,IROS,2022,available,MD-SLAM: Multi-cue Direct SLAM,https://github.com/rvp-group/mdslam,match,1.00,True
+10.1109/IROS47612.2022.9981921,IROS,2022,available,Accurate Vision-based Flight with Fixed-Wing Drones,https://github.com/lis-epfl/lis-vision-flight,match,1.00,True
+10.1109/IROS47612.2022.9981500,IROS,2022,promised,PUA-MOS: End-to-End Point-wise Uncertainty Weighted Aggregation for Moving Object Segmentation,https://github.com/chengchi-qy/PUA-MOS,match,1.00,True
+10.1109/IROS47612.2022.9981922,IROS,2022,available,Newton-PnP: Real-time Visual Navigation for Autonomous Toy-Drones,https://github.com/rbdlabhaifa/Newton-PnP,match,1.00,True
+10.1109/IROS55552.2023.10341961,IROS,2023,available,Fusing Visual Appearance and Geometry for Multi-Modality 6DoF Object Tracking,https://github.com/DLR-RM/3DObjectTracking,match,1.00,True
+10.1109/IROS55552.2023.10341668,IROS,2023,available,CAT-RRT: Motion Planning that Admits Contact One Link at a Time,https://github.com/HIRO-group/cat-rrt,match,0.95,True
+10.1109/IROS55552.2023.10341836,IROS,2023,promised,DMCL: Robot Autonomous Navigation via Depth Image Masked Contrastive Learning,https://github.com/LanrenzzzZ/DMCL,match,1.00,True
+10.1109/IROS55552.2023.10341827,IROS,2023,available,Object Goal Navigation with Recursive Implicit Maps,https://github.com/cshizhe/onav_rim,match,1.00,True
+10.1109/IROS55552.2023.10342252,IROS,2023,available,"T-Top, an Open Source Tabletop Robot with Advanced Onboard Audio, Vision and Deep Learning Capabilities",https://github.com/introlab/t-top,match,1.00,True
+10.1109/IROS55552.2023.10342360,IROS,2023,promised,Decentralized Planning for Car-Like Robotic Swarm in Cluttered Environments,https://github.com/ZJU-FAST-Lab/Car-like-Robotic-swarm,match,1.00,True
+10.1109/IROS55552.2023.10342397,IROS,2023,available,RAMP: Hierarchical Reactive Motion Planning for Manipulation Tasks Using Implicit Signed Distance Functions,https://github.com/KehanLong/RAMP,match,1.00,True
+10.1109/IROS58592.2024.10802615,IROS,2024,promised,BaSeNet: A Learning-based Mobile Manipulator Base Pose Sequence Planning for Pickup Tasks,https://github.com/Lakshadeep/basenet,match,1.00,True
+10.1109/IROS58592.2024.10802709,IROS,2024,available,HM3D-OVON: A Dataset and Benchmark for Open-Vocabulary Object Goal Navigation,https://github.com/naokiyokoyama/ovon,match,1.00,True
+10.1109/IROS58592.2024.10801603,IROS,2024,available,MERSYS: A Collaborative Estimation and Dense Mapping System for Multi-Agent Generic SLAM,https://github.com/UESTC-ARS/MERSYS,title_only,0.90,False
+10.1109/IROS58592.2024.10802589,IROS,2024,available,SceneSense: Diffusion Models for 3D Occupancy Synthesis from Partial Observation,https://github.com/lorinachey/generative-3d-occupancy,match,1.00,True
+10.1109/IROS58592.2024.10802487,IROS,2024,available,DiffusionNOCS: Managing Symmetry and Uncertainty in Sim2Real Multi-Modal Category-level Pose Estimation,https://github.com/woven-by-toyota/DiffusionNOCS,match,1.00,True
+10.1109/IROS58592.2024.10802140,IROS,2024,available,SDPL-SLAM: Introducing Lines in Dynamic Visual SLAM and Multi-Object Tracking,https://github.com/argyrissm/SDPL-SLAM,title_only,0.90,False
+10.1109/IROS58592.2024.10802491,IROS,2024,available,"SwiftEagle: An Advanced Open-Source, Miniaturized FPGA UAS Platform with Dual DVS/Frame Camera for Cutting-Edge Low-Latency Autonomous Algorithms",https://github.com/ETH-PBL/SwiftEagle,match,1.00,True
+10.1109/IROS58592.2024.10801658,IROS,2024,available,FF-SRL: High Performance GPU-Based Surgical Simulation For Robot Learning,https://github.com/SanoScience/FF-SRL,match,1.00,True
+10.1109/IROS58592.2024.10801669,IROS,2024,promised,WSCLoc: Weakly-Supervised Sparse-View Camera Relocalization via Radiance Field,https://github.com/jialuwang123321/wscloc,match,0.90,True
+10.1109/IROS58592.2024.10802853,IROS,2024,available,BuzzRacer: A Palm-sized Autonomous Vehicle Platform for Testing Multi-Agent Adversarial Decision-Making,https://github.com/Nick-Zhang1996/BuzzRacer,match,0.90,True
+10.1109/IROS58592.2024.10801612,IROS,2024,available,Preliminary Result of Cury: A Backdrivable Leg Design Using Linear Actuators,https://github.com/horychen/CuryLegWebotSimulation,match,1.00,True
+10.1109/IROS58592.2024.10802719,IROS,2024,available,The Power of the Senses: Generalizable Manipulation from Vision and Touch through Masked Multimodal Learning,https://github.com/carlosferrazza/M3L,match,1.00,True
+10.1109/IROS58592.2024.10801354,IROS,2024,available,"Indoor Scene Change Understanding (SCU): Segment, Describe, and Revert Any Change",https://github.com/mariiak2021/EmbSCU,match,1.00,True
+10.1109/IROS58592.2024.10802162,IROS,2024,available,CAIS: Culvert Autonomous Inspection Robotic System,https://github.com/aralab-unr/CAIS,title_only,1.00,False
+10.1109/IROS58592.2024.10801968,IROS,2024,available,EverySync: An Open Hardware Time Synchronization Sensor Suite for Common Sensors in SLAM,https://github.com/NEU-REAL/EverySync-Hardware-Suite,match,1.00,True
+10.1109/IROS58592.2024.10802726,IROS,2024,available,Text3DAug - Prompted Instance Augmentation for LiDAR Perception,https://github.com/CeMOS-IS/Text3DAug-Augmentation,match,1.00,True
+10.1109/IROS58592.2024.10801353,IROS,2024,available,MonoForce: Self-supervised Learning of Physics-informed Model for Predicting Robot-terrain Interaction,https://github.com/ctu-vras/monoforce,match,1.00,True
+10.1109/IROS60139.2025.11246908,IROS,2025,promised,Neural MP: A Neural Motion Planner,https://github.com/mihdalal/neuralmotionplanner,match,1.00,True
+10.1109/IROS60139.2025.11246514,IROS,2025,promised,TCNet: A Temporally Consistent Network for Self-supervised Monocular Depth Estimation,https://github.com/Kimsure/TCNet,match,0.90,True
+10.1109/IROS60139.2025.11247133,IROS,2025,available,Hyla-SLAM: Toward Maximally Scalable 3D LiDAR-Based SLAM Using Dynamic Memory Management and Behavior Trees,https://github.com/swanbeck/hyla_slam,match,1.00,True
+10.1109/IROS60139.2025.11247252,IROS,2025,available,Transformer-Based Spatio-Temporal Association of Apple Fruitlets,https://github.com/Kantor-Lab/fruit_associator,match,1.00,True
+10.1109/IROS60139.2025.11246321,IROS,2025,available,Perception-aware Planning for Quadrotor Flight in Unknown and Feature-limited Environments,https://github.com/Robotics-STAR-Lab/LA-Planner,match,1.00,True
+10.1109/IROS60139.2025.11246828,IROS,2025,available,The Duke Humanoid: Design and Control for Energy-Efficient Bipedal Locomotion Using Passive Dynamics,https://github.com/generalroboticslab/DukeHumanoidv1,match,1.00,True
+10.1109/IROS60139.2025.11246486,IROS,2025,available,Learning Force Distribution Estimation for the GelSight Mini Optical Tactile Sensor Based on Finite Element Analysis,https://github.com/feats-ai/feats,match,1.00,True
+10.1109/IROS60139.2025.11247507,IROS,2025,available,Towards Robust Sensor-Fusion Ground SLAM: A Comprehensive Benchmark and A Resilient Framework,https://github.com/SJTU-ViSYS/Ground-Fusion,match,1.00,True
+10.1109/IROS60139.2025.11246302,IROS,2025,promised,LHMM: A Tightly-Coupled LiDAR-Inertial Hybrid-Map Matching Approach for Robust and Efficient Global Localization,https://github.com/ljy-zju/lhmm,title_only,1.00,False
+10.1109/IROS60139.2025.11247695,IROS,2025,promised,AutoMisty: A Multi-Agent LLM Framework for Automated Code Generation in the Misty Social Robot,https://github.com/WangXiaoShawn/AutoMisty,match,1.00,True
+10.1109/IROS60139.2025.11247281,IROS,2025,available,TAR: Teacher-Aligned Representations via Contrastive Learning for Quadrupedal Locomotion,https://github.com/ammousa/TARLoco,match,1.00,True
+10.1109/IROS60139.2025.11247533,IROS,2025,available,An Open-Source Snake Hole-Digging Inspired Safety-Critical Insertion Planning and Replanning Framework for Continuum Robots,https://github.com/bentferrari/Online-Planning-CR,title_only,1.00,False
+10.1109/IROS60139.2025.11247703,IROS,2025,available,LensDFF: Language-enhanced Sparse Feature Distillation for Efficient Few-Shot Dexterous Manipulation,https://github.com/david-s-martinez/LensDFF,title_only,1.00,False
+10.1109/IROS60139.2025.11247104,IROS,2025,available,An Online Motion Planning Framework for Navigating Torpedo-shaped Autonomous Underwater Vehicles in Unknown Underwater Environments,https://github.com/9woods123/online_motion_planner,match,1.00,True
+10.1109/IROS60139.2025.11245882,IROS,2025,promised,OptiGrasp: Optimized Grasp Pose Detection Using RGB Images for Warehouse Picking Robots,https://github.com/au-rmr/optigrasp,match,1.00,True
+10.1109/IROS60139.2025.11246050,IROS,2025,available,TacCap: A Wearable FBG-Based Tactile Sensor for Efficient Human-to-Robot Skill Transfer,https://github.com/200010231118/Fiber-Optic-Tactile-Sensing-FOTS-for-Robot-Perception,title_only,1.00,False
+10.1109/IROS60139.2025.11247264,IROS,2025,available,GLIC-Calib: Targetless and One-Shot Spatial-Temporal Calibration of LiDAR-IMU-Camera for Ground Vehicles,https://github.com/zhh2005757/GLIC-Calib,title_only,1.00,False
+10.1109/IROS60139.2025.11246443,IROS,2025,available,PEACE: Prompt Engineering Automation for CLIPSeg Enhancement for Safe-Landing Zone Segmentation,https://github.com/MISTLab/PEACE,title_only,0.99,False
+10.1109/IROS60139.2025.11246264,IROS,2025,promised,SILM: A Subjective Intent Based Low-Latency Framework for Multiple Traffic Participants Joint Trajectory Prediction,https://github.com/ziyue-YING/SILM,title_only,1.00,False
+10.1109/IROS60139.2025.11246638,IROS,2025,available,CLEA: Closed-Loop Embodied Agent for Enhancing Task Execution in Dynamic Environments,https://github.com/SP4595/CLEA-Closed-Loop-Embodied-Agent,match,1.00,True
+10.1109/IROS61738.2026.11777461,IROS,2026,available,DM3-Nav: Decentralized Multi-Agent Multimodal Multi-Object Semantic Navigation,https://github.com/Multi-Agent-Robotics-and-Autonomy-Lab/DM3_Nav,match,1.00,True
+10.1109/IROS61738.2026.11776716,IROS,2026,available,RobotFD: GPU-Accelerated Fréchet Distance for Robot Path Analysis,https://github.com/ZhehuYuan/RobotFD,match,0.99,True
+10.1109/IROS61738.2026.11777007,IROS,2026,promised,PanoGS-SLAM: Panoramic 3D Gaussian Splatting SLAM,https://github.com/yongxuqixiang/PanoGS-SLAM,match,1.00,True
+10.1109/IROS61738.2026.11777360,IROS,2026,available,HapticVLA: Contact-Rich Manipulation via Vision-Language-Action Model without Inference-Time Tactile Sensing,https://github.com/Advanced-Robotic-Manipulation/crab,match,1.00,True
+10.1109/IROS61738.2026.11776974,IROS,2026,available,MoRE: Mixture of Residual Experts for Learning Multiple Vision-based Humanoid Gaits,https://github.com/TeleHuman/MoRE,match,0.90,True
+10.1109/IROS61738.2026.11776637,IROS,2026,available,BronchoTop: Bronchoscopy Navigation via RGB-Only Topological Localization,https://github.com/ropertunizar/bronchotop,match,1.00,True
+10.1109/IROS61738.2026.11776678,IROS,2026,available,RigPI: Dynamic Parameter Identification of Rigid Body via VLM-Seeded Differentiable Simulation,https://github.com/Eigenoperator/RigPI,match,1.00,True
+10.1109/IROS61738.2026.11776242,IROS,2026,promised,Boundary-by-Mask: Few-Shot Instance Segmentation with Mask-Conditioned Boundary Learning for Texture-Poor Industrial Parts,https://github.com/YutakaYoshinaga/BoundaryByMask,match,1.00,True
+10.1109/IROS61738.2026.11776641,IROS,2026,promised,SemanticFlow: A Self-Supervised Framework for Joint Scene Flow Prediction and Instance Segmentation in Dynamic Environments,https://github.com/YQChen8/SemanticFlow,match,1.00,True
+10.1109/IROS61738.2026.11776740,IROS,2026,promised,RCG: Safety-Critical Scenario Generation for Robust Autonomous Driving via Real-World Crash Grounding,https://github.com/cmubig/RCG,title_only,1.00,False
+10.1109/IROS61738.2026.11776281,IROS,2026,available,PropHand: A Force-Aware Open-Source Dexterous Robot Hand,https://github.com/CMUxilinzhang/prophand,match,1.00,True
+10.1109/LRA.2017.2723470,RAL,2017,available,An Analytic Approach to Converting POE Parameters Into D–H Parameters for Serial-Link Robots,https://github.com/star2dust/Robotics-Toolbox,match,0.99,True
+10.1109/LRA.2017.2667721,RAL,2017,available,3DHoPD: A Fast Low-Dimensional 3-D Descriptor,https://github.com/saimanoj18/3DHoPD,match,0.99,True
+10.1109/LRA.2017.2700059,RAL,2017,available,ARK: Augmented Reality for Kilobots,https://github.com/DiODeProject/KilobotArena,match,1.00,True
+10.1109/LRA.2018.2837687,RAL,2018,available,VI-RPE: Visual-Inertial Relative Pose Estimation for Aerial Vehicles,https://github.com/v4rl-ucy/vi_rpe,match,1.00,True
+10.1109/LRA.2018.2798285,RAL,2018,available,Gait and Trajectory Optimization for Legged Systems Through Phase-Based End-Effector Parameterization,https://github.com/ethz-adrl/towr,match,1.00,True
+10.1109/LRA.2018.2792142,RAL,2018,available,QuEst: A Quaternion-Based Approach for Camera Motion Estimation From Minimal Feature Points,https://github.com/KavehFathian/QuEst,match,1.00,True
+10.1109/LRA.2018.2795643,RAL,2018,available,DroNet: Learning to Fly by Driving,https://github.com/uzh-rpg/rpg_public_dronet,match,1.00,True
+10.1109/LRA.2018.2798286,RAL,2018,available,Real-Time 3-D Shape Instantiation From Single Fluoroscopy Projection for Fenestrated Stent Graft Deployment,https://github.com/SuzyZhou27/Stent-Graft-3D-Instantiation,match,1.00,True
+10.1109/LRA.2019.2927947,RAL,2019,available,A Convex Optimization-Based Dynamic Model Identification Package for the da Vinci Research Kit,https://github.com/WPI-AIM/dvrk_dynamics_identification,match,1.00,True
+10.1109/LRA.2019.2929986,RAL,2019,available,WSRender: A Workspace Analysis and Visualization Toolbox for Robotic Manipulator Design and Verification,https://github.com/HamlynRobotics/WSRender_V0.0,match,1.00,True
+10.1109/LRA.2019.2918689,RAL,2019,promised,VIMO: Simultaneous Visual Inertial Model-Based Odometry and Force Estimation,https://github.com/uzh-rpg/vimo,match,1.00,True
+10.1109/LRA.2019.2894468,RAL,2019,available,AgriColMap: Aerial-Ground Collaborative 3D Mapping for Precision Farming,https://github.com/cirpote/AgriColMap,match,1.00,True
+10.1109/LRA.2018.2878920,RAL,2019,available,Collaborative Visual SLAM Using Compressed Feature Exchange,https://github.com/d-vo/collab_orb_slam2,match,1.00,True
+10.1109/LRA.2020.3010721,RAL,2020,available,Perceptive Model Predictive Control for Continuous Mobile Manipulation,https://github.com/leggedrobotics/perceptive_mpc,match,1.00,True
+10.1109/LRA.2020.3013913,RAL,2020,available,Vitruvio: An Open-Source Leg Design Optimization Toolbox for Walking Robots,https://github.com/leggedrobotics/vitruvio,match,0.90,True
+10.1109/LRA.2020.3014639,RAL,2020,available,Spatiotemporal Calibration of Camera and 3D Laser Scanner,https://github.com/LRMPUT/CameraLidarCalibrator,match,1.00,True
+10.1109/LRA.2020.3021374,RAL,2020,available,LiPMatch: LiDAR Point Cloud Plane Based Loop-Closure,https://github.com/ahandsomeperson/LiPMatch,match,1.00,True
+10.1109/LRA.2020.2969200,RAL,2020,available,Benchmark for Human-to-Robot Handovers of Unseen Containers With Unknown Filling,https://github.com/CORSMAL/Benchmark,match,1.00,True
+10.1109/LRA.2020.2976305,RAL,2020,available,Spatiotemporal Relationship Reasoning for Pedestrian Intent Prediction,https://github.com/StanfordVL/STR-PIP,match,1.00,True
+10.1109/LRA.2020.2978456,RAL,2020,available,Localization of Ionizing Radiation Sources by Cooperating Micro Aerial Vehicles With Pixel Detectors in Real-Time,https://github.com/rospix/rospix3,match,1.00,True
+10.1109/LRA.2021.3093567,RAL,2021,available,Moving Object Segmentation in 3D LiDAR Data: A Learning-Based Approach Exploiting Sequential Data,https://github.com/PRBonn/LiDAR-MOS,match,1.00,True
+10.1109/LRA.2021.3095515,RAL,2021,available,"R $^2$ LIVE: A Robust, Real-Time, LiDAR-Inertial-Visual Tightly-Coupled State Estimator and Mapping",https://github.com/hku-mars/r3live,match,0.99,True
+10.1109/LRA.2021.3107024,RAL,2021,available,Revisiting Binary Local Image Description for Resource Limited Devices,https://github.com/iago-suarez/efficient-descriptors,match,1.00,True
+10.1109/LRA.2021.3115406,RAL,2021,promised,SuctionNet-1Billion: A Large-Scale Benchmark for Suction Grasping,https://github.com/graspnet/suctionnet-baseline,match,1.00,True
+10.1109/LRA.2021.3068913,RAL,2021,available,Bench-MR: A Motion Planning Benchmark for Wheeled Mobile Robots,https://github.com/robot-motion/bench-mr,match,1.00,True
+10.1109/LRA.2021.3068916,RAL,2021,available,Virtual Radar: Real-Time Millimeter-Wave Radar Sensor Simulation for Perception-Driven Robotics,https://github.com/chstetco/virtualradar,match,1.00,True
+10.1109/LRA.2021.3076957,RAL,2021,available,Pose Consistency KKT-Loss for Weakly Supervised Learning of Robot-Terrain Interaction Model,https://github.com/ctu-vras/pose-consistency-KKT-loss,title_only,0.91,False
+10.1109/LRA.2020.3043195,RAL,2021,promised,MaRS: A Modular and Robust Sensor-Fusion Framework,https://github.com/aau-cns/mars_lib,match,1.00,True
+10.1109/LRA.2020.3047728,RAL,2021,available,EGO-Planner: An ESDF-Free Gradient-Based Local Planner for Quadrotors,https://github.com/ZJU-FAST-Lab/ego-planner,match,1.00,True
+10.1109/LRA.2021.3056347,RAL,2021,available,ROS-NetSim: A Framework for the Integration of Robotic and Network Simulators,https://github.com/alelab-upenn/ros-net-sim,title_only,1.00,False
+10.1109/LRA.2021.3062315,RAL,2021,available,kPAM 2.0: Feedback Control for Category-Level Robotic Manipulation,https://github.com/weigao95/kPAM,match,0.90,True
+10.1109/LRA.2022.3181357,RAL,2022,available,LOCUS 2.0: Robust and Computationally Efficient Lidar Odometry for Real-Time 3D Mapping,https://github.com/NeBula-Autonomy/LOCUS,match,1.00,True
+10.1109/LRA.2022.3192655,RAL,2022,promised,A Practical Calibration Method for RGB Micro-Grid Polarimetric Cameras,https://github.com/vibot-lab/PolaCalibration_RAL_2022,match,1.00,True
+10.1109/LRA.2022.3191942,RAL,2022,available,CapSense: A Real-Time Capacitive Sensor Simulation Framework for Physical Human-Robot Interaction,https://github.com/chstetco/capsense,title_only,1.00,False
+10.1109/LRA.2022.3193633,RAL,2022,available,A Modular and Portable Black Box Recorder for Increased Transparency of Autonomous Service Robots,https://github.com/tu-darmstadt-ros-pkg/robo_trace,title_only,1.00,False
+10.1109/LRA.2022.3158725,RAL,2022,available,DefGraspSim: Physics-Based Simulation of Grasp Outcomes for 3D Deformable Objects,https://github.com/NVlabs/DefGraspSim,title_only,0.90,False
+10.1109/LRA.2022.3180038,RAL,2022,available,Linewise Non-Rigid Point Cloud Registration,https://github.com/miguelcastillon/lnrr,match,1.00,True
+10.1109/LRA.2021.3133593,RAL,2022,available,EgoNN: Egocentric Neural Network for Point Cloud Based 6DoF Relocalization at the City Scale,https://github.com/jac99/Egonn,match,1.00,True
+10.1109/LRA.2022.3142923,RAL,2022,available,UFOExplorer: Fast and Scalable Sampling-Based Exploration With a Graph-Based Planning Structure,https://github.com/UnknownFreeOccupied/UFOExplorer,title_only,1.00,False
+10.1109/LRA.2022.3145505,RAL,2022,promised,Autonomous and Adaptive Navigation for Terrestrial-Aerial Bimodal Vehicles,https://github.com/ZJU-FAST-Lab/Terrestrial-Aerial-Navigation,match,1.00,True
+10.1109/LRA.2022.3146900,RAL,2022,available,Open Simulation Environment for Learning and Practice of Robot-Assisted Surgical Suturing,https://github.com/surgical-robotics-ai/surgical_robotics_challenge,match,1.00,True
+10.1109/LRA.2022.3152318,RAL,2022,available,Constrained Motion Planning of a Cable-Driven Soft Robot With Compressible Curvature Modeling,https://github.com/samlaipolyu/ncc_motion_planning,match,1.00,True
+10.1109/LRA.2022.3154013,RAL,2022,available,Minimum-Time Quadrotor Waypoint Flight in Cluttered Environments,https://github.com/uzh-rpg/sb_min_time_quadrotor_planning,match,1.00,True
+10.1109/LRA.2023.3330611,RAL,2024,available,RAMP: A Benchmark for Evaluating Robotic Assembly Manipulation and Planning,https://github.com/applied-ai-lab/ramp,title_only,1.00,False
+10.1109/LRA.2025.3623014,RAL,2025,promised,ConsistentGS: Modeling Off-Trajectory Driving Scenes With View-Consistent Diffusion Priors,https://github.com/jixiedy/ConsistentGS,match,0.90,True
+10.1109/LRA.2025.3615528,RAL,2025,promised,Aqua-Splat: Physically-Informed Sonar-Camera Gaussian Splatting for Underwater 3D Reconstruction,https://github.com/CLASS-Lab/Aqua-Splat,match,1.00,True
+10.1109/LRA.2026.3734878,RAL,2026,available,Complementarity by Construction: A Lie-Group Approach to Solving Quadratic Programs With Linear Complementarity Constraints,https://github.com/MarbleSolver/Marble,match,1.00,True
+10.1109/LRA.2025.3641131,RAL,2026,promised,DOGL-SLAM: Dynamic Object-Level SLAM via Joint Gaussian-Landmark Tracking,https://github.com/NKU-MobFly-Robotics/DOGL-SLAM,match,1.00,True

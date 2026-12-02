@@ -1,0 +1,68 @@
+#!/usr/bin/env python3
+"""Build the public copy of this workspace (GitHub: OpenSourceRoboticsRepos/osrr-workflow) in
+../OSRR_workflow, leaving out copyrighted and third-party material. Run from anywhere:
+
+    python3 pipeline/build_public_repo.py        # then commit and push in ../OSRR_workflow
+
+Left out: the IEEE Xplore exports (export*.csv and the concatenated <CONF>/<CONF>_<YEAR>.csv), which
+hold IEEE's abstracts; the papers' PDFs (<CONF>/<YEAR>/pdfs/, inbox/, inbox/arxiv/), IEEE's and
+arXiv's; the saved project web pages (websites/); the clones (repos/: other people's code); the
+browser data with abstracts (database/web/papers.json is replaced by the abstract-free copy that
+database/web/build_pages.py makes); logs, caches and local session files. The folder CSVs and the
+database CSV are copied without their 'Abstract' column. Everything else (scripts, READMEs, curation
+files, link lists, summary and reports) is copied as is. The copy is rebuilt from scratch except for
+its .git folder, so files removed here disappear there too."""
+import json, os, re, shutil
+import pandas as pd
+
+TOP = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(os.path.dirname(TOP), 'OSRR_workflow')
+
+SKIP_DIRS = {'repos', 'pdfs', 'websites', '__pycache__', '.git'}
+SKIP_FILE = re.compile(r'(^|/)(export[^/]*\.csv|resume_this_session_with\.txt|[^/]*\.log|[^/]*\.pdf|[^/]*\.PDF|[^/]*\.err|[^/]*\.pyc)$')
+SKIP_PATH = re.compile(r'^((ICRA|IROS|RAL)/(ICRA|IROS|RAL)_\d{4}\.csv|database/pages/.*|database/web/papers\.json|inbox/arxiv/.*\.pdf)$')
+STRIP_ABSTRACT = re.compile(r'(^(ICRA|IROS|RAL)/\d{4}/(ICRA|IROS|RAL)_\d{4}_code_available\.csv|^database/code_available_2015_2026\.csv)$')
+
+
+def main():
+    os.makedirs(OUT, exist_ok=True)
+    for e in os.listdir(OUT):                       # start from scratch, keeping the git history
+        if e == '.git': continue
+        p = os.path.join(OUT, e)
+        shutil.rmtree(p) if os.path.isdir(p) and not os.path.islink(p) else os.remove(p)
+    n = stripped = 0
+    for root, dirs, files in os.walk(TOP):
+        dirs[:] = sorted(d for d in dirs if d not in SKIP_DIRS and not os.path.islink(os.path.join(root, d)))
+        for f in sorted(files):
+            src = os.path.join(root, f); rel = os.path.relpath(src, TOP)
+            if os.path.islink(src) or SKIP_FILE.search(rel) or SKIP_PATH.match(rel): continue
+            dst = os.path.join(OUT, rel); os.makedirs(os.path.dirname(dst), exist_ok=True)
+            if STRIP_ABSTRACT.match(rel):
+                k = pd.read_csv(src, dtype=str, keep_default_na=False)
+                k.drop(columns=[c for c in k.columns if c == 'Abstract']).to_csv(dst, index=False)
+                stripped += 1
+            else:
+                shutil.copy2(src, dst)
+            n += 1
+    # The browser loads papers.json: use the abstract-free copy made for GitHub Pages.
+    pages = os.path.join(TOP, 'database', 'pages', 'papers.json')
+    if os.path.isfile(pages):
+        shutil.copy2(pages, os.path.join(OUT, 'database', 'web', 'papers.json')); n += 1
+    shutil.copy2(os.path.join(TOP, 'pipeline', 'PUBLIC_README.md'), os.path.join(OUT, 'README.md'))
+    open(os.path.join(OUT, '.gitignore'), 'w').write(
+        '# Not part of the public copy (see README.md): clones, PDFs, saved pages, IEEE exports\n'
+        'repos/\npdfs/\nwebsites/\nexport*.csv\n*.pdf\n__pycache__/\n*.log\n')
+    # Safety check: no abstract left in any CSV or JSON.
+    for root, _, files in os.walk(OUT):
+        if '.git' in root: continue
+        for f in files:
+            p = os.path.join(root, f)
+            if f.endswith('.csv') and 'Abstract' in open(p, encoding='utf-8', errors='ignore').readline().split(','):
+                raise SystemExit(f'abstract column left in {p}')
+            if f == 'papers.json' and any('ab' in r for r in json.load(open(p))):
+                raise SystemExit(f'abstracts left in {p}')
+    print(f'{n} files -> {OUT} ({stripped} CSVs without abstracts)')
+
+
+if __name__ == '__main__':
+    main()

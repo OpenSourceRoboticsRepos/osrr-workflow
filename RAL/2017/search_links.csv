@@ -1,0 +1,4 @@
+doi,code_url,match,note
+10.1109/LRA.2017.2723470,https://github.com/star2dust/Robotics-Toolbox,match,"title in README/description, author matched (similarity 0.99)"
+10.1109/LRA.2017.2667721,https://github.com/saimanoj18/3DHoPD,match,"title in README/description, author matched (similarity 0.99)"
+10.1109/LRA.2017.2700059,https://github.com/DiODeProject/KilobotArena,match,"title in README/description, author matched (similarity 1.00)"

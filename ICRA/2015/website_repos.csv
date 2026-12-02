@@ -1,0 +1,2 @@
+idx,title,website,final_url,status,candidates,best_repo
+5,GP-GPIS-OPT: Grasp planning with shape uncertainty using Gaussian process implicit surfaces and Sequential Convex Programming,http://rll.berkeley.edu/icra2015grasping/,https://rll.berkeley.edu/icra2015grasping/,ok,https://github.com/jeffmahler/GPIS,https://github.com/jeffmahler/GPIS

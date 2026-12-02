@@ -1,0 +1,8 @@
+doi,code_url,match,note
+10.1109/IROS45743.2020.9341790,https://github.com/bozcani/UAV-AdNet,match,"title in README/description, author matched (similarity 0.94)"
+10.1109/IROS45743.2020.9341007,https://github.com/LoCO-AUV/loco_config,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS45743.2020.9341042,https://github.com/TIERS/uwb-drone-dataset,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS45743.2020.9341222,https://github.com/bark-simulator/bark,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS45743.2020.9341724,https://github.com/manila95/AutoLay,match,"title in README/description, author matched (similarity 0.90)"
+10.1109/IROS45743.2020.9341689,https://github.com/RWTHVision/2D_lidar_person_detection,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS45743.2020.9341791,https://github.com/pangsu0613/CLOCs,match,"title in README/description, author matched (similarity 1.00)"

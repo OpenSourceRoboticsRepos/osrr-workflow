@@ -1,0 +1,5 @@
+doi,code_url,candidates,websites,context,pdf,matched_by
+10.1109/IROS.2017.8202315,,,,,pdfs/8202315_arXiv.pdf,"file name, arXiv 1611.03631v2"
+10.1109/IROS.2017.8206422,,,,,pdfs/8206422_arXiv.pdf,"file name, arXiv 1703.07736v1"
+10.1109/IROS.2017.8206438,,,,,pdfs/8206438_arXiv.pdf,"file name, arXiv 1702.08695v2"
+10.1109/IROS.2017.8206593,https://github.com/alejocb/rgbdtam,https://github.com/alejocb/rgbdtam,,"mostly use the depth Alejo Concha and Javier Civera are with I3A, Universidad de Zaragoza, Spain alejocb,jcivera@unizar.es 1 Our code can be found in this link https://github.com/alejocb/rgbdtam 2 https://www.youtube.com/watch?v=sc-hqtJtHD4 (c) 3D map a",pdfs/8206593_arXiv.pdf,"file name, arXiv 1703.00754v4"

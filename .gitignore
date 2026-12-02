@@ -1,0 +1,8 @@
+# Not part of the public copy (see README.md): clones, PDFs, saved pages, IEEE exports
+repos/
+pdfs/
+websites/
+export*.csv
+*.pdf
+__pycache__/
+*.log

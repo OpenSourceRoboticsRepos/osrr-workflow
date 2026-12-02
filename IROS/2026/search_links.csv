@@ -1,0 +1,12 @@
+doi,code_url,match,note
+10.1109/IROS61738.2026.11777461,https://github.com/Multi-Agent-Robotics-and-Autonomy-Lab/DM3_Nav,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS61738.2026.11776716,https://github.com/ZhehuYuan/RobotFD,match,"title in README/description, author matched (similarity 0.99)"
+10.1109/IROS61738.2026.11777007,https://github.com/yongxuqixiang/PanoGS-SLAM,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS61738.2026.11777360,https://github.com/Advanced-Robotic-Manipulation/crab,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS61738.2026.11776974,https://github.com/TeleHuman/MoRE,match,"title in README/description, author matched (similarity 0.90)"
+10.1109/IROS61738.2026.11776637,https://github.com/ropertunizar/bronchotop,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS61738.2026.11776678,https://github.com/Eigenoperator/RigPI,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS61738.2026.11776242,https://github.com/YutakaYoshinaga/BoundaryByMask,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS61738.2026.11776641,https://github.com/YQChen8/SemanticFlow,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS61738.2026.11776740,https://github.com/cmubig/RCG,title_only,"title in README/description (no author name), checked by hand (similarity 1.00)"
+10.1109/IROS61738.2026.11776281,https://github.com/CMUxilinzhang/prophand,match,"title in README/description, author matched (similarity 1.00)"

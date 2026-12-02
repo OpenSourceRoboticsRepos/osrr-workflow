@@ -1,0 +1,241 @@
+# Shared pipeline: papers with available source code
+
+These scripts find the papers of a robotics conference whose abstract says the source code is
+available, locate and clone each repository, and check whether it uses Docker, ROS or pixi.
+They are shared by every conference folder (ICRA and IROS 2015–2026, RA-L 2016–2026; e.g.
+`ICRA/2025`, `RAL/2022`). The method and every column are described in full in `../ICRA/2025/README.md`;
+each folder's README has that conference's corrections and results.
+
+## Running
+
+Run each step from a conference folder, in this order:
+
+```bash
+cd ICRA/2025                                   # any conference folder
+python3 ../../pipeline/filter_code_available.py   # 1.  filter the abstracts
+python3 ../../pipeline/find_repos_on_websites.py  # 2.  look for repositories on the project websites
+python3 ../../pipeline/add_pdf_links.py           # 2b. links found in the papers' PDFs (pdf_links.csv, if any)
+python3 ../../pipeline/add_search_links.py        # 2c. repositories found by searching GitHub (search_links.csv, from find_github.py)
+python3 ../../pipeline/list_repos.py              # 3a. write repos/urls.txt
+../../pipeline/clone.sh                           # 3b. clone the repositories (since 2026-12-01 new ones are only checked: not_cloned)
+python3 ../../pipeline/add_clone_status.py        # 4.  record which repositories were cloned
+python3 ../../pipeline/check_docker.py            # 5.  Docker usage
+python3 ../../pipeline/check_ros.py               # 6.  ROS usage
+python3 ../../pipeline/check_pixi.py              # 7.  pixi usage
+python3 ../../pipeline/add_forks.py               # 8.  fork_url: the copy in OpenSourceRoboticsRepos (../../forks.tsv)
+```
+
+- A conference folder holds the IEEE Xplore exports (`export*.csv`) and a `curation.py`.
+  The output file is named after the folder: `ICRA/2025` → `ICRA_2025_code_available.csv`.
+- Each step adds columns to that CSV. Step 1 rewrites it from scratch, so the later steps
+  must be run again after it. Every step can be rerun on its own.
+- Step 2 fetches the project websites, so its result can change as pages change.
+- Step 3b skips repositories that are already cloned. Check new URLs with `git ls-remote`
+  before cloning, and add corrections to `URL_FIX`.
+
+Requirements: Python 3 with `pandas`, `requests` and `beautifulsoup4`; `git`.
+
+After all folders are done, `python3 pipeline/summarize.py` (run from the top-level folder)
+prints the combined table of every folder (repository columns for `available` papers only),
+plus a last table for the repositories of `promised` papers; it goes into `../summary_2015_2026.md`, whose
+last section lists the known problems in these rules.
+`python3 pipeline/export_all.py database/code_available_2015_2026.csv` (also from the
+top-level folder) joins every folder's CSV into one, with `venue`, `year` and `code_status`
+as the first columns; it feeds the paper browser in `../database/` (see its CLAUDE.md).
+
+**Links from the papers' PDFs.** For `available` and (since 2026-12-01) `promised` papers whose
+abstract and website give no link,
+`python3 pipeline/scan_pdfs.py` (from the top level) reads the PDFs saved in `../inbox/` (the list
+of papers to download is `../inbox/wanted.csv`; see `../inbox/README.md`). It matches each PDF to
+its paper (arnumber in the file name, DOI, or title), takes the repository links from the text
+before the References section, picks the one next to a code word (a repository named after a word
+of the title counts most), and writes `<CONF>/<YEAR>/pdf_links.csv`, which step 2b reads
+(`code_url_source` = `pdf`). The PDFs move to `<CONF>/<YEAR>/pdfs/` and stay local. Check every
+pick it prints; fix one by editing `pdf_links.csv`. `--run` also runs steps 2b-8 in the changed
+folders and regenerates the database.
+
+## `curation.py`: hand-reviewed corrections
+
+Each conference folder keeps its own hand-reviewed lists. A missing name means an empty list.
+
+| Name | Used by | Content |
+|---|---|---|
+| `OPEN_SOURCE_OWN` | step 1 | Regexes for sentences that declare the paper's own system open-source |
+| `EXCLUDE_SUBSTR` | step 1 | Substrings of matched sentences that don't release the paper's code |
+| `WEBSITE_FIX` | step 2 | Typo'd or moved project-website URL → corrected URL |
+| `URL_FIX` | steps 3a, 4 | Garbled repository URL → corrected URL (verified with `git ls-remote`) |
+| `DOCKER_MANUAL` | step 5 | Repo folder (`owner__repo`) → `readme_docker` |
+| `ROS_MANUAL` | step 6 | Repo folder → `readme_ros` |
+| `ROS_VERSION` | step 6 | Repo folder → `ros_version`, where the README's wording misleads the match |
+
+## Generic rules
+
+The rules below apply to every conference. They merge the rules that grew separately
+during the first four reviews (November 2026) and were revised on 2026-11-27 (see the end of
+this section).
+
+- **Repository hosts (steps 1, 2):** github.com, any `*gitlab.*` server (including hosts
+  with a hyphen, such as `gricad-gitlab.univ-grenoble-alpes.fr`), gitee.com,
+  `cau-git.rz.uni-kiel.de`, `collaborating.tuhh.de`, `gitsvn-nt.oru.se`,
+  `git-amd.tuebingen.mpg.de`, `rgit.acin.tuwien.ac.at`, bitbucket.org, codeberg.org and
+  sourceforge.net (step 2 also accepts huggingface.co). En dashes inside URLs (from PDF
+  extraction) are read as hyphens.
+- **Availability (step 1):** a sentence pairs a code word (*code, codebase, software,
+  implementation*) with an availability word (*available, released, open-source, public,
+  provided, can be found, …*, a URL such as "Code: https://…", or the frequent typo
+  *avaliable*).
+- **Future tense (step 1):** *will*, *soon*, *upon acceptance*, *in the future*, *to be
+  released*, *intend to*, *plan to* → `promised`.
+- **`data_only` (step 1):** a repository link whose sentence names data, datasets or design
+  files but none of *code, software, implementation, open-source, simulation, tool,
+  framework*, and doesn't say "we provide/release the … system".
+- **Website URLs (step 2):** the first website URL of the abstract that isn't a video link
+  (YouTube, Vimeo, Bilibili), with country domains (`.re.kr`, `.edu.hk`, `.ac.at`, `.fi`,
+  `.ca`, …) and newer ones (`.app`, `.info`, …), in lower case only (so a sentence break such
+  as "436.Compared" isn't a website); a space after `sites.google.com/` is removed.
+- **Ignored website links (step 2):** links inside HTML comments (pages often keep a
+  commented-out "Code" button, or a template's link to another paper's repository);
+  template credits and themes (Nerfies, Academic-project-page-template, Bulma, Jekyll,
+  al-folio, any `*-theme`/`*_theme` repository, `google/safevalues`, `awesome-*`);
+  `*.github.io` website repositories; Hugging Face datasets; and common dependencies (SAM,
+  SAM 2, DINOv2, IsaacGymEnvs, ManiSkill-Learn, `whatwg/*`).
+- **Choosing the repository on a website (step 2):** links labelled as code (*Code*, *GitHub*,
+  *Source*) come first. Among them, and among the rest, the repository named after the
+  project wins: each word (4+ letters) of the repository name found in the website URL counts
+  2, found in the paper title 1, and a link whose text is the repository's name 1 more. A
+  "source code" footer link from `owner.github.io/proj` to `github.com/owner/proj` (the
+  website's own source, as in the Nerfies template) is skipped. Ties keep the page order.
+- **Saved pages (step 2):** every fetched page is kept in `websites/` (gzipped JSON, one file
+  per URL), so a rerun gives the same result offline; `--refresh` fetches them again. A page
+  that can't be fetched keeps the candidates of the previous `website_repos.csv`.
+- **Invalid URLs (step 3a):** a URL without an owner/repo path (an organization link) is not
+  cloned and is recorded as `invalid_url`. A `URL_FIX` to `''` removes a wrong URL.
+- **What is cloned (step 3a):** the repositories of `available` and `promised` papers (the
+  latter since 2026-11-30). Those of `data_only` papers are not cloned, since they are often
+  datasets of many GB; step 4 records them as `not_attempted`.
+- **Cloning (step 3b):** 6 in parallel; failures other than "repository not found" (dropped
+  connections on large repositories, timeouts) are retried 2 at a time, then as a partial
+  clone (`--filter=blob:limit=1m --sparse`: top-level files only, no files over 1 MB), logged
+  as `partial`. `clone_log.tsv` is written at the end from the folders on disk. Folders that
+  drop out of `urls.txt` (a corrected URL) are not deleted; remove them by hand.
+- **Docker (step 5):** a container file counts as the repository's own (`own_docker`) at the
+  root or in a top-level folder whose name contains `docker` (`docker/`, `seq_docker/`),
+  `.devcontainer/` or `.github/`.
+- **ROS (step 6):** `catkin` also matches `catkin_make` and `catkin_tools` but not
+  `catkin_pkg`; "ROS 2" must be on one line, so a "ROS" heading followed by a numbered list
+  item doesn't count as ROS 2; negated mentions ("without ROS", "do not need … ROS",
+  "ROS-free", "Non-ROS", "does not support … ROS") are ignored; the README is URL-decoded,
+  so badges such as `ROS%202-Humble` count.
+
+Merging the rules changed the results of one conference only, ICRA 2025: two project pages
+keep their "Code" link inside an HTML comment, so `robot-learning-freiburg/CURB-SG` (another
+paper's repository, left in the Panoptic-Depth Forecasting page template) and the unreleased
+`PseudoTouch` repository are no longer counted.
+
+**Revision of 2026-11-27.** The list of problems in `../summary_2015_2026.md` led to the
+changes above in "plan to", URLs as availability words, *avaliable*, en dashes, the
+`data_only` system clause, the three institutional hosts, website domains, themes, the
+repository choice, saved pages, clone retries, `own_docker` and the ROS negations. All 35
+folders were rerun and every column compared with a backup taken before. The changes:
+6 papers became `promised`; 11 new papers match (availability stated with a URL; 5 of them
+have a cloned repository); 1 `data_only` paper became `available` and was cloned
+(`stroll_bearnav`); 11 other papers gained a repository URL (new hosts, website domains or
+picks; 9 cloned, 2 on servers that can't be cloned) and 5 picks changed to a better
+repository; 2 repositories gained `own_docker`. Twelve `URL_FIX`/`WEBSITE_FIX` entries and
+two `OPEN_SOURCE_OWN` patterns were no longer needed and were removed. No Docker or ROS
+classification of an existing repository changed: every negation the new ROS rule catches
+was already set by hand. Branch or subfolder links (`/tree/<branch>`)
+and organization-only links are still not handled; see the summary.
+
+**Revision of 2026-11-30.** The repositories of `promised` papers are now cloned and checked
+as well, to see which promises were kept; `data_only` repositories are still not cloned.
+Steps 3a–7 were rerun in all 35 folders (steps 1–2 were not, so the papers and their URLs
+did not change) and every column was compared with a backup. Only the 204 `promised` papers
+with a URL changed: 189 were cloned, 14 repositories don't exist and 1 link is an
+organization. Four garbled URLs were found while checking the failures and added to
+`URL_FIX` (three `promised` papers and one `available` one, ICRA 2025's `arc-l/rvg`, which is
+the only change to the `available` results). The new Docker and ROS matches were reviewed by
+hand (2 `DOCKER_MANUAL` and 10 `ROS_MANUAL` entries). The repository columns of `promised`
+papers are reported separately (`summarize.py`'s last table, and a section in each folder's
+README), so the `available` tables stay comparable with earlier runs.
+
+**Copies in OpenSourceRoboticsRepos (2026-11-30 to 2026-12-01).** Every cloned repository of
+an `available` paper was copied into the GitHub organization
+[OpenSourceRoboticsRepos](https://github.com/OpenSourceRoboticsRepos) as `<owner>__<repo>`,
+so the code stays reachable if the original is deleted. GitHub repositories were forked
+(2,405 on 2026-12-02); the ones GitHub can't fork (other hosts, and `nikolaradulov/slamfuse`, which is in the
+same fork network as `pamela-project/slambench`) were copied with all branches and tags (12
+mirrors, openly licensed ones only). The copies are not kept in sync with the originals.
+Not copied: 5 empty GitHub repositories (`spider-tronix/RepAr-Net`,
+`coconut-zs/Fvidar-DopplerFormer`, `zhenqi72/DREAM`, and from the GitHub search
+`ShaneTransue/generative_deformation` and `CDF-Glove/CDF-Glove`), which GitHub refuses to fork, and 6
+repositories on other hosts with no open license. One name longer than GitHub's 100-character
+limit was cut (`DafaRen__Learning_Bifunctional_…_Goal-oriente`). `promised` and `data_only`
+repositories were not copied. `../forks.tsv` (source, fork_url, kind) lists the 2,422 copies (2026-12-02);
+it was made from the organization's repository list, matching each name to its source, and
+step 8 (`add_forks.py`) fills `fork_url` from it for 2,443 papers. Repositories added later (for example from the
+papers' PDFs) are forked the same way, one at a time, and added to `../forks.tsv`. The scripts and logs are
+in `../../OSRR_fork_work/` (`run_forks.py`, `fork_log.tsv`); GitHub's limit on new
+repositories (about one every 12 seconds, with long pauses after bursts) made the run take
+about a day. To copy a new repository later, fork it with
+`gh api -X POST repos/<owner>/<repo>/forks -f organization=OpenSourceRoboticsRepos -f name=<owner>__<repo>`,
+add a row to `../forks.tsv` and rerun step 8.
+
+**Revision of 2026-12-01.** `scan_pdfs.py` and step 2b (`add_pdf_links.py`) now take `promised`
+papers as well as `available` ones, so a link in a promised paper's PDF shows whether the code
+was released; its repository is cloned and reported with the other `promised` repositories, and
+it is not forked. Before, those PDFs were left unmatched in `../inbox/`. `wanted.csv` gained a
+`code_status` column. At first only RA-L 2023 and 2024 changed (4 `promised` papers gained a
+repository: AutoTrans, ST2, RoDyn-SLAM, Star-Searcher); by the end of the day 14 `promised`
+RA-L papers had one from their PDF; 11 of them hold code (`SLOT-MPC`, `CENav` and `SAOG` do not
+yet).
+
+**arXiv versions and hyperlinks (2026-12-01).** `find_arxiv.py` looks up every paper of
+`../inbox/wanted.csv` on arXiv by title (accepted only if the title matches and an author's
+surname is among the arXiv authors) and downloads the latest arXiv PDF to `../inbox/arxiv/`
+(`<arnumber>_arXiv_<id>.pdf`; matches and any repository link in the arXiv abstract or comments in
+`arxiv_matches.csv`). It waits 3 s between requests, as arXiv asks, and resumes where it stopped.
+`scan_pdfs.py --inbox inbox/arxiv` scans them like the IEEE PDFs; the row's `matched_by` says
+`arXiv <id>` and the PDF is filed as `pdfs/<arnumber>_arXiv.pdf`. The arXiv version can differ from
+the published one (authors often add the code link after acceptance), so such a link is the
+authors' own statement, not the IEEE text; `code_url_source` is still `pdf`.
+`scan_pdfs.py` now also reads the PDF's link annotations (`pdfinfo -url`): many papers, arXiv
+versions especially, give their code only as a hyperlink ("available here", "[Code]"). A link
+found only that way has no sentence to score, so it scores by its name (named after the paper +2,
+a title word +1, the author's account +1, first page +1, +1 base, and +1 if it is the only
+repository the PDF names); a pick still needs 3 and a clear lead. On the first 93 arXiv PDFs,
+reviewed by hand, this raised the scan's agreement with the final decisions from 69 to 73 and
+added no wrong pick; the remaining errors are text picks of a related repository (a baseline, the
+simulator used, the authors' earlier library) or a URL cut at a line break, so every pick is still
+checked by hand.
+
+**No new clones (2026-12-01).** Some repositories hold gigabytes of data (one found through an
+arXiv PDF is 9.4 GB), so cloning stopped: `clone.sh` keeps the clones already made and only checks
+new repositories with `git ls-remote`, logged `not_cloned` (it exists) or `failed` (step 4 makes
+these `not_cloned` and `not_found`). Their Docker, ROS and pixi columns stay empty; `summarize.py`
+and the folder tables count cloned repositories only. `NEW_CLONES=1 ../../pipeline/clone.sh`
+clones them as before. The repositories are still copied to OpenSourceRoboticsRepos:
+`python3 pipeline/fork_new.py` (from the top level) forks every `available` paper's GitHub
+repository that exists and has no copy yet, adds it to `../forks.tsv` and lists the ones on other
+hosts (mirrored by hand when openly licensed); step 8 then fills `fork_url` for cloned and
+`not_cloned` rows alike. `python3 pipeline/readme_pdf_section.py` writes each folder README's
+section "Links found in arXiv versions and PDFs": the folder's updated totals and every link found
+in a PDF, with where and how it was found and its status. An arXiv PDF of a paper whose earlier
+(IEEE PDF) scan found no link replaces that row of `pdf_links.csv`.
+
+**GitHub search (2026-12-01).** For the papers still in `../inbox/wanted.csv`, `find_github.py`
+(from the top level; resumable, ~30 searches a minute) searches GitHub's repositories by the
+title's distinctive words, and, for a title that starts with a system name ("RoboSherlock: …"),
+by that name. A repository is a candidate (`match`) only if its README or description gives the
+paper's title (a line at least 90% similar) and it is tied to an author (a surname is the owner's
+account or appears in the README, or the owner and the repository are both named after the
+system); lists of papers are left out. Results, with near misses (`title_only`, `weak`), go to
+`../inbox/github_search.csv`. Every candidate was checked by hand: of the 681 papers searched, 240
+were `match` and 206 of them kept (the rest: paper lists, courses, namesakes, another paper's or
+another group's code, reimplementations), plus 30 `title_only` hits that are clearly the authors'
+own repository with no author name in the README; the kept ones are in each folder's
+`search_links.csv`, read by step 2c (`add_search_links.py`). These links are **not given by the
+paper**, so they get their own source, `code_url_source = github_search`, and are counted apart
+from the authors' own links in the summary, the folder READMEs and the browser. Like all links
+since 2026-12-01 they are linked and forked, not cloned.
+

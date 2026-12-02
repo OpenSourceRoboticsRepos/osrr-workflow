@@ -1,0 +1,12 @@
+idx,title,website,final_url,status,candidates,best_repo
+9,Differentiable Factor Graph Optimization for Learning Smoothers,https://sites.google.com/view/diffsmoothing/,https://sites.google.com/view/diffsmoothing/,ok,https://github.com/brentyi/dfgo https://github.com/brentyi/jaxfg https://github.com/brentyi/jaxlie,https://github.com/brentyi/dfgo
+14,Mechanical Search on Shelves using Lateral Access X-RAY,https://sites.google.com/berkeley.edu/lax-ray,https://sites.google.com/berkeley.edu/lax-ray,ok,,
+20,Learning Symbolic Operators for Task and Motion Planning,https://git.io/JCT0g,https://github.com/ronuchit/LOFT_IROS_2021,redirect,https://github.com/ronuchit/LOFT_IROS_2021,https://github.com/ronuchit/LOFT_IROS_2021
+24,LiDAR Degradation Quantification for Autonomous Driving in Rain,http://rain.smart.mit.edu/smartrain/,,ReadTimeout,,
+39,Cooperative Autonomous Vehicles that Sympathize with Human Drivers,https://symcodrive.toghi.net/,,SSLError,,
+41,Category-Level 6D Object Pose Estimation via Cascaded Relation and Recurrent Reconstruction Networks,https://wangjiaze.cn/projects/6DPoseEstimation.html,,SSLError,,
+44,Robust SLAM Systems: Are We There Yet?,https://robustslam.github.io/evaluation,https://robustslam.github.io/evaluation/,ok,https://github.com/pmarsceill/just-the-docs https://github.com/pamela-project/slambench https://github.com/rbonghi/jetson_stats,https://github.com/pamela-project/slambench
+46,Stereo Matching by Self-supervision of Multiscopic Vision,https://sites.google.com/view/multiscopic,https://sites.google.com/view/multiscopic,ok,https://github.com/weihaosky/MFuseNet https://github.com/weihaosky/SMVmatching,https://github.com/weihaosky/MFuseNet
+55,DMotion: Robotic Visuomotor Control with Unsupervised Forward Model Learned from Videos,https://hyperplane-lab.github.io/dmotion,https://hyperplane-lab.github.io/dmotion/,ok,https://github.com/hyperplane-lab/dmotion-code,https://github.com/hyperplane-lab/dmotion-code
+56,iGibson 1.0: A Simulation Environment for Interactive Tasks in Large Realistic Scenes,http://svl.stanford.edu/igibson/,https://svl.stanford.edu/igibson/,ok,https://github.com/StanfordVL/iGibson https://github.com/CubiCasa/CubiCasa5k,https://github.com/StanfordVL/iGibson
+59,Towards Robust Human Trajectory Prediction in Raw Videos,https://git.io/retracking-prediction,https://github.com/ruiyu0/Retracking-by-Prediction,redirect,https://github.com/ruiyu0/Retracking-by-Prediction,https://github.com/ruiyu0/Retracking-by-Prediction

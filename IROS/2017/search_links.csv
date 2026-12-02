@@ -1,0 +1,4 @@
+doi,code_url,match,note
+10.1109/IROS.2017.8202315,https://github.com/ethz-asl/voxblox,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS.2017.8206263,https://github.com/robotics-upo/siar_packages,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/IROS.2017.8206284,https://github.com/HKUST-Aerial-Robotics/VINS-Mobile,match,"title in README/description, author matched (similarity 1.00)"

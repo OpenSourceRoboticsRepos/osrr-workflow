@@ -1,0 +1,7 @@
+idx,title,website,final_url,status,candidates,best_repo
+36,Visibility Maximization Controller for Robotic Manipulation,https://rhys-newbury.github.io/projects/vmc/,https://rhys-newbury.github.io/projects/vmc/,ok,,
+45,Deep Weakly Supervised Positioning for Indoor Mobile Robots,https://ai4ce.github.io/DeepGPS/,https://ai4ce.github.io/DeepGPS/,ok,https://github.com/ai4ce/DeepGPS,https://github.com/ai4ce/DeepGPS
+52,DiNNO: Distributed Neural Network Optimization for Multi-Robot Collaborative Learning,https://msl.stanford.edu/projects/dist_nn_train,https://msl.stanford.edu/projects/dist_nn_train,ok,https://github.com/javieryu/nn_distributed_training.,https://github.com/javieryu/nn_distributed_training.
+69,OSSID: Online Self-Supervised Instance Detection by (And For) Pose Estimation,https://github.com/r-pad/OSSID_code,https://github.com/r-pad/OSSID_code,redirect,https://github.com/r-pad/OSSID_code,https://github.com/r-pad/OSSID_code
+70,Deformation-Aware Data-Driven Grasp Synthesis,https://irobotics.aalto.fi/defggcnn/,https://irobotics.aalto.fi/defggcnn/,HTTP 404,,
+74,A Holistic Approach to Reactive Mobile Manipulation,https://jhavl.github.io/holistic,https://jhavl.github.io/holistic/,ok,https://github.com/petercorke/robotics-toolbox-python https://github.com/jhavl/swift,https://github.com/petercorke/robotics-toolbox-python
