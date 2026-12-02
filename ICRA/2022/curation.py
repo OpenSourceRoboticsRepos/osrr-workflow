@@ -37,6 +37,7 @@ DOCKER_MANUAL = {
 # Repo folder -> readme_ros, from a manual review of every README matching ROS.
 ROS_MANUAL = {
     'Owen-Liuyuxuan__visualDet3D': 'no',  # promised paper: only a link to an external cookbook for using it in ROS
+    'jedeschaud__ct_icp': 'optional',  # "can be run with ROS, but also as an independent library" (reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.

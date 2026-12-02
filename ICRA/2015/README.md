@@ -98,12 +98,13 @@ the map-reduction paper's footnote on its "brand-new routing and pose-graph simu
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
 `pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned**
-(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only cloned
-repositories and were written before these links were added. Links from the GitHub search
-(`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: the
-repository has the paper's title in its README or description and is tied to an author, and each was
-checked by hand; they are counted apart from the authors' own links.
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links.
 
 | | Papers |
 |---|---|
@@ -111,18 +112,18 @@ checked by hand; they are counted apart from the authors' own links.
 | `available` papers with a link from the GitHub search | 3 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 0 |
 | `available` papers with a repository link now (all sources) | 5 of 10 |
-| … cloned and inspected | 2 |
-| … linked, not cloned | 3 |
+| … cloned and inspected | 5 |
+| … linked, not cloned | 0 |
 | … repository not found | 0 |
-| Cloned `available` repositories with Docker in the README | 0 of 2 |
-| … that need ROS (README) | 0 of 2 |
+| Cloned `available` repositories with Docker in the README | 0 of 5 |
+| … that need ROS (README) | 2 of 5 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
-| Introducing SLAMBench, a performance and accuracy … | available | `pamela-project/slambench` | GitHub search (checked by hand) | not cloned |
+| Introducing SLAMBench, a performance and accuracy … | available | `pamela-project/slambench` | GitHub search (checked by hand) | cloned |
 | Location utility-based map reduction | available | `tedsteiner/PoseGraphSimulation.jl` | IEEE PDF (scan) | cloned |
-| RoboSherlock: Unstructured information processing for … | available | `RoboSherlock/robosherlock` | GitHub search (checked by hand) | not cloned |
-| Structural inspection path planning via iterative … | available | `ethz-asl/StructuralInspectionPlanner` | GitHub search (checked by hand) | not cloned |
+| RoboSherlock: Unstructured information processing for … | available | `RoboSherlock/robosherlock` | GitHub search (checked by hand) | cloned |
+| Structural inspection path planning via iterative … | available | `ethz-asl/StructuralInspectionPlanner` | GitHub search (checked by hand) | cloned |
 
 ## Files
 

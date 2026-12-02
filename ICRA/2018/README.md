@@ -132,12 +132,13 @@ No repository uses or mentions pixi.
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
 `pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned**
-(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only cloned
-repositories and were written before these links were added. Links from the GitHub search
-(`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: the
-repository has the paper's title in its README or description and is tied to an author, and each was
-checked by hand; they are counted apart from the authors' own links.
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links.
 
 | | Papers |
 |---|---|
@@ -145,25 +146,25 @@ checked by hand; they are counted apart from the authors' own links.
 | `available` papers with a link from the GitHub search | 5 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 0 |
 | `available` papers with a repository link now (all sources) | 21 of 21 |
-| … cloned and inspected | 15 |
-| … linked, not cloned | 5 |
+| … cloned and inspected | 20 |
+| … linked, not cloned | 0 |
 | … repository not found | 1 |
-| Cloned `available` repositories with Docker in the README | 2 of 15 |
-| … that need ROS (README) | 7 of 15 |
+| Cloned `available` repositories with Docker in the README | 2 of 20 |
+| … that need ROS (README) | 9 of 20 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
 | A General Framework for Flexible Multi-Cue Photometric … | available | `https://gitlab.com/srrg-software/srrg_mpr` | arXiv (scan) | cloned |
 | Correlation Flow: Robust Optical Flow Using Kernel … | available | `wang-chen/correlation_flow` | arXiv (scan) | cloned |
-| Cost Functions to Specify Full-Body Motion and Multi-Goal … | available | `TAMS-Group/bio_ik` | GitHub search (checked by hand) | not cloned |
-| Fast Image-Based Geometric Change Detection Given a 3D Model | available | `PRBonn/fast_change_detection` | GitHub search (checked by hand) | not cloned |
+| Cost Functions to Specify Full-Body Motion and Multi-Goal … | available | `TAMS-Group/bio_ik` | GitHub search (checked by hand) | cloned |
+| Fast Image-Based Geometric Change Detection Given a 3D Model | available | `PRBonn/fast_change_detection` | GitHub search (checked by hand) | cloned |
 | NanoMap: Fast, Uncertainty-Aware Proximity Queries with … | available | `peteflorence/nanomap` | arXiv (scan) | cloned |
-| Online Safe Trajectory Generation for Quadrotors Using … | available | `HKUST-Aerial-Robotics/Btraj` | GitHub search (checked by hand) | not cloned |
+| Online Safe Trajectory Generation for Quadrotors Using … | available | `HKUST-Aerial-Robotics/Btraj` | GitHub search (checked by hand) | cloned |
 | ProSLAM: Graph SLAM from a Programmer's Perspective | available | `https://gitlab.com/srrg-software/srrg_proslam` | arXiv (by hand) | cloned |
 | RoboTSP – A Fast Solution to the Robotic Task Sequencing … | available | `crigroup/robotsp` | arXiv (scan) | cloned |
-| Robotic Pick-and-Place of Novel Objects in Clutter with … | available | `andyzeng/arc-robot-vision` | GitHub search (checked by hand) | not cloned |
+| Robotic Pick-and-Place of Novel Objects in Clutter with … | available | `andyzeng/arc-robot-vision` | GitHub search (checked by hand) | cloned |
 | SLAMBench2: Multi-Objective Head-to-Head Benchmarking for … | available | `pamela-project/slambench2` | arXiv (scan) | cloned |
-| SqueezeSeg: Convolutional Neural Nets with Recurrent CRF … | available | `BichenWuUCB/SqueezeSeg` | GitHub search (checked by hand) | not cloned |
+| SqueezeSeg: Convolutional Neural Nets with Recurrent CRF … | available | `BichenWuUCB/SqueezeSeg` | GitHub search (checked by hand) | cloned |
 
 ## Files
 

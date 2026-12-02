@@ -140,12 +140,13 @@ papers only, so that those stay comparable with the other folders.
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
 `pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned**
-(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only cloned
-repositories and were written before these links were added. Links from the GitHub search
-(`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: the
-repository has the paper's title in its README or description and is tied to an author, and each was
-checked by hand; they are counted apart from the authors' own links.
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links.
 
 | | Papers |
 |---|---|
@@ -153,30 +154,30 @@ checked by hand; they are counted apart from the authors' own links.
 | `available` papers with a link from the GitHub search | 9 |
 | `promised` papers with a link from a PDF / the GitHub search | 1 / 0 |
 | `available` papers with a repository link now (all sources) | 56 of 67 |
-| … cloned and inspected | 40 |
-| … linked, not cloned | 15 |
+| … cloned and inspected | 55 |
+| … linked, not cloned | 0 |
 | … repository not found | 1 |
-| Cloned `available` repositories with Docker in the README | 1 of 40 |
-| … that need ROS (README) | 1 of 40 |
+| Cloned `available` repositories with Docker in the README | 2 of 55 |
+| … that need ROS (README) | 9 of 55 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
-| A Wearable, Open-Source, Lightweight Forcemyography … | available | `newdexterity/FMGinterface` | GitHub search (checked by hand) | not cloned |
-| An Open-Source, Fiducial-Based, Underwater Stereo … | available | `CASIA-RoboticFish/FBUS-EKF` | GitHub search (checked by hand) | not cloned |
-| Coxgraph: Multi-Robot Collaborative, Globally Consistent, … | available | `zju3dv/coxgraph` | GitHub search (checked by hand) | not cloned |
-| DLL: Direct LIDAR Localization. A map-based localization … | available | `robotics-upo/dll` | arXiv (by hand) | not cloned |
-| DSVP: Dual-Stage Viewpoint Planner for Rapid Exploration … | available | `HongbiaoZ/dsv_planner` | GitHub search (checked by hand) | not cloned |
-| F-LOAM : Fast LiDAR Odometry and Mapping | available | `wh200720041/floam` | GitHub search (checked by hand) | not cloned |
-| FIDNet: LiDAR Point Cloud Semantic Segmentation with Fully … | available | `placeforyiming/IROS21-FIDNet-SemanticKITTI` | arXiv (by hand) | not cloned |
-| HOPPY: An Open-source Kit for Education with Dynamic … | available | `robodesignlab/hoppy-project` | arXiv (scan) | not cloned |
-| Kalibrot: A Simple-To-Use Matlab Package for Robot … | available | `cursi36/Kalibrot` | GitHub search (checked by hand) | not cloned |
-| Learn to Differ: Sim2Real Small Defection Segmentation … | available | `jessychen1016/SSDS` | arXiv (scan) | not cloned |
-| Lvio-Fusion: A Self-adaptive Multi-sensor Fusion SLAM … | available | `jypjypjypjyp/lvio_fusion` | GitHub search (checked by hand) | not cloned |
-| RP-VIO: Robust Plane-based Visual-Inertial Odometry for … | available | `karnikram/rp-vio` | GitHub search (checked by hand) | not cloned |
-| RTVS: A Lightweight Differentiable MPC Framework for … | available | `BonJovi1/RTVS` | GitHub search (checked by hand) | not cloned |
-| Robofleet: Open Source Communication and Management for … | available | `ut-amrl/robofleet` | arXiv (scan) | not cloned |
-| Scalable Distributed Planning for Multi-Robot, … | available | `mcorah/MultiAgentSensing` | arXiv (scan) | not cloned |
-| FAST-Dynamic-Vision: Detection and Tracking Dynamic … | promised | `ZJU-FAST-Lab/FAST-Dynamic-Vision` | arXiv (scan) | not cloned |
+| A Wearable, Open-Source, Lightweight Forcemyography … | available | `newdexterity/FMGinterface` | GitHub search (checked by hand) | cloned |
+| An Open-Source, Fiducial-Based, Underwater Stereo … | available | `CASIA-RoboticFish/FBUS-EKF` | GitHub search (checked by hand) | cloned |
+| Coxgraph: Multi-Robot Collaborative, Globally Consistent, … | available | `zju3dv/coxgraph` | GitHub search (checked by hand) | cloned |
+| DLL: Direct LIDAR Localization. A map-based localization … | available | `robotics-upo/dll` | arXiv (by hand) | cloned |
+| DSVP: Dual-Stage Viewpoint Planner for Rapid Exploration … | available | `HongbiaoZ/dsv_planner` | GitHub search (checked by hand) | cloned |
+| F-LOAM : Fast LiDAR Odometry and Mapping | available | `wh200720041/floam` | GitHub search (checked by hand) | cloned |
+| FIDNet: LiDAR Point Cloud Semantic Segmentation with Fully … | available | `placeforyiming/IROS21-FIDNet-SemanticKITTI` | arXiv (by hand) | cloned |
+| HOPPY: An Open-source Kit for Education with Dynamic … | available | `robodesignlab/hoppy-project` | arXiv (scan) | cloned |
+| Kalibrot: A Simple-To-Use Matlab Package for Robot … | available | `cursi36/Kalibrot` | GitHub search (checked by hand) | cloned |
+| Learn to Differ: Sim2Real Small Defection Segmentation … | available | `jessychen1016/SSDS` | arXiv (scan) | cloned |
+| Lvio-Fusion: A Self-adaptive Multi-sensor Fusion SLAM … | available | `jypjypjypjyp/lvio_fusion` | GitHub search (checked by hand) | cloned |
+| RP-VIO: Robust Plane-based Visual-Inertial Odometry for … | available | `karnikram/rp-vio` | GitHub search (checked by hand) | cloned |
+| RTVS: A Lightweight Differentiable MPC Framework for … | available | `BonJovi1/RTVS` | GitHub search (checked by hand) | cloned |
+| Robofleet: Open Source Communication and Management for … | available | `ut-amrl/robofleet` | arXiv (scan) | cloned |
+| Scalable Distributed Planning for Multi-Robot, … | available | `mcorah/MultiAgentSensing` | arXiv (scan) | cloned |
+| FAST-Dynamic-Vision: Detection and Tracking Dynamic … | promised | `ZJU-FAST-Lab/FAST-Dynamic-Vision` | arXiv (scan) | cloned |
 
 ## Files
 

@@ -36,9 +36,10 @@ def section(folder):
              "IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned "
              "(`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by "
              "`pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in "
-             "`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned** "
-             "(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only "
-             "cloned repositories and were written before these links were added. Links from the GitHub "
+             "`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then "
+             "cloned and inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides "
+             "in `curation.py`); the tables above were written before these links were added, and the totals "
+             "below include them. Links from the GitHub "
              "search (`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: "
              "the repository has the paper's title in its README or description and is tied to an author, "
              "and each was checked by hand; they are counted apart from the authors' own links.", '']

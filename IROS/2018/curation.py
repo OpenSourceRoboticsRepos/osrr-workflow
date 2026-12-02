@@ -34,8 +34,11 @@ DOCKER_MANUAL = {
 
 # Repo folder -> readme_ros, from a manual review of every README matching ROS.
 ROS_MANUAL = {
+    'lagadic__visp': 'optional',  # standalone C++ library, also packaged for ROS 2 (reviewed 2026-12-02)
+    'uzh-rpg__rpg_trajectory_evaluation': 'optional',  # "can be used as a ROS package as well as a standalone tool" (reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.
 ROS_VERSION = {
+    'HKUST-Aerial-Robotics__VINS-Mono': 'ROS1',  # ROS Kinetic; ROS 2 only in third-party ports (reviewed 2026-12-02)
 }

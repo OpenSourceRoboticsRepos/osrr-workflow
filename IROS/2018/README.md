@@ -104,12 +104,13 @@ No repository uses or mentions pixi.
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
 `pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned**
-(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only cloned
-repositories and were written before these links were added. Links from the GitHub search
-(`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: the
-repository has the paper's title in its README or description and is tied to an author, and each was
-checked by hand; they are counted apart from the authors' own links.
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links.
 
 | | Papers |
 |---|---|
@@ -117,27 +118,27 @@ checked by hand; they are counted apart from the authors' own links.
 | `available` papers with a link from the GitHub search | 10 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 0 |
 | `available` papers with a repository link now (all sources) | 21 of 33 |
-| … cloned and inspected | 8 |
-| … linked, not cloned | 12 |
+| … cloned and inspected | 20 |
+| … linked, not cloned | 0 |
 | … repository not found | 1 |
-| Cloned `available` repositories with Docker in the README | 0 of 8 |
-| … that need ROS (README) | 2 of 8 |
+| Cloned `available` repositories with Docker in the README | 2 of 20 |
+| … that need ROS (README) | 4 of 20 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
-| A Tutorial on Quantitative Trajectory Evaluation for … | available | `uzh-rpg/rpg_trajectory_evaluation` | GitHub search (checked by hand) | not cloned |
-| A modular framework for model-based visual tracking using … | available | `lagadic/visp` | GitHub search (checked by hand) | not cloned |
-| Adaptive Baseline Monocular Dense Mapping with Inter-Frame … | available | `HKUST-Aerial-Robotics/Pinhole-Fisheye-Mapping` | GitHub search (checked by hand) | not cloned |
-| CROC: Convex Resolution of Centroidal Dynamics … | available | `humanoid-path-planner/hpp-bezier-com-traj` | GitHub search (checked by hand) | not cloned |
-| Cost Adaptation for Robust Decentralized Swarm Behaviour | available | `Breakend/SocraticSwarm` | GitHub search (checked by hand) | not cloned |
-| Intelligent Robotic IoT System (IRIS)Testbed | available | `ANRGUSC/iris-testbed` | GitHub search (checked by hand) | not cloned |
+| A Tutorial on Quantitative Trajectory Evaluation for … | available | `uzh-rpg/rpg_trajectory_evaluation` | GitHub search (checked by hand) | cloned |
+| A modular framework for model-based visual tracking using … | available | `lagadic/visp` | GitHub search (checked by hand) | cloned |
+| Adaptive Baseline Monocular Dense Mapping with Inter-Frame … | available | `HKUST-Aerial-Robotics/Pinhole-Fisheye-Mapping` | GitHub search (checked by hand) | cloned |
+| CROC: Convex Resolution of Centroidal Dynamics … | available | `humanoid-path-planner/hpp-bezier-com-traj` | GitHub search (checked by hand) | cloned |
+| Cost Adaptation for Robust Decentralized Swarm Behaviour | available | `Breakend/SocraticSwarm` | GitHub search (checked by hand) | cloned |
+| Intelligent Robotic IoT System (IRIS)Testbed | available | `ANRGUSC/iris-testbed` | GitHub search (checked by hand) | cloned |
 | LIMO: Lidar-Monocular Visual Odometry | available | `johannesgraeter/limo` | arXiv (scan) | **not found** |
-| Minimax Iterative Dynamic Game: Application to Nonlinear … | available | `lakehanne/youbot` | arXiv (scan) | not cloned |
-| Modular Sensor Fusion for Semantic Segmentation | available | `ethz-asl/modular_semantic_segmentation` | arXiv (scan) | not cloned |
-| Online Temporal Calibration for Monocular Visual-Inertial … | available | `HKUST-Aerial-Robotics/VINS-Mono` | GitHub search (checked by hand) | not cloned |
-| OpenSeqSLAM2.0: An Open Source Toolbox for Visual Place … | available | `qcr/openseqslam2` | GitHub search (checked by hand) | not cloned |
-| Optimal Time Allocation for Quadrotor Trajectory Generation | available | `HKUST-Aerial-Robotics/TimeOptimizer` | GitHub search (checked by hand) | not cloned |
-| Towards Automatic 3D Shape Instantiation for Deployed … | available | `SuzyZhou27/Equally-weighted-Focal-U-Net` | GitHub search (checked by hand) | not cloned |
+| Minimax Iterative Dynamic Game: Application to Nonlinear … | available | `lakehanne/youbot` | arXiv (scan) | cloned |
+| Modular Sensor Fusion for Semantic Segmentation | available | `ethz-asl/modular_semantic_segmentation` | arXiv (scan) | cloned |
+| Online Temporal Calibration for Monocular Visual-Inertial … | available | `HKUST-Aerial-Robotics/VINS-Mono` | GitHub search (checked by hand) | cloned |
+| OpenSeqSLAM2.0: An Open Source Toolbox for Visual Place … | available | `qcr/openseqslam2` | GitHub search (checked by hand) | cloned |
+| Optimal Time Allocation for Quadrotor Trajectory Generation | available | `HKUST-Aerial-Robotics/TimeOptimizer` | GitHub search (checked by hand) | cloned |
+| Towards Automatic 3D Shape Instantiation for Deployed … | available | `SuzyZhou27/Equally-weighted-Focal-U-Net` | GitHub search (checked by hand) | cloned |
 
 ## Files
 

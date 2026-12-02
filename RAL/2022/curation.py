@@ -51,6 +51,8 @@ ROS_MANUAL = {
     'robot-perception-group__AirPose': 'optional',     # ROS only for the client-server synchronization test
     'tianchenji__PAAD': 'optional',                    # ROS workspace only for the real-time test
     'SLAMWang__fasterGICP': 'no',                      # 'Non-ROS' build heading
+    'lukasvst__dm-vio': 'optional',  # the ROS wrapper is a separate repository (dm-vio-ros) (reviewed 2026-12-02)
+    'uzh-rpg__rpg_vision-based_slam': 'data',  # ROS only to extract the EuRoC rosbags (reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.

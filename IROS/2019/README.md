@@ -115,12 +115,13 @@ No repository uses or mentions pixi.
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
 `pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned**
-(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only cloned
-repositories and were written before these links were added. Links from the GitHub search
-(`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: the
-repository has the paper's title in its README or description and is tied to an author, and each was
-checked by hand; they are counted apart from the authors' own links.
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links.
 
 | | Papers |
 |---|---|
@@ -128,24 +129,24 @@ checked by hand; they are counted apart from the authors' own links.
 | `available` papers with a link from the GitHub search | 6 |
 | `promised` papers with a link from a PDF / the GitHub search | 1 / 0 |
 | `available` papers with a repository link now (all sources) | 22 of 29 |
-| … cloned and inspected | 12 |
-| … linked, not cloned | 9 |
+| … cloned and inspected | 21 |
+| … linked, not cloned | 0 |
 | … repository not found | 1 |
-| Cloned `available` repositories with Docker in the README | 1 of 12 |
-| … that need ROS (README) | 3 of 12 |
+| Cloned `available` repositories with Docker in the README | 2 of 21 |
+| … that need ROS (README) | 4 of 21 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
-| BeBOT: Bernstein Polynomial Toolkit for Trajectory … | available | `caslabuiowa/BeBOT` | GitHub search (checked by hand) | not cloned |
-| INFER: INtermediate representations for FuturE pRediction | available | `talsperre/INFER` | GitHub search (checked by hand) | not cloned |
-| Improved Planetary Rover Inertial Navigation and Wheel … | available | `wvu-navLab/CLN` | arXiv (scan) | not cloned |
-| Multi Robot Route Planning (MRRP): Extended … | available | `tuw-robotics/tuw_multi_robot` | GitHub search (checked by hand) | not cloned |
-| Outlier-Robust State Estimation for Humanoid Robots | available | `mrsp/serow` | GitHub search (checked by hand) | not cloned |
-| Rapid Trajectory optimization Using C-FROST with … | available | `UMich-BipedLab/Cassie_CFROST` | arXiv (scan) | not cloned |
-| ReFusion: 3D Reconstruction in Dynamic Environments for … | available | `PRBonn/refusion` | arXiv (scan) | not cloned |
-| The CoSTAR Block Stacking Dataset: Learning with Workspace … | available | `jhu-lcsr/costar_plan` | GitHub search (checked by hand) | not cloned |
-| Towards Autonomous Industrial-Scale Bathymetric Surveying | available | `ignaciotb/bathymetric_slam` | GitHub search (checked by hand) | not cloned |
-| EV-IMO: Motion Segmentation Dataset and Learning Pipeline … | promised | `better-flow/evimo` | arXiv (by hand) | not cloned |
+| BeBOT: Bernstein Polynomial Toolkit for Trajectory … | available | `caslabuiowa/BeBOT` | GitHub search (checked by hand) | cloned |
+| INFER: INtermediate representations for FuturE pRediction | available | `talsperre/INFER` | GitHub search (checked by hand) | cloned |
+| Improved Planetary Rover Inertial Navigation and Wheel … | available | `wvu-navLab/CLN` | arXiv (scan) | cloned |
+| Multi Robot Route Planning (MRRP): Extended … | available | `tuw-robotics/tuw_multi_robot` | GitHub search (checked by hand) | cloned |
+| Outlier-Robust State Estimation for Humanoid Robots | available | `mrsp/serow` | GitHub search (checked by hand) | cloned |
+| Rapid Trajectory optimization Using C-FROST with … | available | `UMich-BipedLab/Cassie_CFROST` | arXiv (scan) | cloned |
+| ReFusion: 3D Reconstruction in Dynamic Environments for … | available | `PRBonn/refusion` | arXiv (scan) | cloned |
+| The CoSTAR Block Stacking Dataset: Learning with Workspace … | available | `jhu-lcsr/costar_plan` | GitHub search (checked by hand) | cloned |
+| Towards Autonomous Industrial-Scale Bathymetric Surveying | available | `ignaciotb/bathymetric_slam` | GitHub search (checked by hand) | cloned |
+| EV-IMO: Motion Segmentation Dataset and Learning Pipeline … | promised | `better-flow/evimo` | arXiv (by hand) | cloned |
 
 ## Files
 

@@ -42,6 +42,8 @@ ROS_MANUAL = {
     'fitz0401__tasc': 'optional',                     # ROS 2 / moveit_servo only for real-robot teleoperation
     'RoboWorkshop__rl_for_curobo': 'optional',        # ROS only in the asynchronous mode and on hardware
     'Sequor-Robotics-Research__RVN-Bench': 'no',      # ROS occupancy-map file format only
+    'Janus117__NeuroSymbolicLand': 'optional',  # a ROS 2 implementation in a subfolder besides the core (reviewed 2026-12-02)
+    'safe-rl-qp__safe-rl-qp-mc-rtc-superbuild': 'optional',  # build variants with and without ROS (reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.

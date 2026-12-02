@@ -154,12 +154,13 @@ papers only, so that those stay comparable with the other folders.
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
 `pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned**
-(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only cloned
-repositories and were written before these links were added. Links from the GitHub search
-(`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: the
-repository has the paper's title in its README or description and is tied to an author, and each was
-checked by hand; they are counted apart from the authors' own links.
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links.
 
 | | Papers |
 |---|---|
@@ -167,11 +168,11 @@ checked by hand; they are counted apart from the authors' own links.
 | `available` papers with a link from the GitHub search | 10 |
 | `promised` papers with a link from a PDF / the GitHub search | 2 / 2 |
 | `available` papers with a repository link now (all sources) | 76 of 86 |
-| … cloned and inspected | 63 |
-| … linked, not cloned | 11 |
+| … cloned and inspected | 74 |
+| … linked, not cloned | 0 |
 | … repository not found | 2 |
-| Cloned `available` repositories with Docker in the README | 6 of 63 |
-| … that need ROS (README) | 15 of 63 |
+| Cloned `available` repositories with Docker in the README | 7 of 74 |
+| … that need ROS (README) | 19 of 74 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
@@ -181,30 +182,30 @@ checked by hand; they are counted apart from the authors' own links.
 | CamVox: A Low-cost and Accurate Lidar-assisted Visual SLAM … | available | `ISEE-Technology/CamVox` | arXiv (scan) | cloned |
 | Composable Geometric Motion Policies using Multi-Task … | available | `StanfordASL/PBDS.jl` | arXiv (by hand) | cloned |
 | Congestion-aware Multi-agent Trajectory Prediction for … | available | `xuxie1031/CollisionFreeMultiAgentTrajectoryPrediciton` | arXiv (by hand) | cloned |
-| Contact-GraspNet: Efficient 6-DoF Grasp Generation in … | available | `NVlabs/contact_graspnet` | GitHub search (checked by hand) | not cloned |
-| Continuous Shortest Path Vector Field Navigation on 3D … | available | `naturerobots/mesh_navigation` | GitHub search (checked by hand) | not cloned |
-| EGO-Swarm: A Fully Autonomous and Decentralized Quadrotor … | available | `ZJU-FAST-Lab/ego-planner-swarm` | GitHub search (checked by hand) | not cloned |
+| Contact-GraspNet: Efficient 6-DoF Grasp Generation in … | available | `NVlabs/contact_graspnet` | GitHub search (checked by hand) | cloned |
+| Continuous Shortest Path Vector Field Navigation on 3D … | available | `naturerobots/mesh_navigation` | GitHub search (checked by hand) | cloned |
+| EGO-Swarm: A Fully Autonomous and Decentralized Quadrotor … | available | `ZJU-FAST-Lab/ego-planner-swarm` | GitHub search (checked by hand) | cloned |
 | EVA-Planner: Environmental Adaptive Quadrotor Planning | available | `ZJU-FAST-Lab/EVA-planner` | arXiv (scan) | cloned |
 | Fast Object Segmentation Learning with Kernel-based … | available | `robotology/online-detection` | arXiv (by hand) | cloned |
-| Freyja: A Full Multirotor System for Agile & Precise … | available | `unl-nimbus-lab/Freyja` | GitHub search (checked by hand) | not cloned |
-| Greedy-Based Feature Selection for Efficient LiDAR SLAM | available | `gogojjh/M-LOAM` | GitHub search (checked by hand) | not cloned |
+| Freyja: A Full Multirotor System for Agile & Precise … | available | `unl-nimbus-lab/Freyja` | GitHub search (checked by hand) | cloned |
+| Greedy-Based Feature Selection for Efficient LiDAR SLAM | available | `gogojjh/M-LOAM` | GitHub search (checked by hand) | cloned |
 | Interpretability in Contact-Rich Manipulation via … | available | `imitsioni/interpretable_manipulation` | arXiv (by hand) | cloned |
 | Inverse Dynamics Control of Compliant Hybrid Zero Dynamic … | available | `jpreher/cassie_documentation` | arXiv (by hand) | cloned |
-| Learning the Next Best View for 3D Point Clouds via … | available | `robotic-vision-lab/Next-Best-View-Via-Topological-Features` | arXiv (by hand) | not cloned |
-| MIDAS: Multi-agent Interaction-aware Decision-making with … | available | `sherrychen1120/MIDAS` | GitHub search (checked by hand) | not cloned |
+| Learning the Next Best View for 3D Point Clouds via … | available | `robotic-vision-lab/Next-Best-View-Via-Topological-Features` | arXiv (by hand) | cloned |
+| MIDAS: Multi-agent Interaction-aware Decision-making with … | available | `sherrychen1120/MIDAS` | GitHub search (checked by hand) | cloned |
 | MRPB 1.0: A Unified Benchmark for the Evaluation of Mobile … | available | `NKU-MobFly-Robotics/local-planning-benchmark` | arXiv (by hand) | cloned |
-| MultiViewStereoNet: Fast Multi-View Stereo Depth … | available | `robustrobotics/multi_view_stereonet` | GitHub search (checked by hand) | not cloned |
+| MultiViewStereoNet: Fast Multi-View Stereo Depth … | available | `robustrobotics/multi_view_stereonet` | GitHub search (checked by hand) | cloned |
 | NeuralSim: Augmenting Differentiable Simulators with … | available | `google-research/tiny-differentiable-simulator` | arXiv (scan) | cloned |
-| Pose Estimation for Vehicle-mounted Cameras via Horizontal … | available | `Elenadar/Pose-Estimation-for-Vehicle-mounted-Cameras-via-Horizontal-and-Vertical-Planes` | GitHub search (checked by hand) | not cloned |
+| Pose Estimation for Vehicle-mounted Cameras via Horizontal … | available | `Elenadar/Pose-Estimation-for-Vehicle-mounted-Cameras-via-Horizontal-and-Vertical-Planes` | GitHub search (checked by hand) | cloned |
 | SSCNav: Confidence-Aware Semantic Scene Completion for … | available | `columbia-ai-robotics/SSCNav` | arXiv (by hand) | cloned |
 | Self-Supervised Person Detection in 2D Range Data using a … | available | `VisualComputingInstitute/2D_lidar_person_detection` | arXiv (by hand) | cloned |
-| SimNet: Learning Reactive Self-driving Simulations from … | available | `ToyotaResearchInstitute/simnet` | GitHub search (checked by hand) | not cloned |
-| SoftMP: Attentive feature pooling for joint local feature … | available | `Yuan-Fangming/ICRA2021-LocalSPED-SoftMP` | GitHub search (checked by hand) | not cloned |
+| SimNet: Learning Reactive Self-driving Simulations from … | available | `ToyotaResearchInstitute/simnet` | GitHub search (checked by hand) | cloned |
+| SoftMP: Attentive feature pooling for joint local feature … | available | `Yuan-Fangming/ICRA2021-LocalSPED-SoftMP` | GitHub search (checked by hand) | cloned |
 | Sparsity-Inducing Optimal Control via Differential Dynamic … | available | `ipab-slmc/sparse_ddp` | arXiv (scan) | cloned |
 | droidlet: modular, heterogenous, multi-modal agents | available | `facebookresearch/droidlet` | arXiv (scan) | cloned |
 | Fusion-DHL: WiFi, IMU, and Floorplan Fusion for Dense … | promised | `Sachini/Fusion-DHL` | arXiv (scan) | cloned |
-| ManhattanSLAM: Robust Planar Tracking and Mapping … | promised | `razayunus/ManhattanSLAM` | GitHub search (checked by hand) | not cloned |
-| Not your grandmother’s toolbox – the Robotics Toolbox … | promised | `petercorke/robotics-toolbox-python` | GitHub search (checked by hand) | not cloned |
+| ManhattanSLAM: Robust Planar Tracking and Mapping … | promised | `razayunus/ManhattanSLAM` | GitHub search (checked by hand) | cloned |
+| Not your grandmother’s toolbox – the Robotics Toolbox … | promised | `petercorke/robotics-toolbox-python` | GitHub search (checked by hand) | cloned |
 | VID-Fusion: Robust Visual-Inertial-Dynamics Odometry for … | promised | `ZJU-FAST-Lab/VID-Fusion` | arXiv (scan) | cloned |
 
 ## Files

@@ -17,7 +17,7 @@ python3 ../../pipeline/find_repos_on_websites.py  # 2.  look for repositories on
 python3 ../../pipeline/add_pdf_links.py           # 2b. links found in the papers' PDFs (pdf_links.csv, if any)
 python3 ../../pipeline/add_search_links.py        # 2c. repositories found by searching GitHub (search_links.csv, from find_github.py)
 python3 ../../pipeline/list_repos.py              # 3a. write repos/urls.txt
-../../pipeline/clone.sh                           # 3b. clone the repositories (since 2026-12-01 new ones are only checked: not_cloned)
+../../pipeline/clone.sh                           # 3b. clone the repositories (NEW_CLONES=0: only check new ones, not_cloned)
 python3 ../../pipeline/add_clone_status.py        # 4.  record which repositories were cloned
 python3 ../../pipeline/check_docker.py            # 5.  Docker usage
 python3 ../../pipeline/check_ros.py               # 6.  ROS usage
@@ -238,4 +238,23 @@ own repository with no author name in the README; the kept ones are in each fold
 paper**, so they get their own source, `code_url_source = github_search`, and are counted apart
 from the authors' own links in the summary, the folder READMEs and the browser. Like all links
 since 2026-12-01 they are linked and forked, not cloned.
+
+**Public copy (2026-12-02).** `build_public_repo.py` copies the workspace to `../../OSRR_workflow`,
+published as https://github.com/OpenSourceRoboticsRepos/osrr-workflow (landing page:
+`PUBLIC_README.md`). It leaves out copyrighted and third-party material: the IEEE Xplore exports and
+the abstracts (the folder and database CSVs are copied without their `Abstract` column, and the
+browser gets the abstract-free `papers.json`), the papers' PDFs, IEEE's and arXiv's, the saved
+project web pages and the clones. Rebuild it, then commit and push in that folder, after changes.
+
+**Clones on /data, cloning resumed (2026-12-02).** The clones moved to `/data/ecervera/OSRR`, a
+mirror of this workspace on a larger disk; each `<CONF>/<YEAR>/repos` is now a symlink there, so the
+pipeline runs from here as before. Cloning is the default again (`NEW_CLONES=0` keeps the
+check-only mode). The 513 repositories that had been only linked (`not_cloned`: 277 from PDFs,
+236 from the GitHub search) were cloned and steps 4-8 rerun; no other row changed. Their Docker
+and ROS matches were reviewed by hand like all earlier ones: 57 overrides in the folders'
+`curation.py` (7 Docker, 40 ROS, 10 ROS versions), marked "reviewed 2026-12-02". The recurring
+cases: Docker only in a changelog or a to-do item (`no`, `planned`); catkin or colcon used only as
+a build tool (`no`); ROS through a separate wrapper repository or an optional node (`optional`);
+ROS only to read rosbags of a dataset (`data`); a README that names both ROS versions while the
+repository is one of them (version set by hand). All clones together take 282 GB.
 

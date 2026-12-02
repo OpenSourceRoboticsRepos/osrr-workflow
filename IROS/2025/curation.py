@@ -34,6 +34,7 @@ DOCKER_MANUAL = {
     'huangyanh__ADNet': 'no',              # leftover Ultralytics README (Docker Hub badge/link)
     'Gary3410__eif_unknown': 'planned',    # TODO: "Provide a Dockerfile for installation"
     'IRMVLab__EgoLoc': 'no',  # promised paper: AM_I_DOCKER environment variable only
+    'mihdalal__neuralmotionplanner': 'planned',  # "we will soon be releasing ... dockerfiles" (reviewed 2026-12-02)
 }
 
 # Repo folder -> readme_ros, from a manual review of every README matching ROS.
@@ -48,6 +49,7 @@ ROS_MANUAL = {
     'APRIL-ZJU__learn-to-calibrate': 'data',   # rosbag input data
     'GreatenAnoymous__RGBTrack': 'no',  # promised paper: only points to Isaac ROS for a ROS version
     'HorizonRobotics__GeoFlowSlam': 'optional',  # promised paper: "## ROS (optional)" examples inherited from ORB-SLAM3
+    'HITSZ-MAS__STORM': 'optional',  # promised paper: ROS only for the data-loading node (reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.
@@ -55,4 +57,5 @@ ROS_VERSION = {
     'Faryal-Batool__ImpedanceGPT': 'ROS2',     # 'kinetic energy' matched ROS1 Kinetic
     'Taekmino__LaC': 'ROS1',                   # 'rolling' matched ROS2 Rolling
     'SJTU-ViSYS-team__avoid-mpc': 'ROS1',      # ROS 2 only as a TODO
+    'ivanacollg__sonar_camera_reconstruction': 'ROS1',  # the ROS 1 version; ROS 2 is a separate repository (reviewed 2026-12-02)
 }

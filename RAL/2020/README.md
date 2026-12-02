@@ -150,12 +150,13 @@ papers only, so that those stay comparable with the other folders.
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
 `pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned**
-(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only cloned
-repositories and were written before these links were added. Links from the GitHub search
-(`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: the
-repository has the paper's title in its README or description and is tied to an author, and each was
-checked by hand; they are counted apart from the authors' own links.
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links.
 
 | | Papers |
 |---|---|
@@ -163,26 +164,26 @@ checked by hand; they are counted apart from the authors' own links.
 | `available` papers with a link from the GitHub search | 7 |
 | `promised` papers with a link from a PDF / the GitHub search | 1 / 0 |
 | `available` papers with a repository link now (all sources) | 39 of 40 |
-| … cloned and inspected | 27 |
-| … linked, not cloned | 11 |
+| … cloned and inspected | 38 |
+| … linked, not cloned | 0 |
 | … repository not found | 1 |
-| Cloned `available` repositories with Docker in the README | 1 of 27 |
-| … that need ROS (README) | 2 of 27 |
+| Cloned `available` repositories with Docker in the README | 2 of 38 |
+| … that need ROS (README) | 6 of 38 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
-| Alternating Minimization Based Trajectory Generation for … | available | `ZJU-FAST-Lab/am_traj` | arXiv (scan) | not cloned |
-| Benchmark for Human-to-Robot Handovers of Unseen … | available | `CORSMAL/Benchmark` | GitHub search (checked by hand) | not cloned |
-| Benchmarking In-Hand Manipulation | available | `balakumar-s/bih_dataset` | arXiv (by hand) | not cloned |
-| Deep Reinforcement Learning for Tactile Robotics: Learning … | available | `ac-93/braille_RL` | arXiv (scan) | not cloned |
-| Invariant Transform Experience Replay: Data Augmentation … | available | `huangjiancong1/gym_baxter` | arXiv (scan) | not cloned |
-| LiPMatch: LiDAR Point Cloud Plane Based Loop-Closure | available | `ahandsomeperson/LiPMatch` | GitHub search (checked by hand) | not cloned |
-| Localization of Ionizing Radiation Sources by Cooperating … | available | `rospix/rospix3` | GitHub search (checked by hand) | not cloned |
-| Perceptive Model Predictive Control for Continuous Mobile … | available | `leggedrobotics/perceptive_mpc` | GitHub search (checked by hand) | not cloned |
-| Spatiotemporal Calibration of Camera and 3D Laser Scanner | available | `LRMPUT/CameraLidarCalibrator` | GitHub search (checked by hand) | not cloned |
-| Spatiotemporal Relationship Reasoning for Pedestrian … | available | `StanfordVL/STR-PIP` | GitHub search (checked by hand) | not cloned |
-| Vitruvio: An Open-Source Leg Design Optimization Toolbox … | available | `leggedrobotics/vitruvio` | GitHub search (checked by hand) | not cloned |
-| Segmenting the Future | promised | `eddyhkchiu/segmenting_the_future` | arXiv (scan) | not cloned |
+| Alternating Minimization Based Trajectory Generation for … | available | `ZJU-FAST-Lab/am_traj` | arXiv (scan) | cloned |
+| Benchmark for Human-to-Robot Handovers of Unseen … | available | `CORSMAL/Benchmark` | GitHub search (checked by hand) | cloned |
+| Benchmarking In-Hand Manipulation | available | `balakumar-s/bih_dataset` | arXiv (by hand) | cloned |
+| Deep Reinforcement Learning for Tactile Robotics: Learning … | available | `ac-93/braille_RL` | arXiv (scan) | cloned |
+| Invariant Transform Experience Replay: Data Augmentation … | available | `huangjiancong1/gym_baxter` | arXiv (scan) | cloned |
+| LiPMatch: LiDAR Point Cloud Plane Based Loop-Closure | available | `ahandsomeperson/LiPMatch` | GitHub search (checked by hand) | cloned |
+| Localization of Ionizing Radiation Sources by Cooperating … | available | `rospix/rospix3` | GitHub search (checked by hand) | cloned |
+| Perceptive Model Predictive Control for Continuous Mobile … | available | `leggedrobotics/perceptive_mpc` | GitHub search (checked by hand) | cloned |
+| Spatiotemporal Calibration of Camera and 3D Laser Scanner | available | `LRMPUT/CameraLidarCalibrator` | GitHub search (checked by hand) | cloned |
+| Spatiotemporal Relationship Reasoning for Pedestrian … | available | `StanfordVL/STR-PIP` | GitHub search (checked by hand) | cloned |
+| Vitruvio: An Open-Source Leg Design Optimization Toolbox … | available | `leggedrobotics/vitruvio` | GitHub search (checked by hand) | cloned |
+| Segmenting the Future | promised | `eddyhkchiu/segmenting_the_future` | arXiv (scan) | cloned |
 
 ## Files
 

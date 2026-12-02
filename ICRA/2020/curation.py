@@ -32,6 +32,7 @@ URL_FIX = {
 # Repo folder -> readme_docker, from a manual review of every README line mentioning Docker.
 DOCKER_MANUAL = {
     'asharakeh__bayes-od-rc': 'planned',  # promised paper: "In the future, I might provide a Docker container"
+    'rpng__open_vins': 'no',  # Docker only in a changelog line; the instructions are on the docs site (reviewed 2026-12-02)
 }
 
 # Repo folder -> readme_ros, from a manual review of every README matching ROS.
@@ -40,6 +41,7 @@ ROS_MANUAL = {
     'loco-3d__crocoddyl': 'optional',  # one of the install options is "With ROS" (a catkin workspace)
     'MIT-SPARK__Kimera': 'optional',  # "ROS-enabled" C++ library; the ROS wrapper is a separate repository
     'NVlabs__DREAM': 'optional',  # a ROS node for online inference; training and offline use need no ROS
+    'rpng__open_vins': 'optional',  # has a ROS-free build besides the ROS 1/ROS 2 ones (reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.

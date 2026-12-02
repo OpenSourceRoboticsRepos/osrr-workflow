@@ -201,12 +201,13 @@ papers only, so that those stay comparable with the other folders.
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
 `pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned**
-(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only cloned
-repositories and were written before these links were added. Links from the GitHub search
-(`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: the
-repository has the paper's title in its README or description and is tied to an author, and each was
-checked by hand; they are counted apart from the authors' own links.
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links.
 
 | | Papers |
 |---|---|
@@ -214,11 +215,11 @@ checked by hand; they are counted apart from the authors' own links.
 | `available` papers with a link from the GitHub search | 1 |
 | `promised` papers with a link from a PDF / the GitHub search | 4 / 0 |
 | `available` papers with a repository link now (all sources) | 37 of 41 |
-| … cloned and inspected | 35 |
-| … linked, not cloned | 2 |
+| … cloned and inspected | 37 |
+| … linked, not cloned | 0 |
 | … repository not found | 0 |
-| Cloned `available` repositories with Docker in the README | 4 of 35 |
-| … that need ROS (README) | 16 of 35 |
+| Cloned `available` repositories with Docker in the README | 5 of 37 |
+| … that need ROS (README) | 17 of 37 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
@@ -236,7 +237,7 @@ checked by hand; they are counted apart from the authors' own links.
 | Integrated Planning and Control for Quadrotor Navigation … | available | `hku-mars/IPC` | IEEE PDF (scan) | cloned |
 | KVN: Keypoints Voting Network With Differentiable RANSAC … | available | `ivano-donadi/KVN` | IEEE PDF (scan) | cloned |
 | LIV-GaussMap: LiDAR-Inertial-Visual Fusion for Real-Time … | available | `sheng00125/LIV-GaussMap` | IEEE PDF (scan) | cloned |
-| Learning Keypoints for Robotic Cloth Manipulation Using … | available | `tlpss/synthetic-cloth-data` | arXiv (scan) | not cloned |
+| Learning Keypoints for Robotic Cloth Manipulation Using … | available | `tlpss/synthetic-cloth-data` | arXiv (scan) | cloned |
 | Learning to Fly in Seconds | available | `arplaboratory/learning-to-fly` | IEEE PDF (scan) | cloned |
 | Leg-KILO: Robust Kinematic-Inertial-Lidar Odometry for … | available | `ouguangjun/Leg-KILO` | IEEE PDF (scan) | cloned |
 | Long-Term Upper-Limb Prosthesis Myocontrol via … | available | `DarioDiDomenico/Incr_HDsEMG` | IEEE PDF (scan) | cloned |
@@ -244,7 +245,7 @@ checked by hand; they are counted apart from the authors' own links.
 | Onboard Dynamic-Object Detection and Tracking for … | available | `Zhefan-Xu/onboard_detector` | IEEE PDF (scan) | cloned |
 | Path Generation for Wheeled Robots Autonomous Navigation … | available | `jianzhuozhuTHU/PE-RRTstar` | IEEE PDF (scan) | cloned |
 | Portable Planner for Enhancing Ground Robots Exploration … | available | `YinghaoJia98/pplanner_released` | IEEE PDF (by hand) | cloned |
-| RAMP: A Benchmark for Evaluating Robotic Assembly … | available | `applied-ai-lab/ramp` | GitHub search (checked by hand) | not cloned |
+| RAMP: A Benchmark for Evaluating Robotic Assembly … | available | `applied-ai-lab/ramp` | GitHub search (checked by hand) | cloned |
 | Real-Time Planning of Minimum-Time Trajectories for Agile … | available | `ctu-mrs/pmm_uav_planner` | IEEE PDF (scan) | cloned |
 | SHENRON - Scalable, High Fidelity and EfficieNt Radar … | available | `Kshitizbansal/shenron-radar-simulator` | IEEE PDF (by hand) | cloned |
 | SR-LIVO: LiDAR-Inertial-Visual Odometry and Mapping With … | available | `ZikangYuan/sr_livo` | IEEE PDF (scan) | cloned |

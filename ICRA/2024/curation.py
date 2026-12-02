@@ -34,6 +34,7 @@ DOCKER_MANUAL = {
     'SamuelSchmidgall__SurgicalGym': 'dependency',   # Isaac Sim container
     'AntoineRichard__OmniLRS': 'no',                 # user Docker image removed; Docker only for CI
     'robokudo__robokudo': 'no',                      # passing mention (external processes in containers)
+    'newdexterity__Open-Biomanual-Manipulation-System': 'no',  # README only lists a Docker folder for one device interface (reviewed 2026-12-02)
 }
 
 # Repo folder -> readme_ros, from a manual review of every README matching ROS.
@@ -48,6 +49,9 @@ ROS_MANUAL = {
     'robokudo__robokudo': 'optional',            # ROS integration via py_trees / ROS actions
     'AntoineRichard__OmniLRS': 'optional',       # ROS 2 is one of several pixi environments
     'AronCao49__MoPA': 'no',  # promised paper: "ROs" means rare objects
+    'nvidia-isaac__nvblox': 'optional',  # core library; ROS 2 through the separate Isaac ROS nvblox (reviewed 2026-12-02)
+    'FARAZLOTFI__offroad_autonomous_navigation': 'optional',  # ROS node only to extract the dataset, and a ROS branch (reviewed 2026-12-02)
+    'EmilioOlivastri__IPC': 'optional',  # "ROS was used for visualization of the obtained trajectories" (reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.

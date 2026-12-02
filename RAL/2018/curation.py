@@ -29,6 +29,8 @@ DOCKER_MANUAL = {
 
 # Repo folder -> readme_ros, from a manual review of every README matching ROS.
 ROS_MANUAL = {
+    'ethz-adrl__towr': 'optional',  # library with a ROS integration (towr_ros, rviz) (reviewed 2026-12-02)
+    'uzh-rpg__rpg_public_dronet': 'data',  # ROS only to extract the Udacity rosbags (reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.

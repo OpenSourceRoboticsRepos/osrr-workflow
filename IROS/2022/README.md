@@ -167,12 +167,13 @@ papers only, so that those stay comparable with the other folders.
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
 `pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned**
-(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only cloned
-repositories and were written before these links were added. Links from the GitHub search
-(`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: the
-repository has the paper's title in its README or description and is tied to an author, and each was
-checked by hand; they are counted apart from the authors' own links.
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links.
 
 | | Papers |
 |---|---|
@@ -180,26 +181,26 @@ checked by hand; they are counted apart from the authors' own links.
 | `available` papers with a link from the GitHub search | 6 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 2 |
 | `available` papers with a repository link now (all sources) | 100 of 117 |
-| … cloned and inspected | 87 |
-| … linked, not cloned | 10 |
+| … cloned and inspected | 97 |
+| … linked, not cloned | 0 |
 | … repository not found | 3 |
-| Cloned `available` repositories with Docker in the README | 6 of 87 |
-| … that need ROS (README) | 16 of 87 |
+| Cloned `available` repositories with Docker in the README | 8 of 97 |
+| … that need ROS (README) | 19 of 97 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
-| Accurate Vision-based Flight with Fixed-Wing Drones | available | `lis-epfl/lis-vision-flight` | GitHub search (checked by hand) | not cloned |
-| DGBench: An Open-Source, Reproducible Benchmark for … | available | `BenBurgessLimerick/DGBench` | arXiv (scan) | not cloned |
-| DeltaZ: An Accessible Compliant Delta Robot Manipulator … | available | `ZoomLabCMU/DeltaZ` | arXiv (scan) | not cloned |
-| EVOPS Benchmark: Evaluation of Plane Segmentation from … | available | `MobileRoboticsSkoltech/3D-plane-segmentation` | arXiv (scan) | not cloned |
-| Elevation State-Space: Surfel-Based Navigation in Uneven … | available | `NMBURobotics/vox_nav` | GitHub search (checked by hand) | not cloned |
-| FSM: Correspondenceless scan-matching of panoramic 2D … | available | `fourier-scan-matcher/fsm-lidar-odometry` | GitHub search (checked by hand) | not cloned |
-| Geometric Savitzky-Golay Filtering of Noisy Rotations on … | available | `elegracer/savitzky-golay-filtering-on-so3` | GitHub search (checked by hand) | not cloned |
-| MD-SLAM: Multi-cue Direct SLAM | available | `rvp-group/mdslam` | GitHub search (checked by hand) | not cloned |
-| NDD: A 3D Point Cloud Descriptor Based on Normal … | available | `zhouruihao1001/NDD` | arXiv (scan) | not cloned |
-| Newton-PnP: Real-time Visual Navigation for Autonomous … | available | `rbdlabhaifa/Newton-PnP` | GitHub search (checked by hand) | not cloned |
-| Fast 3D Sparse Topological Skeleton Graph Generation for … | promised | `xuhao1/TaichiSLAM` | GitHub search (checked by hand) | not cloned |
-| PUA-MOS: End-to-End Point-wise Uncertainty Weighted … | promised | `chengchi-qy/PUA-MOS` | GitHub search (checked by hand) | not cloned |
+| Accurate Vision-based Flight with Fixed-Wing Drones | available | `lis-epfl/lis-vision-flight` | GitHub search (checked by hand) | cloned |
+| DGBench: An Open-Source, Reproducible Benchmark for … | available | `BenBurgessLimerick/DGBench` | arXiv (scan) | cloned |
+| DeltaZ: An Accessible Compliant Delta Robot Manipulator … | available | `ZoomLabCMU/DeltaZ` | arXiv (scan) | cloned |
+| EVOPS Benchmark: Evaluation of Plane Segmentation from … | available | `MobileRoboticsSkoltech/3D-plane-segmentation` | arXiv (scan) | cloned |
+| Elevation State-Space: Surfel-Based Navigation in Uneven … | available | `NMBURobotics/vox_nav` | GitHub search (checked by hand) | cloned |
+| FSM: Correspondenceless scan-matching of panoramic 2D … | available | `fourier-scan-matcher/fsm-lidar-odometry` | GitHub search (checked by hand) | cloned |
+| Geometric Savitzky-Golay Filtering of Noisy Rotations on … | available | `elegracer/savitzky-golay-filtering-on-so3` | GitHub search (checked by hand) | cloned |
+| MD-SLAM: Multi-cue Direct SLAM | available | `rvp-group/mdslam` | GitHub search (checked by hand) | cloned |
+| NDD: A 3D Point Cloud Descriptor Based on Normal … | available | `zhouruihao1001/NDD` | arXiv (scan) | cloned |
+| Newton-PnP: Real-time Visual Navigation for Autonomous … | available | `rbdlabhaifa/Newton-PnP` | GitHub search (checked by hand) | cloned |
+| Fast 3D Sparse Topological Skeleton Graph Generation for … | promised | `xuhao1/TaichiSLAM` | GitHub search (checked by hand) | cloned |
+| PUA-MOS: End-to-End Point-wise Uncertainty Weighted … | promised | `chengchi-qy/PUA-MOS` | GitHub search (checked by hand) | cloned |
 
 ## Files
 

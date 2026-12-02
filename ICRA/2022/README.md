@@ -163,12 +163,13 @@ papers only, so that those stay comparable with the other folders.
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
 `pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned**
-(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only cloned
-repositories and were written before these links were added. Links from the GitHub search
-(`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: the
-repository has the paper's title in its README or description and is tied to an author, and each was
-checked by hand; they are counted apart from the authors' own links.
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links.
 
 | | Papers |
 |---|---|
@@ -176,27 +177,27 @@ checked by hand; they are counted apart from the authors' own links.
 | `available` papers with a link from the GitHub search | 1 |
 | `promised` papers with a link from a PDF / the GitHub search | 1 / 1 |
 | `available` papers with a repository link now (all sources) | 66 of 73 |
-| … cloned and inspected | 53 |
-| … linked, not cloned | 11 |
+| … cloned and inspected | 64 |
+| … linked, not cloned | 0 |
 | … repository not found | 2 |
-| Cloned `available` repositories with Docker in the README | 3 of 53 |
-| … that need ROS (README) | 7 of 53 |
+| Cloned `available` repositories with Docker in the README | 4 of 64 |
+| … that need ROS (README) | 11 of 64 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
-| Autonomous Exploration Development Environment and the … | available | `HongbiaoZ/autonomous_exploration_development_environment` | arXiv (by hand) | not cloned |
-| CT-ICP: Real-time Elastic LiDAR Odometry with Loop Closure | available | `jedeschaud/ct_icp` | arXiv (scan) | not cloned |
-| ComOpT: Combination and Optimization for Testing … | available | `safeautonomy/ComOpT` | arXiv (scan) | not cloned |
-| Concurrent Policy Blending and System Identification for … | available | `lukebhan/assistive-gym` | arXiv (by hand) | not cloned |
-| Context is Everything: Implicit Identification for … | available | `bennevans/iida` | arXiv (by hand) | not cloned |
-| Cyclops: Open Platform for Scale Truck Platooning | available | `hyeongyu-lee/scale_truck_control` | arXiv (scan) | not cloned |
-| Distributed Timed Elastic Band (DTEB) Planner: Trajectory … | available | `chungym/distributed_teb_multi_robot` | arXiv (scan) | not cloned |
-| GRiD: GPU-Accelerated Rigid Body Dynamics with Analytical … | available | `robot-acceleration/grid` | arXiv (scan) | not cloned |
-| LT-mapper: A Modular Framework for LiDAR-based Lifelong … | available | `gisbi-kim/lt-mapper` | arXiv (scan) | not cloned |
-| Real-Time Trajectory Planning for Autonomous Driving with … | available | `jchengai/gpir` | GitHub search (checked by hand) | not cloned |
-| Self-supervised Monocular Multi-robot Relative … | available | `shushuai3/deepMulti-robot` | arXiv (scan) | not cloned |
-| Exploration with Global Consistency Using Real-Time … | promised | `yzhangec/Exploration-with-Global-Consistency` | GitHub search (checked by hand) | not cloned |
-| OPV2V: An Open Benchmark Dataset and Fusion Pipeline for … | promised | `DerrickXuNu/OpenCOOD` | arXiv (by hand) | not cloned |
+| Autonomous Exploration Development Environment and the … | available | `HongbiaoZ/autonomous_exploration_development_environment` | arXiv (by hand) | cloned |
+| CT-ICP: Real-time Elastic LiDAR Odometry with Loop Closure | available | `jedeschaud/ct_icp` | arXiv (scan) | cloned |
+| ComOpT: Combination and Optimization for Testing … | available | `safeautonomy/ComOpT` | arXiv (scan) | cloned |
+| Concurrent Policy Blending and System Identification for … | available | `lukebhan/assistive-gym` | arXiv (by hand) | cloned |
+| Context is Everything: Implicit Identification for … | available | `bennevans/iida` | arXiv (by hand) | cloned |
+| Cyclops: Open Platform for Scale Truck Platooning | available | `hyeongyu-lee/scale_truck_control` | arXiv (scan) | cloned |
+| Distributed Timed Elastic Band (DTEB) Planner: Trajectory … | available | `chungym/distributed_teb_multi_robot` | arXiv (scan) | cloned |
+| GRiD: GPU-Accelerated Rigid Body Dynamics with Analytical … | available | `robot-acceleration/grid` | arXiv (scan) | cloned |
+| LT-mapper: A Modular Framework for LiDAR-based Lifelong … | available | `gisbi-kim/lt-mapper` | arXiv (scan) | cloned |
+| Real-Time Trajectory Planning for Autonomous Driving with … | available | `jchengai/gpir` | GitHub search (checked by hand) | cloned |
+| Self-supervised Monocular Multi-robot Relative … | available | `shushuai3/deepMulti-robot` | arXiv (scan) | cloned |
+| Exploration with Global Consistency Using Real-Time … | promised | `yzhangec/Exploration-with-Global-Consistency` | GitHub search (checked by hand) | cloned |
+| OPV2V: An Open Benchmark Dataset and Fusion Pipeline for … | promised | `DerrickXuNu/OpenCOOD` | arXiv (by hand) | cloned |
 
 ## Files
 

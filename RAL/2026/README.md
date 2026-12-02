@@ -188,12 +188,13 @@ Since 2026-11-30 the repositories of `promised` papers are cloned and checked to
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
 `pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned**
-(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only cloned
-repositories and were written before these links were added. Links from the GitHub search
-(`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: the
-repository has the paper's title in its README or description and is tied to an author, and each was
-checked by hand; they are counted apart from the authors' own links.
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links.
 
 | | Papers |
 |---|---|
@@ -201,11 +202,11 @@ checked by hand; they are counted apart from the authors' own links.
 | `available` papers with a link from the GitHub search | 1 |
 | `promised` papers with a link from a PDF / the GitHub search | 5 / 1 |
 | `available` papers with a repository link now (all sources) | 32 of 37 |
-| … cloned and inspected | 28 |
-| … linked, not cloned | 4 |
+| … cloned and inspected | 32 |
+| … linked, not cloned | 0 |
 | … repository not found | 0 |
-| Cloned `available` repositories with Docker in the README | 2 of 28 |
-| … that need ROS (README) | 6 of 28 |
+| Cloned `available` repositories with Docker in the README | 3 of 32 |
+| … that need ROS (README) | 7 of 32 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
@@ -215,7 +216,7 @@ checked by hand; they are counted apart from the authors' own links.
 | A General Approach to Path Planning Within C-Space Safe … | available | `PathPlanningProject/pp-cs-sc` | IEEE PDF (scan) | cloned |
 | ARCGym: Benchmarking Deep Reinforcement Learning in … | available | `bentferrari/IRE_ARCGym` | IEEE PDF (scan) | cloned |
 | Collision Detection With Analytical Derivatives of Contact … | available | `GVSRobotics/iDCOL` | IEEE PDF (by hand) | cloned |
-| Complementarity by Construction: A Lie-Group Approach to … | available | `MarbleSolver/Marble` | GitHub search (checked by hand) | not cloned |
+| Complementarity by Construction: A Lie-Group Approach to … | available | `MarbleSolver/Marble` | GitHub search (checked by hand) | cloned |
 | DLODepth: Real-Time Depth Recovery for 3D Reflective … | available | `hhhhhli/DLODepth` | IEEE PDF (scan) | cloned |
 | Ensemble-Based Event Camera Place Recognition Under … | available | `theresejoseph/ensemble_event_vpr_bench` | IEEE PDF (scan) | cloned |
 | GHOST in the Robots: Real-Time Exocentric Dual-Robot VR … | available | `h2r/GHOST` | IEEE PDF (by hand) | cloned |
@@ -225,13 +226,13 @@ checked by hand; they are counted apart from the authors' own links.
 | Odometer-Agnostic Drift Correction Using OpenStreetMap … | available | `Joaquinecc/icp_trajectory_alignment_osm` | IEEE PDF (scan) | cloned |
 | OpenCDA-MARL: A Unified Benchmarking Framework for … | available | `radar-lab/OpenCDA-MARL` | IEEE PDF (scan) | cloned |
 | RT-HMP: A Modular and Extensible Framework for Real-Time … | available | `MichaelVanuzzo/rt-hmp` | IEEE PDF (scan) | cloned |
-| Robust Approach for LiDAR-Inertial Odometry Without … | available | `PRBonn/rko_lio` | arXiv (by hand) | not cloned |
-| SceneComplete: Open-World 3D Scene Completion in Cluttered … | available | `scenecomplete/SceneComplete` | arXiv (by hand) | not cloned |
+| Robust Approach for LiDAR-Inertial Odometry Without … | available | `PRBonn/rko_lio` | arXiv (by hand) | cloned |
+| SceneComplete: Open-World 3D Scene Completion in Cluttered … | available | `scenecomplete/SceneComplete` | arXiv (by hand) | cloned |
 | UAV-MapFusion: RTK-Aligned Uncertainty-Aware … | available | `cchester25/MS-Fusion` | IEEE PDF (scan) | cloned |
-| Warm-Starting Collision-Free Model Predictive Control With … | available | `ahaffemayer/diffusion_warmstart_slot` | arXiv (by hand) | not cloned |
+| Warm-Starting Collision-Free Model Predictive Control With … | available | `ahaffemayer/diffusion_warmstart_slot` | arXiv (by hand) | cloned |
 | CENav: Complexity-Aware Adaptive Navigation for Quadrotors … | promised | `zqx789/CENav` | IEEE PDF (scan) | cloned |
-| DOGL-SLAM: Dynamic Object-Level SLAM via Joint … | promised | `NKU-MobFly-Robotics/DOGL-SLAM` | GitHub search (checked by hand) | not cloned |
-| EllipseLIO: Adaptive LiDAR Inertial Odometry With an … | promised | `v4rl-ucy/ellipselio` | arXiv (scan) | not cloned |
+| DOGL-SLAM: Dynamic Object-Level SLAM via Joint … | promised | `NKU-MobFly-Robotics/DOGL-SLAM` | GitHub search (checked by hand) | cloned |
+| EllipseLIO: Adaptive LiDAR Inertial Odometry With an … | promised | `v4rl-ucy/ellipselio` | arXiv (scan) | cloned |
 | Mimir: Hierarchical Goal-Driven Diffusion With Uncertainty … | promised | `ZebinX/Mimir-Uncertainty-Driving` | IEEE PDF (by hand) | cloned |
 | NeuroMesh: A Unified Neural Inference Framework for … | promised | `arplaboratory/neuromesh` | IEEE PDF (by hand) | cloned |
 | SAOG: Spatial-Attribute-Aware 3D Object Grounding via … | promised | `TongxingJin/SAOG` | IEEE PDF (scan) | cloned |

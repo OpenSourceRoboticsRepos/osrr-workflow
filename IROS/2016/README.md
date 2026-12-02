@@ -97,12 +97,13 @@ Nothing was cloned, so the Docker, ROS and pixi columns are empty.
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
 `pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned**
-(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only cloned
-repositories and were written before these links were added. Links from the GitHub search
-(`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: the
-repository has the paper's title in its README or description and is tied to an author, and each was
-checked by hand; they are counted apart from the authors' own links.
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links.
 
 | | Papers |
 |---|---|
@@ -110,17 +111,19 @@ checked by hand; they are counted apart from the authors' own links.
 | `available` papers with a link from the GitHub search | 5 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 0 |
 | `available` papers with a repository link now (all sources) | 5 of 10 |
-| … cloned and inspected | 0 |
-| … linked, not cloned | 5 |
+| … cloned and inspected | 5 |
+| … linked, not cloned | 0 |
 | … repository not found | 0 |
+| Cloned `available` repositories with Docker in the README | 0 of 5 |
+| … that need ROS (README) | 1 of 5 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
-| CASPR: A comprehensive cable-robot analysis and simulation … | available | `darwinlau/CASPR` | GitHub search (checked by hand) | not cloned |
-| Fast range image-based segmentation of sparse 3D laser … | available | `PRBonn/depth_clustering` | GitHub search (checked by hand) | not cloned |
-| Log-space harmonic function path planning | available | `kylewray/epic` | GitHub search (checked by hand) | not cloned |
-| Map2DFusion: Real-time incremental UAV image mosaicing … | available | `zdzhaoyong/Map2DFusion` | GitHub search (checked by hand) | not cloned |
-| OpenSwarm: An event-driven embedded operating system for … | available | `OpenSwarm/OpenSwarm` | GitHub search (checked by hand) | not cloned |
+| CASPR: A comprehensive cable-robot analysis and simulation … | available | `darwinlau/CASPR` | GitHub search (checked by hand) | cloned |
+| Fast range image-based segmentation of sparse 3D laser … | available | `PRBonn/depth_clustering` | GitHub search (checked by hand) | cloned |
+| Log-space harmonic function path planning | available | `kylewray/epic` | GitHub search (checked by hand) | cloned |
+| Map2DFusion: Real-time incremental UAV image mosaicing … | available | `zdzhaoyong/Map2DFusion` | GitHub search (checked by hand) | cloned |
+| OpenSwarm: An event-driven embedded operating system for … | available | `OpenSwarm/OpenSwarm` | GitHub search (checked by hand) | cloned |
 
 ## Files
 

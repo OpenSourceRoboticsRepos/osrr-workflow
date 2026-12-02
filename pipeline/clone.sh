@@ -6,15 +6,16 @@
 #   2. Repositories that failed for another reason than not existing (dropped connections on large
 #      repositories, timeouts) are retried 2 at a time; if that fails too, a partial clone without
 #      files over 1 MB and with only the top-level files checked out (--filter=blob:limit=1m --sparse).
-# Since 2026-12-01 new repositories are not cloned (disk space: some hold GBs of data): a repository
-# not on disk is only checked with `git ls-remote` and logged not_cloned (it exists) or failed; the
-# clones made before are kept. NEW_CLONES=1 ../../pipeline/clone.sh clones them as before.
+# From 2026-12-01 to 12-02 new repositories were not cloned (disk space); since the clones moved to
+# /data/ecervera/OSRR (repos/ is a symlink there) they are cloned again by default. NEW_CLONES=0
+# ../../pipeline/clone.sh only checks new repositories with `git ls-remote` and logs them not_cloned
+# (it exists) or failed, keeping the clones made before.
 # Results go to repos/clone_log.tsv (url, folder, result), written at the end from the folders on
 # disk: ok (cloned now) | exists (cloned before) | partial (partial clone) | not_cloned | failed. A
 # failed clone leaves git's error in repos/<folder>.err.
 [ -f curation.py ] && [ -f repos/urls.txt ] || { echo "Run from a conference folder after list_repos.py" >&2; exit 1; }
 cd repos
-export GIT_LFS_SKIP_SMUDGE=1 GIT_TERMINAL_PROMPT=0 NEW_CLONES=${NEW_CLONES:-0}
+export GIT_LFS_SKIP_SMUDGE=1 GIT_TERMINAL_PROMPT=0 NEW_CLONES=${NEW_CLONES:-1}
 export GONE='could not read Username|not found|does not exist|Could not resolve host|certificate'  # not worth a retry
 
 folder() { echo "$(basename "$(dirname "$1")")__$(basename "$1")"; }

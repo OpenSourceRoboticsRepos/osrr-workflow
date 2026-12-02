@@ -90,12 +90,13 @@ released.
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
 `pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned**
-(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only cloned
-repositories and were written before these links were added. Links from the GitHub search
-(`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: the
-repository has the paper's title in its README or description and is tied to an author, and each was
-checked by hand; they are counted apart from the authors' own links.
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links.
 
 | | Papers |
 |---|---|
@@ -103,18 +104,18 @@ checked by hand; they are counted apart from the authors' own links.
 | `available` papers with a link from the GitHub search | 3 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 0 |
 | `available` papers with a repository link now (all sources) | 7 of 12 |
-| … cloned and inspected | 4 |
-| … linked, not cloned | 3 |
+| … cloned and inspected | 7 |
+| … linked, not cloned | 0 |
 | … repository not found | 0 |
-| Cloned `available` repositories with Docker in the README | 1 of 4 |
-| … that need ROS (README) | 1 of 4 |
+| Cloned `available` repositories with Docker in the README | 1 of 7 |
+| … that need ROS (README) | 3 of 7 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
 | Driving in the Matrix: Can virtual worlds replace … | available | `umautobots/driving-in-the-matrix` | arXiv (scan) | cloned |
-| Fast odometry and scene flow from RGB-D cameras based on … | available | `MarianoJT88/Joint-VO-SF` | GitHub search (checked by hand) | not cloned |
-| Real-time monocular dense mapping on aerial robots using … | available | `dvorak0/VI-MEAN` | GitHub search (checked by hand) | not cloned |
-| SegMatch: Segment based place recognition in 3D point clouds | available | `ethz-asl/segmap` | GitHub search (checked by hand) | not cloned |
+| Fast odometry and scene flow from RGB-D cameras based on … | available | `MarianoJT88/Joint-VO-SF` | GitHub search (checked by hand) | cloned |
+| Real-time monocular dense mapping on aerial robots using … | available | `dvorak0/VI-MEAN` | GitHub search (checked by hand) | cloned |
+| SegMatch: Segment based place recognition in 3D point clouds | available | `ethz-asl/segmap` | GitHub search (checked by hand) | cloned |
 
 ## Files
 

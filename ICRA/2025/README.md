@@ -278,12 +278,13 @@ papers only, so that those stay comparable with the other folders.
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
 `pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned**
-(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only cloned
-repositories and were written before these links were added. Links from the GitHub search
-(`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: the
-repository has the paper's title in its README or description and is tied to an author, and each was
-checked by hand; they are counted apart from the authors' own links.
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links.
 
 | | Papers |
 |---|---|
@@ -291,54 +292,54 @@ checked by hand; they are counted apart from the authors' own links.
 | `available` papers with a link from the GitHub search | 5 |
 | `promised` papers with a link from a PDF / the GitHub search | 13 / 1 |
 | `available` papers with a repository link now (all sources) | 250 of 277 |
-| … cloned and inspected | 212 |
-| … linked, not cloned | 26 |
+| … cloned and inspected | 238 |
+| … linked, not cloned | 0 |
 | … repository not found | 9 |
-| Cloned `available` repositories with Docker in the README | 18 of 212 |
-| … that need ROS (README) | 24 of 212 |
+| Cloned `available` repositories with Docker in the README | 23 of 238 |
+| … that need ROS (README) | 29 of 238 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
-| Air-FAR: Fast and Adaptable Routing for Aerial Navigation … | available | `Bottle101/Air-FAR` | arXiv (scan) | not cloned |
-| AnyCar to Anywhere: Learning Universal Dynamics Model for … | available | `LeCAR-Lab/anycar` | arXiv (by hand) | not cloned |
-| Bring Your Own Grasp Generator: Leveraging Robot Grasp … | available | `hsp-iit/byogg` | arXiv (by hand) | not cloned |
-| CapBot: Enabling Battery-Free Swarm Robotics | available | `mknock-ctl/nrf5340-cpuapp` | GitHub search (checked by hand) | not cloned |
-| DVM-SLAM: Decentralized Visual Monocular Simultaneous … | available | `jyjblrd/DVM-SLAM` | arXiv (by hand) | not cloned |
-| Deep Learning Based Topography Aware Gas Source … | available | `CHTiansweet/Topography-aware-Gas-Source-Localization` | GitHub search (checked by hand) | not cloned |
-| Digiforests: a Longitudinal Lidar Dataset for Forestry … | available | `PRBonn/digiforests` | GitHub search (checked by hand) | not cloned |
-| Fast Global Localization on Neural Radiance Field | available | `kmk97/Fast-Loc-NeRF` | arXiv (scan) | not cloned |
-| FlightForge: Advancing UAV Research with Procedural … | available | `ctu-mrs/flight_forge` | arXiv (by hand) | not cloned |
-| Fusionsense: Bridging Common Sense, Vision, and Touch for … | available | `ai4ce/FusionSense` | arXiv (by hand) | not cloned |
-| GET-Zero: Graph Embodiment Transformer for Zero-Shot … | available | `real-stanford/get_zero` | arXiv (by hand) | not cloned |
-| GraspSAM: When Segment Anything Model Meets Grasp Detection | available | `gist-ailab/GraspSAM` | arXiv (by hand) | not cloned |
-| Learning Visuotactile Skills With Two Multifingered Hands | available | `toruowo/hato` | arXiv (by hand) | not cloned |
-| MARLadona - Towards Cooperative Team Play Using … | available | `leggedrobotics/marladona-isaac-lab` | arXiv (scan) | not cloned |
-| MVCTrack: Boosting 3D Point Cloud Tracking via … | available | `StiphyJay/MVCTrack` | arXiv (scan) | not cloned |
-| Multi-Agent Inverse Q-Learning from Demonstrations | available | `USC-Lira/MAMQL` | arXiv (by hand) | not cloned |
-| One-Shot Imitation Under Mismatched Execution | available | `portal-cornell/rhyme` | arXiv (by hand) | not cloned |
-| Online Diffusion-Based 3D Occupancy Prediction at the … | available | `arpg/sceneSense` | arXiv (scan) | not cloned |
-| SaViD: Spectravista Aesthetic Vision Integration for … | available | `sanjay-810/SAVID` | arXiv (scan) | not cloned |
-| Semi-Elastic LiDAR-Inertial Odometry | available | `ZikangYuan/semi_elastic_lio` | arXiv (by hand) | not cloned |
-| SuPLE: Robot Learning with Lyapunov Rewards | available | `phunguyen1195/TruncLE` | arXiv (scan) | not cloned |
-| The Experiment Orchestration System (EOS): Comprehensive … | available | `UNC-Robotics/eos` | GitHub search (checked by hand) | not cloned |
-| UASTHN: Uncertainty-Aware Deep Homography Estimation for … | available | `arplaboratory/UASTHN` | arXiv (by hand) | not cloned |
-| Visually Robust Adversarial Imitation Learning from Videos … | available | `VittorioGiammarino/C-LAIfO` | arXiv (scan) | not cloned |
-| VizFlyt: Perception-centric Pedagogical Framework For … | available | `pearwpi/VizFlyt` | GitHub search (checked by hand) | not cloned |
-| ZeroMimic: Distilling Robotic Manipulation Skills from Web … | available | `junyaoshi/ZeroMimic` | arXiv (by hand) | not cloned |
-| Complementary Information Guided Occupancy Prediction via … | promised | `VitaLemonTea1/CIGOcc` | arXiv (scan) | not cloned |
-| DGTR: Distributed Gaussian Turbo-Reconstruction for … | promised | `lifuguan/DGTR` | arXiv (by hand) | not cloned |
-| Deformpam: Data-Efficient Learning for Long-Horizon … | promised | `xiaoxiaoxh/DeformPAM` | arXiv (by hand) | not cloned |
-| Explore the LiDAR-Camera Dynamic Adjustment Fusion for 3D … | promised | `youngfly/Dynamic-Adjustment-Fusion` | arXiv (scan) | not cloned |
-| From Cognition to Precognition: A Future-Aware Framework … | promised | `Zeying-Gong/Falcon` | arXiv (by hand) | not cloned |
-| Gaussian-LIC: Real-Time Photo-Realistic SLAM with Gaussian … | promised | `APRIL-ZJU/Gaussian-LIC` | arXiv (by hand) | not cloned |
-| Large-Scale UWB Anchor Calibration and One-Shot … | promised | `luobodan/GP-UWB-calibration` | arXiv (scan) | not cloned |
-| LiteVLoc: Map-Lite Visual Localization for Image Goal … | promised | `RPL-CS-UCL/litevloc_code` | arXiv (by hand) | not cloned |
-| Master Rules from Chaos: Learning to Reason, Plan, and … | promised | `RobotLL/MasterRulesFromChaos` | arXiv (by hand) | not cloned |
-| One Map to Find Them All: Real-time Open-Vocabulary … | promised | `KTH-RPL/OneMap` | arXiv (by hand) | not cloned |
-| Robo-GS: A Physics Consistent Spatial-Temporal Model for … | promised | `louhz/robogs` | GitHub search (checked by hand) | not cloned |
-| Self-Improving Autonomous Underwater Manipulation | promised | `cvlab-columbia/aquabot` | arXiv (by hand) | not cloned |
-| Swept Volume-Aware Trajectory Planning and MPC Tracking … | promised | `ccwss-maker/svplan` | arXiv (scan) | not cloned |
-| UPTor: Unified 3D Human Pose Dynamics and Trajectory … | promised | `nisarganc/UPTor` | arXiv (by hand) | not cloned |
+| Air-FAR: Fast and Adaptable Routing for Aerial Navigation … | available | `Bottle101/Air-FAR` | arXiv (scan) | cloned |
+| AnyCar to Anywhere: Learning Universal Dynamics Model for … | available | `LeCAR-Lab/anycar` | arXiv (by hand) | cloned |
+| Bring Your Own Grasp Generator: Leveraging Robot Grasp … | available | `hsp-iit/byogg` | arXiv (by hand) | cloned |
+| CapBot: Enabling Battery-Free Swarm Robotics | available | `mknock-ctl/nrf5340-cpuapp` | GitHub search (checked by hand) | cloned |
+| DVM-SLAM: Decentralized Visual Monocular Simultaneous … | available | `jyjblrd/DVM-SLAM` | arXiv (by hand) | cloned |
+| Deep Learning Based Topography Aware Gas Source … | available | `CHTiansweet/Topography-aware-Gas-Source-Localization` | GitHub search (checked by hand) | cloned |
+| Digiforests: a Longitudinal Lidar Dataset for Forestry … | available | `PRBonn/digiforests` | GitHub search (checked by hand) | cloned |
+| Fast Global Localization on Neural Radiance Field | available | `kmk97/Fast-Loc-NeRF` | arXiv (scan) | cloned |
+| FlightForge: Advancing UAV Research with Procedural … | available | `ctu-mrs/flight_forge` | arXiv (by hand) | cloned |
+| Fusionsense: Bridging Common Sense, Vision, and Touch for … | available | `ai4ce/FusionSense` | arXiv (by hand) | cloned |
+| GET-Zero: Graph Embodiment Transformer for Zero-Shot … | available | `real-stanford/get_zero` | arXiv (by hand) | cloned |
+| GraspSAM: When Segment Anything Model Meets Grasp Detection | available | `gist-ailab/GraspSAM` | arXiv (by hand) | cloned |
+| Learning Visuotactile Skills With Two Multifingered Hands | available | `toruowo/hato` | arXiv (by hand) | cloned |
+| MARLadona - Towards Cooperative Team Play Using … | available | `leggedrobotics/marladona-isaac-lab` | arXiv (scan) | cloned |
+| MVCTrack: Boosting 3D Point Cloud Tracking via … | available | `StiphyJay/MVCTrack` | arXiv (scan) | cloned |
+| Multi-Agent Inverse Q-Learning from Demonstrations | available | `USC-Lira/MAMQL` | arXiv (by hand) | cloned |
+| One-Shot Imitation Under Mismatched Execution | available | `portal-cornell/rhyme` | arXiv (by hand) | cloned |
+| Online Diffusion-Based 3D Occupancy Prediction at the … | available | `arpg/sceneSense` | arXiv (scan) | cloned |
+| SaViD: Spectravista Aesthetic Vision Integration for … | available | `sanjay-810/SAVID` | arXiv (scan) | cloned |
+| Semi-Elastic LiDAR-Inertial Odometry | available | `ZikangYuan/semi_elastic_lio` | arXiv (by hand) | cloned |
+| SuPLE: Robot Learning with Lyapunov Rewards | available | `phunguyen1195/TruncLE` | arXiv (scan) | cloned |
+| The Experiment Orchestration System (EOS): Comprehensive … | available | `UNC-Robotics/eos` | GitHub search (checked by hand) | cloned |
+| UASTHN: Uncertainty-Aware Deep Homography Estimation for … | available | `arplaboratory/UASTHN` | arXiv (by hand) | cloned |
+| Visually Robust Adversarial Imitation Learning from Videos … | available | `VittorioGiammarino/C-LAIfO` | arXiv (scan) | cloned |
+| VizFlyt: Perception-centric Pedagogical Framework For … | available | `pearwpi/VizFlyt` | GitHub search (checked by hand) | cloned |
+| ZeroMimic: Distilling Robotic Manipulation Skills from Web … | available | `junyaoshi/ZeroMimic` | arXiv (by hand) | cloned |
+| Complementary Information Guided Occupancy Prediction via … | promised | `VitaLemonTea1/CIGOcc` | arXiv (scan) | cloned |
+| DGTR: Distributed Gaussian Turbo-Reconstruction for … | promised | `lifuguan/DGTR` | arXiv (by hand) | cloned |
+| Deformpam: Data-Efficient Learning for Long-Horizon … | promised | `xiaoxiaoxh/DeformPAM` | arXiv (by hand) | cloned |
+| Explore the LiDAR-Camera Dynamic Adjustment Fusion for 3D … | promised | `youngfly/Dynamic-Adjustment-Fusion` | arXiv (scan) | cloned |
+| From Cognition to Precognition: A Future-Aware Framework … | promised | `Zeying-Gong/Falcon` | arXiv (by hand) | cloned |
+| Gaussian-LIC: Real-Time Photo-Realistic SLAM with Gaussian … | promised | `APRIL-ZJU/Gaussian-LIC` | arXiv (by hand) | cloned |
+| Large-Scale UWB Anchor Calibration and One-Shot … | promised | `luobodan/GP-UWB-calibration` | arXiv (scan) | cloned |
+| LiteVLoc: Map-Lite Visual Localization for Image Goal … | promised | `RPL-CS-UCL/litevloc_code` | arXiv (by hand) | cloned |
+| Master Rules from Chaos: Learning to Reason, Plan, and … | promised | `RobotLL/MasterRulesFromChaos` | arXiv (by hand) | cloned |
+| One Map to Find Them All: Real-time Open-Vocabulary … | promised | `KTH-RPL/OneMap` | arXiv (by hand) | cloned |
+| Robo-GS: A Physics Consistent Spatial-Temporal Model for … | promised | `louhz/robogs` | GitHub search (checked by hand) | cloned |
+| Self-Improving Autonomous Underwater Manipulation | promised | `cvlab-columbia/aquabot` | arXiv (by hand) | cloned |
+| Swept Volume-Aware Trajectory Planning and MPC Tracking … | promised | `ccwss-maker/svplan` | arXiv (scan) | cloned |
+| UPTor: Unified 3D Human Pose Dynamics and Trajectory … | promised | `nisarganc/UPTor` | arXiv (by hand) | cloned |
 
 ## Files
 

@@ -107,12 +107,13 @@ No repository uses or mentions pixi.
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
 `pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned**
-(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only cloned
-repositories and were written before these links were added. Links from the GitHub search
-(`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: the
-repository has the paper's title in its README or description and is tied to an author, and each was
-checked by hand; they are counted apart from the authors' own links.
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links.
 
 | | Papers |
 |---|---|
@@ -120,21 +121,21 @@ checked by hand; they are counted apart from the authors' own links.
 | `available` papers with a link from the GitHub search | 5 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 0 |
 | `available` papers with a repository link now (all sources) | 10 of 15 |
-| … cloned and inspected | 3 |
-| … linked, not cloned | 7 |
+| … cloned and inspected | 10 |
+| … linked, not cloned | 0 |
 | … repository not found | 0 |
-| Cloned `available` repositories with Docker in the README | 0 of 3 |
-| … that need ROS (README) | 2 of 3 |
+| Cloned `available` repositories with Docker in the README | 0 of 10 |
+| … that need ROS (README) | 4 of 10 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
-| DroNet: Learning to Fly by Driving | available | `uzh-rpg/rpg_public_dronet` | GitHub search (checked by hand) | not cloned |
-| Gait and Trajectory Optimization for Legged Systems … | available | `ethz-adrl/towr` | GitHub search (checked by hand) | not cloned |
-| Maplab: An Open Framework for Research in Visual-Inertial … | available | `ethz-asl/maplab` | arXiv (scan) | not cloned |
-| QuEst: A Quaternion-Based Approach for Camera Motion … | available | `KavehFathian/QuEst` | GitHub search (checked by hand) | not cloned |
-| Real-Time 3-D Shape Instantiation From Single Fluoroscopy … | available | `SuzyZhou27/Stent-Graft-3D-Instantiation` | GitHub search (checked by hand) | not cloned |
-| VI-RPE: Visual-Inertial Relative Pose Estimation for … | available | `v4rl-ucy/vi_rpe` | GitHub search (checked by hand) | not cloned |
-| WaterGAN: Unsupervised Generative Network to Enable … | available | `kskin/WaterGAN` | arXiv (scan) | not cloned |
+| DroNet: Learning to Fly by Driving | available | `uzh-rpg/rpg_public_dronet` | GitHub search (checked by hand) | cloned |
+| Gait and Trajectory Optimization for Legged Systems … | available | `ethz-adrl/towr` | GitHub search (checked by hand) | cloned |
+| Maplab: An Open Framework for Research in Visual-Inertial … | available | `ethz-asl/maplab` | arXiv (scan) | cloned |
+| QuEst: A Quaternion-Based Approach for Camera Motion … | available | `KavehFathian/QuEst` | GitHub search (checked by hand) | cloned |
+| Real-Time 3-D Shape Instantiation From Single Fluoroscopy … | available | `SuzyZhou27/Stent-Graft-3D-Instantiation` | GitHub search (checked by hand) | cloned |
+| VI-RPE: Visual-Inertial Relative Pose Estimation for … | available | `v4rl-ucy/vi_rpe` | GitHub search (checked by hand) | cloned |
+| WaterGAN: Unsupervised Generative Network to Enable … | available | `kskin/WaterGAN` | arXiv (scan) | cloned |
 
 ## Files
 

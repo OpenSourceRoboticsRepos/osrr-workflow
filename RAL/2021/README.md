@@ -148,12 +148,13 @@ papers only, so that those stay comparable with the other folders.
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
 `pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned**
-(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only cloned
-repositories and were written before these links were added. Links from the GitHub search
-(`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: the
-repository has the paper's title in its README or description and is tied to an author, and each was
-checked by hand; they are counted apart from the authors' own links.
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links.
 
 | | Papers |
 |---|---|
@@ -161,35 +162,35 @@ checked by hand; they are counted apart from the authors' own links.
 | `available` papers with a link from the GitHub search | 9 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 2 |
 | `available` papers with a repository link now (all sources) | 59 of 65 |
-| … cloned and inspected | 40 |
-| … linked, not cloned | 19 |
+| … cloned and inspected | 59 |
+| … linked, not cloned | 0 |
 | … repository not found | 0 |
-| Cloned `available` repositories with Docker in the README | 7 of 40 |
-| … that need ROS (README) | 14 of 40 |
+| Cloned `available` repositories with Docker in the README | 9 of 59 |
+| … that need ROS (README) | 22 of 59 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
-| A Unified Approach for Autonomous Volumetric Exploration … | available | `ethz-asl/glocal_exploration` | arXiv (by hand) | not cloned |
-| Advancing Mixture Models for Least Squares Optimization | available | `TUC-ProAut/libmix4sam` | arXiv (by hand) | not cloned |
-| An Analytical Solution to the IMU Initialization Problem … | available | `dzunigan/imu_initialization` | arXiv (by hand) | not cloned |
-| Avoiding Dynamic Small Obstacles With Onboard Sensing and … | available | `hku-mars/dyn_small_obs_avoidance` | arXiv (scan) | not cloned |
-| Bench-MR: A Motion Planning Benchmark for Wheeled Mobile … | available | `robot-motion/bench-mr` | GitHub search (checked by hand) | not cloned |
-| EGO-Planner: An ESDF-Free Gradient-Based Local Planner for … | available | `ZJU-FAST-Lab/ego-planner` | GitHub search (checked by hand) | not cloned |
-| Elastica: A Compliant Mechanics Environment for Soft … | available | `GazzolaLab/PyElastica` | arXiv (scan) | not cloned |
-| Endo-Depth-and-Motion: Reconstruction and Tracking in … | available | `UZ-SLAMLab/Endo-Depth-and-Motion` | arXiv (by hand) | not cloned |
-| FAST-LIO: A Fast, Robust LiDAR-Inertial Odometry Package … | available | `hku-mars/FAST_LIO` | IEEE PDF (scan) | not cloned |
-| Fast-Racing: An Open-Source Strong Baseline for … | available | `ZJU-FAST-Lab/Fast-Racing` | arXiv (scan) | not cloned |
-| Moving Object Segmentation in 3D LiDAR Data: A … | available | `PRBonn/LiDAR-MOS` | GitHub search (checked by hand) | not cloned |
-| NEO: A Novel Expeditious Optimisation Algorithm for … | available | `jhavl/neo` | arXiv (by hand) | not cloned |
-| Pixel-Level Extrinsic Self Calibration of High Resolution … | available | `hku-mars/livox_camera_calib` | arXiv (by hand) | not cloned |
-| Pose Consistency KKT-Loss for Weakly Supervised Learning … | available | `ctu-vras/pose-consistency-KKT-loss` | GitHub search (checked by hand) | not cloned |
-| R $^2$ LIVE: A Robust, Real-Time, LiDAR-Inertial-Visual … | available | `hku-mars/r3live` | GitHub search (checked by hand) | not cloned |
-| ROS-NetSim: A Framework for the Integration of Robotic and … | available | `alelab-upenn/ros-net-sim` | GitHub search (checked by hand) | not cloned |
-| Revisiting Binary Local Image Description for Resource … | available | `iago-suarez/efficient-descriptors` | GitHub search (checked by hand) | not cloned |
-| Virtual Radar: Real-Time Millimeter-Wave Radar Sensor … | available | `chstetco/virtualradar` | GitHub search (checked by hand) | not cloned |
-| kPAM 2.0: Feedback Control for Category-Level Robotic … | available | `weigao95/kPAM` | GitHub search (checked by hand) | not cloned |
-| MaRS: A Modular and Robust Sensor-Fusion Framework | promised | `aau-cns/mars_lib` | GitHub search (checked by hand) | not cloned |
-| SuctionNet-1Billion: A Large-Scale Benchmark for Suction … | promised | `graspnet/suctionnet-baseline` | GitHub search (checked by hand) | not cloned |
+| A Unified Approach for Autonomous Volumetric Exploration … | available | `ethz-asl/glocal_exploration` | arXiv (by hand) | cloned |
+| Advancing Mixture Models for Least Squares Optimization | available | `TUC-ProAut/libmix4sam` | arXiv (by hand) | cloned |
+| An Analytical Solution to the IMU Initialization Problem … | available | `dzunigan/imu_initialization` | arXiv (by hand) | cloned |
+| Avoiding Dynamic Small Obstacles With Onboard Sensing and … | available | `hku-mars/dyn_small_obs_avoidance` | arXiv (scan) | cloned |
+| Bench-MR: A Motion Planning Benchmark for Wheeled Mobile … | available | `robot-motion/bench-mr` | GitHub search (checked by hand) | cloned |
+| EGO-Planner: An ESDF-Free Gradient-Based Local Planner for … | available | `ZJU-FAST-Lab/ego-planner` | GitHub search (checked by hand) | cloned |
+| Elastica: A Compliant Mechanics Environment for Soft … | available | `GazzolaLab/PyElastica` | arXiv (scan) | cloned |
+| Endo-Depth-and-Motion: Reconstruction and Tracking in … | available | `UZ-SLAMLab/Endo-Depth-and-Motion` | arXiv (by hand) | cloned |
+| FAST-LIO: A Fast, Robust LiDAR-Inertial Odometry Package … | available | `hku-mars/FAST_LIO` | IEEE PDF (scan) | cloned |
+| Fast-Racing: An Open-Source Strong Baseline for … | available | `ZJU-FAST-Lab/Fast-Racing` | arXiv (scan) | cloned |
+| Moving Object Segmentation in 3D LiDAR Data: A … | available | `PRBonn/LiDAR-MOS` | GitHub search (checked by hand) | cloned |
+| NEO: A Novel Expeditious Optimisation Algorithm for … | available | `jhavl/neo` | arXiv (by hand) | cloned |
+| Pixel-Level Extrinsic Self Calibration of High Resolution … | available | `hku-mars/livox_camera_calib` | arXiv (by hand) | cloned |
+| Pose Consistency KKT-Loss for Weakly Supervised Learning … | available | `ctu-vras/pose-consistency-KKT-loss` | GitHub search (checked by hand) | cloned |
+| R $^2$ LIVE: A Robust, Real-Time, LiDAR-Inertial-Visual … | available | `hku-mars/r3live` | GitHub search (checked by hand) | cloned |
+| ROS-NetSim: A Framework for the Integration of Robotic and … | available | `alelab-upenn/ros-net-sim` | GitHub search (checked by hand) | cloned |
+| Revisiting Binary Local Image Description for Resource … | available | `iago-suarez/efficient-descriptors` | GitHub search (checked by hand) | cloned |
+| Virtual Radar: Real-Time Millimeter-Wave Radar Sensor … | available | `chstetco/virtualradar` | GitHub search (checked by hand) | cloned |
+| kPAM 2.0: Feedback Control for Category-Level Robotic … | available | `weigao95/kPAM` | GitHub search (checked by hand) | cloned |
+| MaRS: A Modular and Robust Sensor-Fusion Framework | promised | `aau-cns/mars_lib` | GitHub search (checked by hand) | cloned |
+| SuctionNet-1Billion: A Large-Scale Benchmark for Suction … | promised | `graspnet/suctionnet-baseline` | GitHub search (checked by hand) | cloned |
 
 ## Files
 

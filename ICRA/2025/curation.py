@@ -36,6 +36,9 @@ DOCKER_MANUAL = {
     'NVIDIA-AI-IOT__remembr': 'dependency',               # Docker to start Milvus
     'gist-ailab__QuBER': 'no',                            # only `export AM_I_DOCKER=False`
     'markusgrotz__peract_bimanual': 'planned',            # TODO: "Add docker build file"
+    'kmk97__Fast-Loc-NeRF': 'planned',  # "detailed Docker setup will be provided"; no Docker files (reviewed 2026-12-02)
+    'APRIL-ZJU__Gaussian-LIC': 'planned',  # "Provide the dockerfile" is a to-do item (reviewed 2026-12-02)
+    'pearwpi__VizFlyt': 'planned',  # "Add Docker Image" is a to-do item (the devcontainer belongs to the bundled nerfstudio) (reviewed 2026-12-02)
 }
 
 # Repo folder -> readme_ros, from a manual review of every README matching ROS.
@@ -53,6 +56,8 @@ ROS_MANUAL = {
     'tkkim-robot__online_adaptive_cbf': 'no',        # link to a separate ROS 2 repo
     'hku-mars__M2Mapping': 'optional',  # promised paper: "not relies on ROS"; ROS only for visualization
     'MIT-SPARK__KISS-Matcher': 'optional',  # promised paper: C++/Python library; ROS 2 wrapper in ros/
+    'ctu-mrs__flight_forge': 'optional',  # the ROS package is a separate repository (mrs_uav_unreal_simulation); usable without ROS (reviewed 2026-12-02)
+    'ai4ce__FusionSense': 'optional',  # ROS 2 only for the real-world data acquisition (reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.

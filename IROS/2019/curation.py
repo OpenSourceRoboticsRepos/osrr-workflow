@@ -36,6 +36,8 @@ DOCKER_MANUAL = {
 # Repo folder -> readme_ros, from a manual review of every README matching ROS.
 ROS_MANUAL = {
     'anwesanpal__DEDUCE': 'data',                 # rosbag recordings from the robot
+    'jhu-lcsr__costar_plan': 'optional',  # ROS only for the robot experiments; the learning examples need none (reviewed 2026-12-02)
+    'PRBonn__refusion': 'no',  # catkin only as a build tool (installed with apt), no ROS (reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.

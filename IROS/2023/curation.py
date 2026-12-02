@@ -52,6 +52,9 @@ ROS_MANUAL = {
     'dianyeHuang__RobPMEPASNN': 'optional',  # ROS bridge scripts next to the algorithms
     'elevenjiang1__ObjectInHand-Dataset': 'data',  # dataset saved as rosbags
     'HKUST-Aerial-Robotics__MonoLaneMapping': 'data',  # rosbag/ folder of validation recordings
+    'yizhuoyang__AV-PedAware': 'data',  # promised paper: "All the data is collected by ROS system" (reviewed 2026-12-02)
+    'hisashiishida__SDF_based_assistance': 'optional',  # ROS only for depth and image recording (reviewed 2026-12-02)
+    'MIT-SPARK__Kimera-Multi-Data': 'data',  # dataset of rosbags (reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.

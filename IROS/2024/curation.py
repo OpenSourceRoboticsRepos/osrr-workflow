@@ -42,6 +42,8 @@ ROS_MANUAL = {
     'PardisTaghavi__SwinMTL': 'optional',            # "Only for ROS installation (otherwise skip)"
     'wuphilipp__gello_software': 'optional',         # ROS 2 only for the Franka FR3 (separate ros2/ README)
     'vu-maple-lab__dvrk_force_estimation': 'data',   # converts rosbags to CSV
+    'horychen__CuryLegWebotSimulation': 'no',  # ROS only in a link to a URDF exporter (reviewed 2026-12-02)
+    'ctu-vras__monoforce': 'optional',  # optional ROS nodes for the trained models (reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.
@@ -49,4 +51,6 @@ ROS_VERSION = {
     'multirobotplayground__Noetic-Multi-Robot-Sandbox': 'ROS1',  # 'consider using ROS 2' migration note
     'aau-cns__aaucns_rio': 'ROS1',                    # catkin_make (not matched by \bcatkin\b)
     'mkhangg__refined_panoptic_mapping': 'ROS1',      # depends on ethz-asl panoptic_mapping_ros (catkin)
+    'li9i__cbgl': 'ROS2',  # this is the ROS 2 version; ROS 1 is in the kinetic-devel branch (reviewed 2026-12-02)
+    'hku-mars__ROG-Map': 'ROS1',  # ROS Noetic; the ROS 2 version is in the separate SUPER repository (reviewed 2026-12-02)
 }

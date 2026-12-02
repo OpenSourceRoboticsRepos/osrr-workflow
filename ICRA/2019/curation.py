@@ -35,6 +35,7 @@ ROS_MANUAL = {
     'lianghongzhuo__PointNetGPD': 'optional',      # ROS only for the UR5 robot experiment
     'gkahn13__GtS': 'optional',                    # ROS only mentioned for the real quadrotor setup
     'PRBonn__bonnet': 'optional',  # C++ library used "in ROS and standalone"
+    'fabianschenk__RESLAM': 'no',  # "ros" only inside a URL (cvpr-ros-pkg) (reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.

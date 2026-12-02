@@ -175,12 +175,13 @@ website of a `promised` paper gives a repository.
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
 `pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned**
-(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only cloned
-repositories and were written before these links were added. Links from the GitHub search
-(`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: the
-repository has the paper's title in its README or description and is tied to an author, and each was
-checked by hand; they are counted apart from the authors' own links.
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links.
 
 | | Papers |
 |---|---|
@@ -214,8 +215,8 @@ checked by hand; they are counted apart from the authors' own links.
 | Sparse Hierarchical LiDAR Bundle Adjustment for Online … | available | `jiangpin-legend/MR-HBA` | IEEE PDF (scan) | cloned |
 | What Matters in Learning a Zero-Shot Sim-to-Real RL Policy … | available | `thu-uav/SimpleFlight` | IEEE PDF (by hand) | cloned |
 | A Real-Time Spatio-Temporal Trajectory Planner for … | promised | `heshanchuan/STEB-Planner` | IEEE PDF (scan) | cloned |
-| Aqua-Splat: Physically-Informed Sonar-Camera Gaussian … | promised | `CLASS-Lab/Aqua-Splat` | GitHub search (checked by hand) | not cloned |
-| ConsistentGS: Modeling Off-Trajectory Driving Scenes With … | promised | `jixiedy/ConsistentGS` | GitHub search (checked by hand) | not cloned |
+| Aqua-Splat: Physically-Informed Sonar-Camera Gaussian … | promised | `CLASS-Lab/Aqua-Splat` | GitHub search (checked by hand) | cloned |
+| ConsistentGS: Modeling Off-Trajectory Driving Scenes With … | promised | `jixiedy/ConsistentGS` | GitHub search (checked by hand) | cloned |
 | DynaMoN: Motion-Aware Fast and Robust Camera Localization … | promised | `HannahHaensen/DynaMoN` | IEEE PDF (by hand) | cloned |
 | PB-NBV: Efficient Projection-Based Next-Best-View Planning … | promised | `dspangpang/pb_nbv` | IEEE PDF (scan) | cloned |
 | SLOT-MPC: A Hierarchical Whole-Body Model Predictive … | promised | `HITSZ-NRSL/SLOT-MPC` | IEEE PDF (scan) | cloned |

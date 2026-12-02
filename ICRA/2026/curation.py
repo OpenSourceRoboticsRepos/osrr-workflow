@@ -60,9 +60,13 @@ ROS_MANUAL = {
     'johnzhang3__mujoco_mpc_deploy': 'optional',     # ROS only to read OptiTrack poses
     'Antus8__WatchDog': 'optional',                  # ROS 1 packages for the robot; models run without ROS
     'capy8ra__Tactile-Navigation': 'optional',       # ROS 2 only to drive the Stretch robot
+    'arpg__CU-Multi': 'data',  # dataset: ROS topics and conversion to ROS 1/ROS 2 bags (reviewed 2026-12-02)
+    'tkkim-robot__safe_control': 'optional',  # Python library; ROS 2 only in the separate hardware-experiment repositories (reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.
 ROS_VERSION = {
     'robotics-upo__DB-TSDF': 'ROS2',                 # ROS 1 named only as the format of a downloaded dataset
+    'ivanacollg__stereosonar_camera_mapping': 'ROS1',  # the ROS 1 version; ROS 2 "coming soon" (reviewed 2026-12-02)
+    'namwob44__Psychic': 'ROS1',  # a catkin package (reviewed 2026-12-02)
 }

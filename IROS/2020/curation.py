@@ -26,6 +26,7 @@ URL_FIX = {
 
 # Repo folder -> readme_docker, from a manual review of every README line mentioning Docker.
 DOCKER_MANUAL = {
+    'jr-robotics__robo-gym': 'no',  # Docker only in a note about Dockerfiles of old commits (reviewed 2026-12-02)
 }
 
 # Repo folder -> readme_ros, from a manual review of every README matching ROS.
@@ -34,6 +35,8 @@ ROS_MANUAL = {
     'xinshuoweng__AB3DMOT': 'no',                 # ROS version is someone else's separate repo
     'uzh-rpg__vilib': 'optional',                 # CUDA library; ROS node is an add-on
     'SBPL-Cruz__perception': 'optional',          # ROS only to run on a robot; Docker for the rest
+    'nasa__mosaic': 'optional',  # middleware that can route to "existing computational resources (e.g. ROS packages)" (reviewed 2026-12-02)
+    'RWTHVision__2D_lidar_person_detection': 'optional',  # Python package with an example ROS node (reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.

@@ -177,12 +177,13 @@ papers only, so that those stay comparable with the other folders.
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
 `pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned**
-(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only cloned
-repositories and were written before these links were added. Links from the GitHub search
-(`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: the
-repository has the paper's title in its README or description and is tied to an author, and each was
-checked by hand; they are counted apart from the authors' own links.
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links.
 
 | | Papers |
 |---|---|
@@ -190,33 +191,33 @@ checked by hand; they are counted apart from the authors' own links.
 | `available` papers with a link from the GitHub search | 5 |
 | `promised` papers with a link from a PDF / the GitHub search | 2 / 2 |
 | `available` papers with a repository link now (all sources) | 121 of 136 |
-| … cloned and inspected | 102 |
-| … linked, not cloned | 14 |
+| … cloned and inspected | 116 |
+| … linked, not cloned | 0 |
 | … repository not found | 4 |
-| Cloned `available` repositories with Docker in the README | 10 of 102 |
-| … that need ROS (README) | 16 of 102 |
+| Cloned `available` repositories with Docker in the README | 12 of 116 |
+| … that need ROS (README) | 22 of 116 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
-| AirVO: An Illumination-Robust Point-Line Visual Odometry | available | `sair-lab/AirVO` | arXiv (scan) | not cloned |
-| CAT-RRT: Motion Planning that Admits Contact One Link at a … | available | `HIRO-group/cat-rrt` | GitHub search (checked by hand) | not cloned |
-| Constructing Metric-Semantic Maps Using Floor Plan Priors … | available | `PRBonn/SIMP` | arXiv (scan) | not cloned |
-| FATROP: A Fast Constrained Optimal Control Problem Solver … | available | `meco-group/fatrop` | arXiv (scan) | not cloned |
-| Fully Proprioceptive Slip-Velocity-Aware State Estimation … | available | `UMich-CURLY/slip_detection_DOB` | arXiv (scan) | not cloned |
-| Fusing Visual Appearance and Geometry for Multi-Modality … | available | `DLR-RM/3DObjectTracking` | GitHub search (checked by hand) | not cloned |
-| Improving Surgical Situational Awareness with Signed … | available | `hisashiishida/SDF_based_assistance` | arXiv (scan) | not cloned |
-| Long-Range UAV Thermal Geo-Localization with Satellite … | available | `arplaboratory/satellite-thermal-geo-localization` | arXiv (by hand) | not cloned |
-| Object Goal Navigation with Recursive Implicit Maps | available | `cshizhe/onav_rim` | GitHub search (checked by hand) | not cloned |
-| Pyramid Semantic Graph-Based Global Point Cloud … | available | `HKUST-Aerial-Robotics/Pagor` | arXiv (by hand) | not cloned |
-| RAMP: Hierarchical Reactive Motion Planning for … | available | `KehanLong/RAMP` | GitHub search (checked by hand) | not cloned |
-| Resilient and Distributed Multi-Robot Visual SLAM: … | available | `MIT-SPARK/Kimera-Multi-Data` | arXiv (scan) | not cloned |
+| AirVO: An Illumination-Robust Point-Line Visual Odometry | available | `sair-lab/AirVO` | arXiv (scan) | cloned |
+| CAT-RRT: Motion Planning that Admits Contact One Link at a … | available | `HIRO-group/cat-rrt` | GitHub search (checked by hand) | cloned |
+| Constructing Metric-Semantic Maps Using Floor Plan Priors … | available | `PRBonn/SIMP` | arXiv (scan) | cloned |
+| FATROP: A Fast Constrained Optimal Control Problem Solver … | available | `meco-group/fatrop` | arXiv (scan) | cloned |
+| Fully Proprioceptive Slip-Velocity-Aware State Estimation … | available | `UMich-CURLY/slip_detection_DOB` | arXiv (scan) | cloned |
+| Fusing Visual Appearance and Geometry for Multi-Modality … | available | `DLR-RM/3DObjectTracking` | GitHub search (checked by hand) | cloned |
+| Improving Surgical Situational Awareness with Signed … | available | `hisashiishida/SDF_based_assistance` | arXiv (scan) | cloned |
+| Long-Range UAV Thermal Geo-Localization with Satellite … | available | `arplaboratory/satellite-thermal-geo-localization` | arXiv (by hand) | cloned |
+| Object Goal Navigation with Recursive Implicit Maps | available | `cshizhe/onav_rim` | GitHub search (checked by hand) | cloned |
+| Pyramid Semantic Graph-Based Global Point Cloud … | available | `HKUST-Aerial-Robotics/Pagor` | arXiv (by hand) | cloned |
+| RAMP: Hierarchical Reactive Motion Planning for … | available | `KehanLong/RAMP` | GitHub search (checked by hand) | cloned |
+| Resilient and Distributed Multi-Robot Visual SLAM: … | available | `MIT-SPARK/Kimera-Multi-Data` | arXiv (scan) | cloned |
 | Structure from Action: Learning Interactions for 3D … | available | `columbia-ai-robotics/SfA` | arXiv (by hand) | **not found** |
-| T-Top, an Open Source Tabletop Robot with Advanced Onboard … | available | `introlab/t-top` | GitHub search (checked by hand) | not cloned |
-| Timor Python: A Toolbox for Industrial Modular Robotics | available | `https://gitlab.lrz.de/tum-cps/timor-python` | arXiv (scan) | not cloned |
-| AV-PedAware: Self-Supervised Audio-Visual Fusion for … | promised | `yizhuoyang/AV-PedAware` | arXiv (scan) | not cloned |
-| DMCL: Robot Autonomous Navigation via Depth Image Masked … | promised | `LanrenzzzZ/DMCL` | GitHub search (checked by hand) | not cloned |
-| Decentralized Planning for Car-Like Robotic Swarm in … | promised | `ZJU-FAST-Lab/Car-like-Robotic-swarm` | GitHub search (checked by hand) | not cloned |
-| GloPro: Globally-Consistent Uncertainty-Aware 3D Human … | promised | `smartroboticslab/GloPro` | arXiv (scan) | not cloned |
+| T-Top, an Open Source Tabletop Robot with Advanced Onboard … | available | `introlab/t-top` | GitHub search (checked by hand) | cloned |
+| Timor Python: A Toolbox for Industrial Modular Robotics | available | `https://gitlab.lrz.de/tum-cps/timor-python` | arXiv (scan) | cloned |
+| AV-PedAware: Self-Supervised Audio-Visual Fusion for … | promised | `yizhuoyang/AV-PedAware` | arXiv (scan) | cloned |
+| DMCL: Robot Autonomous Navigation via Depth Image Masked … | promised | `LanrenzzzZ/DMCL` | GitHub search (checked by hand) | cloned |
+| Decentralized Planning for Car-Like Robotic Swarm in … | promised | `ZJU-FAST-Lab/Car-like-Robotic-swarm` | GitHub search (checked by hand) | cloned |
+| GloPro: Globally-Consistent Uncertainty-Aware 3D Human … | promised | `smartroboticslab/GloPro` | arXiv (scan) | cloned |
 
 ## Files
 

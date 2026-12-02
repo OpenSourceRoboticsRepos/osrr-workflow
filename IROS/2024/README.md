@@ -168,12 +168,13 @@ papers only, so that those stay comparable with the other folders.
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
 `pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned**
-(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only cloned
-repositories and were written before these links were added. Links from the GitHub search
-(`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: the
-repository has the paper's title in its README or description and is tied to an author, and each was
-checked by hand; they are counted apart from the authors' own links.
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links.
 
 | | Papers |
 |---|---|
@@ -181,52 +182,52 @@ checked by hand; they are counted apart from the authors' own links.
 | `available` papers with a link from the GitHub search | 15 |
 | `promised` papers with a link from a PDF / the GitHub search | 3 / 2 |
 | `available` papers with a repository link now (all sources) | 216 of 238 |
-| … cloned and inspected | 177 |
-| … linked, not cloned | 32 |
+| … cloned and inspected | 209 |
+| … linked, not cloned | 0 |
 | … repository not found | 7 |
-| Cloned `available` repositories with Docker in the README | 16 of 177 |
-| … that need ROS (README) | 23 of 177 |
+| Cloned `available` repositories with Docker in the README | 19 of 209 |
+| … that need ROS (README) | 33 of 209 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
-| A Deep Reinforcement Learning Framework and Methodology … | available | `luisfelipewb/RL4WasteCapture` | arXiv (scan) | not cloned |
-| BuzzRacer: A Palm-sized Autonomous Vehicle Platform for … | available | `Nick-Zhang1996/BuzzRacer` | GitHub search (checked by hand) | not cloned |
-| CAIS: Culvert Autonomous Inspection Robotic System | available | `aralab-unr/CAIS` | GitHub search (checked by hand) | not cloned |
-| CBGL: Fast Monte Carlo Passive Global Localisation of 2D … | available | `li9i/cbgl` | arXiv (scan) | not cloned |
-| DiffusionNOCS: Managing Symmetry and Uncertainty in … | available | `woven-by-toyota/DiffusionNOCS` | GitHub search (checked by hand) | not cloned |
-| Driving Style Alignment for LLM-powered Driver Agent | available | `AIR-DISCOVER/Driving-Thinking-Dataset` | arXiv (scan) | not cloned |
-| EverySync: An Open Hardware Time Synchronization Sensor … | available | `NEU-REAL/EverySync-Hardware-Suite` | GitHub search (checked by hand) | not cloned |
-| FF-SRL: High Performance GPU-Based Surgical Simulation For … | available | `SanoScience/FF-SRL` | GitHub search (checked by hand) | not cloned |
-| GMMCalib: Extrinsic Calibration of LiDAR Sensors using … | available | `TUMFTM/GMMCalib` | arXiv (scan) | not cloned |
-| HM3D-OVON: A Dataset and Benchmark for Open-Vocabulary … | available | `naokiyokoyama/ovon` | GitHub search (checked by hand) | not cloned |
-| I2EKF-LO: A Dual-Iteration Extended Kalman Filter Based … | available | `YWL0720/I2EKF-LO` | arXiv (scan) | not cloned |
-| Indoor Scene Change Understanding (SCU): Segment, … | available | `mariiak2021/EmbSCU` | GitHub search (checked by hand) | not cloned |
-| Interactive Learning of Physical Object Properties Through … | available | `ctu-vras/actsel` | arXiv (scan) | not cloned |
-| MCGMapper: Light-Weight Incremental Structure from Motion … | available | `xieyuser/MCGMapper` | arXiv (scan) | not cloned |
-| MEMROC: Multi-Eye to Mobile RObot Calibration | available | `davidea97/MEMROC` | arXiv (scan) | not cloned |
-| MERSYS: A Collaborative Estimation and Dense Mapping … | available | `UESTC-ARS/MERSYS` | GitHub search (checked by hand) | not cloned |
-| MFCalib: Single-shot and Automatic Extrinsic Calibration … | available | `Es1erda/MFCalib` | arXiv (scan) | not cloned |
-| MonoForce: Self-supervised Learning of Physics-informed … | available | `ctu-vras/monoforce` | GitHub search (checked by hand) | not cloned |
+| A Deep Reinforcement Learning Framework and Methodology … | available | `luisfelipewb/RL4WasteCapture` | arXiv (scan) | cloned |
+| BuzzRacer: A Palm-sized Autonomous Vehicle Platform for … | available | `Nick-Zhang1996/BuzzRacer` | GitHub search (checked by hand) | cloned |
+| CAIS: Culvert Autonomous Inspection Robotic System | available | `aralab-unr/CAIS` | GitHub search (checked by hand) | cloned |
+| CBGL: Fast Monte Carlo Passive Global Localisation of 2D … | available | `li9i/cbgl` | arXiv (scan) | cloned |
+| DiffusionNOCS: Managing Symmetry and Uncertainty in … | available | `woven-by-toyota/DiffusionNOCS` | GitHub search (checked by hand) | cloned |
+| Driving Style Alignment for LLM-powered Driver Agent | available | `AIR-DISCOVER/Driving-Thinking-Dataset` | arXiv (scan) | cloned |
+| EverySync: An Open Hardware Time Synchronization Sensor … | available | `NEU-REAL/EverySync-Hardware-Suite` | GitHub search (checked by hand) | cloned |
+| FF-SRL: High Performance GPU-Based Surgical Simulation For … | available | `SanoScience/FF-SRL` | GitHub search (checked by hand) | cloned |
+| GMMCalib: Extrinsic Calibration of LiDAR Sensors using … | available | `TUMFTM/GMMCalib` | arXiv (scan) | cloned |
+| HM3D-OVON: A Dataset and Benchmark for Open-Vocabulary … | available | `naokiyokoyama/ovon` | GitHub search (checked by hand) | cloned |
+| I2EKF-LO: A Dual-Iteration Extended Kalman Filter Based … | available | `YWL0720/I2EKF-LO` | arXiv (scan) | cloned |
+| Indoor Scene Change Understanding (SCU): Segment, … | available | `mariiak2021/EmbSCU` | GitHub search (checked by hand) | cloned |
+| Interactive Learning of Physical Object Properties Through … | available | `ctu-vras/actsel` | arXiv (scan) | cloned |
+| MCGMapper: Light-Weight Incremental Structure from Motion … | available | `xieyuser/MCGMapper` | arXiv (scan) | cloned |
+| MEMROC: Multi-Eye to Mobile RObot Calibration | available | `davidea97/MEMROC` | arXiv (scan) | cloned |
+| MERSYS: A Collaborative Estimation and Dense Mapping … | available | `UESTC-ARS/MERSYS` | GitHub search (checked by hand) | cloned |
+| MFCalib: Single-shot and Automatic Extrinsic Calibration … | available | `Es1erda/MFCalib` | arXiv (scan) | cloned |
+| MonoForce: Self-supervised Learning of Physics-informed … | available | `ctu-vras/monoforce` | GitHub search (checked by hand) | cloned |
 | OPENGRASP-LITE Version 1.0: A Tactile Artificial Hand with … | available | `https://gitlab.com/tum-mirmi-handgroup/opengrasp-lite` | arXiv (scan) | **not found** |
-| One-Shot Transfer of Long-Horizon Extrinsic Manipulation … | available | `Stanford-TML/extrinsic_manipulation` | arXiv (by hand) | not cloned |
-| Preliminary Result of Cury: A Backdrivable Leg Design … | available | `horychen/CuryLegWebotSimulation` | GitHub search (checked by hand) | not cloned |
-| ROG-Map: An Efficient Robocentric Occupancy Grid Map for … | available | `hku-mars/ROG-Map` | arXiv (scan) | not cloned |
-| Radiance Fields for Robotic Teleoperation | available | `leggedrobotics/rf_ros` | arXiv (by hand) | not cloned |
-| Reality Fusion: Robust Real-time Immersive Mobile Robot … | available | `uhhhci/RealityFusion` | arXiv (scan) | not cloned |
-| Resource-Aware Collaborative Monte Carlo Localization with … | available | `idsia-robotics/Collaborative-Monte-Carlo-Localization` | arXiv (by hand) | not cloned |
-| SDPL-SLAM: Introducing Lines in Dynamic Visual SLAM and … | available | `argyrissm/SDPL-SLAM` | GitHub search (checked by hand) | not cloned |
-| SGOR: Outlier Removal by Leveraging Semantic and Geometric … | available | `GuiyuZhao/SGOR` | arXiv (scan) | not cloned |
-| SceneSense: Diffusion Models for 3D Occupancy Synthesis … | available | `lorinachey/generative-3d-occupancy` | GitHub search (checked by hand) | not cloned |
-| SeeBelow: Sub-dermal 3D Reconstruction of Tumors with … | available | `raghavauppuluri13/seebelow` | arXiv (scan) | not cloned |
-| SwiftEagle: An Advanced Open-Source, Miniaturized FPGA UAS … | available | `ETH-PBL/SwiftEagle` | GitHub search (checked by hand) | not cloned |
-| Text3DAug - Prompted Instance Augmentation for LiDAR … | available | `CeMOS-IS/Text3DAug-Augmentation` | GitHub search (checked by hand) | not cloned |
-| The Power of the Senses: Generalizable Manipulation from … | available | `carlosferrazza/M3L` | GitHub search (checked by hand) | not cloned |
-| Visual-Geometry GP-based Navigable Space for Autonomous … | available | `mahmoud-a-ali/vg-nav` | arXiv (scan) | not cloned |
-| BaSeNet: A Learning-based Mobile Manipulator Base Pose … | promised | `Lakshadeep/basenet` | GitHub search (checked by hand) | not cloned |
-| Fast and Communication-Efficient Multi-UAV Exploration Via … | promised | `NKU-MobFly-Robotics/GVP-MREP` | arXiv (by hand) | not cloned |
-| HPHS: Hierarchical Planning based on Hybrid Frontier … | promised | `bit-lsj/HPHS` | arXiv (scan) | not cloned |
-| Transcrib3D: 3D Referring Expression Resolution through … | promised | `ripl/Transcrib3D` | arXiv (by hand) | not cloned |
-| WSCLoc: Weakly-Supervised Sparse-View Camera … | promised | `jialuwang123321/wscloc` | GitHub search (checked by hand) | not cloned |
+| One-Shot Transfer of Long-Horizon Extrinsic Manipulation … | available | `Stanford-TML/extrinsic_manipulation` | arXiv (by hand) | cloned |
+| Preliminary Result of Cury: A Backdrivable Leg Design … | available | `horychen/CuryLegWebotSimulation` | GitHub search (checked by hand) | cloned |
+| ROG-Map: An Efficient Robocentric Occupancy Grid Map for … | available | `hku-mars/ROG-Map` | arXiv (scan) | cloned |
+| Radiance Fields for Robotic Teleoperation | available | `leggedrobotics/rf_ros` | arXiv (by hand) | cloned |
+| Reality Fusion: Robust Real-time Immersive Mobile Robot … | available | `uhhhci/RealityFusion` | arXiv (scan) | cloned |
+| Resource-Aware Collaborative Monte Carlo Localization with … | available | `idsia-robotics/Collaborative-Monte-Carlo-Localization` | arXiv (by hand) | cloned |
+| SDPL-SLAM: Introducing Lines in Dynamic Visual SLAM and … | available | `argyrissm/SDPL-SLAM` | GitHub search (checked by hand) | cloned |
+| SGOR: Outlier Removal by Leveraging Semantic and Geometric … | available | `GuiyuZhao/SGOR` | arXiv (scan) | cloned |
+| SceneSense: Diffusion Models for 3D Occupancy Synthesis … | available | `lorinachey/generative-3d-occupancy` | GitHub search (checked by hand) | cloned |
+| SeeBelow: Sub-dermal 3D Reconstruction of Tumors with … | available | `raghavauppuluri13/seebelow` | arXiv (scan) | cloned |
+| SwiftEagle: An Advanced Open-Source, Miniaturized FPGA UAS … | available | `ETH-PBL/SwiftEagle` | GitHub search (checked by hand) | cloned |
+| Text3DAug - Prompted Instance Augmentation for LiDAR … | available | `CeMOS-IS/Text3DAug-Augmentation` | GitHub search (checked by hand) | cloned |
+| The Power of the Senses: Generalizable Manipulation from … | available | `carlosferrazza/M3L` | GitHub search (checked by hand) | cloned |
+| Visual-Geometry GP-based Navigable Space for Autonomous … | available | `mahmoud-a-ali/vg-nav` | arXiv (scan) | cloned |
+| BaSeNet: A Learning-based Mobile Manipulator Base Pose … | promised | `Lakshadeep/basenet` | GitHub search (checked by hand) | cloned |
+| Fast and Communication-Efficient Multi-UAV Exploration Via … | promised | `NKU-MobFly-Robotics/GVP-MREP` | arXiv (by hand) | cloned |
+| HPHS: Hierarchical Planning based on Hybrid Frontier … | promised | `bit-lsj/HPHS` | arXiv (scan) | cloned |
+| Transcrib3D: 3D Referring Expression Resolution through … | promised | `ripl/Transcrib3D` | arXiv (by hand) | cloned |
+| WSCLoc: Weakly-Supervised Sparse-View Camera … | promised | `jialuwang123321/wscloc` | GitHub search (checked by hand) | cloned |
 
 ## Files
 

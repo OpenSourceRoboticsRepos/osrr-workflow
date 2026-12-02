@@ -174,12 +174,13 @@ papers only, so that those stay comparable with the other folders.
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
 `pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned**
-(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only cloned
-repositories and were written before these links were added. Links from the GitHub search
-(`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: the
-repository has the paper's title in its README or description and is tied to an author, and each was
-checked by hand; they are counted apart from the authors' own links.
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links.
 
 | | Papers |
 |---|---|
@@ -187,61 +188,61 @@ checked by hand; they are counted apart from the authors' own links.
 | `available` papers with a link from the GitHub search | 14 |
 | `promised` papers with a link from a PDF / the GitHub search | 7 / 6 |
 | `available` papers with a repository link now (all sources) | 198 of 221 |
-| … cloned and inspected | 158 |
-| … linked, not cloned | 34 |
+| … cloned and inspected | 192 |
+| … linked, not cloned | 0 |
 | … repository not found | 4 |
-| Cloned `available` repositories with Docker in the README | 13 of 158 |
-| … that need ROS (README) | 18 of 158 |
+| Cloned `available` repositories with Docker in the README | 13 of 191 |
+| … that need ROS (README) | 28 of 191 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
-| A Two-step Nonlinear Factor Sparsification for Scalable … | available | `lewisjiang/ops` | GitHub search (checked by hand) | not cloned |
-| AMSwarmX: Safe Swarm Coordination in CompleX Environments … | available | `utiasDSL/AMSwarmX` | arXiv (scan) | not cloned |
-| An Efficient Solution to the 2D Visibility Problem in … | available | `IbrahimSquared/visibility-heuristic-path-planner` | arXiv (by hand) | not cloned |
-| AutoTAMP: Autoregressive Task and Motion Planning with … | available | `yongchao98/AutoTAMP` | arXiv (by hand) | not cloned |
-| Benchmarking Classical and Learning-Based Multibeam Point … | available | `luxiya01/mbes-registration-data` | GitHub search (checked by hand) | not cloned |
-| Colmap-PCD: An Open-source Tool for Fine Image-to-point … | available | `XiaoBaiiiiii/colmap-pcd` | arXiv (scan) | not cloned |
-| EgoPAT3Dv2: Predicting 3D Action Target from 2D Egocentric … | available | `ai4ce/EgoPAT3Dv2` | arXiv (by hand) | not cloned |
-| Enabling Large-scale Heterogeneous Collaboration with … | available | `KumarRobotics/MOCHA` | arXiv (by hand) | not cloned |
-| Fully Onboard Low-Power Localization with Semantic Sensor … | available | `ETH-PBL/Nano-SMCL` | arXiv (scan) | not cloned |
-| Gaussian Process-based Traversability Analysis for Terrain … | available | `abeleinin/gp-navigation` | GitHub search (checked by hand) | not cloned |
-| Grasp-Anything: Large-scale Grasp Dataset from Foundation … | available | `andvg3/Grasp-Anything` | arXiv (by hand) | not cloned |
-| HIO-SDF: Hierarchical Incremental Online Signed Distance … | available | `vvasilo/HIO-SDF` | GitHub search (checked by hand) | not cloned |
-| Heuristic-based Incremental Probabilistic Roadmap for … | available | `Zhefan-Xu/CERLAB-UAV-Autonomy` | GitHub search (checked by hand) | not cloned |
-| IMU-Aided Event-based Stereo Visual Odometry | available | `NAIL-HNU/ESVIO_AA` | arXiv (scan) | not cloned |
-| IPC: Incremental Probabilistic Consensus-based Consistent … | available | `EmilioOlivastri/IPC` | arXiv (scan) | not cloned |
-| InteRACT: Transformer Models for Human Intent Prediction … | available | `portal-cornell/interact` | arXiv (by hand) | not cloned |
-| Learning Emergent Gaits with Decentralized Phase … | available | `mit-biomimetics/ORCAgym` | GitHub search (checked by hand) | not cloned |
-| MateRobot: Material Recognition in Wearable Robotics for … | available | `JunweiZheng93/MATERobot` | arXiv (by hand) | not cloned |
-| OpenAnnotate3D: Open-Vocabulary Auto-Labeling System for … | available | `Fudan-ProjectTitan/OpenAnnotate3D` | arXiv (scan) | not cloned |
-| PCB-RandNet: Rethinking Random Sampling for LiDAR Semantic … | available | `huixiancheng/PCB-RandNet` | arXiv (scan) | not cloned |
-| Probabilistic 3D Multi-Object Cooperative Tracking for … | available | `eddyhkchiu/DMSTrack` | arXiv (scan) | not cloned |
-| Quadcopter Trajectory Time Minimization and Robust … | available | `Zhefan-Xu/CERLAB-UAV-Autonomy` | GitHub search (checked by hand) | not cloned |
-| RB5 Low-Cost Explorer: Implementing Autonomous Long-Term … | available | `adamseew/rb5` | GitHub search (checked by hand) | not cloned |
-| RIC: Rotate-Inpaint-Complete for Generalizable Scene … | available | `submagr/RIC` | GitHub search (checked by hand) | not cloned |
-| Risk-aware Control for Robots with Non-Gaussian Belief … | available | `mattivahs/pfcbf_ros2` | arXiv (by hand) | not cloned |
-| SPOTS: Stable Placement of Objects with Reasoning in … | available | `joonhyung-lee/spots` | GitHub search (checked by hand) | not cloned |
-| STARK: A Unified Framework for Strongly Coupled Simulation … | available | `InteractiveComputerGraphics/stark` | GitHub search (checked by hand) | not cloned |
-| Scalable Multi-Robot Collaboration with Large Language … | available | `yongchao98/multi-agent-framework` | arXiv (by hand) | not cloned |
-| Statler: State-Maintaining Language Models for Embodied … | available | `ripl/statler` | arXiv (scan) | not cloned |
-| The New Dexterity Modular, Dexterous, Anthropomorphic, … | available | `newdexterity/Open-Biomanual-Manipulation-System` | GitHub search (checked by hand) | not cloned |
-| Tree-based Representation of Locally Shortest Paths for 2D … | available | `ZJUTongYang/raystar` | GitHub search (checked by hand) | not cloned |
-| Uncertainty-aware hybrid paradigm of nonlinear MPC and … | available | `FARAZLOTFI/offroad_autonomous_navigation` | arXiv (by hand) | not cloned |
-| Waverider: Leveraging Hierarchical, Multi-Resolution Maps … | available | `ethz-asl/waverider` | GitHub search (checked by hand) | not cloned |
-| nvblox: GPU-Accelerated Incremental Signed Distance Field … | available | `nvidia-isaac/nvblox` | arXiv (scan) | not cloned |
-| APACE: Agile and Perception-aware Trajectory Generation … | promised | `HKUST-Aerial-Robotics/APACE` | GitHub search (checked by hand) | not cloned |
-| Air Bumper: A Collision Detection and Reaction Framework … | promised | `ryrobotics/air_bumper` | arXiv (by hand) | not cloned |
-| C2FDrone: Coarse-to-Fine Drone-to-Drone Detection using … | promised | `sairamrebbapragada/C2FDrone` | GitHub search (checked by hand) | not cloned |
-| CURL-MAP: Continuous Mapping and Positioning with CURL … | promised | `SenseRoboticsLab/CURL-MAP` | GitHub search (checked by hand) | not cloned |
-| Camera Relocalization in Shadow-free Neural Radiance Fields | promised | `hnrna/ShadowfreeNeRF-CameraReloc` | arXiv (by hand) | not cloned |
-| Chasing Day and Night: Towards Robust and Efficient … | promised | `AndyCao1125/EOLO` | arXiv (by hand) | not cloned |
-| FC-Planner: A Skeleton-guided Planning Framework for Fast … | promised | `HKUST-Aerial-Robotics/FC-Planner` | arXiv (scan) | not cloned |
+| A Two-step Nonlinear Factor Sparsification for Scalable … | available | `lewisjiang/ops` | GitHub search (checked by hand) | cloned |
+| AMSwarmX: Safe Swarm Coordination in CompleX Environments … | available | `utiasDSL/AMSwarmX` | arXiv (scan) | cloned |
+| An Efficient Solution to the 2D Visibility Problem in … | available | `IbrahimSquared/visibility-heuristic-path-planner` | arXiv (by hand) | cloned |
+| AutoTAMP: Autoregressive Task and Motion Planning with … | available | `yongchao98/AutoTAMP` | arXiv (by hand) | cloned |
+| Benchmarking Classical and Learning-Based Multibeam Point … | available | `luxiya01/mbes-registration-data` | GitHub search (checked by hand) | cloned |
+| Colmap-PCD: An Open-source Tool for Fine Image-to-point … | available | `XiaoBaiiiiii/colmap-pcd` | arXiv (scan) | cloned |
+| EgoPAT3Dv2: Predicting 3D Action Target from 2D Egocentric … | available | `ai4ce/EgoPAT3Dv2` | arXiv (by hand) | cloned |
+| Enabling Large-scale Heterogeneous Collaboration with … | available | `KumarRobotics/MOCHA` | arXiv (by hand) | cloned |
+| Fully Onboard Low-Power Localization with Semantic Sensor … | available | `ETH-PBL/Nano-SMCL` | arXiv (scan) | cloned |
+| Gaussian Process-based Traversability Analysis for Terrain … | available | `abeleinin/gp-navigation` | GitHub search (checked by hand) | cloned |
+| Grasp-Anything: Large-scale Grasp Dataset from Foundation … | available | `andvg3/Grasp-Anything` | arXiv (by hand) | cloned |
+| HIO-SDF: Hierarchical Incremental Online Signed Distance … | available | `vvasilo/HIO-SDF` | GitHub search (checked by hand) | cloned |
+| Heuristic-based Incremental Probabilistic Roadmap for … | available | `Zhefan-Xu/CERLAB-UAV-Autonomy` | GitHub search (checked by hand) | cloned |
+| IMU-Aided Event-based Stereo Visual Odometry | available | `NAIL-HNU/ESVIO_AA` | arXiv (scan) | cloned |
+| IPC: Incremental Probabilistic Consensus-based Consistent … | available | `EmilioOlivastri/IPC` | arXiv (scan) | cloned |
+| InteRACT: Transformer Models for Human Intent Prediction … | available | `portal-cornell/interact` | arXiv (by hand) | cloned |
+| Learning Emergent Gaits with Decentralized Phase … | available | `mit-biomimetics/ORCAgym` | GitHub search (checked by hand) | cloned |
+| MateRobot: Material Recognition in Wearable Robotics for … | available | `JunweiZheng93/MATERobot` | arXiv (by hand) | cloned |
+| OpenAnnotate3D: Open-Vocabulary Auto-Labeling System for … | available | `Fudan-ProjectTitan/OpenAnnotate3D` | arXiv (scan) | cloned |
+| PCB-RandNet: Rethinking Random Sampling for LiDAR Semantic … | available | `huixiancheng/PCB-RandNet` | arXiv (scan) | cloned |
+| Probabilistic 3D Multi-Object Cooperative Tracking for … | available | `eddyhkchiu/DMSTrack` | arXiv (scan) | cloned |
+| Quadcopter Trajectory Time Minimization and Robust … | available | `Zhefan-Xu/CERLAB-UAV-Autonomy` | GitHub search (checked by hand) | cloned |
+| RB5 Low-Cost Explorer: Implementing Autonomous Long-Term … | available | `adamseew/rb5` | GitHub search (checked by hand) | cloned |
+| RIC: Rotate-Inpaint-Complete for Generalizable Scene … | available | `submagr/RIC` | GitHub search (checked by hand) | cloned |
+| Risk-aware Control for Robots with Non-Gaussian Belief … | available | `mattivahs/pfcbf_ros2` | arXiv (by hand) | cloned |
+| SPOTS: Stable Placement of Objects with Reasoning in … | available | `joonhyung-lee/spots` | GitHub search (checked by hand) | cloned |
+| STARK: A Unified Framework for Strongly Coupled Simulation … | available | `InteractiveComputerGraphics/stark` | GitHub search (checked by hand) | cloned |
+| Scalable Multi-Robot Collaboration with Large Language … | available | `yongchao98/multi-agent-framework` | arXiv (by hand) | cloned |
+| Statler: State-Maintaining Language Models for Embodied … | available | `ripl/statler` | arXiv (scan) | cloned |
+| The New Dexterity Modular, Dexterous, Anthropomorphic, … | available | `newdexterity/Open-Biomanual-Manipulation-System` | GitHub search (checked by hand) | cloned |
+| Tree-based Representation of Locally Shortest Paths for 2D … | available | `ZJUTongYang/raystar` | GitHub search (checked by hand) | cloned |
+| Uncertainty-aware hybrid paradigm of nonlinear MPC and … | available | `FARAZLOTFI/offroad_autonomous_navigation` | arXiv (by hand) | cloned |
+| Waverider: Leveraging Hierarchical, Multi-Resolution Maps … | available | `ethz-asl/waverider` | GitHub search (checked by hand) | cloned |
+| nvblox: GPU-Accelerated Incremental Signed Distance Field … | available | `nvidia-isaac/nvblox` | arXiv (scan) | cloned |
+| APACE: Agile and Perception-aware Trajectory Generation … | promised | `HKUST-Aerial-Robotics/APACE` | GitHub search (checked by hand) | cloned |
+| Air Bumper: A Collision Detection and Reaction Framework … | promised | `ryrobotics/air_bumper` | arXiv (by hand) | cloned |
+| C2FDrone: Coarse-to-Fine Drone-to-Drone Detection using … | promised | `sairamrebbapragada/C2FDrone` | GitHub search (checked by hand) | cloned |
+| CURL-MAP: Continuous Mapping and Positioning with CURL … | promised | `SenseRoboticsLab/CURL-MAP` | GitHub search (checked by hand) | cloned |
+| Camera Relocalization in Shadow-free Neural Radiance Fields | promised | `hnrna/ShadowfreeNeRF-CameraReloc` | arXiv (by hand) | cloned |
+| Chasing Day and Night: Towards Robust and Efficient … | promised | `AndyCao1125/EOLO` | arXiv (by hand) | cloned |
+| FC-Planner: A Skeleton-guided Planning Framework for Fast … | promised | `HKUST-Aerial-Robotics/FC-Planner` | arXiv (scan) | cloned |
 | MMAUD: A Comprehensive Multi-Modal Anti-UAV Dataset for … | promised | `ntuaris/MMAUD` | arXiv (scan) | **not found** |
-| Observation Time Difference: an Online Dynamic Objects … | promised | `NEU-REAL/OTD` | GitHub search (checked by hand) | not cloned |
-| RCM-Fusion: Radar-Camera Multi-Level Fusion for 3D Object … | promised | `mjseong0414/RCM-Fusion` | GitHub search (checked by hand) | not cloned |
-| Real-time Whole-body Motion Planning for Mobile … | promised | `Robotics-STAR-Lab/REMANI-Planner` | GitHub search (checked by hand) | not cloned |
-| RoboKeyGen: Robot Pose and Joint Angles Estimation via … | promised | `Nimolty/RoboKeyGen` | arXiv (by hand) | not cloned |
-| Robust Collaborative Perception without External … | promised | `MediaBrain-SJTU/FreeAlign` | arXiv (scan) | not cloned |
+| Observation Time Difference: an Online Dynamic Objects … | promised | `NEU-REAL/OTD` | GitHub search (checked by hand) | cloned |
+| RCM-Fusion: Radar-Camera Multi-Level Fusion for 3D Object … | promised | `mjseong0414/RCM-Fusion` | GitHub search (checked by hand) | cloned |
+| Real-time Whole-body Motion Planning for Mobile … | promised | `Robotics-STAR-Lab/REMANI-Planner` | GitHub search (checked by hand) | cloned |
+| RoboKeyGen: Robot Pose and Joint Angles Estimation via … | promised | `Nimolty/RoboKeyGen` | arXiv (by hand) | cloned |
+| Robust Collaborative Perception without External … | promised | `MediaBrain-SJTU/FreeAlign` | arXiv (scan) | cloned |
 
 ## Files
 

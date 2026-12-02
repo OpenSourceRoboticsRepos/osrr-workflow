@@ -32,4 +32,6 @@ ROS_MANUAL = {
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.
 ROS_VERSION = {
+    'uzh-rpg__rpg_ig_active_reconstruction': 'ROS1',  # tested with ROS Indigo (reviewed 2026-12-02)
+    'team-vigir__flexbe_behavior_engine': 'ROS1',  # this repository is the ROS 1 version; ROS 2 FlexBE is a separate repository (reviewed 2026-12-02)
 }

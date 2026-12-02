@@ -185,12 +185,13 @@ papers only, so that those stay comparable with the other folders.
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
 `pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned**
-(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only cloned
-repositories and were written before these links were added. Links from the GitHub search
-(`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: the
-repository has the paper's title in its README or description and is tied to an author, and each was
-checked by hand; they are counted apart from the authors' own links.
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links.
 
 | | Papers |
 |---|---|
@@ -198,28 +199,28 @@ checked by hand; they are counted apart from the authors' own links.
 | `available` papers with a link from the GitHub search | 4 |
 | `promised` papers with a link from a PDF / the GitHub search | 1 / 0 |
 | `available` papers with a repository link now (all sources) | 159 of 173 |
-| … cloned and inspected | 142 |
-| … linked, not cloned | 12 |
+| … cloned and inspected | 154 |
+| … linked, not cloned | 0 |
 | … repository not found | 5 |
-| Cloned `available` repositories with Docker in the README | 13 of 142 |
-| … that need ROS (README) | 20 of 142 |
+| Cloned `available` repositories with Docker in the README | 16 of 154 |
+| … that need ROS (README) | 22 of 154 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
-| 3D VSG: Long-term Semantic Scene Change Prediction through … | available | `ethz-asl/3d_vsg` | arXiv (by hand) | not cloned |
-| A Graph-Based Optimization Framework for Hand-Eye … | available | `https://bitbucket.org/freelist/gm_handeye` | arXiv (scan) | not cloned |
-| AIMY: An Open-source Table Tennis Ball Launcher for … | available | `intelligent-soft-robots/aimy_target_shooting` | GitHub search (checked by hand) | not cloned |
-| AMSwarm: An Alternating Minimization Approach for Safe … | available | `utiasDSL/AMSwarm` | arXiv (scan) | not cloned |
-| COVINS-G: A Generic Back-end for Collaborative … | available | `v4rl-ucy/covins` | GitHub search (checked by hand) | not cloned |
+| 3D VSG: Long-term Semantic Scene Change Prediction through … | available | `ethz-asl/3d_vsg` | arXiv (by hand) | cloned |
+| A Graph-Based Optimization Framework for Hand-Eye … | available | `https://bitbucket.org/freelist/gm_handeye` | arXiv (scan) | cloned |
+| AIMY: An Open-source Table Tennis Ball Launcher for … | available | `intelligent-soft-robots/aimy_target_shooting` | GitHub search (checked by hand) | cloned |
+| AMSwarm: An Alternating Minimization Approach for Safe … | available | `utiasDSL/AMSwarm` | arXiv (scan) | cloned |
+| COVINS-G: A Generic Back-end for Collaborative … | available | `v4rl-ucy/covins` | GitHub search (checked by hand) | cloned |
 | Chronos and CRS: Design of a miniature car-like robot and … | available | `https://gitlab.ethz.ch/ics/crs` | arXiv (by hand) | **not found** |
-| Continuous-Time Gaussian Process Motion-Compensation for … | available | `UTS-CAS/gp_comet` | arXiv (by hand) | not cloned |
-| Data-driven Loop Closure Detection in Bathymetric Point … | available | `tjr16/bathy_nn_learning` | GitHub search (checked by hand) | not cloned |
-| Differentiable Collision Detection for a Set of Convex … | available | `kevin-tracy/DifferentiableCollisions.jl` | arXiv (scan) | not cloned |
-| General, Single-shot, Target-less, and Automatic … | available | `koide3/direct_visual_lidar_calibration` | arXiv (scan) | not cloned |
-| Model-Agnostic Multi-Agent Perception Framework | available | `DerrickXuNu/model_anostic` | arXiv (scan) | not cloned |
-| The Sum of Its Parts: Visual Part Segmentation for … | available | `utiasSTARS/inertial-identification-with-part-segmentation` | arXiv (by hand) | not cloned |
-| Using Registration with Fourier-SOFT in 2D (FS2D) for … | available | `constructor-robotics/fourier-soft-2d` | GitHub search (checked by hand) | not cloned |
-| StereoPose: Category-Level 6D Transparent Object Pose … | promised | `leo94-hk/StereoPose` | arXiv (by hand) | not cloned |
+| Continuous-Time Gaussian Process Motion-Compensation for … | available | `UTS-CAS/gp_comet` | arXiv (by hand) | cloned |
+| Data-driven Loop Closure Detection in Bathymetric Point … | available | `tjr16/bathy_nn_learning` | GitHub search (checked by hand) | cloned |
+| Differentiable Collision Detection for a Set of Convex … | available | `kevin-tracy/DifferentiableCollisions.jl` | arXiv (scan) | cloned |
+| General, Single-shot, Target-less, and Automatic … | available | `koide3/direct_visual_lidar_calibration` | arXiv (scan) | cloned |
+| Model-Agnostic Multi-Agent Perception Framework | available | `DerrickXuNu/model_anostic` | arXiv (scan) | cloned |
+| The Sum of Its Parts: Visual Part Segmentation for … | available | `utiasSTARS/inertial-identification-with-part-segmentation` | arXiv (by hand) | cloned |
+| Using Registration with Fourier-SOFT in 2D (FS2D) for … | available | `constructor-robotics/fourier-soft-2d` | GitHub search (checked by hand) | cloned |
+| StereoPose: Category-Level 6D Transparent Object Pose … | promised | `leo94-hk/StereoPose` | arXiv (by hand) | cloned |
 
 ## Files
 

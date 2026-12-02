@@ -34,6 +34,8 @@ ROS_MANUAL = {
     'MaverickPeter__DiSCO-pytorch': 'optional', # "If you want to integrate it into ROS"
     'ZJU-Robotics-Lab__CICT': 'data',           # ROS wrapper only to record and read sensor rosbags
     'birlrobotics__rlkit_autotune': 'no',       # 'ros' is a git branch name
+    'aau-cns__mars_lib': 'optional',  # middleware-independent library; the ROS wrapper is a separate repository (mars_ros) (reviewed 2026-12-02)
+    'weigao95__kPAM': 'optional',  # the ROS bindings are separate repositories used as submodules of spartan (reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.

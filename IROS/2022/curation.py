@@ -42,8 +42,11 @@ ROS_MANUAL = {
     'CMURoboTouch__Taxim': 'data',  # optional ROS usb-cam driver only to collect tactile images
     'versatran01__dso': 'no',  # "to use DSO interactively without ROS"
     'url-kaist__patchwork-plusplus': 'optional',  # C++/Python library; ROS 2 is one of three example front ends
+    'BenBurgessLimerick__DGBench': 'optional',  # an optional ROS control node (reviewed 2026-12-02)
+    'xuhao1__TaichiSLAM': 'optional',  # ROS node optional; the demo "does not require ROS" (reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.
 ROS_VERSION = {
+    'fourier-scan-matcher__fsm-lidar-odometry': 'ROS2',  # now a ROS 2 package; ROS 1 is an older version (reviewed 2026-12-02)
 }

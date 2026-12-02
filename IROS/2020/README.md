@@ -121,12 +121,13 @@ No repository uses or mentions pixi.
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
 `pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned**
-(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only cloned
-repositories and were written before these links were added. Links from the GitHub search
-(`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: the
-repository has the paper's title in its README or description and is tied to an author, and each was
-checked by hand; they are counted apart from the authors' own links.
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links.
 
 | | Papers |
 |---|---|
@@ -134,27 +135,27 @@ checked by hand; they are counted apart from the authors' own links.
 | `available` papers with a link from the GitHub search | 4 |
 | `promised` papers with a link from a PDF / the GitHub search | 1 / 3 |
 | `available` papers with a repository link now (all sources) | 38 of 48 |
-| … cloned and inspected | 29 |
-| … linked, not cloned | 9 |
+| … cloned and inspected | 38 |
+| … linked, not cloned | 0 |
 | … repository not found | 0 |
-| Cloned `available` repositories with Docker in the README | 2 of 29 |
-| … that need ROS (README) | 4 of 29 |
+| Cloned `available` repositories with Docker in the README | 2 of 38 |
+| … that need ROS (README) | 7 of 38 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
-| AutoLay: Benchmarking amodal layout estimation for … | available | `manila95/AutoLay` | GitHub search (checked by hand) | not cloned |
-| BARK: Open Behavior Benchmarking in Multi-Agent Environments | available | `bark-simulator/bark` | GitHub search (checked by hand) | not cloned |
-| Crop Height and Plot Estimation for Phenotyping from … | available | `hsd1121/PointCloudProcessing` | arXiv (scan) | not cloned |
-| DR-SPAAM: A Spatial-Attention and Auto-regressive Model … | available | `RWTHVision/2D_lidar_person_detection` | GitHub search (checked by hand) | not cloned |
-| DeepURL: Deep Pose Estimation Framework for Underwater … | available | `joshi-bharat/deep_underwater_localization` | arXiv (scan) | not cloned |
-| HouseExpo: A Large-scale 2D Indoor Layout Dataset for … | available | `TeaganLi/HouseExpo` | arXiv (scan) | not cloned |
-| The Pluggable Distributed Resource Allocator (PDRA): a … | available | `nasa/mosaic` | arXiv (scan) | not cloned |
-| UWB-based System for UAV Localization in GNSS-Denied … | available | `TIERS/uwb-drone-dataset` | GitHub search (checked by hand) | not cloned |
-| robo-gym – An Open Source Toolkit for Distributed Deep … | available | `jr-robotics/robo-gym` | arXiv (by hand) | not cloned |
-| A decentralized framework for simultaneous calibration, … | promised | `hku-mars/lidar_car_platfrom` | arXiv (scan) | not cloned |
-| CLOCs: Camera-LiDAR Object Candidates Fusion for 3D Object … | promised | `pangsu0613/CLOCs` | GitHub search (checked by hand) | not cloned |
-| Design and Experiments with LoCO AUV: A Low Cost … | promised | `LoCO-AUV/loco_config` | GitHub search (checked by hand) | not cloned |
-| UAV-AdNet: Unsupervised Anomaly Detection using Deep … | promised | `bozcani/UAV-AdNet` | GitHub search (checked by hand) | not cloned |
+| AutoLay: Benchmarking amodal layout estimation for … | available | `manila95/AutoLay` | GitHub search (checked by hand) | cloned |
+| BARK: Open Behavior Benchmarking in Multi-Agent Environments | available | `bark-simulator/bark` | GitHub search (checked by hand) | cloned |
+| Crop Height and Plot Estimation for Phenotyping from … | available | `hsd1121/PointCloudProcessing` | arXiv (scan) | cloned |
+| DR-SPAAM: A Spatial-Attention and Auto-regressive Model … | available | `RWTHVision/2D_lidar_person_detection` | GitHub search (checked by hand) | cloned |
+| DeepURL: Deep Pose Estimation Framework for Underwater … | available | `joshi-bharat/deep_underwater_localization` | arXiv (scan) | cloned |
+| HouseExpo: A Large-scale 2D Indoor Layout Dataset for … | available | `TeaganLi/HouseExpo` | arXiv (scan) | cloned |
+| The Pluggable Distributed Resource Allocator (PDRA): a … | available | `nasa/mosaic` | arXiv (scan) | cloned |
+| UWB-based System for UAV Localization in GNSS-Denied … | available | `TIERS/uwb-drone-dataset` | GitHub search (checked by hand) | cloned |
+| robo-gym – An Open Source Toolkit for Distributed Deep … | available | `jr-robotics/robo-gym` | arXiv (by hand) | cloned |
+| A decentralized framework for simultaneous calibration, … | promised | `hku-mars/lidar_car_platfrom` | arXiv (scan) | cloned |
+| CLOCs: Camera-LiDAR Object Candidates Fusion for 3D Object … | promised | `pangsu0613/CLOCs` | GitHub search (checked by hand) | cloned |
+| Design and Experiments with LoCO AUV: A Low Cost … | promised | `LoCO-AUV/loco_config` | GitHub search (checked by hand) | cloned |
+| UAV-AdNet: Unsupervised Anomaly Detection using Deep … | promised | `bozcani/UAV-AdNet` | GitHub search (checked by hand) | cloned |
 
 ## Files
 

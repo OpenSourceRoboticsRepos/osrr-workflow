@@ -131,12 +131,13 @@ No repository uses or mentions pixi.
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
 `pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned**
-(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only cloned
-repositories and were written before these links were added. Links from the GitHub search
-(`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: the
-repository has the paper's title in its README or description and is tied to an author, and each was
-checked by hand; they are counted apart from the authors' own links.
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links.
 
 | | Papers |
 |---|---|
@@ -144,24 +145,24 @@ checked by hand; they are counted apart from the authors' own links.
 | `available` papers with a link from the GitHub search | 6 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 0 |
 | `available` papers with a repository link now (all sources) | 27 of 39 |
-| … cloned and inspected | 21 |
-| … linked, not cloned | 6 |
+| … cloned and inspected | 27 |
+| … linked, not cloned | 0 |
 | … repository not found | 0 |
-| Cloned `available` repositories with Docker in the README | 4 of 21 |
-| … that need ROS (README) | 9 of 21 |
+| Cloned `available` repositories with Docker in the README | 4 of 27 |
+| … that need ROS (README) | 11 of 27 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
 | A Maximum Likelihood Approach to Extract Finite Planes … | available | `acschaefer/ppe` | arXiv (by hand) | cloned |
-| ATLAS FaST: Fast and Simple Scheduled TDOA for Reliable … | available | `tudo-cni-atlas/atlas_rtls` | GitHub search (checked by hand) | not cloned |
-| Beyond Point Clouds: Fisher Information Field for Active … | available | `uzh-rpg/rpg_information_field` | GitHub search (checked by hand) | not cloned |
+| ATLAS FaST: Fast and Simple Scheduled TDOA for Reliable … | available | `tudo-cni-atlas/atlas_rtls` | GitHub search (checked by hand) | cloned |
+| Beyond Point Clouds: Fisher Information Field for Active … | available | `uzh-rpg/rpg_information_field` | GitHub search (checked by hand) | cloned |
 | Bonnet: An Open-Source Training and Deployment Framework … | available | `PRBonn/bonnet` | arXiv (scan) | cloned |
 | Critically fast pick-and-place with suction cups | available | `hungpham2511/rapid-transport` | arXiv (by hand) | cloned |
 | Flappy Hummingbird: An Open Source Dynamic Simulation of … | available | `purdue-biorobotics/flappy` | arXiv (scan) | cloned |
-| GPS-Denied UAV Localization using Pre-existing Satellite … | available | `hmgoforth/gps-denied-uav-localization` | GitHub search (checked by hand) | not cloned |
-| Generative Deformation: Procedural Perforation for Elastic … | available | `ShaneTransue/generative_deformation` | GitHub search (checked by hand) | not cloned |
-| Pavilion: Bridging Photo-Realism and Robotics | available | `ProfFan/UnrealOpticalFlowDemo` | GitHub search (checked by hand) | not cloned |
-| RESLAM: A real-time robust edge-based SLAM system | available | `fabianschenk/RESLAM` | GitHub search (checked by hand) | not cloned |
+| GPS-Denied UAV Localization using Pre-existing Satellite … | available | `hmgoforth/gps-denied-uav-localization` | GitHub search (checked by hand) | cloned |
+| Generative Deformation: Procedural Perforation for Elastic … | available | `ShaneTransue/generative_deformation` | GitHub search (checked by hand) | cloned |
+| Pavilion: Bridging Photo-Realism and Robotics | available | `ProfFan/UnrealOpticalFlowDemo` | GitHub search (checked by hand) | cloned |
+| RESLAM: A real-time robust edge-based SLAM system | available | `fabianschenk/RESLAM` | GitHub search (checked by hand) | cloned |
 | Real-time Scalable Dense Surfel Mapping | available | `HKUST-Aerial-Robotics/DenseSurfelMapping` | arXiv (scan) | cloned |
 | Stair Climbing Stabilization of the HRP-4 Humanoid Robot … | available | `stephane-caron/lipm_walking_controller` | arXiv (by hand) | cloned |
 | The Phoenix Drone: An Open-Source Dual-Rotor Tail-Sitter … | available | `utiasSTARS/PhoenixDrone` | arXiv (scan) | cloned |

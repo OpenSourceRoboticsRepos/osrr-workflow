@@ -25,6 +25,8 @@ DOCKER_MANUAL = {
 # Repo folder -> readme_ros, from a manual review of every README matching ROS.
 ROS_MANUAL = {
     'nqanh__affordance-net': 'optional',           # ROS Indigo/rospy only for the live depth-camera demo
+    'andyzeng__arc-robot-vision': 'no',  # ROS only in the full system, "outside the scope of this repository" (reviewed 2026-12-02)
+    'PRBonn__fast_change_detection': 'no',  # catkin only as a build tool (installed with apt), no ROS (reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.

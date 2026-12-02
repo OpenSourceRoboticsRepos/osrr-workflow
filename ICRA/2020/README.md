@@ -157,12 +157,13 @@ papers only, so that those stay comparable with the other folders.
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
 `pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned**
-(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only cloned
-repositories and were written before these links were added. Links from the GitHub search
-(`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: the
-repository has the paper's title in its README or description and is tied to an author, and each was
-checked by hand; they are counted apart from the authors' own links.
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links.
 
 | | Papers |
 |---|---|
@@ -170,16 +171,16 @@ checked by hand; they are counted apart from the authors' own links.
 | `available` papers with a link from the GitHub search | 3 |
 | `promised` papers with a link from a PDF / the GitHub search | 1 / 0 |
 | `available` papers with a repository link now (all sources) | 30 of 38 |
-| … cloned and inspected | 26 |
-| … linked, not cloned | 3 |
+| … cloned and inspected | 29 |
+| … linked, not cloned | 0 |
 | … repository not found | 1 |
-| Cloned `available` repositories with Docker in the README | 2 of 26 |
-| … that need ROS (README) | 4 of 26 |
+| Cloned `available` repositories with Docker in the README | 2 of 29 |
+| … that need ROS (README) | 5 of 29 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
 | Assistive Gym: A Physics Simulation Framework for … | available | `Healthcare-Robotics/assistive-gym` | arXiv (scan) | cloned |
-| Automatic tool for Gazebo world construction: from a … | available | `Forrest-Z/LIRS-WCT` | GitHub search (checked by hand) | not cloned |
+| Automatic tool for Gazebo world construction: from a … | available | `Forrest-Z/LIRS-WCT` | GitHub search (checked by hand) | cloned |
 | BatVision: Learning to See 3D Spatial Layout with Two Ears | available | `SaschaHornauer/Batvision` | arXiv (scan) | cloned |
 | Camera-to-Robot Pose Estimation from a Single Image | available | `NVlabs/DREAM` | arXiv (by hand) | cloned |
 | Crocoddyl: An Efficient and Versatile Framework for … | available | `loco-3d/crocoddyl` | arXiv (by hand) | cloned |
@@ -188,8 +189,8 @@ checked by hand; they are counted apart from the authors' own links.
 | Human-like Planning for Reaching in Cluttered Environments | available | `m-hasan-n/hlp` | arXiv (scan) | cloned |
 | Inverse Kinematics for Serial Kinematic Chains via Sum of … | available | `utiasSTARS/sos-ik` | arXiv (scan) | cloned |
 | Kimera: an Open-Source Library for Real-Time … | available | `MIT-SPARK/Kimera` | arXiv (scan) | cloned |
-| Loam livox: A fast, robust, high-precision LiDAR odometry … | available | `hku-mars/loam_livox` | GitHub search (checked by hand) | not cloned |
-| OpenVINS: A Research Platform for Visual-Inertial Estimation | available | `rpng/open_vins` | GitHub search (checked by hand) | not cloned |
+| Loam livox: A fast, robust, high-precision LiDAR odometry … | available | `hku-mars/loam_livox` | GitHub search (checked by hand) | cloned |
+| OpenVINS: A Research Platform for Visual-Inertial Estimation | available | `rpng/open_vins` | GitHub search (checked by hand) | cloned |
 | Visual Odometry Revisited: What Should Be Learnt? | available | `Huangying-Zhan/DF-VO` | arXiv (by hand) | cloned |
 | Visual Servoing-based Navigation for Monitoring Row-Crop … | available | `PRBonn/visual-crop-row-navigation` | arXiv (scan) | cloned |
 | Robust Real-time UAV Replanning Using Guided … | promised | `HKUST-Aerial-Robotics/Fast-Planner` | arXiv (by hand) | cloned |

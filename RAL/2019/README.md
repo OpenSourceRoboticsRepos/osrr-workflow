@@ -109,12 +109,13 @@ No repository uses or mentions pixi.
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
 `pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). Since 2026-12-01 new repositories are linked and forked but **not cloned**
-(`not_cloned`), so their Docker, ROS and pixi columns are empty; the tables above count only cloned
-repositories and were written before these links were added. Links from the GitHub search
-(`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: the
-repository has the paper's title in its README or description and is tied to an author, and each was
-checked by hand; they are counted apart from the authors' own links.
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links.
 
 | | Papers |
 |---|---|
@@ -122,24 +123,24 @@ checked by hand; they are counted apart from the authors' own links.
 | `available` papers with a link from the GitHub search | 4 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 1 |
 | `available` papers with a repository link now (all sources) | 15 of 22 |
-| … cloned and inspected | 6 |
-| … linked, not cloned | 9 |
+| … cloned and inspected | 15 |
+| … linked, not cloned | 0 |
 | … repository not found | 0 |
-| Cloned `available` repositories with Docker in the README | 1 of 6 |
-| … that need ROS (README) | 2 of 6 |
+| Cloned `available` repositories with Docker in the README | 2 of 15 |
+| … that need ROS (README) | 3 of 15 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
-| A Convex Optimization-Based Dynamic Model Identification … | available | `WPI-AIM/dvrk_dynamics_identification` | GitHub search (checked by hand) | not cloned |
-| AgriColMap: Aerial-Ground Collaborative 3D Mapping for … | available | `cirpote/AgriColMap` | GitHub search (checked by hand) | not cloned |
-| Automatic Multi-Sensor Extrinsic Calibration For Mobile … | available | `dzunigan/robot_autocalibration` | arXiv (by hand) | not cloned |
-| Collaborative Visual SLAM Using Compressed Feature Exchange | available | `d-vo/collab_orb_slam2` | GitHub search (checked by hand) | not cloned |
-| ConFusion: Sensor Fusion for Complex Robotic Systems Using … | available | `https://bitbucket.org/tsandy/confusion` | arXiv (scan) | not cloned |
-| MAVNet: An Effective Semantic Segmentation Micro-Network … | available | `tynguyen/MAVNet` | arXiv (scan) | not cloned |
-| Multi-Process Fusion: Visual Place Recognition Using … | available | `StephenHausler/Multi-Process-Fusion` | arXiv (scan) | not cloned |
-| Safe Trajectory Generation for Complex Urban Environments … | available | `HKUST-Aerial-Robotics/spatiotemporal_semantic_corridor` | arXiv (scan) | not cloned |
-| WSRender: A Workspace Analysis and Visualization Toolbox … | available | `HamlynRobotics/WSRender_V0.0` | GitHub search (checked by hand) | not cloned |
-| VIMO: Simultaneous Visual Inertial Model-Based Odometry … | promised | `uzh-rpg/vimo` | GitHub search (checked by hand) | not cloned |
+| A Convex Optimization-Based Dynamic Model Identification … | available | `WPI-AIM/dvrk_dynamics_identification` | GitHub search (checked by hand) | cloned |
+| AgriColMap: Aerial-Ground Collaborative 3D Mapping for … | available | `cirpote/AgriColMap` | GitHub search (checked by hand) | cloned |
+| Automatic Multi-Sensor Extrinsic Calibration For Mobile … | available | `dzunigan/robot_autocalibration` | arXiv (by hand) | cloned |
+| Collaborative Visual SLAM Using Compressed Feature Exchange | available | `d-vo/collab_orb_slam2` | GitHub search (checked by hand) | cloned |
+| ConFusion: Sensor Fusion for Complex Robotic Systems Using … | available | `https://bitbucket.org/tsandy/confusion` | arXiv (scan) | cloned |
+| MAVNet: An Effective Semantic Segmentation Micro-Network … | available | `tynguyen/MAVNet` | arXiv (scan) | cloned |
+| Multi-Process Fusion: Visual Place Recognition Using … | available | `StephenHausler/Multi-Process-Fusion` | arXiv (scan) | cloned |
+| Safe Trajectory Generation for Complex Urban Environments … | available | `HKUST-Aerial-Robotics/spatiotemporal_semantic_corridor` | arXiv (scan) | cloned |
+| WSRender: A Workspace Analysis and Visualization Toolbox … | available | `HamlynRobotics/WSRender_V0.0` | GitHub search (checked by hand) | cloned |
+| VIMO: Simultaneous Visual Inertial Model-Based Odometry … | promised | `uzh-rpg/vimo` | GitHub search (checked by hand) | cloned |
 
 ## Files
 

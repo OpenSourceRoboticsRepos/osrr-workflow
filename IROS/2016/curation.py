@@ -29,6 +29,8 @@ DOCKER_MANUAL = {
 
 # Repo folder -> readme_ros, from a manual review of every README matching ROS.
 ROS_MANUAL = {
+    'kylewray__epic': 'no',  # ROS support only planned ("intends to support ... ROS") (reviewed 2026-12-02)
+    'darwinlau__CASPR': 'optional',  # ROS only to visualise models in RViz (CASPR-RViz) (reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.
