@@ -122,9 +122,11 @@ def best(cands, website='', title=''):
 
 def main():
     k = pd.read_csv(CSV)
-    if 'code_url_source' in k:  # undo an earlier run of this step (and of step 2b, which runs after it)
-        k.loc[k.code_url_source.isin(['website', 'pdf']), 'code_url'] = None
+    if 'code_url_source' in k:  # undo an earlier run of this step (and of steps 2b and 2c, which run after it)
+        k.loc[k.code_url_source.isin(['website', 'pdf', 'github_search']), 'code_url'] = None
     k['code_url_source'] = k['code_url'].notna().map({True: 'abstract', False: ''})
+    if 'code_status' in k:  # step 1b's page_code rows keep their source (their link is from the project page)
+        k.loc[k.code_status == 'page_code', 'code_url_source'] = 'project_page'
     a = k[(k.code_status == 'available') & k.code_url.isna()]
     unspace = lambda t: re.sub(r'(sites\.google\.com/)\s+', r'\1', t)  # PDF extraction: 'sites.google.com/ view/x'
     VIDEO = re.compile(r'(youtu\.be|youtube\.com|vimeo\.com|bilibili\.com)\b', re.I)  # videos are not project pages

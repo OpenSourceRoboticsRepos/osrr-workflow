@@ -110,7 +110,7 @@ Dockerfiles) and `no` for 11.
 
 No repository uses or mentions pixi.
 
-## Repositories found in PDFs and by GitHub search (2026-12-01)
+## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
 
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
@@ -121,13 +121,17 @@ inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overr
 include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
 are **not given by the paper**: the repository has the paper's title in its README or description
 and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
-links.
+links. Papers with code status `page_code` (since 2026-12-02) say nothing about code in their
+abstract but link a project page that links the paper's own repository
+(`pipeline/find_page_code.py`, checked by hand, list in `page_code.csv`); they are counted apart
+from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
 | `available` papers with a link from a PDF | 3 (arXiv 3, IEEE PDF 0) |
 | `available` papers with a link from the GitHub search | 6 |
 | `promised` papers with a link from a PDF / the GitHub search | 1 / 0 |
+| `page_code` papers (code only on the project page) | 3 (2 cloned) |
 | `available` papers with a repository link now (all sources) | 22 of 29 |
 | … cloned and inspected | 21 |
 | … linked, not cloned | 0 |
@@ -146,6 +150,9 @@ links.
 | ReFusion: 3D Reconstruction in Dynamic Environments for … | available | `PRBonn/refusion` | arXiv (scan) | cloned |
 | The CoSTAR Block Stacking Dataset: Learning with Workspace … | available | `jhu-lcsr/costar_plan` | GitHub search (checked by hand) | cloned |
 | Towards Autonomous Industrial-Scale Bathymetric Surveying | available | `ignaciotb/bathymetric_slam` | GitHub search (checked by hand) | cloned |
+| Forecasting Time-to-Collision from Monocular Video: … | page_code | `aashi7/NearCollision` | project page (checked by hand) | cloned |
+| Sim-to-(Multi)-Real: Transfer of Low-Level Robust Control … | page_code | `amolchanov86/quad_sim2multireal` | project page (checked by hand) | cloned |
+| Variable Impedance Control in End-Effector Space: An … | page_code | `StanfordVL/vices` | project page (checked by hand) | **not found** |
 | EV-IMO: Motion Segmentation Dataset and Learning Pipeline … | promised | `better-flow/evimo` | arXiv (by hand) | cloned |
 
 ## Files

@@ -152,7 +152,7 @@ papers only, so that those stay comparable with the other folders.
 - No repository uses or mentions pixi.
 - `bayes-od-rc` is set to `planned` for Docker by hand (`DOCKER_MANUAL`): "In the future, I might provide a Docker container".
 
-## Repositories found in PDFs and by GitHub search (2026-12-01)
+## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
 
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
@@ -163,13 +163,17 @@ inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overr
 include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
 are **not given by the paper**: the repository has the paper's title in its README or description
 and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
-links.
+links. Papers with code status `page_code` (since 2026-12-02) say nothing about code in their
+abstract but link a project page that links the paper's own repository
+(`pipeline/find_page_code.py`, checked by hand, list in `page_code.csv`); they are counted apart
+from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
 | `available` papers with a link from a PDF | 11 (arXiv 10, IEEE PDF 1) |
 | `available` papers with a link from the GitHub search | 3 |
 | `promised` papers with a link from a PDF / the GitHub search | 1 / 0 |
+| `page_code` papers (code only on the project page) | 7 (7 cloned) |
 | `available` papers with a repository link now (all sources) | 30 of 38 |
 | … cloned and inspected | 29 |
 | … linked, not cloned | 0 |
@@ -193,6 +197,13 @@ links.
 | OpenVINS: A Research Platform for Visual-Inertial Estimation | available | `rpng/open_vins` | GitHub search (checked by hand) | cloned |
 | Visual Odometry Revisited: What Should Be Learnt? | available | `Huangying-Zhan/DF-VO` | arXiv (by hand) | cloned |
 | Visual Servoing-based Navigation for Monitoring Row-Crop … | available | `PRBonn/visual-crop-row-navigation` | arXiv (scan) | cloned |
+| 360SD-Net: 360° Stereo Depth Estimation with Learnable … | page_code | `albert100121/360SD-Net` | project page (checked by hand) | cloned |
+| Are We Ready for Service Robots? The OpenLORIS-Scene … | page_code | `lifelong-robotic-vision/OpenLORIS-Scene` | project page (checked by hand) | cloned |
+| Dex-Net AR: Distributed Deep Grasp Planning Using a … | page_code | `harryzhangOG/dexnet-ar` | project page (checked by hand) | cloned |
+| Learning Continuous 3D Reconstructions for Geometrically … | page_code | `mvandermerwe/PointSDF` | project page (checked by hand) | cloned |
+| Learning Rope Manipulation Policies Using Dense Object … | page_code | `priyasundaresan/rope-rendering` | project page (checked by hand) | cloned |
+| MulRan: Multimodal Range Dataset for Urban Place Recognition | page_code | `irapkaist/file_player_mulran` | project page (checked by hand) | cloned |
+| OpenLORIS-Object: A Robotic Vision Dataset and Benchmark … | page_code | `lifelong-robotic-vision/OpenLORIS-Object` | project page (checked by hand) | cloned |
 | Robust Real-time UAV Replanning Using Guided … | promised | `HKUST-Aerial-Robotics/Fast-Planner` | arXiv (by hand) | cloned |
 
 ## Files

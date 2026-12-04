@@ -171,7 +171,7 @@ papers only, so that those stay comparable with the other folders.
 - No repository uses or mentions pixi.
 - Set by hand: `EgoLoc` is `no` for Docker (`DOCKER_MANUAL`: only an `AM_I_DOCKER` environment variable); `RGBTrack` is `no` for ROS (it only points to Isaac ROS for a ROS version) and `GeoFlowSlam` is `optional` ("ROS (optional)" examples inherited from ORB-SLAM3) (`ROS_MANUAL`).
 
-## Repositories found in PDFs and by GitHub search (2026-12-01)
+## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
 
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
@@ -182,13 +182,17 @@ inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overr
 include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
 are **not given by the paper**: the repository has the paper's title in its README or description
 and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
-links.
+links. Papers with code status `page_code` (since 2026-12-02) say nothing about code in their
+abstract but link a project page that links the paper's own repository
+(`pipeline/find_page_code.py`, checked by hand, list in `page_code.csv`); they are counted apart
+from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
 | `available` papers with a link from a PDF | 21 (arXiv 21, IEEE PDF 0) |
 | `available` papers with a link from the GitHub search | 14 |
 | `promised` papers with a link from a PDF / the GitHub search | 8 / 6 |
+| `page_code` papers (code only on the project page) | 59 (58 cloned) |
 | `available` papers with a repository link now (all sources) | 286 of 314 |
 | … cloned and inspected | 282 |
 | … linked, not cloned | 0 |
@@ -233,6 +237,65 @@ links.
 | The Duke Humanoid: Design and Control for Energy-Efficient … | available | `generalroboticslab/DukeHumanoidv1` | GitHub search (checked by hand) | cloned |
 | Towards Robust Sensor-Fusion Ground SLAM: A Comprehensive … | available | `SJTU-ViSYS/Ground-Fusion` | GitHub search (checked by hand) | cloned |
 | Transformer-Based Spatio-Temporal Association of Apple … | available | `Kantor-Lab/fruit_associator` | GitHub search (checked by hand) | cloned |
+| A Unified Framework to Learn Collision-Free … | page_code | `yhykid/loco-manipulation-AMP` | project page (checked by hand) | cloned |
+| Adaptive Visuo-Tactile Fusion with Predictive Force … | page_code | `kingchou007/adaptac-dex` | project page (checked by hand) | cloned |
+| Application of LLM Guided Reinforcement Learning in … | page_code | `MACSCLAB/LLM_MARL_FCCA` | project page (checked by hand) | cloned |
+| AssistantX: An LLM-Powered Proactive Assistant in … | page_code | `AssistantX-Agent/AssistantX` | project page (checked by hand) | cloned |
+| AugInsert: Learning Robust Visual-Force Policies via Data … | page_code | `RyangDiaz/auginsert` | project page (checked by hand) | cloned |
+| Bunny-VisionPro: Real-Time Bimanual Dexterous … | page_code | `Dingry/BunnyVisionPro` | project page (checked by hand) | cloned |
+| CCDP: Composition of Conditional Diffusion Policies with … | page_code | `HRI-EU/ccdp` | project page (checked by hand) | cloned |
+| CLGA: A Collaborative LLM Framework for Dynamic Goal … | page_code | `LHHHHHHY/CLGA-dataset` | project page (checked by hand) | cloned |
+| CSC-MPPI: A Novel Constrained MPPI Framework with DBSCAN … | page_code | `RCILab/RCI_cscmppi` | project page (checked by hand) | cloned |
+| ComDrive: Comfort-Oriented End-to-End Autonomous Driving | page_code | `jmwang0117/HE-Drive` | project page (checked by hand) | cloned |
+| ContactDexNet: Multi-fingered Robotic Hand Grasping in … | page_code | `leizhang-public/contact-dexnet` | project page (checked by hand) | cloned |
+| DEXTER-LLM: Dynamic and Explainable Coordination of … | page_code | `TCXM/DEXTER-LLM` | project page (checked by hand) | cloned |
+| DG16M: A Large-Scale Dataset for Dual-Arm Grasping with … | page_code | `DG16M/DG16M-dataset` | project page (checked by hand) | cloned |
+| Distilling 3D distinctive local descriptors for 6D pose … | page_code | `tev-fbk/dGeDi` | project page (checked by hand) | cloned |
+| Disturbance Observer-based Control Barrier Functions with … | page_code | `dvij542/RES-DOB-CBF` | project page (checked by hand) | cloned |
+| Dynamic Risk-Aware MPPI for Mobile Robots in Crowds via … | page_code | `tud-airlab/mppi-isaac` | project page (checked by hand) | cloned |
+| Elastic Motion Policy: An Adaptive Dynamical System for … | page_code | `penn-figueroa-lab/emp` | project page (checked by hand) | cloned |
+| Energy-Efficient Omnidirectional Locomotion for Wheeled … | page_code | `xu-yang16/wheeled-quadruped-sim2sim` | project page (checked by hand) | cloned |
+| FCRF: Flexible Constructivism Reflection for Long-Horizon … | page_code | `Mongoosesyf/FCRF` | project page (checked by hand) | cloned |
+| Failure Forecasting Boosts Robustness of Sim2Real Rhythmic … | page_code | `JaySparrow/rit` | project page (checked by hand) | cloned |
+| Free-form language-based robotic reasoning and grasping | page_code | `tev-fbk/FreeGrasp_code` | project page (checked by hand) | cloned |
+| FunGraph: Functionality Aware 3D Scene Graphs for … | page_code | `DennisRotondi/FunGraph` | project page (checked by hand) | cloned |
+| GRIP: A General Robotic Incremental Potential Contact … | page_code | `BeLl0o/GRIP_Dataset` | project page (checked by hand) | cloned |
+| GSplatLoc: Grounding Keypoint Descriptors into 3D Gaussian … | page_code | `be2rlab/gsplatloc` | project page (checked by hand) | cloned |
+| Gaussian Splatting with Reflectance Regularization for … | page_code | `med-air/GSR2` | project page (checked by hand) | cloned |
+| Generalizable Humanoid Manipulation with 3D Diffusion … | page_code | `YanjieZe/Humanoid-Teleoperation` | project page (checked by hand) | cloned |
+| GraspMAS: Zero-Shot Language-driven Grasp Detection with … | page_code | `Fsoft-AIC/GraspMAS` | project page (checked by hand) | cloned |
+| HannesImitation: Grasping with the Hannes Prosthetic Hand … | page_code | `hsp-iit/HannesImitation` | project page (checked by hand) | cloned |
+| Impact of Temporal Delay on Radar-Inertial Odometry | page_code | `StironjaVlaho/FGO-RIO-T` | project page (checked by hand) | cloned |
+| KGN-Pro: Keypoint-Based Grasp Prediction through … | page_code | `WaitDerek/KGN-Pro` | project page (checked by hand) | cloned |
+| LERa: Replanning with Visual Feedback in Instruction … | page_code | `AmpiroMax/LERa` | project page (checked by hand) | cloned |
+| Learning Generalizable Language-Conditioned Cloth … | page_code | `landert-elon/gen-cloth` | project page (checked by hand) | cloned |
+| Long-horizon Locomotion and Manipulation on a Quadrupedal … | page_code | `shihusi/LongHorizonRobot` | project page (checked by hand) | cloned |
+| MISCGrasp: Leveraging Multiple Integrated Scales and … | page_code | `Qingyu-Fan/MISCGrasp` | project page (checked by hand) | cloned |
+| MarineGym: A High-Performance Reinforcement Learning … | page_code | `Marine-RL/MarineGym` | project page (checked by hand) | cloned |
+| Measuring Uncertainty in Shape Completion to Improve Grasp … | page_code | `NunoDuarte/3DSGrasp` | project page (checked by hand) | cloned |
+| MetaFold: Language-Guided Multi-Category Garment Folding … | page_code | `NUS-LinS-Lab/MetaFold` | project page (checked by hand) | cloned |
+| Multi-UAV Formation Control with Static and Dynamic … | page_code | `thu-uav/multi-UAV-formation` | project page (checked by hand) | cloned |
+| Omni-Scan: Creating Visually-Accurate Digital Twin Object … | page_code | `TianshuangQiu/IHGS` | project page (checked by hand) | cloned |
+| OpenNav: Open-World Navigation with Multimodal Large … | page_code | `BIT-DYN/OpenGraph` | project page (checked by hand) | cloned |
+| OpenVox: Real-time Instance-level Open-vocabulary … | page_code | `BIT-DYN/OpenVox` | project page (checked by hand) | cloned |
+| PIPE Planner: Pathwise Information Gain with Map … | page_code | `castacks/pipe-planner` | project page (checked by hand) | cloned |
+| PhyGrasp: Generalizing Robotic Grasping with … | page_code | `dkguo/PhyGrasp` | project page (checked by hand) | cloned |
+| RAG-6DPose: Retrieval-Augmented 6D Pose Estimation via … | page_code | `SresserS/RAG-6DPose-code` | project page (checked by hand) | cloned |
+| Real-time Iteration Scheme for Diffusion Policy | page_code | `RTI-DP/rti-dp` | project page (checked by hand) | cloned |
+| Refer and Grasp: Vision-Language Guided Continuous … | page_code | `Soappyooo/RefGrasp` | project page (checked by hand) | cloned |
+| RoboEngine: Plug-and-Play Robot Data Augmentation with … | page_code | `michaelyuancb/roboengine` | project page (checked by hand) | cloned |
+| SENIOR: Efficient Query Selection and Preference-Guided … | page_code | `nihx9919/SENIOR` | project page (checked by hand) | cloned |
+| SeGMan: Sequential and Guided Manipulation Planner for … | page_code | `CankutBoraTuncer/SeGMan` | project page (checked by hand) | cloned |
+| Self-Supervised Geometry-Guided Initialization for Robust … | page_code | `Toyota/SGInit-VO` | project page (checked by hand) | cloned |
+| Sequential Multi-Object Grasping with One Dexterous Hand | page_code | `hesic73/SeqMultiGrasp` | project page (checked by hand) | cloned |
+| Socially-Aware Robot Navigation Enhanced by Bidirectional … | page_code | `bethalageetachandraraju/llm-social-navigation-bot` | project page (checked by hand) | cloned |
+| Space-Time Graphs of Convex Sets for Multi-Robot Motion … | page_code | `reso1/stgcs` | project page (checked by hand) | cloned |
+| Tendon-driven Grasper Design for Aerial Robot Perching on … | page_code | `AerialRoboticsGroup/tendon-driven-tree-perching` | project page (checked by hand) | **not found** |
+| VLM-Empowered Multi-Mode System for Efficient and Safe … | page_code | `chengsn1234/mars_navigation` | project page (checked by hand) | cloned |
+| VPOcc: Exploiting Vanishing Point for 3D Semantic … | page_code | `vision3d-lab/VPOcc` | project page (checked by hand) | cloned |
+| VerifyLLM: LLM-Based Pre-Execution Task Plan Verification … | page_code | `JohnSili/VerifyLLM` | project page (checked by hand) | cloned |
+| VibeCheck: Using Active Acoustic Tactile Sensing for … | page_code | `roamlab/acoustic-sensing-public` | project page (checked by hand) | cloned |
+| WMNav: Integrating Vision-Language Models into World … | page_code | `B0B8K1ng/WMNavigation` | project page (checked by hand) | cloned |
 | 3D-MoRe: Unified Modal-Contextual Reasoning for Embodied … | promised | `gaohan-cmd/3D-MoRe` | arXiv (by hand) | cloned |
 | AutoMisty: A Multi-Agent LLM Framework for Automated Code … | promised | `WangXiaoShawn/AutoMisty` | GitHub search (checked by hand) | cloned |
 | CushionCatch: A Compliant Catching Mechanism for Mobile … | promised | `bingjiechen-THU/CushionCatch` | arXiv (scan) | cloned |

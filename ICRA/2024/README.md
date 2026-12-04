@@ -169,7 +169,7 @@ papers only, so that those stay comparable with the other folders.
 - No repository uses or mentions pixi.
 - `MoPA` is set to `no` for ROS by hand (`ROS_MANUAL`): its "ROs" are rare objects.
 
-## Repositories found in PDFs and by GitHub search (2026-12-01)
+## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
 
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
@@ -180,13 +180,17 @@ inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overr
 include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
 are **not given by the paper**: the repository has the paper's title in its README or description
 and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
-links.
+links. Papers with code status `page_code` (since 2026-12-02) say nothing about code in their
+abstract but link a project page that links the paper's own repository
+(`pipeline/find_page_code.py`, checked by hand, list in `page_code.csv`); they are counted apart
+from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
 | `available` papers with a link from a PDF | 20 (arXiv 20, IEEE PDF 0) |
 | `available` papers with a link from the GitHub search | 14 |
 | `promised` papers with a link from a PDF / the GitHub search | 7 / 6 |
+| `page_code` papers (code only on the project page) | 56 (56 cloned) |
 | `available` papers with a repository link now (all sources) | 198 of 221 |
 | … cloned and inspected | 192 |
 | … linked, not cloned | 0 |
@@ -230,6 +234,62 @@ links.
 | Uncertainty-aware hybrid paradigm of nonlinear MPC and … | available | `FARAZLOTFI/offroad_autonomous_navigation` | arXiv (by hand) | cloned |
 | Waverider: Leveraging Hierarchical, Multi-Resolution Maps … | available | `ethz-asl/waverider` | GitHub search (checked by hand) | cloned |
 | nvblox: GPU-Accelerated Incremental Signed Distance Field … | available | `nvidia-isaac/nvblox` | arXiv (scan) | cloned |
+| A Collision-Aware Cable Grasping Method in Cluttered … | page_code | `leizhang-public/cg-cnn` | project page (checked by hand) | cloned |
+| ASAP: Automated Sequence Planning for Complex Robotic … | page_code | `yunshengtian/ASAP` | project page (checked by hand) | cloned |
+| ASGrasp: Generalizable Transparent Object Reconstruction … | page_code | `jun7-shi/ASGrasp` | project page (checked by hand) | cloned |
+| Adaptive Contact-Implicit Model Predictive Control with … | page_code | `Rory-WeiCheng/dairlib` | project page (checked by hand) | cloned |
+| AirExo: Low-Cost Exoskeletons for Learning Whole-Arm … | page_code | `AirExo/act-in-the-wild` | project page (checked by hand) | cloned |
+| Bridging Zero-shot Object Navigation and Foundation Models … | page_code | `wzcai99/Pixel-Navigator` | project page (checked by hand) | cloned |
+| Close the Sim2real Gap via Physically-based Structured … | page_code | `baikaixin-public/structured_light_3D_synthesizer` | project page (checked by hand) | cloned |
+| Collision Avoidance and Navigation for a Quadrotor Swarm … | page_code | `Zhehui-Huang/quad-swarm-rl` | project page (checked by hand) | cloned |
+| DiPPeR: Diffusion-based 2D Path Planner applied on Legged … | page_code | `RPL-CS-UCL/DiPPER_code_public` | project page (checked by hand) | cloned |
+| Discuss Before Moving: Visual Language Navigation via … | page_code | `LYX0501/DiscussNav` | project page (checked by hand) | cloned |
+| Distilling and Retrieving Generalizable Knowledge for … | page_code | `Stanford-ILIAD/droc` | project page (checked by hand) | cloned |
+| Dream2Real: Zero-Shot 3D Object Rearrangement with … | page_code | `FlyCole/Dream2Real` | project page (checked by hand) | cloned |
+| Exploitation-Guided Exploration for Semantic Embodied … | page_code | `Jbwasse2/XGX` | project page (checked by hand) | cloned |
+| Extreme Parkour with Legged Robots | page_code | `chengxuxin/extreme-parkour` | project page (checked by hand) | cloned |
+| FLTRNN: Faithful Long-Horizon Task Planning for Robotics … | page_code | `tannl/FLTRNN` | project page (checked by hand) | cloned |
+| Fixture calibration with guaranteed bounds from a few … | page_code | `rasmushaugaard/ttpose` | project page (checked by hand) | cloned |
+| GAMMA: Graspability-Aware Mobile MAnipulation Policy … | page_code | `user432/gamma` | project page (checked by hand) | cloned |
+| GSL-Bench: High Fidelity Gas Source Localization … | page_code | `Herwich012/GSL-Bench` | project page (checked by hand) | cloned |
+| HERO-SLAM: Hybrid Enhanced Robust Optimization of Neural … | page_code | `hero-slam/HERO-SLAM` | project page (checked by hand) | cloned |
+| HyperPPO: A scalable method for finding small policies for … | page_code | `hegde95/HyperPPO` | project page (checked by hand) | cloned |
+| Jade: A Differentiable Physics Engine for Articulated … | page_code | `NUS-LinS-Lab/Jade` | project page (checked by hand) | cloned |
+| LOTUS: Continual Imitation Learning for Robot Manipulation … | page_code | `UT-Austin-RPL/Lotus` | project page (checked by hand) | cloned |
+| Learning Agile Bipedal Motions on a Quadrupedal Robot | page_code | `IrisLi17/legged_stand_dance` | project page (checked by hand) | cloned |
+| Learning Barrier-Certified Polynomial Dynamical Systems … | page_code | `martinschonger/abc-ds` | project page (checked by hand) | cloned |
+| Learning Complex Motion Plans using Neural ODEs with … | page_code | `farhadnawaz/CLF-CBF-NODE` | project page (checked by hand) | cloned |
+| Learning Distributional Demonstration Spaces for … | page_code | `himty/taxposeD` | project page (checked by hand) | cloned |
+| Learning Force Control for Legged Manipulation | page_code | `Improbable-AI/learning-compliance` | project page (checked by hand) | cloned |
+| Learning Language-Conditioned Deformable Object … | page_code | `dengyh16code/language_deformable` | project page (checked by hand) | cloned |
+| Legible and Proactive Robot Planning for Prosocial … | page_code | `UW-CTRL/PHRI.jl` | project page (checked by hand) | cloned |
+| LiDAR Data Synthesis with Denoising Diffusion … | page_code | `kazuto1011/r2dm` | project page (checked by hand) | cloned |
+| LiDAR-CS Dataset: LiDAR Point Cloud Dataset with … | page_code | `lidar-perception/lidar-cs` | project page (checked by hand) | cloned |
+| MoDem-V2: Visuo-Motor World Models for Real-World Robot … | page_code | `facebookresearch/modemv2` | project page (checked by hand) | cloned |
+| Model-Based Runtime Monitoring with Interactive Imitation … | page_code | `UT-Austin-RPL/sirius-fleet` | project page (checked by hand) | cloned |
+| Multi-objective Cross-task Learning via Goal-conditioned … | page_code | `med-air/SurRoL` | project page (checked by hand) | cloned |
+| Multimodal Visual-Tactile Representation Learning through … | page_code | `ligerfotis/mvitac` | project page (checked by hand) | cloned |
+| Object Permanence Filter for Robust Tracking with … | page_code | `ShaotingPeng/OPF` | project page (checked by hand) | cloned |
+| Open X-Embodiment: Robotic Learning Datasets and RT-X … | page_code | `google-deepmind/open_x_embodiment` | project page (checked by hand) | cloned |
+| Open-Fusion: Real-time Open-Vocabulary 3D Mapping and … | page_code | `UARK-AICV/OpenFusion` | project page (checked by hand) | cloned |
+| Orbit-Surgical: An Open-Simulation Framework for Learning … | page_code | `orbit-surgical/orbit-surgical` | project page (checked by hand) | cloned |
+| RGBManip: Monocular Image-based Robotic Manipulation … | page_code | `hyperplane-lab/RGBManip` | project page (checked by hand) | cloned |
+| RH20T: A Comprehensive Robotic Dataset for Learning … | page_code | `rh20t/rh20t_api` | project page (checked by hand) | cloned |
+| Reinforcement Learning in a Safety-Embedded MDP with … | page_code | `safetyembedded/SafetyEmbeddedMDP` | project page (checked by hand) | cloned |
+| Representing Robot Geometry as Distance Fields: … | page_code | `idiap/RDF` | project page (checked by hand) | cloned |
+| Residual-NeRF: Learning Residual NeRFs for Transparent … | page_code | `momentum-robotics-lab/residual-nerf` | project page (checked by hand) | cloned |
+| Rethinking Imitation-based Planners for Autonomous Driving | page_code | `jchengai/planTF` | project page (checked by hand) | cloned |
+| RoboHop: Segment-based Topological Map Representation for … | page_code | `oravus/object-rel-nav` | project page (checked by hand) | cloned |
+| RoboVQA: Multimodal Long-Horizon Reasoning for Robotics | page_code | `google-deepmind/robovqa` | project page (checked by hand) | cloned |
+| Robot Synesthesia: In-Hand Manipulation with Visuotactile … | page_code | `YingYuan0414/in-hand-rotation` | project page (checked by hand) | cloned |
+| SKT-Hang: Hanging Everyday Objects via Object-Agnostic … | page_code | `HCIS-Lab/SKT-Hang` | project page (checked by hand) | cloned |
+| Scene Action Maps: Behavioural Maps for Navigation without … | page_code | `GoAnywhereNUS/scene-action-maps` | project page (checked by hand) | cloned |
+| See to Touch: Learning Tactile Dexterity through Visual … | page_code | `irmakguzey/see-to-touch` | project page (checked by hand) | cloned |
+| SiLVR: Scalable Lidar-Visual Reconstruction with Neural … | page_code | `ori-drs/silvr` | project page (checked by hand) | cloned |
+| Talk2BEV: Language-enhanced Bird’s-eye View Maps for … | page_code | `llmbev/talk2bev` | project page (checked by hand) | cloned |
+| TinyMPC: Model-Predictive Control on Resource-Constrained … | page_code | `TinyMPC/TinyMPC` | project page (checked by hand) | cloned |
+| Towards Robotic Tree Manipulation: Leveraging Graph … | page_code | `chjohnkim/tree_gnn` | project page (checked by hand) | cloned |
+| V-STRONG: Visual Self-Supervised Traversability Learning … | page_code | `shjung13/V-Strong` | project page (checked by hand) | cloned |
 | APACE: Agile and Perception-aware Trajectory Generation … | promised | `HKUST-Aerial-Robotics/APACE` | GitHub search (checked by hand) | cloned |
 | Air Bumper: A Collision Detection and Reaction Framework … | promised | `ryrobotics/air_bumper` | arXiv (by hand) | cloned |
 | C2FDrone: Coarse-to-Fine Drone-to-Drone Detection using … | promised | `sairamrebbapragada/C2FDrone` | GitHub search (checked by hand) | cloned |

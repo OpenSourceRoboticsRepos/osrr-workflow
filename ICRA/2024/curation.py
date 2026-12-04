@@ -52,6 +52,7 @@ ROS_MANUAL = {
     'nvidia-isaac__nvblox': 'optional',  # core library; ROS 2 through the separate Isaac ROS nvblox (reviewed 2026-12-02)
     'FARAZLOTFI__offroad_autonomous_navigation': 'optional',  # ROS node only to extract the dataset, and a ROS branch (reviewed 2026-12-02)
     'EmilioOlivastri__IPC': 'optional',  # "ROS was used for visualization of the obtained trajectories" (reviewed 2026-12-02)
+    'Rory-WeiCheng__dairlib': 'optional',  # an optional ROS integration (page_code repository, reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.

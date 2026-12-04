@@ -13,6 +13,7 @@ Run each step from a conference folder, in this order:
 ```bash
 cd ICRA/2025                                   # any conference folder
 python3 ../../pipeline/filter_code_available.py   # 1.  filter the abstracts
+python3 ../../pipeline/add_page_code.py           # 1b. papers whose abstract only links a project page that links the code (page_code.csv)
 python3 ../../pipeline/find_repos_on_websites.py  # 2.  look for repositories on the project websites
 python3 ../../pipeline/add_pdf_links.py           # 2b. links found in the papers' PDFs (pdf_links.csv, if any)
 python3 ../../pipeline/add_search_links.py        # 2c. repositories found by searching GitHub (search_links.csv, from find_github.py)
@@ -163,7 +164,7 @@ README), so the `available` tables stay comparable with earlier runs.
 an `available` paper was copied into the GitHub organization
 [OpenSourceRoboticsRepos](https://github.com/OpenSourceRoboticsRepos) as `<owner>__<repo>`,
 so the code stays reachable if the original is deleted. GitHub repositories were forked
-(2,405 on 2026-12-02); the ones GitHub can't fork (other hosts, and `nikolaradulov/slamfuse`, which is in the
+(2,927 on 2026-12-04); the ones GitHub can't fork (other hosts, and `nikolaradulov/slamfuse`, which is in the
 same fork network as `pamela-project/slambench`) were copied with all branches and tags (12
 mirrors, openly licensed ones only). The copies are not kept in sync with the originals.
 Not copied: 5 empty GitHub repositories (`spider-tronix/RepAr-Net`,
@@ -171,9 +172,9 @@ Not copied: 5 empty GitHub repositories (`spider-tronix/RepAr-Net`,
 `ShaneTransue/generative_deformation` and `CDF-Glove/CDF-Glove`), which GitHub refuses to fork, and 6
 repositories on other hosts with no open license. One name longer than GitHub's 100-character
 limit was cut (`DafaRen__Learning_Bifunctional_…_Goal-oriente`). `promised` and `data_only`
-repositories were not copied. `../forks.tsv` (source, fork_url, kind) lists the 2,422 copies (2026-12-02);
+repositories were not copied. `../forks.tsv` (source, fork_url, kind) lists the 2,944 copies (2026-12-04);
 it was made from the organization's repository list, matching each name to its source, and
-step 8 (`add_forks.py`) fills `fork_url` from it for 2,443 papers. Repositories added later (for example from the
+step 8 (`add_forks.py`) fills `fork_url` from it for 2,973 papers. Repositories added later (for example from the
 papers' PDFs) are forked the same way, one at a time, and added to `../forks.tsv`. The scripts and logs are
 in `../../OSRR_fork_work/` (`run_forks.py`, `fork_log.tsv`); GitHub's limit on new
 repositories (about one every 12 seconds, with long pauses after bursts) made the run take
@@ -257,4 +258,22 @@ cases: Docker only in a changelog or a to-do item (`no`, `planned`); catkin or c
 a build tool (`no`); ROS through a separate wrapper repository or an optional node (`optional`);
 ROS only to read rosbags of a dataset (`data`); a README that names both ROS versions while the
 repository is one of them (version set by hand). All clones together take 282 GB.
+
+**Code only on the project page (2026-12-02).** IROS 2026 had fewer papers with code than expected:
+its abstracts link a code repository half as often as IROS 2025's (123 against 251) and a
+`github.io` project page alone almost twice as often (180 against 129), and a paper whose
+abstract says nothing about code was never selected. `find_page_code.py` (run in each folder after
+step 1) takes the papers step 1 left out whose abstract links a web page, fetches the page (cached
+in `websites/`, like step 2) and picks the paper's own repository with step 2's rules; the result
+is `page_code_candidates.csv`. Every pick was checked by hand: 587 papers in all folders had a
+repository on their page; 548 were kept and 39 rejected (page templates, other people's libraries
+or datasets, another project of the same authors), all listed with the reason in each folder's
+`page_code.csv`. Step 1b (`add_page_code.py`) adds the kept ones to the folder CSV, after step 1,
+with code status **`page_code`** and link source **`project_page`**; their repositories are cloned,
+inspected and forked like the others. They are counted apart: `summarize.py` leaves them out of
+the venue tables ("Code mentioned" and the repository columns) and gives them their own last table.
+While adding them, step 2 was found to relabel step 2c's links (`github_search`) as `abstract`
+when rerun; it now undoes them like its own and step 2b's, and 2c restores them. Step 2 was not
+rerun for this batch: it refetches project pages that are not in its cache, and two of them have
+changed since their picks were checked (a rerun with `--refresh` would need a new review).
 

@@ -183,7 +183,7 @@ Since 2026-11-30 the repositories of `promised` papers are cloned and checked to
 - **ROS:** `neuromesh` needs ROS 2 (Humble, colcon); the others use neither ROS nor Docker.
 - No repository uses pixi.
 
-## Repositories found in PDFs and by GitHub search (2026-12-01)
+## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
 
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
@@ -194,13 +194,17 @@ inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overr
 include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
 are **not given by the paper**: the repository has the paper's title in its README or description
 and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
-links.
+links. Papers with code status `page_code` (since 2026-12-02) say nothing about code in their
+abstract but link a project page that links the paper's own repository
+(`pipeline/find_page_code.py`, checked by hand, list in `page_code.csv`); they are counted apart
+from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
 | `available` papers with a link from a PDF | 19 (arXiv 3, IEEE PDF 16) |
 | `available` papers with a link from the GitHub search | 1 |
 | `promised` papers with a link from a PDF / the GitHub search | 5 / 1 |
+| `page_code` papers (code only on the project page) | 2 (2 cloned) |
 | `available` papers with a repository link now (all sources) | 32 of 37 |
 | … cloned and inspected | 32 |
 | … linked, not cloned | 0 |
@@ -230,6 +234,8 @@ links.
 | SceneComplete: Open-World 3D Scene Completion in Cluttered … | available | `scenecomplete/SceneComplete` | arXiv (by hand) | cloned |
 | UAV-MapFusion: RTK-Aligned Uncertainty-Aware … | available | `cchester25/MS-Fusion` | IEEE PDF (scan) | cloned |
 | Warm-Starting Collision-Free Model Predictive Control With … | available | `ahaffemayer/diffusion_warmstart_slot` | arXiv (by hand) | cloned |
+| Collision-Free Humanoid Traversal in Cluttered Indoor Scenes | page_code | `GalaxyGeneralRobotics/Click-and-Traverse` | project page (checked by hand) | cloned |
+| Prompting Robot Teams With Natural Language | page_code | `proroklab/team-prompting` | project page (checked by hand) | cloned |
 | CENav: Complexity-Aware Adaptive Navigation for Quadrotors … | promised | `zqx789/CENav` | IEEE PDF (scan) | cloned |
 | DOGL-SLAM: Dynamic Object-Level SLAM via Joint … | promised | `NKU-MobFly-Robotics/DOGL-SLAM` | GitHub search (checked by hand) | cloned |
 | EllipseLIO: Adaptive LiDAR Inertial Odometry With an … | promised | `v4rl-ucy/ellipselio` | arXiv (scan) | cloned |

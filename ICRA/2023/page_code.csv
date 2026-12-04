@@ -1,0 +1,26 @@
+doi,website,code_url,note,candidates
+10.1109/ICRA48891.2023.10160856,https://mateoguaman.github.io/hdif/,,"checked by hand: a template, a library or dataset of others, or another project",https://github.com/orybkin/latco
+10.1109/ICRA48891.2023.10161021,https://benburgesslimerick.github.io/ManipulationOnTheMove/,https://github.com/BenBurgessLimerick/ManipulationOnTheMove,repository of the account that hosts the page,https://github.com/BenBurgessLimerick/ManipulationOnTheMove https://github.com/petercorke/robotics-toolbox-python
+10.1109/ICRA48891.2023.10160631,https://sites.google.com/view/useek/,https://github.com/Steven-xzr/USEEK,repository named after the project page,https://github.com/Steven-xzr/USEEK
+10.1109/ICRA48891.2023.10160842,https://pku-epic.github.io/GraspNeRF/,https://github.com/PKU-EPIC/GraspNeRF,repository of the account that hosts the page,https://github.com/PKU-EPIC/GraspNeRF
+10.1109/ICRA48891.2023.10160217,https://sites.google.com/view/neural-grasp-distance-fields,https://github.com/facebookresearch/NGDF,checked by hand: the paper's own code under another name,https://github.com/facebookresearch/NGDF
+10.1109/ICRA48891.2023.10161528,https://cabinet-object-rearrangement.github.io/,https://github.com/NVlabs/cabi_net,repository named after the project page,https://github.com/NVlabs/cabi_net
+10.1109/ICRA48891.2023.10161521,https://sites.google.com/view/eil-website,https://github.com/zhengrc19/eil-code,checked by hand: the paper's own code under another name,https://github.com/zhengrc19/eil-code
+10.1109/ICRA48891.2023.10160296,https://metadriverse.github.io/trafficgen/,https://github.com/metadriverse/trafficgen,repository of the account that hosts the page,https://github.com/metadriverse/trafficgen
+10.1109/ICRA48891.2023.10161089,https://ac-rad.github.io/MVTrans/,https://github.com/ac-rad/MVTrans,repository of the account that hosts the page,https://github.com/ac-rad/MVTrans
+10.1109/ICRA48891.2023.10160365,https://bipashasen.github.io/scarp/,https://github.com/vanhalen42/SCARP,repository named after the project page,https://github.com/vanhalen42/SCARP
+10.1109/ICRA48891.2023.10160346,https://sites.google.com/view/compliant-object-insertion,https://github.com/isl-org/0shot-object-insertion,repository named after the project page,https://github.com/isl-org/0shot-object-insertion
+10.1109/ICRA48891.2023.10161571,https://sites.google.com/view/rlafford/,https://github.com/hyperplane-lab/RLAfford,repository named after the project page,https://github.com/hyperplane-lab/RLAfford https://github.com/boshi-an/SapienDataset
+10.1109/ICRA48891.2023.10160791,https://sites.google.com/usc.edu/graphhyperpolicy,https://github.com/hegde95/AdaptivePolicyLearning,repository named after the project page,https://github.com/hegde95/AdaptivePolicyLearning
+10.1109/ICRA48891.2023.10160547,https://holo-dex.github.io/,https://github.com/SridharPandian/Holo-Dex,repository named after the project page,https://github.com/SridharPandian/Holo-Dex
+10.1109/ICRA48891.2023.10161433,https://tusharsangam.github.io/TransVisDrone-project-page/,https://github.com/tusharsangam/TransVisDrone,repository of the account that hosts the page,https://github.com/tusharsangam/TransVisDrone
+10.1109/ICRA48891.2023.10161352,https://www.tshu.io/online_watch_and_help/,https://github.com/xavierpuigf/online_watch_and_help,repository named after the project page,https://github.com/xavierpuigf/online_watch_and_help
+10.1109/ICRA48891.2023.10160314,https://fast-graspd.github.io/,https://github.com/dylanturpin/fast-graspd,repository named after the project page,https://github.com/dylanturpin/fast-graspd
+10.1109/ICRA48891.2023.10160846,https://www.armbench.com,,"checked by hand: a template, a library or dataset of others, or another project",https://huggingface.co/collections/amazon
+10.1109/ICRA48891.2023.10160794,https://nerf2nerf.github.io/,https://github.com/nerf2nerf/nerf2nerf,repository of the account that hosts the page,https://github.com/nerf2nerf/nerf2nerf
+10.1109/ICRA48891.2023.10160214,https://sites.google.com/oxfordrobotics.institute/vp-sto,https://github.com/JuJankowski/vp-sto,repository named after the project page,https://github.com/JuJankowski/vp-sto
+10.1109/ICRA48891.2023.10160288,https://sites.google.com/view/tac-vgnn/home,https://github.com/Neo-manchester/Tac-VGNN,repository named after the project page,https://github.com/Neo-manchester/Tac-VGNN
+10.1109/ICRA48891.2023.10160969,https://vlmaps.github.io/,https://github.com/vlmaps/vlmaps,repository of the account that hosts the page,https://github.com/vlmaps/vlmaps
+10.1109/ICRA48891.2023.10161534,https://nlmap-saycan.github.io/,https://github.com/ericrosenbrown/nlmap_spot,repository named after the project page,https://github.com/ericrosenbrown/nlmap_spot
+10.1109/ICRA48891.2023.10161317,https://progprompt.github.io/,https://github.com/NVlabs/progprompt-vh,repository named after the project page,https://github.com/NVlabs/progprompt-vh
+10.1109/ICRA48891.2023.10161158,https://sites.google.com/view/sim-tact,https://github.com/sangwkim/Tactile-Estimator-Controller,repository named after the paper,https://github.com/sangwkim/Tactile-Estimator-Controller

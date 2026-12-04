@@ -158,7 +158,7 @@ papers only, so that those stay comparable with the other folders.
 - No repository uses or mentions pixi.
 - `visualDet3D` is set to `no` for ROS by hand (`ROS_MANUAL`): its README only links to an external cookbook for using it in ROS. The same repository is also linked by a `promised` ICRA 2021 paper.
 
-## Repositories found in PDFs and by GitHub search (2026-12-01)
+## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
 
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
@@ -169,13 +169,17 @@ inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overr
 include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
 are **not given by the paper**: the repository has the paper's title in its README or description
 and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
-links.
+links. Papers with code status `page_code` (since 2026-12-02) say nothing about code in their
+abstract but link a project page that links the paper's own repository
+(`pipeline/find_page_code.py`, checked by hand, list in `page_code.csv`); they are counted apart
+from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
 | `available` papers with a link from a PDF | 10 (arXiv 10, IEEE PDF 0) |
 | `available` papers with a link from the GitHub search | 1 |
 | `promised` papers with a link from a PDF / the GitHub search | 1 / 1 |
+| `page_code` papers (code only on the project page) | 11 (10 cloned) |
 | `available` papers with a repository link now (all sources) | 66 of 73 |
 | … cloned and inspected | 64 |
 | … linked, not cloned | 0 |
@@ -196,6 +200,17 @@ links.
 | LT-mapper: A Modular Framework for LiDAR-based Lifelong … | available | `gisbi-kim/lt-mapper` | arXiv (scan) | cloned |
 | Real-Time Trajectory Planning for Autonomous Driving with … | available | `jchengai/gpir` | GitHub search (checked by hand) | cloned |
 | Self-supervised Monocular Multi-robot Relative … | available | `shushuai3/deepMulti-robot` | arXiv (scan) | cloned |
+| Domain Generalization for Vision-based Driving Trajectory … | page_code | `IamWangYunKai/DG-TrajGen` | project page (checked by hand) | cloned |
+| Learning Design and Construction with Varying-Sized … | page_code | `IrisLi17/bridge_construction` | project page (checked by hand) | cloned |
+| Meta-path Analysis on Spatio-Temporal Graphs for … | page_code | `https://gitlab.engr.illinois.edu/hubris/mesrnn` | project page (checked by hand) | **not found** |
+| MyoSim: Fast and physiologically realistic MuJoCo models … | page_code | `MyoHub/myosuite` | project page (checked by hand) | cloned |
+| Neural Descriptor Fields: SE(3)-Equivariant Object … | page_code | `anthonysimeonov/ndf_robot` | project page (checked by hand) | cloned |
+| OSCAR: Data-Driven Operational Space Control for Adaptive … | page_code | `nvlabs/oscar` | project page (checked by hand) | cloned |
+| Probabilistic Inference of Simulation Parameters via … | page_code | `google-research/tiny-differentiable-simulator` | project page (checked by hand) | cloned |
+| Put the Bear on the Chair! Intelligent Robot Interaction … | page_code | `ChirikjianLab/putbearonchair` | project page (checked by hand) | cloned |
+| Self-Supervised Camera Self-Calibration from Video | page_code | `TRI-ML/vidar` | project page (checked by hand) | cloned |
+| Self-supervised Transparent Liquid Segmentation for … | page_code | `gauthamnarayan/transparent-liquid-segmentation` | project page (checked by hand) | cloned |
+| Stein Variational Probabilistic Roadmaps | page_code | `sashalambert/stein_lib` | project page (checked by hand) | cloned |
 | Exploration with Global Consistency Using Real-Time … | promised | `yzhangec/Exploration-with-Global-Consistency` | GitHub search (checked by hand) | cloned |
 | OPV2V: An Open Benchmark Dataset and Fusion Pipeline for … | promised | `DerrickXuNu/OpenCOOD` | arXiv (by hand) | cloned |
 

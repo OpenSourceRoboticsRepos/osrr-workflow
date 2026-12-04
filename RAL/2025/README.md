@@ -170,7 +170,7 @@ website of a `promised` paper gives a repository.
   `DynaMoN` uses neither.
 - No repository uses Docker or pixi.
 
-## Repositories found in PDFs and by GitHub search (2026-12-01)
+## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
 
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
@@ -181,13 +181,17 @@ inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overr
 include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
 are **not given by the paper**: the repository has the paper's title in its README or description
 and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
-links.
+links. Papers with code status `page_code` (since 2026-12-02) say nothing about code in their
+abstract but link a project page that links the paper's own repository
+(`pipeline/find_page_code.py`, checked by hand, list in `page_code.csv`); they are counted apart
+from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
 | `available` papers with a link from a PDF | 17 (arXiv 0, IEEE PDF 17) |
 | `available` papers with a link from the GitHub search | 0 |
 | `promised` papers with a link from a PDF / the GitHub search | 4 / 2 |
+| `page_code` papers (code only on the project page) | 3 (3 cloned) |
 | `available` papers with a repository link now (all sources) | 26 of 31 |
 | … cloned and inspected | 25 |
 | … linked, not cloned | 0 |
@@ -214,6 +218,9 @@ links.
 | Sampling-Based Model Predictive Control Leveraging … | available | `tud-airlab/mppi-isaac` | IEEE PDF (by hand) | cloned |
 | Sparse Hierarchical LiDAR Bundle Adjustment for Online … | available | `jiangpin-legend/MR-HBA` | IEEE PDF (scan) | cloned |
 | What Matters in Learning a Zero-Shot Sim-to-Real RL Policy … | available | `thu-uav/SimpleFlight` | IEEE PDF (by hand) | cloned |
+| Hierarchical Planning for Long-Horizon Multi-Target … | page_code | `yuanjunbin/hp_tracking` | project page (checked by hand) | cloned |
+| Select2Plan: Training-Free ICL-Based Planning Through VQA … | page_code | `lambdavi/S2P` | project page (checked by hand) | cloned |
+| Single-View 3D-Aware Representations for Reinforcement … | page_code | `syeon-yoo/sincro` | project page (checked by hand) | cloned |
 | A Real-Time Spatio-Temporal Trajectory Planner for … | promised | `heshanchuan/STEB-Planner` | IEEE PDF (scan) | cloned |
 | Aqua-Splat: Physically-Informed Sonar-Camera Gaussian … | promised | `CLASS-Lab/Aqua-Splat` | GitHub search (checked by hand) | cloned |
 | ConsistentGS: Modeling Off-Trajectory Driving Scenes With … | promised | `jixiedy/ConsistentGS` | GitHub search (checked by hand) | cloned |

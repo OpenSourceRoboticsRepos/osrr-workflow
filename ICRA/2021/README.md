@@ -149,7 +149,7 @@ papers only, so that those stay comparable with the other folders.
 - No repository uses or mentions pixi.
 - `visualDet3D` is set to `no` for ROS by hand (`ROS_MANUAL`): its README only links to an external cookbook for using it in ROS. The same repository is also linked by a `promised` ICRA 2022 paper.
 
-## Repositories found in PDFs and by GitHub search (2026-12-01)
+## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
 
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
@@ -160,13 +160,17 @@ inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overr
 include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
 are **not given by the paper**: the repository has the paper's title in its README or description
 and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
-links.
+links. Papers with code status `page_code` (since 2026-12-02) say nothing about code in their
+abstract but link a project page that links the paper's own repository
+(`pipeline/find_page_code.py`, checked by hand, list in `page_code.csv`); they are counted apart
+from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
 | `available` papers with a link from a PDF | 17 (arXiv 17, IEEE PDF 0) |
 | `available` papers with a link from the GitHub search | 10 |
 | `promised` papers with a link from a PDF / the GitHub search | 2 / 2 |
+| `page_code` papers (code only on the project page) | 9 (8 cloned) |
 | `available` papers with a repository link now (all sources) | 76 of 86 |
 | … cloned and inspected | 74 |
 | … linked, not cloned | 0 |
@@ -203,6 +207,15 @@ links.
 | SoftMP: Attentive feature pooling for joint local feature … | available | `Yuan-Fangming/ICRA2021-LocalSPED-SoftMP` | GitHub search (checked by hand) | cloned |
 | Sparsity-Inducing Optimal Control via Differential Dynamic … | available | `ipab-slmc/sparse_ddp` | arXiv (scan) | cloned |
 | droidlet: modular, heterogenous, multi-modal agents | available | `facebookresearch/droidlet` | arXiv (scan) | cloned |
+| Auto-Tuned Sim-to-Real Transfer | page_code | `yuqingd/sim2real2sim_rad` | project page (checked by hand) | cloned |
+| Learning Dense Visual Correspondences in Simulation to … | page_code | `priyasundaresan/pytorch-dense-correspondence` | project page (checked by hand) | cloned |
+| Learning Dexterous Grasping with Object-Centric Visual … | page_code | `priyankamandikal/graff` | project page (checked by hand) | cloned |
+| Learning to Rearrange Deformable Cables, Fabrics, and Bags … | page_code | `DanielTakeshi/deformable-ravens` | project page (checked by hand) | cloned |
+| Neuromorphic control for optic-flow-based landing of MAVs … | page_code | `tudelft/loihi` | project page (checked by hand) | cloned |
+| Object Rearrangement Using Learned Implicit Collision … | page_code | `NVlabs/scene_collisionnet` | project page (checked by hand) | **not found** |
+| OmniHang: Learning to Hang Arbitrary Objects using Contact … | page_code | `yifan-you-37/omnihang` | project page (checked by hand) | cloned |
+| Semantic and Geometric Modeling with Neural Message … | page_code | `StanfordVL/HMS` | project page (checked by hand) | cloned |
+| ZePHyR: Zero-shot Pose Hypothesis Rating | page_code | `r-pad/zephyr` | project page (checked by hand) | cloned |
 | Fusion-DHL: WiFi, IMU, and Floorplan Fusion for Dense … | promised | `Sachini/Fusion-DHL` | arXiv (scan) | cloned |
 | ManhattanSLAM: Robust Planar Tracking and Mapping … | promised | `razayunus/ManhattanSLAM` | GitHub search (checked by hand) | cloned |
 | Not your grandmother’s toolbox – the Robotics Toolbox … | promised | `petercorke/robotics-toolbox-python` | GitHub search (checked by hand) | cloned |

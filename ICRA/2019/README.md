@@ -126,7 +126,7 @@ No other repository has Docker files.
 
 No repository uses or mentions pixi.
 
-## Repositories found in PDFs and by GitHub search (2026-12-01)
+## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
 
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
@@ -137,13 +137,17 @@ inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overr
 include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
 are **not given by the paper**: the repository has the paper's title in its README or description
 and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
-links.
+links. Papers with code status `page_code` (since 2026-12-02) say nothing about code in their
+abstract but link a project page that links the paper's own repository
+(`pipeline/find_page_code.py`, checked by hand, list in `page_code.csv`); they are counted apart
+from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
 | `available` papers with a link from a PDF | 7 (arXiv 7, IEEE PDF 0) |
 | `available` papers with a link from the GitHub search | 6 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 0 |
+| `page_code` papers (code only on the project page) | 2 (2 cloned) |
 | `available` papers with a repository link now (all sources) | 27 of 39 |
 | … cloned and inspected | 27 |
 | … linked, not cloned | 0 |
@@ -166,6 +170,8 @@ links.
 | Real-time Scalable Dense Surfel Mapping | available | `HKUST-Aerial-Robotics/DenseSurfelMapping` | arXiv (scan) | cloned |
 | Stair Climbing Stabilization of the HRP-4 Humanoid Robot … | available | `stephane-caron/lipm_walking_controller` | arXiv (by hand) | cloned |
 | The Phoenix Drone: An Open-Source Dual-Rotor Tail-Sitter … | available | `utiasSTARS/PhoenixDrone` | arXiv (scan) | cloned |
+| Learning Deep Visuomotor Policies for Dexterous Hand … | page_code | `aravindr93/hand_dapg` | project page (checked by hand) | cloned |
+| Robust Learning of Tactile Force Estimation through Robot … | page_code | `balakumar-s/biotac_force_net` | project page (checked by hand) | cloned |
 
 ## Files
 

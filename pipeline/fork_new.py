@@ -34,7 +34,7 @@ def main():
     todo, other = {}, set()
     for f in sorted(glob.glob('*/[12][0-9][0-9][0-9]/*_code_available.csv')):
         k = pd.read_csv(f, dtype=str, keep_default_na=False)
-        k = k[(k.code_status == 'available') & k.clone_status.isin(['cloned', 'not_cloned'])]
+        k = k[k.code_status.isin(['available', 'page_code']) & k.clone_status.isin(['cloned', 'not_cloned'])]
         for u in k.code_url:
             r = re.sub(r'(\.git)?/*$', '', repo_root(u))
             if key(r) in have: continue

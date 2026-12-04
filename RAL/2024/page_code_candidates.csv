@@ -1,0 +1,2 @@
+doi,title,website,final_url,status,candidates,best_repo,evidence
+10.1109/LRA.2024.3364834,Astrobee ISS Free-Flyer Datasets for Space Intra-Vehicular Robot Navigation Research,https://astrobee-iss-dataset.github.io/,https://astrobee-iss-dataset.github.io/,ok,https://github.com/suyoung1222/Astrobee-Dataset-Tool https://github.com/nasa/astrobee_media,https://github.com/nasa/astrobee_media,The datasets are available at: https://astrobee-iss-dataset.github.io/.

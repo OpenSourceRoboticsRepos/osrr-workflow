@@ -35,6 +35,7 @@ URL_FIX = {
 
 # Repo folder -> readme_docker, from a manual review of every README line mentioning Docker.
 DOCKER_MANUAL = {
+    'patrickhaoy__ptp': 'no',  # only a conda file stored in a docker/ folder (page_code repository, reviewed 2026-12-02)
 }
 
 # Repo folder -> readme_ros, from a manual review of every README matching ROS.

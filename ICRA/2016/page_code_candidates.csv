@@ -1,0 +1,3 @@
+doi,title,website,final_url,status,candidates,best_repo,evidence
+10.1109/ICRA.2016.7487213,Multi-level mapping: Real-time dense monocular SLAM,http://groups.csail.mit.edu/rrg/multi_level_mapping,https://groups.csail.mit.edu/rrg/multi_level_mapping,HTTP 404,,,A video of experimental results is available at http://groups.csail.mit.edu/rrg/multi_level_mapping.
+10.1109/ICRA.2016.7487611,Automating multi-throw multilateral surgical suturing with a mechanical needle guide and sequential convex optimization,https://berkeleyautomation.github.io/amts,https://berkeleyautomation.github.io/amts/,ok,https://github.com/BerkeleyAutomation/amts,https://github.com/BerkeleyAutomation/amts,Videos and data are available at: berkeleyautomation.github.io/amts

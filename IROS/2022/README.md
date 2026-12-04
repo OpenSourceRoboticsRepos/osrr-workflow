@@ -162,7 +162,7 @@ papers only, so that those stay comparable with the other folders.
 - None uses Docker or ROS.
 - No repository uses or mentions pixi.
 
-## Repositories found in PDFs and by GitHub search (2026-12-01)
+## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
 
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
@@ -173,13 +173,17 @@ inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overr
 include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
 are **not given by the paper**: the repository has the paper's title in its README or description
 and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
-links.
+links. Papers with code status `page_code` (since 2026-12-02) say nothing about code in their
+abstract but link a project page that links the paper's own repository
+(`pipeline/find_page_code.py`, checked by hand, list in `page_code.csv`); they are counted apart
+from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
 | `available` papers with a link from a PDF | 4 (arXiv 4, IEEE PDF 0) |
 | `available` papers with a link from the GitHub search | 6 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 2 |
+| `page_code` papers (code only on the project page) | 10 (10 cloned) |
 | `available` papers with a repository link now (all sources) | 100 of 117 |
 | … cloned and inspected | 97 |
 | … linked, not cloned | 0 |
@@ -199,6 +203,16 @@ links.
 | MD-SLAM: Multi-cue Direct SLAM | available | `rvp-group/mdslam` | GitHub search (checked by hand) | cloned |
 | NDD: A 3D Point Cloud Descriptor Based on Normal … | available | `zhouruihao1001/NDD` | arXiv (scan) | cloned |
 | Newton-PnP: Real-time Visual Navigation for Autonomous … | available | `rbdlabhaifa/Newton-PnP` | GitHub search (checked by hand) | cloned |
+| A Deep-Learning-based System for Indoor Active Cleaning | page_code | `gaussianopensource/dl_active_cleaning` | project page (checked by hand) | cloned |
+| Active Exploration for Robotic Manipulation | page_code | `TimSchneider42/aerm` | project page (checked by hand) | cloned |
+| Controlling the Cascade: Kinematic Planning for N-ball … | page_code | `kploeger/controlling_the_cascade_iros2022_presentation` | project page (checked by hand) | cloned |
+| FedDrive: Generalizing Federated Learning to Semantic … | page_code | `Erosinho13/FedDrive` | project page (checked by hand) | cloned |
+| Planning to Practice: Efficient Online Fine-Tuning by … | page_code | `patrickhaoy/ptp` | project page (checked by hand) | cloned |
+| RCare World: A Human-centric Simulation World for … | page_code | `empriselab/RCareWorld` | project page (checked by hand) | cloned |
+| Reshaping Robot Trajectories Using Natural Language … | page_code | `arthurfenderbucker/NL_trajectory_reshaper` | project page (checked by hand) | cloned |
+| Sparse PointPillars: Maintaining and Exploiting Input … | page_code | `kylevedder/SparsePointPillars` | project page (checked by hand) | cloned |
+| Towards Defensive Autonomous Driving: Collecting and … | page_code | `jeongeun980906/R3-Driving-Dataset-Abnormal-Experiments` | project page (checked by hand) | cloned |
+| Vision-Guided Quadrupedal Locomotion in the Wild with … | page_code | `Mehooz/vision4leg` | project page (checked by hand) | cloned |
 | Fast 3D Sparse Topological Skeleton Graph Generation for … | promised | `xuhao1/TaichiSLAM` | GitHub search (checked by hand) | cloned |
 | PUA-MOS: End-to-End Point-wise Uncertainty Weighted … | promised | `chengchi-qy/PUA-MOS` | GitHub search (checked by hand) | cloned |
 

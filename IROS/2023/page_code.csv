@@ -1,0 +1,15 @@
+doi,website,code_url,note,candidates
+10.1109/IROS55552.2023.10341824,https://www.ais.uni-bonn.de/,,"checked by hand: a template, a library or dataset of others, or another project",https://github.com/RoboCupAtHome/Eindhoven2024 https://github.com/RoboCupAtHome/GermanOpen2024
+10.1109/IROS55552.2023.10341740,https://tristandb8.github.io/EventTransAct_webpage/,https://github.com/tristandb8/EventTransAct,repository of the account that hosts the page,https://github.com/tristandb8/EventTransAct https://github.com/EgocentricVision/N-EPIC-Kitchens
+10.1109/IROS55552.2023.10342382,https://sites.google.com/view/mp-diffusion,https://github.com/jacarvalho/mpd-public,checked by hand: the paper's own code under another name,https://github.com/jacarvalho/mpd-public
+10.1109/IROS55552.2023.10341980,https://sites.google.com/view/viewtims/home,https://github.com/leen-coding/TIMS_PRIVATE,repository named after the project page,https://github.com/leen-coding/TIMS_PRIVATE
+10.1109/IROS55552.2023.10341769,https://tumi6robot.wixsite.com/symmetry,,"checked by hand: a template, a library or dataset of others, or another project",https://github.com/yaoxt3/panda_metaworld
+10.1109/IROS55552.2023.10341553,https://openad2023.github.io/,https://github.com/Fsoft-AIC/OpenAD,repository named after the project page,https://github.com/Fsoft-AIC/OpenAD
+10.1109/IROS55552.2023.10342178,https://cogsys-tuebingen.github.io/spindoe/,https://github.com/cogsys-tuebingen/spindoe,repository of the account that hosts the page,https://github.com/cogsys-tuebingen/spindoe
+10.1109/IROS55552.2023.10341715,https://amandinebtto.github.io/Batvision-Dataset/,https://github.com/AmandineBtto/Batvision-Dataset,repository of the account that hosts the page,https://github.com/AmandineBtto/Batvision-Dataset
+10.1109/IROS55552.2023.10342318,https://irsl-sbu.github.io/Task-Oriented-Grasping-from-Point-Cloud-Representation/,https://github.com/irsl-sbu/Task-Oriented-Grasping-from-Point-Cloud-Representation,repository of the account that hosts the page,https://github.com/irsl-sbu/Task-Oriented-Grasping-from-Point-Cloud-Representation
+10.1109/IROS55552.2023.10341912,https://seediros23.github.io/,https://github.com/mj-hwang/seed,repository named after the project page,https://github.com/mj-hwang/seed
+10.1109/IROS55552.2023.10342302,https://montrealrobotics.ca/o4a/,https://github.com/montrealrobotics/one4all,repository named after the paper,https://github.com/montrealrobotics/one4all
+10.1109/IROS55552.2023.10341888,https://sites.google.com/view/tactile-saliency/,https://github.com/yijionglin/tactile_saliency,repository named after the project page,https://github.com/yijionglin/tactile_saliency
+10.1109/IROS55552.2023.10341917,https://seasondepth.github.io/,https://github.com/SeasonDepth/SeasonDepth,repository of the account that hosts the page,https://github.com/SeasonDepth/SeasonDepth https://github.com/cogaplex-bts/bts https://github.com/ClementPinard/SfmLearner-Pytorch
+10.1109/IROS55552.2023.10341672,https://nvlabs.github.io/HANDAL/,https://github.com/NVlabs/HANDAL,repository of the account that hosts the page,https://github.com/NVlabs/HANDAL

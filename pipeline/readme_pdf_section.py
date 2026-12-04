@@ -14,8 +14,8 @@ import pandas as pd
 
 TOP = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(TOP)
-START = '## Repositories found in PDFs and by GitHub search'
-OLD = ['## Links found in arXiv versions and PDFs']            # earlier names of the section, replaced too
+START = '## Repositories found in PDFs, by GitHub search and on project pages'
+OLD = ['## Links found in arXiv versions and PDFs', '## Repositories found in PDFs and by GitHub search']            # earlier names of the section, replaced too
 STATUS = {'cloned': 'cloned', 'not_cloned': 'not cloned', 'not_found': '**not found**', 'invalid_url': 'invalid URL'}
 
 
@@ -29,7 +29,7 @@ def section(folder):
     k = pd.read_csv(f'{folder}/{conf}_{year}_code_available.csv', dtype=str, keep_default_na=False)
     links = (pd.read_csv(f'{folder}/pdf_links.csv', dtype=str, keep_default_na=False).set_index('doi')
              if os.path.isfile(f'{folder}/pdf_links.csv') else pd.DataFrame(columns=['matched_by', 'context']))
-    p = k[k.code_url_source.isin(['pdf', 'github_search'])]
+    p = k[k.code_url_source.isin(['pdf', 'github_search', 'project_page'])]
     if not len(p): return None
     av = k[k.code_status == 'available']
     lines = [START + ' (2026-12-01)', '',
@@ -42,19 +42,23 @@ def section(folder):
              "below include them. Links from the GitHub "
              "search (`pipeline/find_github.py`, list in `search_links.csv`) are **not given by the paper**: "
              "the repository has the paper's title in its README or description and is tied to an author, "
-             "and each was checked by hand; they are counted apart from the authors' own links.", '']
+             "and each was checked by hand; they are counted apart from the authors' own links. Papers with "
+             "code status `page_code` (since 2026-12-02) say nothing about code in their abstract but link a "
+             "project page that links the paper's own repository (`pipeline/find_page_code.py`, checked by hand, "
+             "list in `page_code.csv`); they are counted apart from the papers whose abstract mentions code.", '']
     lines[2] = textwrap.fill(lines[2], 100)
-    gs = p.code_url_source == 'github_search'
-    src = pd.Series({i: 'GitHub search' if gs[i] else 'arXiv' if 'arXiv' in links.loc[d, 'matched_by'] else 'IEEE PDF'
-                     for i, d in p.DOI.items()})
+    gs = p.code_url_source.isin(['github_search', 'project_page'])
+    src = pd.Series({i: ('GitHub search' if p.loc[i, 'code_url_source'] == 'github_search' else 'project page') if gs[i]
+                     else 'arXiv' if 'arXiv' in links.loc[d, 'matched_by'] else 'IEEE PDF' for i, d in p.DOI.items()})
     how = pd.Series({i: 'checked by hand' if gs[i] else 'by hand' if links.loc[d, 'context'].startswith(('Set by hand', 'Corrected by hand')) else 'scan'
                      for i, d in p.DOI.items()})
     pa, pp = p[p.code_status == 'available'], p[p.code_status == 'promised']
     cs = av.clone_status.value_counts()
     lines += ['| | Papers |', '|---|---|',
-              f"| `available` papers with a link from a PDF | {int((src[pa.index] != 'GitHub search').sum())} (arXiv {int((src[pa.index] == 'arXiv').sum())}, IEEE PDF {int((src[pa.index] == 'IEEE PDF').sum())}) |",
+              f"| `available` papers with a link from a PDF | {int(src[pa.index].isin(['arXiv', 'IEEE PDF']).sum())} (arXiv {int((src[pa.index] == 'arXiv').sum())}, IEEE PDF {int((src[pa.index] == 'IEEE PDF').sum())}) |",
               f"| `available` papers with a link from the GitHub search | {int((src[pa.index] == 'GitHub search').sum())} |",
-              f"| `promised` papers with a link from a PDF / the GitHub search | {int((src[pp.index] != 'GitHub search').sum())} / {int((src[pp.index] == 'GitHub search').sum())} |",
+              f"| `promised` papers with a link from a PDF / the GitHub search | {int(src[pp.index].isin(['arXiv', 'IEEE PDF']).sum())} / {int((src[pp.index] == 'GitHub search').sum())} |",
+              f"| `page_code` papers (code only on the project page) | {int((k.code_status == 'page_code').sum())} ({int(((k.code_status == 'page_code') & (k.clone_status == 'cloned')).sum())} cloned) |",
               f"| `available` papers with a repository link now (all sources) | {int((av.code_url != '').sum())} of {len(av)} |",
               f"| … cloned and inspected | {int(cs.get('cloned', 0))} |",
               f"| … linked, not cloned | {int(cs.get('not_cloned', 0))} |",
@@ -72,7 +76,7 @@ def section(folder):
 
 
 def main():
-    folders = sys.argv[1:] or sorted({os.path.dirname(f) for f in glob.glob('*/[12][0-9][0-9][0-9]/pdf_links.csv') + glob.glob('*/[12][0-9][0-9][0-9]/search_links.csv')})
+    folders = sys.argv[1:] or sorted({os.path.dirname(f) for f in glob.glob('*/[12][0-9][0-9][0-9]/pdf_links.csv') + glob.glob('*/[12][0-9][0-9][0-9]/search_links.csv') + glob.glob('*/[12][0-9][0-9][0-9]/page_code.csv')})
     for folder in folders:
         sec = section(folder)
         path = f'{folder}/README.md'

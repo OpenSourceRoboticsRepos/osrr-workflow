@@ -41,6 +41,7 @@ DOCKER_MANUAL = {
     'shaoyifei96__Symskill': 'no',                   # Docker section is inside an HTML comment
     'priyasundaresan__homer': 'no',                  # only lists a docker/ folder in the file tree
     'autofocus-il__autofocus-il': 'dependency',      # Docker only for the third-party bridge_data_robot server
+    'NJU-R-L-Group-Embodied-Lab__lavira-code': 'no',  # only a ticked checklist item, no Docker instructions (page_code repository, reviewed 2026-12-02)
 }
 
 # Repo folder -> readme_ros, from a manual review of every README matching ROS.
@@ -62,6 +63,14 @@ ROS_MANUAL = {
     'capy8ra__Tactile-Navigation': 'optional',       # ROS 2 only to drive the Stretch robot
     'arpg__CU-Multi': 'data',  # dataset: ROS topics and conversion to ROS 1/ROS 2 bags (reviewed 2026-12-02)
     'tkkim-robot__safe_control': 'optional',  # Python library; ROS 2 only in the separate hardware-experiment repositories (reviewed 2026-12-02)
+    'everydayvla__EveryDayVLA': 'optional',  # ROS only for the real ALOHA path (page_code repository, reviewed 2026-12-02)
+    'autoinspection-classification__GaugeFailClassification': 'optional',  # ROS only for real-time deployment (page_code repository, reviewed 2026-12-02)
+    'ethz-mrl__OKVIS2-X': 'optional',  # "Optional: you can use this package as part of a ROS2 workspace" (page_code repository, reviewed 2026-12-02)
+    'NVlabs__COMPASS': 'optional',  # ROS 2 only for deployment (page_code repository, reviewed 2026-12-02)
+    'DAIRLab__dairlib': 'optional',  # ROS only as a build variation (page_code repository, reviewed 2026-12-02)
+    'thu-uav__JuggleRL_train': 'optional',  # the deployment ROS package is a separate repository (page_code repository, reviewed 2026-12-02)
+    'LimJiyu99__crisp-robot-behavior': 'no',  # ROS 2 only in a note about pytest plugins (page_code repository, reviewed 2026-12-02)
+    'kelthuzadyl__ObAct': 'no',  # ROS listed among what the repository does not include (page_code repository, reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.
@@ -69,4 +78,5 @@ ROS_VERSION = {
     'robotics-upo__DB-TSDF': 'ROS2',                 # ROS 1 named only as the format of a downloaded dataset
     'ivanacollg__stereosonar_camera_mapping': 'ROS1',  # the ROS 1 version; ROS 2 "coming soon" (reviewed 2026-12-02)
     'namwob44__Psychic': 'ROS1',  # a catkin package (reviewed 2026-12-02)
+    'sparolab__GSAT_Traversability': 'ROS1',  # catkin workspace (page_code repository, reviewed 2026-12-02)
 }

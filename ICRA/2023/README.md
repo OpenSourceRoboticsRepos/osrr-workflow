@@ -180,7 +180,7 @@ papers only, so that those stay comparable with the other folders.
 - `IRMVLabIPLPE-Depth` → `IRMVLab/PLPE-Depth` (`URL_FIX`: '/' read as 'I').
 - `thread-reconstruction` is set to `optional` for ROS by hand (`ROS_MANUAL`): one ROS node; the reconstruction code runs without ROS.
 
-## Repositories found in PDFs and by GitHub search (2026-12-01)
+## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
 
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
@@ -191,13 +191,17 @@ inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overr
 include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
 are **not given by the paper**: the repository has the paper's title in its README or description
 and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
-links.
+links. Papers with code status `page_code` (since 2026-12-02) say nothing about code in their
+abstract but link a project page that links the paper's own repository
+(`pipeline/find_page_code.py`, checked by hand, list in `page_code.csv`); they are counted apart
+from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
 | `available` papers with a link from a PDF | 9 (arXiv 9, IEEE PDF 0) |
 | `available` papers with a link from the GitHub search | 4 |
 | `promised` papers with a link from a PDF / the GitHub search | 1 / 0 |
+| `page_code` papers (code only on the project page) | 23 (23 cloned) |
 | `available` papers with a repository link now (all sources) | 159 of 173 |
 | … cloned and inspected | 154 |
 | … linked, not cloned | 0 |
@@ -220,6 +224,29 @@ links.
 | Model-Agnostic Multi-Agent Perception Framework | available | `DerrickXuNu/model_anostic` | arXiv (scan) | cloned |
 | The Sum of Its Parts: Visual Part Segmentation for … | available | `utiasSTARS/inertial-identification-with-part-segmentation` | arXiv (by hand) | cloned |
 | Using Registration with Fourier-SOFT in 2D (FS2D) for … | available | `constructor-robotics/fourier-soft-2d` | GitHub search (checked by hand) | cloned |
+| An Architecture for Reactive Mobile Manipulation On-The-Move | page_code | `BenBurgessLimerick/ManipulationOnTheMove` | project page (checked by hand) | cloned |
+| CabiNet: Scaling Neural Collision Detection for Object … | page_code | `NVlabs/cabi_net` | project page (checked by hand) | cloned |
+| Efficiently Learning Small Policies for Locomotion and … | page_code | `hegde95/AdaptivePolicyLearning` | project page (checked by hand) | cloned |
+| Extraneousness-Aware Imitation Learning | page_code | `zhengrc19/eil-code` | project page (checked by hand) | cloned |
+| Fast-Grasp'D: Dexterous Multi-finger Grasp Generation … | page_code | `dylanturpin/fast-graspd` | project page (checked by hand) | cloned |
+| GraspNeRF: Multiview-based 6-DoF Grasp Detection for … | page_code | `PKU-EPIC/GraspNeRF` | project page (checked by hand) | cloned |
+| Holo-Dex: Teaching Dexterity with Immersive Mixed Reality | page_code | `SridharPandian/Holo-Dex` | project page (checked by hand) | cloned |
+| MVTrans: Multi-View Perception of Transparent Objects | page_code | `ac-rad/MVTrans` | project page (checked by hand) | cloned |
+| NOPA: Neurally-guided Online Probabilistic Assistance for … | page_code | `xavierpuigf/online_watch_and_help` | project page (checked by hand) | cloned |
+| Neural Grasp Distance Fields for Robot Manipulation | page_code | `facebookresearch/NGDF` | project page (checked by hand) | cloned |
+| Open-vocabulary Queryable Scene Representations for Real … | page_code | `ericrosenbrown/nlmap_spot` | project page (checked by hand) | cloned |
+| ProgPrompt: Generating Situated Robot Task Plans using … | page_code | `NVlabs/progprompt-vh` | project page (checked by hand) | cloned |
+| RLAfford: End-to-End Affordance Learning for Robotic … | page_code | `hyperplane-lab/RLAfford` | project page (checked by hand) | cloned |
+| SCARP: 3D Shape Completion in ARbitrary Poses for Improved … | page_code | `vanhalen42/SCARP` | project page (checked by hand) | cloned |
+| Simultaneous Tactile Estimation and Control of Extrinsic … | page_code | `sangwkim/Tactile-Estimator-Controller` | project page (checked by hand) | cloned |
+| Tac-VGNN: A Voronoi Graph Neural Network for Pose-Based … | page_code | `Neo-manchester/Tac-VGNN` | project page (checked by hand) | cloned |
+| TrafficGen: Learning to Generate Diverse and Realistic … | page_code | `metadriverse/trafficgen` | project page (checked by hand) | cloned |
+| TransVisDrone: Spatio-Temporal Transformer for … | page_code | `tusharsangam/TransVisDrone` | project page (checked by hand) | cloned |
+| USEEK: Unsupervised SE(3)-Equivariant 3D Keypoints for … | page_code | `Steven-xzr/USEEK` | project page (checked by hand) | cloned |
+| VP-STO: Via-point-based Stochastic Trajectory Optimization … | page_code | `JuJankowski/vp-sto` | project page (checked by hand) | cloned |
+| Visual Language Maps for Robot Navigation | page_code | `vlmaps/vlmaps` | project page (checked by hand) | cloned |
+| Zero-Shot Transfer of Haptics-Based Object Insertion … | page_code | `isl-org/0shot-object-insertion` | project page (checked by hand) | cloned |
+| nerf2nerf: Pairwise Registration of Neural Radiance Fields | page_code | `nerf2nerf/nerf2nerf` | project page (checked by hand) | cloned |
 | StereoPose: Category-Level 6D Transparent Object Pose … | promised | `leo94-hk/StereoPose` | arXiv (by hand) | cloned |
 
 ## Files

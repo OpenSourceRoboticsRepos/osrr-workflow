@@ -199,7 +199,7 @@ papers only, so that those stay comparable with the other folders.
 - No repository uses or mentions pixi.
 - `IMUDB` is set to `optional` for ROS by hand (`ROS_MANUAL`): ROS is only needed to run the Open-VINS baseline and record its rosbags.
 
-## Repositories found in PDFs and by GitHub search (2026-12-01)
+## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
 
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
@@ -210,13 +210,17 @@ inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overr
 include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
 are **not given by the paper**: the repository has the paper's title in its README or description
 and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
-links.
+links. Papers with code status `page_code` (since 2026-12-02) say nothing about code in their
+abstract but link a project page that links the paper's own repository
+(`pipeline/find_page_code.py`, checked by hand, list in `page_code.csv`); they are counted apart
+from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
 | `available` papers with a link from a PDF | 26 (arXiv 1, IEEE PDF 25) |
 | `available` papers with a link from the GitHub search | 0 |
 | `promised` papers with a link from a PDF / the GitHub search | 4 / 0 |
+| `page_code` papers (code only on the project page) | 3 (3 cloned) |
 | `available` papers with a repository link now (all sources) | 32 of 33 |
 | … cloned and inspected | 32 |
 | … linked, not cloned | 0 |
@@ -252,6 +256,9 @@ links.
 | Single-Level Differentiable Contact Simulation | available | `simon-lc/Silico.jl` | IEEE PDF (by hand) | cloned |
 | TrackDLO: Tracking Deformable Linear Objects Under … | available | `RMDLO/trackdlo` | IEEE PDF (scan) | cloned |
 | maplab 2.0 – A Modular and Multi-Modal Mapping Framework | available | `ethz-asl/maplab` | IEEE PDF (scan) | cloned |
+| Catch Me if You Hear Me: Audio-Visual Navigation in … | page_code | `robot-learning-freiburg/Dav-Nav` | project page (checked by hand) | cloned |
+| Collective Intelligence for 2D Push Manipulations With … | page_code | `Kuroki1931/CIOM` | project page (checked by hand) | cloned |
+| Fed-HANet: Federated Visual Grasping Learning for Human … | page_code | `ARG-NCTU/handover_grasping` | project page (checked by hand) | cloned |
 | AutoTrans: A Complete Planning and Control Framework for … | promised | `SYSU-STAR/AutoTrans` | IEEE PDF (scan) | cloned |
 | DRO: Deep Recurrent Optimizer for Video to Depth | promised | `aliyun/dro-sfm` | arXiv (by hand) | cloned |
 | ST$^{2}$: Spatial-Temporal State Transformer for … | promised | `LanrenzzzZ/ST2` | IEEE PDF (by hand) | cloned |

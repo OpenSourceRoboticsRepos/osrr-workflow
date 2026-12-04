@@ -163,7 +163,7 @@ papers only, so that those stay comparable with the other folders.
 - **ROS packages the README doesn't mention:** `LuoXubo/JointLoc` (1).
 - No repository uses or mentions pixi.
 
-## Repositories found in PDFs and by GitHub search (2026-12-01)
+## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
 
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
@@ -174,13 +174,17 @@ inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overr
 include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
 are **not given by the paper**: the repository has the paper's title in its README or description
 and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
-links.
+links. Papers with code status `page_code` (since 2026-12-02) say nothing about code in their
+abstract but link a project page that links the paper's own repository
+(`pipeline/find_page_code.py`, checked by hand, list in `page_code.csv`); they are counted apart
+from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
 | `available` papers with a link from a PDF | 18 (arXiv 18, IEEE PDF 0) |
 | `available` papers with a link from the GitHub search | 15 |
 | `promised` papers with a link from a PDF / the GitHub search | 3 / 2 |
+| `page_code` papers (code only on the project page) | 39 (38 cloned) |
 | `available` papers with a repository link now (all sources) | 216 of 238 |
 | … cloned and inspected | 209 |
 | … linked, not cloned | 0 |
@@ -223,6 +227,45 @@ links.
 | Text3DAug - Prompted Instance Augmentation for LiDAR … | available | `CeMOS-IS/Text3DAug-Augmentation` | GitHub search (checked by hand) | cloned |
 | The Power of the Senses: Generalizable Manipulation from … | available | `carlosferrazza/M3L` | GitHub search (checked by hand) | cloned |
 | Visual-Geometry GP-based Navigable Space for Autonomous … | available | `mahmoud-a-ali/vg-nav` | arXiv (scan) | cloned |
+| AO-Grasp: Articulated Object Grasp Generation | page_code | `stanford-iprl-lab/ao-grasp` | project page (checked by hand) | cloned |
+| ActNeRF: Uncertainty-aware Active Learning of NeRF-based … | page_code | `ActNeRF/ActNeRF` | project page (checked by hand) | cloned |
+| BaRiFlex: A Robotic Gripper with Versatility and Collision … | page_code | `UT-Austin-RobIn/bariflex_code` | project page (checked by hand) | cloned |
+| Click to Grasp: Zero-Shot Precise Manipulation via Visual … | page_code | `tsagkas/click2grasp` | project page (checked by hand) | cloned |
+| CoPa: General Robotic Manipulation through Spatial … | page_code | `HaoxuHuang/copa` | project page (checked by hand) | cloned |
+| Depth Helps: Improving Pre-trained RGB-based Policy with … | page_code | `GeWu-Lab/DepthHelps-IROS2024` | project page (checked by hand) | cloned |
+| Diff-Control: A Stateful Diffusion-based Policy for … | page_code | `ir-lab/Diff-Control` | project page (checked by hand) | cloned |
+| DiffPrompter: Differentiable Implicit Visual Prompts for … | page_code | `DiffPrompter/diff-prompter` | project page (checked by hand) | cloned |
+| Differentiable Fluid Physics Parameter Identification By … | page_code | `denzelzheng/DiffStir` | project page (checked by hand) | cloned |
+| Dynamic Manipulation of Deformable Objects using Imitation … | page_code | `trannguyenle95/bilbo_bag` | project page (checked by hand) | cloned |
+| EasyHeC++: Fully Automatic Hand-Eye Calibration with … | page_code | `ootts/EasyHeC` | project page (checked by hand) | cloned |
+| Embodied Uncertainty-Aware Object Segmentation | page_code | `FANG-Xiaolin/uncos` | project page (checked by hand) | cloned |
+| Exploiting Hybrid Policy in Reinforcement Learning for … | page_code | `Charlie0257/HyTL` | project page (checked by hand) | cloned |
+| Fast Spatial Reasoning of Implicit 3D Maps through … | page_code | `ChaerinMin/TSDF-sampling` | project page (checked by hand) | cloned |
+| GRID: Scene-Graph-based Instruction-driven Robotic Task … | page_code | `jackyzengl/GRID` | project page (checked by hand) | cloned |
+| GeRM: A Generalist Robotic Model with Mixture-of-experts … | page_code | `Songwxuan/GeRM` | project page (checked by hand) | cloned |
+| Interactive Reinforcement Learning from Natural Language … | page_code | `ImeneTar/ECLAIR` | project page (checked by hand) | cloned |
+| JUICER: Data-Efficient Imitation Learning for Robotic … | page_code | `ankile/imitation-juicer` | project page (checked by hand) | cloned |
+| Knowledge-based Programming by Demonstration using … | page_code | `kb-pbd/kb-pbd` | project page (checked by hand) | cloned |
+| LEEPS: Learning End-to-End Legged Perceptive Parkour … | page_code | `P1terQ/LEEPS` | project page (checked by hand) | cloned |
+| Language-Embedded Gaussian Splats (LEGS): Incrementally … | page_code | `BerkeleyAutomation/L3GS` | project page (checked by hand) | cloned |
+| Learning Concept-Based Causal Transition and Symbolic … | page_code | `FQYQC/ConTranPlan` | project page (checked by hand) | cloned |
+| ManiFoundation Model for General-Purpose Robotic … | page_code | `NUS-LinS-Lab/ManiFM` | project page (checked by hand) | cloned |
+| Map-Aware Human Pose Prediction for Robot Follow-Ahead | page_code | `Qingyuan-Jiang/iros2024_poseForecasting` | project page (checked by hand) | cloned |
+| NeuralLabeling: A versatile toolset for labeling vision … | page_code | `FlorisE/neural-labeling` | project page (checked by hand) | cloned |
+| OTVIC: A Dataset with Online Transmission for … | page_code | `cn-hezhu/OTVIC` | project page (checked by hand) | cloned |
+| Object Instance Retrieval in Assistive Robotics: … | page_code | `EmergentSystemLabStudent/MultiViewRetrieve` | project page (checked by hand) | cloned |
+| PICaSo: A Collaborative Robotics System for Inpainting on … | page_code | `shadynasrat/picaso` | project page (checked by hand) | cloned |
+| QueSTMaps: Queryable Semantic Topological Maps for 3D … | page_code | `quest-maps/quest-maps` | project page (checked by hand) | cloned |
+| RISE: 3D Perception Makes Real-World Robot Imitation … | page_code | `rise-policy/rise` | project page (checked by hand) | cloned |
+| SOS-Match: Segmentation for Open-Set Robust Correspondence … | page_code | `mit-acl/SOS-SLAM` | project page (checked by hand) | **not found** |
+| SculptDiff: Learning Robotic Clay Sculpting from Humans … | page_code | `alison-bartsch/SculptDiff` | project page (checked by hand) | cloned |
+| Sim-to-Real Domain Shift in Online Action Detection | page_code | `c-patsch/HKI` | project page (checked by hand) | cloned |
+| Simulation-Assisted Learning for Efficient Bin-Packing of … | page_code | `RROS-Lab/IROS2024-Bin-Packing` | project page (checked by hand) | cloned |
+| TURTLMap: Real-time Localization and Dense Mapping of … | page_code | `umfieldrobotics/TURTLMap` | project page (checked by hand) | cloned |
+| Task-Oriented Dexterous Hand Pose Synthesis Using … | page_code | `JYChen18/TaskDexGrasp` | project page (checked by hand) | cloned |
+| The Design of the Barkour Benchmark for Robot Agility | page_code | `google-deepmind/barkour_robot` | project page (checked by hand) | cloned |
+| Towards Dynamic and Small Objects Refinement for … | page_code | `Rorisis/DSRNSS_codes` | project page (checked by hand) | cloned |
+| Waypoint-Based Reinforcement Learning for Robot … | page_code | `VT-Collab/rl-waypoints` | project page (checked by hand) | cloned |
 | BaSeNet: A Learning-based Mobile Manipulator Base Pose … | promised | `Lakshadeep/basenet` | GitHub search (checked by hand) | cloned |
 | Fast and Communication-Efficient Multi-UAV Exploration Via … | promised | `NKU-MobFly-Robotics/GVP-MREP` | arXiv (by hand) | cloned |
 | HPHS: Hierarchical Planning based on Hybrid Frontier … | promised | `bit-lsj/HPHS` | arXiv (scan) | cloned |

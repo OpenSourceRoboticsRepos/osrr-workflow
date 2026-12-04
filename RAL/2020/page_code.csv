@@ -1,0 +1,4 @@
+doi,website,code_url,note,candidates
+10.1109/LRA.2020.2965078,https://sites.google.com/view/interactivegibsonenv,https://github.com/StanfordVL/GibsonEnvV2,repository named after the project page,https://github.com/StanfordVL/GibsonEnvV2
+10.1109/LRA.2020.2965031,https://cvg.cit.tum.de/research/vslam/gn-net?redirect=1,https://github.com/Artisense-ai/GN-Net-Benchmark,checked by hand: the paper's own code under another name,https://github.com/Artisense-ai/GN-Net-Benchmark
+10.1109/LRA.2020.2970659,https://sites.google.com/ucsd.edu/super-framework,https://github.com/ucsdarclab/Python-SuPer,checked by hand: the paper's own code under another name,https://github.com/ucsdarclab/Python-SuPer

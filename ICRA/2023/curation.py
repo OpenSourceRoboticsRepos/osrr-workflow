@@ -52,6 +52,7 @@ ROS_MANUAL = {
     'NYU-robot-learning__DIME-Models': 'data',  # ROS only in the separate demonstration-collection repositories
     'kev-in-ta__l2e': 'data',  # extraction script for ROS bags
     'ucsdarclab__thread-reconstruction': 'optional',  # promised paper: one ROS node; the reconstruction code runs without ROS
+    'vlmaps__vlmaps': 'no',  # ROS only as an axis convention (page_code repository, reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.

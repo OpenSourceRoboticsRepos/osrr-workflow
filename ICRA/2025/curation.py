@@ -39,6 +39,8 @@ DOCKER_MANUAL = {
     'kmk97__Fast-Loc-NeRF': 'planned',  # "detailed Docker setup will be provided"; no Docker files (reviewed 2026-12-02)
     'APRIL-ZJU__Gaussian-LIC': 'planned',  # "Provide the dockerfile" is a to-do item (reviewed 2026-12-02)
     'pearwpi__VizFlyt': 'planned',  # "Add Docker Image" is a to-do item (the devcontainer belongs to the bundled nerfstudio) (reviewed 2026-12-02)
+    'avirupdas55__DroneDiffusion': 'no',  # Docker only mentioned as a place to run the controller (page_code repository, reviewed 2026-12-02)
+    'ShaoxiongYao__SafeLeafManip': 'dependency',  # Docker only for the UR5 simulator (page_code repository, reviewed 2026-12-02)
 }
 
 # Repo folder -> readme_ros, from a manual review of every README matching ROS.
@@ -58,7 +60,14 @@ ROS_MANUAL = {
     'MIT-SPARK__KISS-Matcher': 'optional',  # promised paper: C++/Python library; ROS 2 wrapper in ros/
     'ctu-mrs__flight_forge': 'optional',  # the ROS package is a separate repository (mrs_uav_unreal_simulation); usable without ROS (reviewed 2026-12-02)
     'ai4ce__FusionSense': 'optional',  # ROS 2 only for the real-world data acquisition (reviewed 2026-12-02)
+    'avirupdas55__DroneDiffusion': 'optional',  # "ROS is not included as a dependency"; MAVROS only for deployment (page_code repository, reviewed 2026-12-02)
+    'Qingyu-Fan__NeuGrasp': 'optional',  # ROS only for RViz visualization (page_code repository, reviewed 2026-12-02)
+    'NVlabs__X-Mobility': 'optional',  # ROS 2 only for the deployment demo (page_code repository, reviewed 2026-12-02)
+    'hanjun815__HeRCULES_Pointcloud_Toolbox': 'optional',  # ROS message use is in a separate file-player repository (page_code repository, reviewed 2026-12-02)
+    'LinusNEP__EnvoDat': 'data',  # dataset distributed as ROS bags (page_code repository, reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.
-ROS_VERSION = {}
+ROS_VERSION = {
+    'Zongcai23__ICRA2025-OT-Gym': 'ROS1',  # "ROS 1 (ROS 2 not supported)" (page_code repository, reviewed 2026-12-02)
+}

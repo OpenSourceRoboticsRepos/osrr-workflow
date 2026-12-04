@@ -48,6 +48,7 @@ ROS_MANUAL = {
     'NorwegianSmokedSalmon__LiDAR-VGGT': 'data',  # ROS only for reading the datasets' ROS bags
     'decargroup__gvi_ws': 'data',  # ROS only for the folder of raw ROS bags from the experiments
     'hhhhhli__DLODepth': 'optional',  # a separate "ROS2 implementation" section; the main pipeline is a Python server
+    'proroklab__team-prompting': 'optional',  # ROS 2 only for the real-robot deployment (page_code repository, reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.

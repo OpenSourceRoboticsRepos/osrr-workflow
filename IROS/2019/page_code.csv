@@ -1,0 +1,7 @@
+doi,website,code_url,note,candidates
+10.1109/IROS40897.2019.8967695,https://sites.google.com/view/sim-to-multi-quad,https://github.com/amolchanov86/quad_sim2multireal,repository named after the project page,https://github.com/amolchanov86/quad_sim2multireal
+10.1109/IROS40897.2019.8968201,https://stanfordvl.github.io/vices/,https://github.com/StanfordVL/vices,repository of the account that hosts the page,https://github.com/StanfordVL/robosuite https://github.com/StanfordVL/vices
+10.1109/IROS40897.2019.8967960,https://contactdb.cc.gatech.edu/contactgrasp.html,,"checked by hand: the source of the project website, not code",https://github.com/tschmidt23/dart https://github.com/samarth-robo/contactdb_website
+10.1109/IROS40897.2019.8968554,https://arpg.colorado.edu/oivio/,,"checked by hand: a template, a library or dataset of others, or another project",https://github.com/arpg/calibu
+10.1109/IROS40897.2019.8968093,http://mprg.jp/research/arc_dataset_2017_e,,"checked by hand: a template, a library or dataset of others, or another project",https://github.com/machine-perception-robotics-group/MC2ARCdataset_evaluate https://github.com/machine-perception-robotics-group/segnet_arc https://github.com/machine-perception-robotics-group/MT-DSSD
+10.1109/IROS40897.2019.8967730,https://aashi7.github.io/NearCollision.html,https://github.com/aashi7/NearCollision,repository of the account that hosts the page,https://github.com/aashi7/NearCollision

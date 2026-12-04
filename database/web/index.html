@@ -295,7 +295,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
 <footer>
   <div class="wrap">
     <p>Data: <span class="repo">code_available_2015_2026.csv</span> from the OSRR pipeline (IEEE Xplore records, ICRA and IROS 2015–2026, RA-L 2016–2026). Citation counts are as exported from IEEE Xplore.</p>
-    <p>RA-L abstracts rarely carry links after mid-2022, so far fewer RA-L papers are detected from then on. Docker, ROS and pixi columns describe only the repositories that were downloaded and inspected. Forks are copies kept in the GitHub organization <a href="https://github.com/OpenSourceRoboticsRepos" target="_blank" rel="noopener">OpenSourceRoboticsRepos</a>, made from 2026-11-30 on and not kept in sync. A few repositories could not be copied (empty, or with no open license). Repositories found in the papers' PDFs and arXiv versions were added on 2026-12-01 and inspected on 2026-12-02. Links marked "GitHub search" are not given by the paper: the repository was found by searching GitHub for the paper's title and authors, and checked by hand.</p>
+    <p>RA-L abstracts rarely carry links after mid-2022, so far fewer RA-L papers are detected from then on. Docker, ROS and pixi columns describe only the repositories that were downloaded and inspected. Forks are copies kept in the GitHub organization <a href="https://github.com/OpenSourceRoboticsRepos" target="_blank" rel="noopener">OpenSourceRoboticsRepos</a>, made from 2026-11-30 on and not kept in sync. A few repositories could not be copied (empty, or with no open license). Repositories found in the papers' PDFs and arXiv versions were added on 2026-12-01 and inspected on 2026-12-02. Papers marked "Code on project page" say nothing about code in their abstract but link a project page that links their repository (added on 2026-12-02 and counted apart). Links marked "GitHub search" are not given by the paper: the repository was found by searching GitHub for the paper's title and authors, and checked by hand.</p>
     <p>Page implemented by Claude (Anthropic), model Claude Opus 5.5 (<span class="repo">claude-opus-5-5</span>), following instructions from Enric Cervera · November 2026.</p>
   </div>
 </footer>
@@ -315,8 +315,8 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
 
   const FACETS = [
     { key: 'v', title: 'Venue', vals: VENUES.map(v => [v[0], v[1]]) },
-    { key: 's', title: 'Code status', vals: [['available', 'Available'], ['promised', 'Promised'], ['data_only', 'Data only']] },
-    { key: 'us', title: 'Repository link', vals: [['abstract', 'In the abstract'], ['website', 'On the project website'], ['pdf', 'In the paper (PDF)'], ['github_search', 'Found by GitHub search'], ['', 'No link found']] },
+    { key: 's', title: 'Code status', vals: [['available', 'Available'], ['promised', 'Promised'], ['data_only', 'Data only'], ['page_code', 'Code on project page']] },
+    { key: 'us', title: 'Repository link', vals: [['abstract', 'In the abstract'], ['website', 'On the project website'], ['pdf', 'In the paper (PDF)'], ['github_search', 'Found by GitHub search'], ['project_page', 'Project page (no code mentioned)'], ['', 'No link found']] },
     // fs is derived in load(): forked if a fork exists, otherwise the clone status (cloned -> not_forked).
     { key: 'fs', title: 'Fork', vals: [['forked', 'Forked'], ['not_forked', 'Not forked'], ['not_cloned', 'Not forked (not downloaded)'], ['not_found', 'Repository not found'], ['invalid_url', 'Invalid URL'], ['not_attempted', 'Not attempted'], ['', 'No URL']] },
     { key: 'rd', title: 'Docker in README', vals: [['yes', 'Yes'], ['dependency', 'Only for a dependency'], ['planned', 'Planned'], ['no', 'No'], ['no_readme', 'No README'], ['', 'Not inspected']],
@@ -564,8 +564,8 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
   function badges(r) {
     const out = [];
     const s = r.s;
-    out.push(badge(s === 'available' ? 'good' : s === 'promised' ? 'warn' : '', s === 'available' ? 'Code available' : s === 'promised' ? 'Code promised' : 'Data only', 'Code status from the abstract'));
-    if (r.u) out.push(badge('', `Link: ${r.us === 'website' ? 'project website' : r.us === 'pdf' ? 'paper PDF' : r.us === 'github_search' ? 'GitHub search' : 'abstract'}`, r.us === 'github_search' ? 'Not given by the paper: a repository with the paper\'s title and an author, found by searching GitHub and checked by hand' : 'Where the repository URL was found'));
+    out.push(badge(s === 'available' ? 'good' : s === 'promised' ? 'warn' : '', s === 'available' ? 'Code available' : s === 'promised' ? 'Code promised' : s === 'page_code' ? 'Code on project page' : 'Data only', s === 'page_code' ? 'The abstract does not mention code, but links a project page that links the repository' : 'Code status from the abstract'));
+    if (r.u) out.push(badge('', `Link: ${r.us === 'website' ? 'project website' : r.us === 'pdf' ? 'paper PDF' : r.us === 'github_search' ? 'GitHub search' : r.us === 'project_page' ? 'project page' : 'abstract'}`, r.us === 'github_search' ? 'Not given by the paper: a repository with the paper\'s title and an author, found by searching GitHub and checked by hand' : 'Where the repository URL was found'));
     else out.push(badge('', 'No link'));
     if (r.cs === 'not_found') out.push(badge('bad', 'Repo not found', 'Deleted, private, or a wrong URL'));
     else if (r.cs === 'invalid_url') out.push(badge('bad', 'Invalid URL'));
@@ -835,7 +835,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     const opts = YEARS.map(y => `<option value="${y}">${y}</option>`).join('');
     $('yFrom').innerHTML = opts; $('yTo').innerHTML = opts;
     syncYears();
-    $('lede').innerHTML = `<b>${fmt(DATA.length)}</b> robotics papers from ICRA, IROS and RA-L (${YEARS[0]}–${YEARS[YEARS.length - 1]}) whose authors say their source code is, or will be, available, with what was found in each repository: Docker, ROS and pixi.`;
+    $('lede').innerHTML = `<b>${fmt(DATA.length)}</b> robotics papers from ICRA, IROS and RA-L (${YEARS[0]}–${YEARS[YEARS.length - 1]}) whose abstract says their source code is, or will be, available, or links a project page that links it, with what was found in each repository: Docker, ROS and pixi.`;
     computeQMatch();
     bind();
     update();

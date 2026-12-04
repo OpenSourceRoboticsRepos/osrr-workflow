@@ -85,7 +85,7 @@ released.
   package wrapper) that the README doesn't mention.
 - **pixi:** none.
 
-## Repositories found in PDFs and by GitHub search (2026-12-01)
+## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
 
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
@@ -96,13 +96,17 @@ inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overr
 include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
 are **not given by the paper**: the repository has the paper's title in its README or description
 and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
-links.
+links. Papers with code status `page_code` (since 2026-12-02) say nothing about code in their
+abstract but link a project page that links the paper's own repository
+(`pipeline/find_page_code.py`, checked by hand, list in `page_code.csv`); they are counted apart
+from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
 | `available` papers with a link from a PDF | 0 (arXiv 0, IEEE PDF 0) |
 | `available` papers with a link from the GitHub search | 5 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 0 |
+| `page_code` papers (code only on the project page) | 1 (1 cloned) |
 | `available` papers with a repository link now (all sources) | 7 of 12 |
 | … cloned and inspected | 7 |
 | … linked, not cloned | 0 |
@@ -117,6 +121,7 @@ links.
 | Planar odometry from a radial laser scanner. A range … | available | `MAPIRlab/rf2o_laser_odometry` | GitHub search (checked by hand) | cloned |
 | Reactive high-level behavior synthesis for an Atlas … | available | `team-vigir/flexbe_behavior_engine` | GitHub search (checked by hand) | cloned |
 | Room segmentation: Survey, implementation, and analysis | available | `ipa320/ipa_coverage_planning` | GitHub search (checked by hand) | cloned |
+| Automating multi-throw multilateral surgical suturing with … | page_code | `BerkeleyAutomation/amts` | project page (checked by hand) | cloned |
 
 ## Files
 

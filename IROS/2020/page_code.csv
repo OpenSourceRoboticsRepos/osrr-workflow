@@ -1,0 +1,6 @@
+doi,website,code_url,note,candidates
+10.1109/IROS45743.2020.9341801,https://theairlab.org/tartanair-dataset/,https://github.com/castacks/tartanair_tools,repository named after the project page,https://github.com/castacks/tartanair_tools https://github.com/microsoft/AirSim
+10.1109/IROS45743.2020.9341121,https://sites.google.com/view/cloth-segmentation,https://github.com/thomasweng15/cloth-segmentation,repository named after the project page,https://github.com/thomasweng15/cloth-segmentation
+10.1109/IROS45743.2020.9340984,https://sites.google.com/berkeley.edu/x-ray,https://github.com/BerkeleyAutomation/xray,repository named after the project page,https://github.com/BerkeleyAutomation/xray
+10.1109/IROS45743.2020.9341608,https://sites.google.com/view/fabric-smoothing,https://github.com/DanielTakeshi/gym-cloth,checked by hand: the paper's own code under another name,https://github.com/DanielTakeshi/gym-cloth https://github.com/DanielTakeshi/baselines-fork https://github.com/DanielTakeshi/dvrk-python
+10.1109/IROS45743.2020.9341406,https://epan-utbm.github.io/utbm_robocar_dataset/,https://github.com/epan-utbm/utbm_robocar_dataset,repository of the account that hosts the page,https://github.com/epan-utbm/utbm_robocar_dataset https://github.com/cavayangtao/light-field-raindrop-dataset https://github.com/epan-utbm/image_anonymization

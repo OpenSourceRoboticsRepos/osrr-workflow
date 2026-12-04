@@ -172,7 +172,7 @@ papers only, so that those stay comparable with the other folders.
 - No repository uses or mentions pixi.
 - `arc-1/mort` → `arc-l/mort` (`URL_FIX`: 'l' read as '1').
 
-## Repositories found in PDFs and by GitHub search (2026-12-01)
+## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
 
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
@@ -183,13 +183,17 @@ inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overr
 include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
 are **not given by the paper**: the repository has the paper's title in its README or description
 and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
-links.
+links. Papers with code status `page_code` (since 2026-12-02) say nothing about code in their
+abstract but link a project page that links the paper's own repository
+(`pipeline/find_page_code.py`, checked by hand, list in `page_code.csv`); they are counted apart
+from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
 | `available` papers with a link from a PDF | 10 (arXiv 10, IEEE PDF 0) |
 | `available` papers with a link from the GitHub search | 5 |
 | `promised` papers with a link from a PDF / the GitHub search | 2 / 2 |
+| `page_code` papers (code only on the project page) | 12 (12 cloned) |
 | `available` papers with a repository link now (all sources) | 121 of 136 |
 | … cloned and inspected | 116 |
 | … linked, not cloned | 0 |
@@ -214,6 +218,18 @@ links.
 | Structure from Action: Learning Interactions for 3D … | available | `columbia-ai-robotics/SfA` | arXiv (by hand) | **not found** |
 | T-Top, an Open Source Tabletop Robot with Advanced Onboard … | available | `introlab/t-top` | GitHub search (checked by hand) | cloned |
 | Timor Python: A Toolbox for Industrial Modular Robotics | available | `https://gitlab.lrz.de/tum-cps/timor-python` | arXiv (scan) | cloned |
+| Attention for Robot Touch: Tactile Saliency Prediction for … | page_code | `yijionglin/tactile_saliency` | project page (checked by hand) | cloned |
+| EventTransAct: A Video Transformer-Based Framework for … | page_code | `tristandb8/EventTransAct` | project page (checked by hand) | cloned |
+| HANDAL: A Dataset of Real-World Manipulable Object … | page_code | `NVlabs/HANDAL` | project page (checked by hand) | cloned |
+| Motion Planning Diffusion: Learning and Planning of Robot … | page_code | `jacarvalho/mpd-public` | project page (checked by hand) | cloned |
+| One-4-All: Neural Potential Fields for Embodied Navigation | page_code | `montrealrobotics/one4all` | project page (checked by hand) | cloned |
+| Open-Vocabulary Affordance Detection in 3D Point Clouds | page_code | `Fsoft-AIC/OpenAD` | project page (checked by hand) | cloned |
+| Primitive Skill-Based Robot Learning from Human Evaluative … | page_code | `mj-hwang/seed` | project page (checked by hand) | cloned |
+| SeasonDepth: Cross-Season Monocular Depth Prediction … | page_code | `SeasonDepth/SeasonDepth` | project page (checked by hand) | cloned |
+| SpinDOE: A Ball Spin Estimation Method for Table Tennis … | page_code | `cogsys-tuebingen/spindoe` | project page (checked by hand) | cloned |
+| TIMS: A Tactile Internet-Based Micromanipulation System … | page_code | `leen-coding/TIMS_PRIVATE` | project page (checked by hand) | cloned |
+| Task-Oriented Grasping with Point Cloud Representation of … | page_code | `irsl-sbu/Task-Oriented-Grasping-from-Point-Cloud-Representation` | project page (checked by hand) | cloned |
+| The Audio-Visual BatVision Dataset for Research on Sight … | page_code | `AmandineBtto/Batvision-Dataset` | project page (checked by hand) | cloned |
 | AV-PedAware: Self-Supervised Audio-Visual Fusion for … | promised | `yizhuoyang/AV-PedAware` | arXiv (scan) | cloned |
 | DMCL: Robot Autonomous Navigation via Depth Image Masked … | promised | `LanrenzzzZ/DMCL` | GitHub search (checked by hand) | cloned |
 | Decentralized Planning for Car-Like Robotic Swarm in … | promised | `ZJU-FAST-Lab/Car-like-Robotic-swarm` | GitHub search (checked by hand) | cloned |

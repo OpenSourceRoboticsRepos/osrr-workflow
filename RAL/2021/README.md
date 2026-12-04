@@ -143,7 +143,7 @@ papers only, so that those stay comparable with the other folders.
 - **ROS in the README (3):** `ZJU-FAST-Lab/TGK-Planner` (ROS 1), `HKUST-Aerial-Robotics/FUEL` (ROS 1), `dcmlr/fingerprint-localization` (ROS 1).
 - No repository uses or mentions pixi.
 
-## Repositories found in PDFs and by GitHub search (2026-12-01)
+## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
 
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
@@ -154,13 +154,17 @@ inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overr
 include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
 are **not given by the paper**: the repository has the paper's title in its README or description
 and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
-links.
+links. Papers with code status `page_code` (since 2026-12-02) say nothing about code in their
+abstract but link a project page that links the paper's own repository
+(`pipeline/find_page_code.py`, checked by hand, list in `page_code.csv`); they are counted apart
+from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
 | `available` papers with a link from a PDF | 10 (arXiv 9, IEEE PDF 1) |
 | `available` papers with a link from the GitHub search | 9 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 2 |
+| `page_code` papers (code only on the project page) | 5 (5 cloned) |
 | `available` papers with a repository link now (all sources) | 59 of 65 |
 | … cloned and inspected | 59 |
 | … linked, not cloned | 0 |
@@ -189,6 +193,11 @@ links.
 | Revisiting Binary Local Image Description for Resource … | available | `iago-suarez/efficient-descriptors` | GitHub search (checked by hand) | cloned |
 | Virtual Radar: Real-Time Millimeter-Wave Radar Sensor … | available | `chstetco/virtualradar` | GitHub search (checked by hand) | cloned |
 | kPAM 2.0: Feedback Control for Category-Level Robotic … | available | `weigao95/kPAM` | GitHub search (checked by hand) | cloned |
+| Cross-Modal Contrastive Learning of Representations for … | page_code | `huangjuite/radar-navigation` | project page (checked by hand) | cloned |
+| Generation of GelSight Tactile Images for Sim2Real Learning | page_code | `danfergo/gelsight_simulation` | project page (checked by hand) | cloned |
+| Probabilistic Multi-View Fusion of Active Stereo Depth … | page_code | `junyang224/ROBI_Toolkit` | project page (checked by hand) | cloned |
+| Recovery RL: Safe Reinforcement Learning With Learned … | page_code | `abalakrishna123/recovery-rl` | project page (checked by hand) | cloned |
+| iCurb: Imitation Learning-Based Detection of Road Curbs … | page_code | `TonyXuQAQ/iCurb` | project page (checked by hand) | cloned |
 | MaRS: A Modular and Robust Sensor-Fusion Framework | promised | `aau-cns/mars_lib` | GitHub search (checked by hand) | cloned |
 | SuctionNet-1Billion: A Large-Scale Benchmark for Suction … | promised | `graspnet/suctionnet-baseline` | GitHub search (checked by hand) | cloned |
 

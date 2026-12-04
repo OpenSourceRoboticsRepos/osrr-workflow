@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A data-only folder (no code, no build, no tests, not a git repo) holding `code_available_2015_2026.csv`: 3,344 robotics papers (ICRA 1,482, IROS 1,416, RA-L 446; 2015–2026) whose abstract or project website says source code is, or will be, available, plus what was found in each linked repository (Docker, ROS, pixi). One row per paper; `DOI` is unique and is the record key.
+A data-only folder (no code, no build, no tests, not a git repo) holding `code_available_2015_2026.csv`: 3,888 robotics papers (ICRA 1,815, IROS 1,604, RA-L 469; 2015–2026): 3,344 whose abstract says source code is, or will be, available, and since 2026-12-02 544 whose abstract only links a project page that links the code (`page_code`), plus what was found in each linked repository (Docker, ROS, pixi). One row per paper; `DOI` is unique and is the record key.
 
 ## Provenance: do not edit the CSV by hand
 
@@ -27,8 +27,8 @@ See `../CLAUDE.md` for the pipeline, `../pipeline/README.md` for the rules, and 
 
 | Column | Values |
 |---|---|
-| `code_status` | `available` (released or linked), `promised` (future tense only), `data_only` (the repo hosts only a dataset or design files) |
-| `code_url`, `code_url_source` | repository URL; `abstract`, `website` (found on the project page) `pdf` (found in the paper's PDF, IEEE or arXiv version, since 2026-11-30; see `../inbox/README.md`) or `github_search` (found by searching GitHub for the paper's title and authors and checked by hand: **not given by the paper**; since 2026-12-01). Empty for 445 rows (2026-12-01), mostly `available` papers that say code is released without giving a link |
+| `code_status` | `available` (released or linked), `promised` (future tense only), `data_only` (the repo hosts only a dataset or design files), `page_code` (since 2026-12-02: the abstract says nothing about code but links a project page that links the repository; counted apart) |
+| `code_url`, `code_url_source` | repository URL; `abstract`, `website` (found on the project page) `pdf` (found in the paper's PDF, IEEE or arXiv version, since 2026-11-30; see `../inbox/README.md`) `project_page` (the `page_code` papers' link, from the page their abstract gives) or `github_search` (found by searching GitHub for the paper's title and authors and checked by hand: **not given by the paper**; since 2026-12-01). Empty for 445 rows (2026-12-01), mostly `available` papers that say code is released without giving a link |
 | `evidence` | the sentence that triggered the classification |
 | `repo_folder`, `clone_status` | `<owner>__<repo>`; `cloned`, `not_cloned` (exists, but not cloned; none since 2026-12-02, when the repositories linked on 2026-12-01 were cloned), `not_found` (deleted, private or wrong URL), `invalid_url`, `not_attempted` (`data_only` papers, which are never cloned; `promised` papers are cloned since 2026-11-30), empty = no URL |
 | `readme_docker` | `yes`, `dependency` (Docker only for an outside tool), `planned`, `no`, `no_readme` |
@@ -36,10 +36,10 @@ See `../CLAUDE.md` for the pipeline, `../pipeline/README.md` for the rules, and 
 | `readme_ros` | `yes` (setup/run needs ROS), `optional`, `data` (rosbags only), `no`, `no_readme` |
 | `ros_version`, `ros_packages` | `ROS1`, `ROS2`, `ROS1+ROS2`, `unknown` (from distro/tool names in the README); number of `package.xml` files |
 | `readme_pixi`, `pixi_files`, `pixi_text` | README mentions pixi; `pixi.toml`/`pixi.lock`/`pyproject.toml` with `[tool.pixi]`; other text files that mention pixi |
-| `fork_url` | the copy of the repository in the GitHub organization OpenSourceRoboticsRepos (filled for 2,443 papers on 2026-12-02; empty for `promised`/`data_only` papers, empty repositories and unlicensed non-GitHub ones). See `../pipeline/README.md` |
+| `fork_url` | the copy of the repository in the GitHub organization OpenSourceRoboticsRepos (filled for 2,973 papers on 2026-12-04; empty for `promised`/`data_only` papers, empty repositories and unlicensed non-GitHub ones). See `../pipeline/README.md` |
 
 - The repository columns (`readme_*`, `ros_packages`) are filled only for cloned repositories, so use cloned rows as the denominator for Docker/ROS/pixi shares. Since 2026-11-30 `promised` papers' repositories are cloned too; the READMEs and `../summary_2015_2026.md` report `available` papers' repositories separately from them, so filter on `code_status` to match their numbers.
-- A few repositories are shared by several papers (the 2,899 non-empty `code_url` values hold 2,876 distinct URLs on 2026-12-01), so dedupe on `repo_folder` when counting repositories rather than papers.
+- A few repositories are shared by several papers (the 3,443 non-empty `code_url` values hold 3,412 distinct URLs on 2026-12-04), so dedupe on `repo_folder` when counting repositories rather than papers.
 - Every Docker and ROS keyword match was reviewed by hand, so the `readme_docker`/`readme_ros` values are curated, not raw keyword hits.
 - RA-L is not comparable with the conferences after 2022: IEEE Xplore strips the URLs from RA-L abstracts from 2023 on, so far fewer RA-L papers are detected (see `../summary_2015_2026.md`).
 
@@ -50,7 +50,7 @@ This folder was built on another computer, where it sat next to `OSRR_repos/` (t
 | Path | Content |
 |---|---|
 | `../<CONF>/<YEAR>/` | The 35 folders: IEEE Xplore exports, the per-folder CSV, `curation.py`, `websites/`, `repos/` |
-| `../<CONF>/<YEAR>/repos/` | The clones: one folder for each of the 2,752 `cloned` rows of this CSV (2,730 distinct repository names, 282 GB in all on 2026-12-02, stored in `/data/ecervera/OSRR` behind symlinks; 303 of the rows are `promised` papers), and no other folders (checked on 2026-11-30) |
+| `../<CONF>/<YEAR>/repos/` | The clones: one folder for each of the 3,282 `cloned` rows of this CSV (3,252 distinct repository names, 350 GB in all on 2026-12-04, stored in `/data/ecervera/OSRR` behind symlinks; 303 of the rows are `promised` papers), and no other folders (checked on 2026-11-30) |
 | `../pipeline/` | The shared scripts, including `export_all.py` |
 | `database/` | This CSV and the web browser |
 

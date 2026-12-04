@@ -135,7 +135,7 @@ papers only, so that those stay comparable with the other folders.
 - None uses Docker or ROS.
 - No repository uses or mentions pixi.
 
-## Repositories found in PDFs and by GitHub search (2026-12-01)
+## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
 
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
@@ -146,13 +146,17 @@ inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overr
 include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
 are **not given by the paper**: the repository has the paper's title in its README or description
 and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
-links.
+links. Papers with code status `page_code` (since 2026-12-02) say nothing about code in their
+abstract but link a project page that links the paper's own repository
+(`pipeline/find_page_code.py`, checked by hand, list in `page_code.csv`); they are counted apart
+from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
 | `available` papers with a link from a PDF | 6 (arXiv 6, IEEE PDF 0) |
 | `available` papers with a link from the GitHub search | 9 |
 | `promised` papers with a link from a PDF / the GitHub search | 1 / 0 |
+| `page_code` papers (code only on the project page) | 2 (2 cloned) |
 | `available` papers with a repository link now (all sources) | 56 of 67 |
 | … cloned and inspected | 55 |
 | … linked, not cloned | 0 |
@@ -177,6 +181,8 @@ links.
 | RTVS: A Lightweight Differentiable MPC Framework for … | available | `BonJovi1/RTVS` | GitHub search (checked by hand) | cloned |
 | Robofleet: Open Source Communication and Management for … | available | `ut-amrl/robofleet` | arXiv (scan) | cloned |
 | Scalable Distributed Planning for Multi-Robot, … | available | `mcorah/MultiAgentSensing` | arXiv (scan) | cloned |
+| ChangeSim: Towards End-to-End Online Scene Change … | page_code | `SAMMiCA/ChangeSim` | project page (checked by hand) | cloned |
+| ROBI: A Multi-View Dataset for Reflective Objects in … | page_code | `junyang224/ROBI_Toolkit` | project page (checked by hand) | cloned |
 | FAST-Dynamic-Vision: Detection and Tracking Dynamic … | promised | `ZJU-FAST-Lab/FAST-Dynamic-Vision` | arXiv (scan) | cloned |
 
 ## Files

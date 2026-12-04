@@ -145,7 +145,7 @@ papers only, so that those stay comparable with the other folders.
 - No repository uses or mentions pixi.
 - `RGGNet` is set to `no` for ROS by hand (`ROS_MANUAL`): "You can easily extend this to some web server or ROS node. Do it on your own."
 
-## Repositories found in PDFs and by GitHub search (2026-12-01)
+## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
 
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
 (`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
@@ -156,13 +156,17 @@ inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overr
 include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
 are **not given by the paper**: the repository has the paper's title in its README or description
 and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
-links.
+links. Papers with code status `page_code` (since 2026-12-02) say nothing about code in their
+abstract but link a project page that links the paper's own repository
+(`pipeline/find_page_code.py`, checked by hand, list in `page_code.csv`); they are counted apart
+from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
 | `available` papers with a link from a PDF | 4 (arXiv 4, IEEE PDF 0) |
 | `available` papers with a link from the GitHub search | 7 |
 | `promised` papers with a link from a PDF / the GitHub search | 1 / 0 |
+| `page_code` papers (code only on the project page) | 3 (3 cloned) |
 | `available` papers with a repository link now (all sources) | 39 of 40 |
 | … cloned and inspected | 38 |
 | … linked, not cloned | 0 |
@@ -183,6 +187,9 @@ links.
 | Spatiotemporal Calibration of Camera and 3D Laser Scanner | available | `LRMPUT/CameraLidarCalibrator` | GitHub search (checked by hand) | cloned |
 | Spatiotemporal Relationship Reasoning for Pedestrian … | available | `StanfordVL/STR-PIP` | GitHub search (checked by hand) | cloned |
 | Vitruvio: An Open-Source Leg Design Optimization Toolbox … | available | `leggedrobotics/vitruvio` | GitHub search (checked by hand) | cloned |
+| GN-Net: The Gauss-Newton Loss for Multi-Weather … | page_code | `Artisense-ai/GN-Net-Benchmark` | project page (checked by hand) | cloned |
+| Interactive Gibson Benchmark: A Benchmark for Interactive … | page_code | `StanfordVL/GibsonEnvV2` | project page (checked by hand) | cloned |
+| SuPer: A Surgical Perception Framework for Endoscopic … | page_code | `ucsdarclab/Python-SuPer` | project page (checked by hand) | cloned |
 | Segmenting the Future | promised | `eddyhkchiu/segmenting_the_future` | arXiv (scan) | cloned |
 
 ## Files

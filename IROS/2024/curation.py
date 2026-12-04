@@ -44,6 +44,10 @@ ROS_MANUAL = {
     'vu-maple-lab__dvrk_force_estimation': 'data',   # converts rosbags to CSV
     'horychen__CuryLegWebotSimulation': 'no',  # ROS only in a link to a URDF exporter (reviewed 2026-12-02)
     'ctu-vras__monoforce': 'optional',  # optional ROS nodes for the trained models (reviewed 2026-12-02)
+    'kb-pbd__kb-pbd': 'optional',  # ROS only for the data recorder (page_code repository, reviewed 2026-12-02)
+    'BerkeleyAutomation__L3GS': 'optional',  # ROS messages optional (pose streaming) (page_code repository, reviewed 2026-12-02)
+    'trannguyenle95__bilbo_bag': 'optional',  # a ROS driver only to record markers (page_code repository, reviewed 2026-12-02)
+    'shadynasrat__picaso': 'optional',  # ROS 2 integration is a to-do item (page_code repository, reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.

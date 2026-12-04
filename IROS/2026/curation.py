@@ -44,8 +44,14 @@ ROS_MANUAL = {
     'Sequor-Robotics-Research__RVN-Bench': 'no',      # ROS occupancy-map file format only
     'Janus117__NeuroSymbolicLand': 'optional',  # a ROS 2 implementation in a subfolder besides the core (reviewed 2026-12-02)
     'safe-rl-qp__safe-rl-qp-mc-rtc-superbuild': 'optional',  # build variants with and without ROS (reviewed 2026-12-02)
+    'CoMMALab__McVAMP': 'optional',  # an optional ROS 2 listener script (page_code repository, reviewed 2026-12-02)
+    'MIT-SPARK__Hydra': 'optional',  # the ROS code moved to a separate repository (page_code repository, reviewed 2026-12-02)
+    'sparolab__RadLoc': 'optional',  # ROS 1/ROS 2 SLAM applications besides the core (page_code repository, reviewed 2026-12-02)
+    'Adamhu1__ColoACT_code': 'optional',  # ROS 2 nodes besides the core, installed separately (page_code repository, reviewed 2026-12-02)
+    'qdigvla__Q-DIG': 'no',  # ROS only as the source of a robot description (page_code repository, reviewed 2026-12-02)
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.
 ROS_VERSION = {
+    'MIT-SPARK__Hydra': 'ROS2',  # ROS 2 by default; ROS 1 archived (page_code repository, reviewed 2026-12-02)
 }
