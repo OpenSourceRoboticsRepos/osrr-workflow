@@ -295,7 +295,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
 <footer>
   <div class="wrap">
     <p>Data: <span class="repo">code_available_2015_2026.csv</span> from the OSRR pipeline (IEEE Xplore records, ICRA, IROS and T-RO 2015–2026, RA-L 2016–2026). Citation counts are as exported from IEEE Xplore.</p>
-    <p>RA-L abstracts rarely carry links after mid-2022, so far fewer RA-L papers are detected from then on. T-RO abstracts almost never carry links, so most T-RO repositories were found in the papers' PDFs or by a GitHub search. Docker, ROS and pixi columns describe only the repositories that were downloaded and inspected. Forks are copies kept in the GitHub organization <a href="https://github.com/OpenSourceRoboticsRepos" target="_blank" rel="noopener">OpenSourceRoboticsRepos</a>, made from 2026-11-30 on and not kept in sync. A few repositories could not be copied (empty, or with no open license). Repositories found in the papers' PDFs and arXiv versions were added on 2026-12-01 and inspected on 2026-12-02. Papers marked "Code on project page" say nothing about code in their abstract but link a project page that links their repository (added on 2026-12-02 and counted apart). Links marked "GitHub search" are not given by the paper: the repository was found by searching GitHub for the paper's title and authors, and checked by hand.</p>
+    <p>RA-L abstracts rarely carry links after mid-2022, so far fewer RA-L papers are detected from then on. T-RO abstracts almost never carry links, so most T-RO repositories were found in the papers' PDFs or by a GitHub search. Docker, ROS and pixi columns describe only the repositories that were downloaded and inspected. Forks are copies kept in the GitHub organization <a href="https://github.com/OpenSourceRoboticsRepos" target="_blank" rel="noopener">OpenSourceRoboticsRepos</a>, made from 2026-11-30 on and not kept in sync. A few repositories could not be copied (empty, or with no open license). Repositories found in the papers' PDFs and arXiv versions were added on 2026-12-01 and inspected on 2026-12-02. Papers marked "Code on project page" say nothing about code in their abstract but link a project page that links their repository (added on 2026-12-02 and counted apart). Links marked "GitHub search" are not given by the paper: the repository was found by searching GitHub for the paper's title and authors, and checked by hand. Since 2026-12-04 some repositories are being replicated: a Docker image is built from the repository and a headless demo is run ("Replicated": the demo ran with the expected output; "Partly replicated": it builds, but only part was verified). Each replication log, Dockerfile and demo is in the fork, on the branch <span class="repo">osrr-replication</span>. So far only repositories without neural-network training have been tried.</p>
     <p>Page implemented by Claude (Anthropic), model Claude Opus 5.5 (<span class="repo">claude-opus-5-5</span>), following instructions from Enric Cervera · November 2026.</p>
   </div>
 </footer>
@@ -308,7 +308,8 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
   // ab abstract, doi, ar arnumber, pg pages, vol, iss, kw author keywords, it IEEE terms, fu funding,
   // c citations, rc references, u code_url, ev evidence, us code_url_source, rf repo_folder, cs clone_status, fk fork_url,
   // rd readme_docker, df docker_files, od own_docker, rr readme_ros, rv ros_version, rp ros_packages,
-  // rx readme_pixi, pf pixi_files, pt pixi_text.
+  // rx readme_pixi, pf pixi_files, pt pixi_text,
+  // xr replication result, xd result detail, xt replication date, xb fork branch with the Docker files, xl replication log, xc commit replicated.
 
   const VENUES = [['ICRA', 'ICRA', '--icra'], ['IROS', 'IROS', '--iros'], ['RAL', 'RA-L', '--ral'], ['TRO', 'T-RO', '--tro']];
   const VENUE_LABEL = Object.fromEntries(VENUES.map(v => [v[0], v[1]]));
@@ -325,6 +326,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     { key: 'rv', title: 'ROS version', vals: [['ROS1', 'ROS 1'], ['ROS2', 'ROS 2'], ['ROS1+ROS2', 'ROS 1 + ROS 2'], ['unknown', 'Unknown'], ['', 'None']] },
     { key: 'rx', title: 'pixi', vals: [['yes', 'Mentioned in README'], ['no', 'No'], ['no_readme', 'No README'], ['', 'Not inspected']],
       toggle: { key: 'pf', label: 'Has a pixi manifest' } },
+    { key: 'xr', title: 'Replication', vals: [['success', 'Replicated'], ['partial', 'Partly replicated'], ['failed', 'Failed'], ['not_replicable', 'Not replicable'], ['skipped_nn', 'Skipped (neural-network training)'], ['', 'Not attempted']] },
   ];
   const LABEL = Object.fromEntries(FACETS.map(f => [f.key, Object.fromEntries(f.vals)]));
   const TOGGLES = FACETS.filter(f => f.toggle).map(f => f.toggle);
@@ -429,13 +431,15 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     const inspected = filtered.filter(r => r.rd !== undefined).length; // denominator for Docker/ROS shares
     const docker = filtered.filter(r => r.rd === 'yes').length;
     const ros = filtered.filter(r => r.rr === 'yes').length;
+    const repl = filtered.filter(r => r.xr === 'success').length;
     const pct = (a, b) => b ? ` <span class="stat" title="Share of the ${fmt(b)} inspected repositories">(${Math.round(100 * a / b)}%)</span>` : '';
     $('summary').innerHTML =
       `<span class="big">${fmt(n)}<small>${n === 1 ? 'paper' : 'papers'}</small></span>` +
       `<span class="stat"><b>${fmt(linked)}</b> with a repository link</span>` +
       `<span class="stat"><b>${fmt(forked)}</b> forked</span>` +
       `<span class="stat"><b>${fmt(docker)}</b> Docker in README${pct(docker, inspected)}</span>` +
-      `<span class="stat"><b>${fmt(ros)}</b> need ROS${pct(ros, inspected)}</span>`;
+      `<span class="stat"><b>${fmt(ros)}</b> need ROS${pct(ros, inspected)}</span>` +
+      `<span class="stat"><b>${fmt(repl)}</b> replicated in Docker</span>`;
   }
 
   function niceStep(raw) {
@@ -577,6 +581,11 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     else if (r.rr === 'optional') out.push(badge('', `ROS optional${r.rv && r.rv !== 'unknown' ? ' · ' + r.rv : ''}`));
     else if (r.rr === 'data') out.push(badge('', 'ROS for data'));
     if (r.rx === 'yes' || r.pf) out.push(badge('acc', 'pixi'));
+    if (r.xr) {
+      const [cls, txt] = { success: ['good', 'Replicated'], partial: ['warn', 'Partly replicated'], failed: ['bad', 'Replication failed'], not_replicable: ['', 'Not replicable'], skipped_nn: ['', 'Replication skipped'] }[r.xr] || ['', r.xr];
+      const tip = `Docker replication, ${r.xt || ''}: ${r.xd || ''}`;
+      out.push(safeUrl(r.xl) ? `<a class="b ${cls}" href="${esc(r.xl)}" target="_blank" rel="noopener" title="${esc(tip)}">${txt}</a>` : badge(cls, txt, tip));
+    }
     if (r.c) out.push(badge('', `<span class="k">Cited</span> ${fmt(r.c)}`, 'IEEE Xplore citation count'));
     return out.join('');
   }
@@ -602,6 +611,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     const url = safeUrl(r.u);
     if (url) links.push(`<a href="${esc(url)}" target="_blank" rel="noopener">Repository</a>`);
     if (safeUrl(r.fk)) links.push(`<a href="${esc(r.fk)}" target="_blank" rel="noopener">Fork</a>`);
+    if (safeUrl(r.xl)) links.push(`<a href="${esc(r.xl)}" target="_blank" rel="noopener">Replication log</a>`);
 
     const evInAbs = r.ev && (r.ab || '').includes(r.ev.trim());
     const evidence = r.ev && !evInAbs
@@ -626,6 +636,13 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
         <dt>pixi</dt><dd>${L('rx', r.rx)}${r.pf ? `<div class="files">${r.pf.map(esc).join('<br>')}</div>` : ''}${r.pt ? `<div class="files">Mentioned in: ${r.pt.map(esc).join(', ')}</div>` : ''}</dd>
       </dl>` : `<p class="hint" style="margin:0">Repository not inspected.</p>`;
 
+    const repl = r.xr ? `
+      <dl class="kv">
+        <dt>Result</dt><dd>${L('xr', r.xr)}${r.xt ? ' · ' + esc(r.xt) : ''}${r.xc ? ` · commit <span class="repo">${esc(r.xc)}</span>` : ''}</dd>
+        ${r.xd ? `<dt>Outcome</dt><dd>${esc(r.xd)}</dd>` : ''}
+        <dt>Files</dt><dd>${safeUrl(r.xl) ? `<a href="${esc(r.xl)}" target="_blank" rel="noopener">Replication log</a>` : 'Log not published'}${safeUrl(r.xb) ? ` · <a href="${esc(r.xb)}" target="_blank" rel="noopener">Dockerfile and demo</a>` : ''}</dd>
+      </dl>` : '';
+
     const pub = [];
     pub.push(`<dt>Venue</dt><dd>${esc(VENUE_LABEL[r.v])} ${r.y}${r.vol ? `, vol. ${esc(r.vol)}` : ''}${r.iss ? `, no. ${esc(r.iss)}` : ''}</dd>`);
     if (r.pg) pub.push(`<dt>Pages</dt><dd>${esc(r.pg)}</dd>`);
@@ -646,6 +663,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
         <section><h4 class="label">Links</h4><div class="links">${links.join('')}</div></section>
         <section><h4 class="label">Code</h4>${repo}</section>
         <section><h4 class="label">Repository contents</h4>${insp}</section>
+        ${repl ? `<section><h4 class="label">Docker replication</h4>${repl}</section>` : ''}
         <section><h4 class="label">Publication</h4><dl class="kv">${pub.join('')}</dl></section>
       </div>
     </div>`;

@@ -23,6 +23,14 @@ from RA-L abstracts from 2023 on, so their PDFs are the main way to find the rep
 made on 2026-12-01 and is not regenerated; the papers whose link has been found since are those
 with a `pdf_links.csv` row in their folder.
 
+`replications.csv` (since 2026-12-06) is a copy of `~/Desktop/Replication/replications.csv`, the
+results of the Docker replications made in the separate, private project `Replication`
+(GitHub `OpenSourceRoboticsRepos/Replication`; see its README): one row per replicated repository and
+paper (`venue`, `year`, `repo` = `repo_folder`, `result`, `result_detail`, `fork_branch`, `log`, …).
+It is not read by the pipeline; `database/web/build_data.py` merges it into the paper browser.
+Copy it again from there when new replications are logged, then rebuild the browser (see
+`../database/CLAUDE.md`).
+
 1. Download PDFs from the Xplore pages into this folder.
 2. From the top-level folder run `python3 pipeline/scan_pdfs.py`. It matches each PDF to its paper,
    looks for repository links before the References section, records them in

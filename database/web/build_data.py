@@ -14,8 +14,32 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 SRC = HERE.parent / 'code_available_2015_2026.csv'
 OUT = HERE / 'papers.json'
+# Docker replications (copied from the private Replication project, ~/Desktop/Replication/replications.csv):
+# one row per replicated repository and paper, matched to the papers by venue, year and repo_folder.
+REPL = HERE.parent.parent / 'inbox' / 'replications.csv'
 
 csv.field_size_limit(10**9)
+
+
+def load_replications():
+    """(venue, year, repo_folder) -> replication fields. The log is linked in the public fork, where
+    tools/push_fork.sh puts it as docker/REPLICATION_LOG.md on branch osrr-replication; repositories
+    that were not pushed (not replicable, or skipped) have no public log."""
+    if not REPL.exists():
+        return {}
+    out = {}
+    with open(REPL, newline='', encoding='utf-8-sig') as f:
+        for r in csv.DictReader(f):
+            branch = r['fork_branch']
+            log = branch.replace('/tree/', '/blob/', 1) + '/docker/REPLICATION_LOG.md' if branch else ''
+            out[(r['venue'], r['year'], r['repo'])] = {
+                'xr': r['result'], 'xd': r['result_detail'], 'xt': r['date'],
+                'xb': branch, 'xl': log, 'xc': r['commit'],
+            }
+    return out
+
+
+REPLICATIONS = load_replications()
 
 
 def num(s):
@@ -71,6 +95,8 @@ def record(r):
         'pf': split(r['pixi_files']),
         'pt': split(r['pixi_text']),
     }
+    if r['repo_folder']:
+        rec.update(REPLICATIONS.get((r['venue'], r['year'], r['repo_folder']), {}))
     # Drop empty values; the page treats a missing key as empty.
     return {k: v for k, v in rec.items() if v not in ('', None, [], False)}
 
@@ -83,6 +109,8 @@ def main():
         f.write(',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in rows))
         f.write('\n]\n')
     print(f'{len(rows)} papers -> {OUT} ({OUT.stat().st_size / 1e6:.1f} MB)')
+    n = sum(1 for r in rows if 'xr' in r)
+    print(f'{n} papers with a replication (of {len(REPLICATIONS)} in {REPL.name}; the rest name repositories no longer linked)')
 
 
 if __name__ == '__main__':
