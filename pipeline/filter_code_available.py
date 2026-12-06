@@ -5,7 +5,8 @@ A paper is kept if its abstract either
     hosts, bitbucket, codeberg, sourceforge), or
   * has a sentence pairing a code word (code, codebase, software, implementation)
     with an availability word (available, released, open-sourced, public, can be found, ...), or
-  * describes the paper's own contribution as open-source (curation.OPEN_SOURCE_OWN).
+  * describes the paper's own contribution as open-source (curation.OPEN_SOURCE_OWN), or
+  * is listed by DOI in curation.ADD_BY_HAND (code release stated only in the PDF, as in RAM's R-articles).
 Bare project-page links (github.io, sites.google.com) without mention of code are NOT kept.
 Sentences containing a substring of curation.EXCLUDE_SUBSTR are ignored.
 
@@ -30,6 +31,9 @@ NOT_DATA_ONLY = re.compile(r'\b(source[- ]?codes?|codes?|codebase|software|imple
                            r'\b(provide|release|share|publish)\w*\s+(the|our)\s+[\w\- ]{0,30}\bsystem\b', re.I)  # 'we provide the navigation system'
 
 EXCLUDE_SUBSTR = curation('EXCLUDE_SUBSTR', [])
+# DOI -> note: papers whose code release is stated outside the abstract (RAM's R-articles, checked in the
+# PDF); kept as 'available' with the note as evidence, prefixed 'Added by hand:'. Since 2026-12-06.
+ADD_BY_HAND = curation('ADD_BY_HAND', {})
 OPEN_SOURCE_OWN = curation('OPEN_SOURCE_OWN', [])
 
 def sentences(text):
@@ -66,8 +70,11 @@ def main():
     files = sorted(glob.glob('export*.csv'))
     df = pd.concat([pd.read_csv(f) for f in files], ignore_index=True).drop_duplicates('DOI')
     res = df['Abstract'].fillna('').map(classify)
+    res = pd.Series([('', 'available', 'Added by hand: ' + ADD_BY_HAND[d]) if r is None and d in ADD_BY_HAND else r
+                     for d, r in zip(df.DOI, res)], index=df.index, dtype=object)
     keep = df[res.notna()].copy()
-    keep[['code_url', 'code_status', 'evidence']] = pd.DataFrame(res[res.notna()].tolist(), index=keep.index)
+    keep[['code_url', 'code_status', 'evidence']] = (  # no match at all (RAM 2016): empty columns
+        pd.DataFrame(res[res.notna()].tolist(), index=keep.index) if len(keep) else '')
     keep.to_csv(CSV, index=False)
     print(f'{len(df)} papers read from {len(files)} files; {len(keep)} mention code availability '
           f'({keep.code_status.value_counts().to_dict()}; '

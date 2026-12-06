@@ -59,6 +59,16 @@ def section(folder):
                     "says how); they are counted apart from the authors' own links. Papers with code status "
                     "`page_code` say nothing about code in their abstract but link a project page that links the "
                     "paper's own repository (`page_code.csv`).")
+    if conf == 'RAM':   # added 2026-12-06 in one pass, like T-RO
+        lines[0] = START + ' (2026-12-06)'
+        lines[2] = ("Only 2 of the 1,319 RAM abstracts of 2015–2026 link a code repository, so for the papers "
+                    "without a link the arXiv versions (`pipeline/find_arxiv.py`) and the IEEE PDFs of the four "
+                    "R-articles were scanned (`pipeline/scan_pdfs.py`), and GitHub was searched by title "
+                    "(`pipeline/find_github.py`), then by hand. This was done on 2026-12-06, when RAM was added, so "
+                    "the tables above include these links. "
+                    "Links from the GitHub search (`search_links.csv`) are **not given by the paper**: the repository "
+                    "gives the paper's title and is tied to an author, or was found by hand (the note in "
+                    "`search_links.csv` says how); they are counted apart from the authors' own links.")
     lines[2] = textwrap.fill(lines[2], 100)
     gs = p.code_url_source.isin(['github_search', 'project_page'])
     src = pd.Series({i: ('GitHub search' if p.loc[i, 'code_url_source'] == 'github_search' else 'project page') if gs[i]

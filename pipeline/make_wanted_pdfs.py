@@ -37,7 +37,7 @@ w[cols].to_csv('inbox/wanted_pdfs.csv', index=False)
 print(len(w), 'papers;', w.venue.value_counts().to_dict(), w.code_status.value_counts().to_dict(),
       w.note.value_counts().to_dict())
 
-venue_name = {'RAL': 'RA-L', 'TRO': 'T-RO'}
+venue_name = {'RAL': 'RA-L', 'TRO': 'T-RO', 'RAM': 'RAM'}
 today = datetime.date.today().isoformat()
 tr = ''.join(
     f'<tr class="{r.code_status}"><td>{r.rank}</td><td>{r.cites}</td>'

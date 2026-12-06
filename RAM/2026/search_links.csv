@@ -1,0 +1,6 @@
+doi,code_url,match,note
+10.1109/MRA.2025.3647246,https://github.com/uiuckimlab/PAPRLE,match,
+10.1109/MRA.2025.3577169,https://github.com/ielmakri/PhysioSense,title_only,checked by hand: the first author's repository named after the framework (LSL streams of the lab's sensors); the search pick PushpaaShetty/PhysioSense is an unrelated game
+10.1109/MRA.2025.3603931,https://github.com/vinayakkapoor/vision_based_grasping_benchmarking,weak,"checked by hand: ""the official repository for A Benchmarking Study of Vision-based Robotic Grasping Algorithms"" (author V. Kapoor); the search's pick was a list"
+10.1109/MRA.2026.3693135,https://github.com/snt-arg/iMarker_detector_standalone,match,"checked by hand: the standalone detector, which includes the algorithms and sensor repositories as submodules"
+10.1109/MRA.2026.3729668,https://github.com/ompl/ompl,weak,checked by hand: the library the article presents; the search found nothing

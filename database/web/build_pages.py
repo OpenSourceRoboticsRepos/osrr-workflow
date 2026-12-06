@@ -2,7 +2,7 @@
 """Build the public GitHub Pages copy of the browser in ../pages/ from index.html and papers.json.
 
 https://opensourceroboticsrepos.github.io/ (repository OpenSourceRoboticsRepos/OpenSourceRoboticsRepos.github.io,
-of which ../pages/ is a git clone). Differences from the claude.ai artifact:
+of which ../pages/ is a git clone). Differences from web/ (first written for the claude.ai artifact, retired 2026-12-06):
   - index.html becomes a complete document (doctype, <html>, <head>, <body>); the artifact host adds
     those itself, so web/index.html has none.
   - papers.json leaves out the abstracts (IEEE's copyrighted text); the page then shows the evidence

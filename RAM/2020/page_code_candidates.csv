@@ -1,0 +1,3 @@
+doi,title,website,final_url,status,candidates,best_repo,evidence
+10.1109/MRA.2020.2977601,GPU-Accelerated Vision for Robots: Improving System Throughput Using OpenCV and CUDA,https://opencv.org/about/,https://opencv.org/about/,HTTP 403,,,"OpenCV has become very popular, with more than 47,000 people in its user community and 18 million downloads (see https://opencv.org/about/)."
+10.1109/MRA.2020.2986565,Status of IEEE RAS Standardization Efforts [Standards],https://www.ieee-ras.org/industry,https://www.ieee-ras.org/industry-activities/,ok,https://github.com/paulirish/lite-youtube-embed,https://github.com/paulirish/lite-youtube-embed,More information about these groups can be found at https://www.ieee-ras.org/industry -government/standards.

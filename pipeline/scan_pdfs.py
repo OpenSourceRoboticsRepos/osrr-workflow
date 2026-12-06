@@ -264,7 +264,7 @@ def main():
                     ['python3', 'database/web/build_data.py'], ['python3', 'database/web/build_pages.py']):
             subprocess.run(cmd, check=True)
         print('Now review the Docker/ROS matches of the new clones by hand, update the folder READMEs, '
-              'push database/pages and republish the artifact (see database/CLAUDE.md).')
+              'push database/pages (see database/CLAUDE.md).')
 
 
 if __name__ == '__main__':

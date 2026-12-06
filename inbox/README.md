@@ -11,8 +11,8 @@ the promise was kept.
 `../pipeline/README.md`). Only papers not on arXiv, or whose arXiv version gives no link, still
 need their IEEE PDF.
 
-`wanted_pdfs.html` (and `.csv`) is the download page for the papers still without a link (421 on
-2026-12-06, none of them TRO: those in `wanted.csv` whose IEEE PDF has not been scanned yet), sorted by citations,
+`wanted_pdfs.html` (and `.csv`) is the download page for the papers still without a link (425 on
+2026-12-06, none of them TRO, 4 RAM: those in `wanted.csv` whose IEEE PDF has not been scanned yet), sorted by citations,
 with direct PDF links and a note saying whether the arXiv version was already scanned or the paper
 is not on arXiv. Rebuild it with `python3 pipeline/make_wanted_pdfs.py` (from the top level) after
 `scan_pdfs.py` has rewritten `wanted.csv` and the database CSV is up to date.
@@ -39,8 +39,7 @@ Copy it again from there when new replications are logged, then rebuild the brow
 3. Fix a wrong pick by editing `pdf_links.csv` (clear `code_url`, or paste one of the `candidates`).
 4. Run `python3 pipeline/scan_pdfs.py --run` (or steps 2b-8 by hand in the changed folders) to add
    the links, clone the repositories and regenerate the database. Then review the Docker/ROS
-   matches of the new clones by hand, update the folder READMEs, push `database/pages` and
-   republish the artifact.
+   matches of the new clones by hand, update the folder READMEs, push `database/pages`.
 
 The PDFs are IEEE's copyrighted files: keep them local, never publish them.
 `wanted.csv` is rewritten on every run, so it shrinks as links are found.

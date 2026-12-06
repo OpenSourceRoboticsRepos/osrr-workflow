@@ -260,3 +260,17 @@ doi,venue,year,code_status,title,repo,result,similarity,author_match
 10.1109/TRO.2026.3695992,TRO,2026,available,Kinematically Constrained Marching for Optimal Reeds–Shepp Nonholonomic Path Planning on 2-D Cartesian Grids,https://github.com/IbrahimSquared/reeds-shepp-marching,none,,
 10.1109/TRO.2026.3677912,TRO,2026,promised,Toward Deep Representation Learning for Event-Enhanced Visual Autonomous Perception: The eAP Dataset,https://github.com/NAIL-HNU/eAP_dataset,none,,
 10.1109/TRO.2018.2861911,TRO,2018,available,Robust Planar Odometry Based on Symmetric Range Flow and Multiscan Alignment,https://github.com/MAPIRlab/srf_laser_odometry,none,,
+10.1109/MRA.2015.2432331,RAM,2015,available,Registration with the Point Cloud Library: A Modular Framework for Aligning in 3-D,https://github.com/PointCloudLibrary/pcl,weak,0.48,False
+10.1109/MRA.2015.2482839,RAM,2015,available,Controlling Kuka Industrial Robots: Flexible Communication Interface JOpenShowVar,https://github.com/aauc-mechlab/JOpenShowVar,match,1.00,True
+10.1109/MRA.2018.2815081,RAM,2018,available,"The Task-Motion Kit: An Open Source, General-Purpose Task and Motion-Planning Framework",https://github.com/KavrakiLab/tmkit,weak,0.42,False
+10.1109/MRA.2017.2771326,RAM,2018,available,Build Your Own Visual-Inertial Drone: A Cost-Effective and Open-Source Autonomous Drone,https://github.com/ethz-asl/mav_dji_ros_interface,weak,0.48,False
+10.1109/MRA.2018.2810098,RAM,2018,available,In Pursuit of Safety: An Open-Source Library for Physical Human-Robot Interaction,https://github.com/open-phri/open-phri,none,,
+10.1109/MRA.2023.3341257,RAM,2024,available,Open Source Dual-Purpose Acrobot and Pendubot Platform: Benchmarking Control Algorithms for Underactuated Robotics,https://github.com/dfki-ric-underactuated-lab/double_pendulum,match,1.00,True
+10.1109/MRA.2023.3256272,RAM,2024,available,"GRASPA-fying the Panda: Easily Deployable, Fully Reproducible Benchmarking of Grasp Planning Algorithms",https://github.com/hsp-panda/grasping-benchmarks-panda,none,,
+10.1109/MRA.2024.3433109,RAM,2025,available,GAFRO: Geometric Algebra for Robotics [Tutorial],https://github.com/idiap/gafro,match,0.90,True
+10.1109/MRA.2025.3647246,RAM,2026,promised,PAPRLE: Plug-And-Play Robotic Limb Environment: A Modular Ecosystem for Robotic Limbs,https://github.com/uiuckimlab/PAPRLE,match,1.00,True
+10.1109/MRA.2025.3577169,RAM,2026,available,PhysioSense: An Open Source Multimodal Monitoring Framework for Human Movement and Behavior Analysis,https://github.com/ielmakri/PhysioSense,title_only,0.90,False
+10.1109/MRA.2025.3603931,RAM,2026,available,A Comparative Analysis A Benchmarking Study of Vision-Based Robotic Grasping Algorithms,https://github.com/vinayakkapoor/vision_based_grasping_benchmarking,weak,0.52,False
+10.1109/MRA.2026.3693135,RAM,2026,available,Unveiling the Potential of iMarkers: Invisible Fiducial Markers for Advanced Robotics,https://github.com/snt-arg/iMarker_detector_standalone,match,1.00,True
+10.1109/MRA.2026.3729668,RAM,2026,available,The Open Motion Planning Library 2.0: Introducing a Major Evolution,https://github.com/ompl/ompl,weak,0.40,False
+10.1109/MRA.2019.2923452,RAM,2019,available,Time-Constrained Exploration Using Toposemantic Spatial Models: A Reproducible Approach to Measurable Robotics,https://github.com/jsusarincon/Oriented_Topological_Maps_Framework,none,,

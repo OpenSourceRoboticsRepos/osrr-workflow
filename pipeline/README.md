@@ -2,8 +2,8 @@
 
 These scripts find the papers of a robotics conference or journal whose abstract says the source code is
 available, locate and clone each repository, and check whether it uses Docker, ROS or pixi.
-They are shared by every venue folder (ICRA, IROS and T-RO 2015–2026, RA-L 2016–2026; e.g.
-`ICRA/2025`, `RAL/2022`, `TRO/2023`). The method and every column are described in full in `../ICRA/2025/README.md`;
+They are shared by every venue folder (ICRA, IROS, T-RO and RAM 2015–2026, RA-L 2016–2026; e.g.
+`ICRA/2025`, `RAL/2022`, `TRO/2023`, `RAM/2024`). The method and every column are described in full in `../ICRA/2025/README.md`;
 each folder's README has that conference's corrections and results.
 
 ## Running
@@ -64,6 +64,7 @@ Each conference folder keeps its own hand-reviewed lists. A missing name means a
 |---|---|---|
 | `OPEN_SOURCE_OWN` | step 1 | Regexes for sentences that declare the paper's own system open-source |
 | `EXCLUDE_SUBSTR` | step 1 | Substrings of matched sentences that don't release the paper's code |
+| `ADD_BY_HAND` | step 1 | DOI → note: papers whose code release is stated only in the PDF (since 2026-12-06; RAM's R-articles), kept as `available` with the evidence "Added by hand: …" |
 | `WEBSITE_FIX` | step 2 | Typo'd or moved project-website URL → corrected URL |
 | `URL_FIX` | steps 3a, 4 | Garbled repository URL → corrected URL (verified with `git ls-remote`) |
 | `DOCKER_MANUAL` | step 5 | Repo folder (`owner__repo`) → `readme_docker` |
@@ -180,7 +181,8 @@ repositories on other hosts with no open license. One name longer than GitHub's 
 limit was cut (`DafaRen__Learning_Bifunctional_…_Goal-oriente`). `promised` and `data_only`
 repositories were not copied. `../forks.tsv` (source, fork_url, kind) lists the 2,944 copies (2026-12-04; 3,018 on 2026-12-06, after
 the T-RO repositories: 70 forks and 4 mirrors of openly licensed Bitbucket and GitLab projects, the
-empty `DLR-RM/PK-ROKED` not copied);
+empty `DLR-RM/PK-ROKED` not copied; 3,037 after the RAM repositories: 18 forks and the mirror of the
+MIT-licensed RWTH GitLab project `quanser-vision/furuta-pixel-to-torque-control`);
 it was made from the organization's repository list, matching each name to its source, and
 step 8 (`add_forks.py`) fills `fork_url` from it for 2,973 papers. Repositories added later (for example from the
 papers' PDFs) are forked the same way, one at a time, and added to `../forks.tsv`. The scripts and logs are
@@ -285,3 +287,11 @@ when rerun; it now undoes them like its own and step 2b's, and 2c restores them.
 rerun for this batch: it refetches project pages that are not in its cache, and two of them have
 changed since their picks were checked (a rerun with `--refresh` would need a new review).
 
+**RAM added (2026-12-06).** The *IEEE Robotics & Automation Magazine* (folder `RAM`, 12 years) was
+added like T-RO (see `../RAM/README.md`). Two changes to `filter_code_available.py` (step 1), neither
+of which changes any other folder: a folder where no abstract matches now gets an empty CSV with the
+usual columns instead of an error (RAM 2016, 2020, 2023), and the new `curation.py` key
+`ADD_BY_HAND` adds papers by DOI whose code release is stated only in the PDF, used for RAM's four
+R-articles (reproducible articles, each checked in its IEEE PDF). RAM was also added to the venue
+lists of `make_wanted_pdfs.py`, `readme_pdf_section.py`, `build_public_repo.py` (which leaves out
+`RAM/not_RAM_rows.csv` and `RAM/front_matter_rows.csv`) and the paper browser.

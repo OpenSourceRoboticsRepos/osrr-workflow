@@ -1,0 +1,3 @@
+idx,title,website,final_url,status,candidates,best_repo
+0,HuBotVerse: Toward Internet of Human and Intelligent Robotic Things With a Digital Twin-Based Mixed Reality Framework,https://sites.google.com/view/iohirtplusmr/home,https://sites.google.com/view/iohirtplusmr/home,ok,,
+2,Engine Agnostic Graph Environments for Robotics (EAGERx): A Graph-Based Framework for Sim2real Robot Learning,https://eagerx.readthedocs.io,https://eagerx.readthedocs.io/en/master/,ok,https://github.com/psf/black https://github.com/eager-dev/eagerx https://github.com/eager-dev/eagerx_reality https://github.com/eager-dev/eagerx_pybullet https://github.com/eager-dev/eagerx_ode,https://github.com/eager-dev/eagerx

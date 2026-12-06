@@ -1,0 +1,4 @@
+doi,code_url,match,note
+10.1109/MRA.2018.2815081,https://github.com/KavrakiLab/tmkit,weak,checked by hand: the Kavraki Lab's TMKit (the first author's copy ndantam/tmkit is a fork of it); the search found nothing
+10.1109/MRA.2017.2771326,https://github.com/ethz-asl/mav_dji_ros_interface,weak,"checked by hand: the ETH ASL repository whose wiki is the article's tutorial (""Congratulations! You have just finished building your own visual-inertial odometry-aided MAV!"")"
+10.1109/MRA.2018.2810098,https://github.com/open-phri/open-phri,none,"checked by hand: ""OpenPHRI, a complete and generic solution for safe physical human-robot interactions"" (first author B. Navarro); the search found nothing"

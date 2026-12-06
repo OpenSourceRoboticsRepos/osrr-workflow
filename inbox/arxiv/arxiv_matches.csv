@@ -1088,3 +1088,20 @@ doi,arnumber,venue,year,title,status,arxiv_id,arxiv_title,similarity,links,pdf
 10.1109/TRO.2026.3653887,11353082,TRO,2026,Affine EKF: Exploring and Utilizing Sufficient and Necessary Conditions for Observability Maintenance to Improve EKF Consistency,found,2412.10809v1,Affine EKF: Exploring and Utilizing Sufficient and Necessary Conditions for Observability Maintenance to Improve EKF Consistency,1.000,,11353082_arXiv_2412.10809v1.pdf
 10.1109/TRO.2026.3653881,11353083,TRO,2026,A Fifth-Order POE-Based Method for Kinematic Identification and Inverse Kinematics of Serial Robots,not_found,,,,,
 10.1109/TRO.2025.3641813,11288097,TRO,2026,DynoSAM: Open-Source Smoothing and Mapping Framework for Dynamic SLAM,found,2501.11893v3,DynoSAM: Open-Source Smoothing and Mapping Framework for Dynamic SLAM,1.000,https://github.com/ACFR-RPG/DynOSAM,11288097_arXiv_2501.11893v3.pdf
+10.1109/MRA.2015.2432331,7271006,RAM,2015,Registration with the Point Cloud Library: A Modular Framework for Aligning in 3-D,not_found,,,,,
+10.1109/MRA.2015.2408772,7243306,RAM,2015,SynGrasp: A MATLAB Toolbox for Underactuated and Compliant Hands,not_found,,,,,
+10.1109/MRA.2015.2482839,7349325,RAM,2015,Controlling Kuka Industrial Robots: Flexible Communication Interface JOpenShowVar,not_found,,,,,
+10.1109/MRA.2015.2448279,7214233,RAM,2015,"Wearable Inertial Sensors: Applications, Challenges, and Public Test Benches",not_found,,,,,
+10.1109/MRA.2018.2815081,8360542,RAM,2018,"The Task-Motion Kit: An Open Source, General-Purpose Task and Motion-Planning Framework",not_found,,,,,
+10.1109/MRA.2017.2771326,8233182,RAM,2018,Build Your Own Visual-Inertial Drone: A Cost-Effective and Open-Source Autonomous Drone,found,1708.06652v3,Build Your Own Visual-Inertial Drone: A Cost-Effective and Open-Source Autonomous Drone,1.000,,8233182_arXiv_1708.06652v3.pdf
+10.1109/MRA.2018.2810098,8360398,RAM,2018,In Pursuit of Safety: An Open-Source Library for Physical Human-Robot Interaction,not_found,,,,,
+10.1109/MRA.2023.3341257,10375556,RAM,2024,Open Source Dual-Purpose Acrobot and Pendubot Platform: Benchmarking Control Algorithms for Underactuated Robotics,not_found,,,,,
+10.1109/MRA.2023.3256272,10091437,RAM,2024,"GRASPA-fying the Panda: Easily Deployable, Fully Reproducible Benchmarking of Grasp Planning Algorithms",not_found,,,,,
+10.1109/MRA.2024.3417090,10654327,RAM,2025,HuBotVerse: Toward Internet of Human and Intelligent Robotic Things With a Digital Twin-Based Mixed Reality Framework,not_found,,,,,
+10.1109/MRA.2024.3433109,10644072,RAM,2025,GAFRO: Geometric Algebra for Robotics [Tutorial],not_found,,,,,
+10.1109/MRA.2025.3543957,10910098,RAM,2026,Natural Multimodal Fusion-Based Human–Robot Interaction: Application With Voice and Deictic Posture via Large Language Model,not_found,,,,,
+10.1109/MRA.2025.3647246,11358814,RAM,2026,PAPRLE: Plug-And-Play Robotic Limb Environment: A Modular Ecosystem for Robotic Limbs,found,2507.05555v1,PAPRLE (Plug-And-Play Robotic Limb Environment): A Modular Ecosystem for Robotic Limbs,1.000,,11358814_arXiv_2507.05555v1.pdf
+10.1109/MRA.2025.3577169,11106220,RAM,2026,PhysioSense: An Open Source Multimodal Monitoring Framework for Human Movement and Behavior Analysis,not_found,,,,,
+10.1109/MRA.2025.3603931,11174039,RAM,2026,A Comparative Analysis A Benchmarking Study of Vision-Based Robotic Grasping Algorithms,not_found,,,,,
+10.1109/MRA.2026.3693135,11539973,RAM,2026,Unveiling the Potential of iMarkers: Invisible Fiducial Markers for Advanced Robotics,found,2501.15505v5,Unveiling the Potential of iMarkers: Invisible Fiducial Markers for Advanced Robotics,1.000,,11539973_arXiv_2501.15505v5.pdf
+10.1109/MRA.2026.3729668,11792574,RAM,2026,The Open Motion Planning Library 2.0: Introducing a Major Evolution,not_found,,,,,

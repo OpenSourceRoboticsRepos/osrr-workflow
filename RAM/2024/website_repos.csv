@@ -1,0 +1,3 @@
+idx,title,website,final_url,status,candidates,best_repo
+0,"A Multiarm Robotic Platform for Scientific Exploration: Its Design, Digital Twins, and Validation",https://AISciencePlatform.github.io,https://aiscienceplatform.github.io/,ok,https://github.com/orgs/SmartArmStack https://github.com/pybind/pybind11,https://github.com/orgs/SmartArmStack
+1,Open Source Dual-Purpose Acrobot and Pendubot Platform: Benchmarking Control Algorithms for Underactuated Robotics,https://www.bostondynamics.com,https://bostondynamics.com/,ok,,

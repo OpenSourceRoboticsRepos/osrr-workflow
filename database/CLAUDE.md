@@ -4,11 +4,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A data-only folder (no code, no build, no tests, not a git repo) holding `code_available_2015_2026.csv`: 3,990 robotics papers (ICRA 1,815, IROS 1,604, RA-L 469, and since 2026-12-06 T-RO 102; 2015–2026): 3,444 whose abstract says source code is, or will be, available, and since 2026-12-02 546 whose abstract only links a project page that links the code (`page_code`), plus what was found in each linked repository (Docker, ROS, pixi). One row per paper; `DOI` is unique and is the record key.
+A data-only folder (no code, no build, no tests, not a git repo) holding `code_available_2015_2026.csv`: 4,017 robotics papers (ICRA 1,815, IROS 1,604, RA-L 469, and since 2026-12-06 T-RO 102 and RAM 27; 2015–2026): 3,471 whose abstract says source code is, or will be, available (4 RAM R-articles added by hand from their PDFs), and since 2026-12-02 546 whose abstract only links a project page that links the code (`page_code`), plus what was found in each linked repository (Docker, ROS, pixi). One row per paper; `DOI` is unique and is the record key.
 
 ## Provenance: do not edit the CSV by hand
 
-The CSV is generated from the 47 per-venue/year CSVs of the parent folder (`../<CONF>/<YEAR>/<CONF>_<YEAR>_code_available.csv`) by `pipeline/export_all.py`. Corrections belong in `../<CONF>/<YEAR>/curation.py` or `../pipeline/`, never here. To regenerate it, from the top-level folder (`..`):
+The CSV is generated from the 59 per-venue/year CSVs of the parent folder (`../<CONF>/<YEAR>/<CONF>_<YEAR>_code_available.csv`) by `pipeline/export_all.py`. Corrections belong in `../<CONF>/<YEAR>/curation.py` or `../pipeline/`, never here. To regenerate it, from the top-level folder (`..`):
 
 ```bash
 python3 pipeline/export_all.py database/code_available_2015_2026.csv
@@ -41,7 +41,7 @@ See `../CLAUDE.md` for the pipeline, `../pipeline/README.md` for the rules, and 
 - The repository columns (`readme_*`, `ros_packages`) are filled only for cloned repositories, so use cloned rows as the denominator for Docker/ROS/pixi shares. Since 2026-11-30 `promised` papers' repositories are cloned too; the READMEs and `../summary_2015_2026.md` report `available` papers' repositories separately from them, so filter on `code_status` to match their numbers.
 - A few repositories are shared by several papers (the 3,535 non-empty `code_url` values hold 3,496 distinct URLs on 2026-12-06), so dedupe on `repo_folder` when counting repositories rather than papers.
 - Every Docker and ROS keyword match was reviewed by hand, so the `readme_docker`/`readme_ros` values are curated, not raw keyword hits.
-- RA-L is not comparable with the conferences after 2022: IEEE Xplore strips the URLs from RA-L abstracts from 2023 on, so far fewer RA-L papers are detected (see `../summary_2015_2026.md`). T-RO abstracts almost never carry links (21 of 2,603 name a code host), so most T-RO links come from the papers' PDFs and the GitHub search.
+- RA-L is not comparable with the conferences after 2022: IEEE Xplore strips the URLs from RA-L abstracts from 2023 on, so far fewer RA-L papers are detected (see `../summary_2015_2026.md`). T-RO abstracts almost never carry links (21 of 2,603 name a code host), so most T-RO links come from the papers' PDFs and the GitHub search. The same holds for RAM (venue `RAM`, the IEEE Robotics & Automation Magazine): 2 of its 1,319 abstracts link a repository.
 
 ## Layout on this machine (since 2026-11-30)
 
@@ -49,7 +49,7 @@ This folder was built on another computer, where it sat next to `OSRR_repos/` (t
 
 | Path | Content |
 |---|---|
-| `../<CONF>/<YEAR>/` | The 47 folders (`TRO/` since 2026-12-06): IEEE Xplore exports, the per-folder CSV, `curation.py`, `websites/`, `repos/` |
+| `../<CONF>/<YEAR>/` | The 59 folders (`TRO/` and `RAM/` since 2026-12-06): IEEE Xplore exports, the per-folder CSV, `curation.py`, `websites/`, `repos/` |
 | `../<CONF>/<YEAR>/repos/` | The clones: one folder for each of the 3,374 `cloned` rows of this CSV (3,336 distinct repository names, 369 GB in all on 2026-12-06, stored in `/data/ecervera/OSRR` behind symlinks; 313 of the rows are `promised` papers), and no other folders (checked on 2026-11-30) |
 | `../pipeline/` | The shared scripts, including `export_all.py` |
 | `database/` | This CSV and the web browser |
@@ -57,7 +57,7 @@ This folder was built on another computer, where it sat next to `OSRR_repos/` (t
 - On 2026-11-30 the CSV was checked against the 35 folder CSVs here (same 3,344 DOIs, every column identical; `export_all.py` reproduces it byte for byte) and `papers.json` against the CSV (identical). Later that day the repositories of `promised` papers were cloned (see `../pipeline/README.md`, "Revision of 2026-11-30") and the CSV and `papers.json` were regenerated.
 - Requirements: Python 3 with `pandas`, `requests`, `beautifulsoup4`; `git`. No other dependencies, not even for the web browser.
 - `resume_this_session_with.txt` in this folder names a Claude Code session from the other computer; it cannot be resumed here. The one in `../` is this computer's.
-- After the CSV changes, regenerate it and `papers.json` (commands above) and republish the artifact (below). The artifact URL works from any machine signed in to the same claude.ai account.
+- After the CSV changes, regenerate it and `papers.json` (commands above), then rebuild and push the GitHub Pages copy (below).
 
 ## Web browser (`web/`)
 
@@ -70,7 +70,7 @@ python3 -m http.server -d web 8000     # then open http://localhost:8000 (fetch(
 
 - `papers.json` uses short keys and drops empty fields; the key list is in `build_data.py` and at the top of the page's script. A facet value of `''` in the page means the field was empty (no link, not cloned, not inspected).
 - **Docker replications (since 2026-12-06).** `build_data.py` also reads `../inbox/replications.csv` (a copy of the results of the private `Replication` project, `~/Desktop/Replication`) and adds, to the papers whose venue, year and `repo_folder` match a row, the keys `xr` (result: `success`, `partial`, `failed`, `not_replicable`, `skipped_nn`), `xd` (result detail), `xt` (date), `xc` (commit replicated), `xb` (the fork's branch `osrr-replication`, with the Dockerfile and demo) and `xl` (the replication log, `docker/REPLICATION_LOG.md` on that branch). They are not in the CSV. On 2026-12-06: 256 papers (145 `success`, 89 `partial`, 14 `not_replicable`, 8 `skipped_nn`), 238 of them with a public log; the 18 others were not pushed to a fork (nothing to publish), and 2 rows of the file name repositories that are no longer linked (PeerTube, a project website). The page shows a "Replication" filter, a badge linking to the log, a "Docker replication" block in the details and a count in the summary. To refresh: copy the file again, then run `build_data.py` and `build_pages.py` and push `pages/`.
-- `index.html` has no `<html>`/`<head>`/`<body>` tags because it is also published as a claude.ai Artifact (https://claude.ai/artifact/62QY65TxkcKnB7yxWGSWjE), whose host wraps the page itself. Keep it that way, and republish together with `papers.json` after changes.
+- `index.html` has no `<html>`/`<head>`/`<body>` tags because it was first published as a claude.ai Artifact, whose host wraps the page itself; `build_pages.py` adds them for GitHub Pages. That artifact is retired (2026-12-06): the public copy below is the published one.
 
 ## Public copy on GitHub Pages (`pages/`)
 
@@ -81,4 +81,3 @@ python3 web/build_data.py && python3 web/build_pages.py
 git -C pages add -A && git -C pages commit -m "Update data" && git -C pages push
 ```
 
-Then republish the claude.ai artifact as well, so the two stay in step.

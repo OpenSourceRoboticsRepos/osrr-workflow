@@ -1,8 +1,8 @@
-# OSRR workflow: source code in robotics papers (ICRA, IROS, RA-L, T-RO, 2015–2026)
+# OSRR workflow: source code in robotics papers (ICRA, IROS, RA-L, T-RO, RAM, 2015–2026)
 
 This repository holds the workflow and the results of a survey of robotics papers whose abstract
-says their source code is, or will be, available: ICRA, IROS and T-RO 2015–2026 and RA-L 2016–2026,
-3,444 papers in 47 venue/year folders, plus 546 papers whose abstract only links a project page that
+says their source code is, or will be, available: ICRA, IROS, T-RO and the RA Magazine (RAM) 2015–2026 and RA-L 2016–2026,
+3,471 papers in 59 venue/year folders, plus 546 papers whose abstract only links a project page that
 links the code (counted apart). For each paper the workflow finds the code repository (in
 the abstract, on the project website, in the paper's PDF or its arXiv version, or, counted apart,
 by searching GitHub), and inspects the repositories for Docker, ROS and pixi.
@@ -17,7 +17,7 @@ by searching GitHub), and inspects the repositories for Docker, ROS and pixi.
 | Path | Content |
 |---|---|
 | `pipeline/` | The shared scripts and `pipeline/README.md`: every step, the rules, and how each source of links was added |
-| `summary_2015_2026.md` | Combined results of the 47 folders, with notes and the known problems of the rules |
+| `summary_2015_2026.md` | Combined results of the 59 folders, with notes and the known problems of the rules |
 | `<CONF>/<YEAR>/` | One folder per venue and year: `README.md` (hand corrections and results), `curation.py` (the hand-reviewed corrections the scripts read), the folder CSV, and the link lists (`website_repos.csv`, `pdf_links.csv`, `search_links.csv`) |
 | `database/` | All rows in one CSV (`code_available_2015_2026.csv`) and the static paper browser (`web/`) |
 | `forks.tsv` | Each repository and its copy in this organization |
