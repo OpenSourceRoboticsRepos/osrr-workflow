@@ -38,7 +38,8 @@ Requirements: Python 3 with `pandas`, `requests` and `beautifulsoup4`; `git`.
 
 After all folders are done, `python3 pipeline/summarize.py` (run from the top-level folder)
 prints the combined table of every folder (repository columns for `available` papers only),
-plus a last table for the repositories of `promised` papers; it goes into `../summary_2015_2026.md`, whose
+plus tables for the repositories of `promised` and `page_code` papers and (since 2026-12-06) for the Docker
+replications in `../inbox/replications.csv`; it goes into `../summary_2015_2026.md`, whose
 last section lists the known problems in these rules.
 `python3 pipeline/export_all.py database/code_available_2015_2026.csv` (also from the
 top-level folder) joins every folder's CSV into one, with `venue`, `year` and `code_status`

@@ -7,7 +7,8 @@ A last table covers the repositories of 'promised' papers (cloned since 2026-11-
 'data_only' repositories are not cloned): how many there are, how many hold no code files yet (only README, licence,
 images and similar; see CODE_EXT), and their Docker/ROS use. Papers with code_status 'page_code' (the
 abstract says nothing about code but links a project page that links the repository; since 2026-12-02)
-are left out of the venue tables and get their own last table."""
+are left out of the venue tables and get their own table. The last table (since 2026-12-06) counts the Docker
+replications of inbox/replications.csv (results of the separate Replication project) by folder."""
 import glob, os
 import pandas as pd
 
@@ -101,3 +102,30 @@ if pages:
         print(f"| {r['venue']} {r['year']} | {r['papers']} | {r['cloned']} | {r['not_found']} | {pct(r['docker'], r['cloned'])} | {pct(r['ros'], r['cloned'])} |")
     print()
 
+
+# Docker replications (since 2026-12-06): inbox/replications.csv is a copy of the results of the separate,
+# private project Replication (see inbox/README.md). Only rows whose venue, year and repository match a
+# paper's repo_folder are counted, so links dropped from the collection since are left out.
+REPL = 'inbox/replications.csv'
+if os.path.exists(REPL):
+    rp = pd.read_csv(REPL, keep_default_na=False, dtype=str)
+    linked = set()
+    for f in glob.glob('*/[12][0-9][0-9][0-9]/*_code_available.csv'):
+        conf, year = os.path.dirname(f).split(os.sep)[-2:]
+        k = pd.read_csv(f, keep_default_na=False, dtype=str)
+        if 'repo_folder' in k:
+            linked |= {(conf, year, r) for r in k.repo_folder if r}
+    rp = rp[[(v, y, r) in linked for v, y, r in zip(rp.venue, rp.year, rp.repo)]]
+    RES = ['success', 'partial', 'not_replicable', 'skipped_nn', 'failed']
+    reps = []
+    for (v, y), g in rp.groupby(['venue', 'year']):
+        reps.append(dict(venue=v, year=y, papers=len(g), log=int((g.fork_branch != '').sum()),
+                         **{res: int((g.result == res).sum()) for res in RES}))
+    if reps:
+        print('### Docker replications\n')
+        print('| Folder | Papers attempted | Replicated | Partly replicated | Not replicable | Skipped (NN training) | Failed | Public log |')
+        print('|---|---|---|---|---|---|---|---|')
+        for r in reps + [dict(venue='**Total**', year='', **{k: sum(x[k] for x in reps) for k in reps[0] if k not in ('venue', 'year')})]:
+            print(f"| {r['venue']} {r['year']} | {r['papers']} | {pct(r['success'], r['papers'])} | {r['partial']} | "
+                  f"{r['not_replicable']} | {r['skipped_nn']} | {r['failed']} | {r['log']} |")
+        print()
