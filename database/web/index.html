@@ -23,7 +23,7 @@
   --warn: #855600; --warn-bg: #fbefd3;
   --bad: #b3261e;  --bad-bg: #fbe6e4;
   --neutral-bg: #eeeeea;
-  --icra: #257de0; --iros: #f47230; --ral: #00b894;
+  --icra: #257de0; --iros: #f47230; --ral: #00b894; --tro: #8e5fd6;
   --grid: #ebebe7; --axis: #c2c2bd;
   --f-display: "IBM Plex Sans Condensed", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
   --f-body: "IBM Plex Sans", "Helvetica Neue", Arial, system-ui, sans-serif;
@@ -35,7 +35,7 @@
     --line: #2b2e33; --line-2: #3b3e44; --accent: #c49df0; --accent-soft: #2b2338;
     --mark: #5b4b10; --ev: #1d2b3c;
     --good: #72cf85; --good-bg: #17301e; --warn: #e8b85c; --warn-bg: #3a2c10; --bad: #f2897f; --bad-bg: #3e1a17;
-    --neutral-bg: #2a2d31; --icra: #338ced; --iros: #e76624; --ral: #00a888; --grid: #2a2d32; --axis: #474a50;
+    --neutral-bg: #2a2d31; --icra: #338ced; --iros: #e76624; --ral: #00a888; --tro: #a57ce8; --grid: #2a2d32; --axis: #474a50;
     color-scheme: dark;
   }
 }
@@ -44,7 +44,7 @@
   --line: #2b2e33; --line-2: #3b3e44; --accent: #c49df0; --accent-soft: #2b2338;
   --mark: #5b4b10; --ev: #1d2b3c;
   --good: #72cf85; --good-bg: #17301e; --warn: #e8b85c; --warn-bg: #3a2c10; --bad: #f2897f; --bad-bg: #3e1a17;
-  --neutral-bg: #2a2d31; --icra: #338ced; --iros: #e76624; --ral: #00a888; --grid: #2a2d32; --axis: #474a50;
+  --neutral-bg: #2a2d31; --icra: #338ced; --iros: #e76624; --ral: #00a888; --tro: #a57ce8; --grid: #2a2d32; --axis: #474a50;
   color-scheme: dark;
 }
 
@@ -234,7 +234,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     <circle cx="382" cy="374" r="10"/><circle cx="426" cy="374" r="10"/><circle cx="404" cy="434" r="10"/>
   </g></svg></a>
     <h1>OSRR Paper Browser</h1></div>
-    <p class="lede" id="lede">Robotics papers from ICRA, IROS and RA-L whose authors say their source code is, or will be, available, with what was found in each repository.</p>
+    <p class="lede" id="lede">Robotics papers from ICRA, IROS, RA-L and T-RO whose authors say their source code is, or will be, available, with what was found in each repository.</p>
   </div>
 </header>
 
@@ -294,8 +294,8 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
 
 <footer>
   <div class="wrap">
-    <p>Data: <span class="repo">code_available_2015_2026.csv</span> from the OSRR pipeline (IEEE Xplore records, ICRA and IROS 2015–2026, RA-L 2016–2026). Citation counts are as exported from IEEE Xplore.</p>
-    <p>RA-L abstracts rarely carry links after mid-2022, so far fewer RA-L papers are detected from then on. Docker, ROS and pixi columns describe only the repositories that were downloaded and inspected. Forks are copies kept in the GitHub organization <a href="https://github.com/OpenSourceRoboticsRepos" target="_blank" rel="noopener">OpenSourceRoboticsRepos</a>, made from 2026-11-30 on and not kept in sync. A few repositories could not be copied (empty, or with no open license). Repositories found in the papers' PDFs and arXiv versions were added on 2026-12-01 and inspected on 2026-12-02. Papers marked "Code on project page" say nothing about code in their abstract but link a project page that links their repository (added on 2026-12-02 and counted apart). Links marked "GitHub search" are not given by the paper: the repository was found by searching GitHub for the paper's title and authors, and checked by hand.</p>
+    <p>Data: <span class="repo">code_available_2015_2026.csv</span> from the OSRR pipeline (IEEE Xplore records, ICRA, IROS and T-RO 2015–2026, RA-L 2016–2026). Citation counts are as exported from IEEE Xplore.</p>
+    <p>RA-L abstracts rarely carry links after mid-2022, so far fewer RA-L papers are detected from then on. T-RO abstracts almost never carry links, so most T-RO repositories were found in the papers' PDFs or by a GitHub search. Docker, ROS and pixi columns describe only the repositories that were downloaded and inspected. Forks are copies kept in the GitHub organization <a href="https://github.com/OpenSourceRoboticsRepos" target="_blank" rel="noopener">OpenSourceRoboticsRepos</a>, made from 2026-11-30 on and not kept in sync. A few repositories could not be copied (empty, or with no open license). Repositories found in the papers' PDFs and arXiv versions were added on 2026-12-01 and inspected on 2026-12-02. Papers marked "Code on project page" say nothing about code in their abstract but link a project page that links their repository (added on 2026-12-02 and counted apart). Links marked "GitHub search" are not given by the paper: the repository was found by searching GitHub for the paper's title and authors, and checked by hand.</p>
     <p>Page implemented by Claude (Anthropic), model Claude Opus 5.5 (<span class="repo">claude-opus-5-5</span>), following instructions from Enric Cervera · November 2026.</p>
   </div>
 </footer>
@@ -310,7 +310,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
   // rd readme_docker, df docker_files, od own_docker, rr readme_ros, rv ros_version, rp ros_packages,
   // rx readme_pixi, pf pixi_files, pt pixi_text.
 
-  const VENUES = [['ICRA', 'ICRA', '--icra'], ['IROS', 'IROS', '--iros'], ['RAL', 'RA-L', '--ral']];
+  const VENUES = [['ICRA', 'ICRA', '--icra'], ['IROS', 'IROS', '--iros'], ['RAL', 'RA-L', '--ral'], ['TRO', 'T-RO', '--tro']];
   const VENUE_LABEL = Object.fromEntries(VENUES.map(v => [v[0], v[1]]));
 
   const FACETS = [
@@ -369,7 +369,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
 
   function sortRows(rows) {
     const byTitle = (a, b) => a.t.localeCompare(b.t);
-    const vOrd = { ICRA: 0, IROS: 1, RAL: 2 };
+    const vOrd = { ICRA: 0, IROS: 1, RAL: 2, TRO: 3 };
     const cmp = {
       'year-desc': (a, b) => b.y - a.y || vOrd[a.v] - vOrd[b.v] || byTitle(a, b),
       'year-asc': (a, b) => a.y - b.y || vOrd[a.v] - vOrd[b.v] || byTitle(a, b),
@@ -447,8 +447,8 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
   let chartCounts = {};
   function renderChart() {
     // Counts per year ignore the year filter, so the whole timeline stays visible.
-    chartCounts = Object.fromEntries(YEARS.map(y => [y, { ICRA: 0, IROS: 0, RAL: 0 }]));
-    const vt = { ICRA: 0, IROS: 0, RAL: 0 };
+    chartCounts = Object.fromEntries(YEARS.map(y => [y, Object.fromEntries(VENUES.map(([k]) => [k, 0]))]));
+    const vt = Object.fromEntries(VENUES.map(([k]) => [k, 0]));
     for (const r of DATA) {
       if (!passes(r, 'y')) continue;
       chartCounts[r.y][r.v]++;
@@ -462,7 +462,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     const W = Math.max(280, host.clientWidth || 700), H = 190;
     const m = { l: 34, r: 4, t: 10, b: 22 };
     const iw = W - m.l - m.r, ih = H - m.t - m.b;
-    const tot = y => chartCounts[y].ICRA + chartCounts[y].IROS + chartCounts[y].RAL;
+    const tot = y => VENUES.reduce((a, [k]) => a + chartCounts[y][k], 0);
     const max = Math.max(1, ...YEARS.map(tot));
     const step = niceStep(max / 4);
     const top = Math.ceil(max / step) * step;
@@ -521,7 +521,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     const tip = $('tip');
     tip.innerHTML = `<div class="yr">${yr}</div>` +
       VENUES.map(([k, lab, tok]) => `<div class="row"><span><span class="sw" style="background:var(${tok})"></span>${lab}</span><span>${fmt(c[k])}</span></div>`).join('') +
-      `<div class="row" style="border-top:1px solid var(--line);margin-top:4px;padding-top:4px"><span>Total</span><b>${fmt(c.ICRA + c.IROS + c.RAL)}</b></div>`;
+      `<div class="row" style="border-top:1px solid var(--line);margin-top:4px;padding-top:4px"><span>Total</span><b>${fmt(VENUES.reduce((a, [k]) => a + c[k], 0))}</b></div>`;
     tip.hidden = false;
     const host = $('chart').getBoundingClientRect();
     const b = el.getBoundingClientRect();
@@ -835,7 +835,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     const opts = YEARS.map(y => `<option value="${y}">${y}</option>`).join('');
     $('yFrom').innerHTML = opts; $('yTo').innerHTML = opts;
     syncYears();
-    $('lede').innerHTML = `<b>${fmt(DATA.length)}</b> robotics papers from ICRA, IROS and RA-L (${YEARS[0]}–${YEARS[YEARS.length - 1]}) whose abstract says their source code is, or will be, available, or links a project page that links it, with what was found in each repository: Docker, ROS and pixi.`;
+    $('lede').innerHTML = `<b>${fmt(DATA.length)}</b> robotics papers from ICRA, IROS, RA-L and T-RO (${YEARS[0]}–${YEARS[YEARS.length - 1]}) whose abstract says their source code is, or will be, available, or links a project page that links it, with what was found in each repository: Docker, ROS and pixi.`;
     computeQMatch();
     bind();
     update();

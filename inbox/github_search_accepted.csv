@@ -235,3 +235,28 @@ doi,venue,year,code_status,title,repo,result,similarity,author_match
 10.1109/LRA.2025.3615528,RAL,2025,promised,Aqua-Splat: Physically-Informed Sonar-Camera Gaussian Splatting for Underwater 3D Reconstruction,https://github.com/CLASS-Lab/Aqua-Splat,match,1.00,True
 10.1109/LRA.2026.3734878,RAL,2026,available,Complementarity by Construction: A Lie-Group Approach to Solving Quadratic Programs With Linear Complementarity Constraints,https://github.com/MarbleSolver/Marble,match,1.00,True
 10.1109/LRA.2025.3641131,RAL,2026,promised,DOGL-SLAM: Dynamic Object-Level SLAM via Joint Gaussian-Landmark Tracking,https://github.com/NKU-MobFly-Robotics/DOGL-SLAM,match,1.00,True
+10.1109/TRO.2015.2463671,TRO,2015,available,ORB-SLAM: A Versatile and Accurate Monocular SLAM System,https://github.com/raulmur/ORB_SLAM,match,1.00,True
+10.1109/TRO.2016.2546310,TRO,2016,available,High-Fidelity Yet Fast Dynamic Models of Wheeled Mobile Robots,https://github.com/nealseegmiller/wmrde,match,1.00,True
+10.1109/TRO.2018.2819658,TRO,2018,available,An Efficient Acyclic Contact Planner for Multiped Robots,https://github.com/humanoid-path-planner/hpp-rbprm,match,1.00,True
+10.1109/TRO.2019.2943061,TRO,2020,available,Efficient Algorithms for Maximum Consensus Robust Fitting,https://github.com/FWen/emc,match,1.00,True
+10.1109/TRO.2020.3002432,TRO,2020,available,"CLEAR: A Consistent Lifting, Embedding, and Alignment Rectification Algorithm for Multiview Data Association",https://github.com/mit-acl/clear,match,0.90,True
+10.1109/TRO.2021.3075644,TRO,2021,available,"ORB-SLAM3: An Accurate Open-Source Library for Visual, Visual–Inertial, and Multimap SLAM",https://github.com/UZ-SLAMLab/ORB_SLAM3,match,0.99,True
+10.1109/TRO.2023.3277282,TRO,2023,available,Geometric Algebra for Optimal Control With Applications in Manipulation Tasks,https://github.com/idiap/gafro,match,1.00,True
+10.1109/TRO.2023.3262186,TRO,2023,available,Inverse-Dynamics MPC via Nullspace Resolution,https://github.com/loco-3d/crocoddyl,match,1.00,True
+10.1109/TRO.2022.3209077,TRO,2023,available,An Unconstrained Convex Formulation of Compliant Contact,https://github.com/RobotLocomotion/drake,title_only,1.00,False
+10.1109/TRO.2024.3422004,TRO,2024,available,NR-SLAM: Nonrigid Monocular SLAM,https://github.com/endomapper/NR-SLAM,match,0.98,True
+10.1109/TRO.2024.3365008,TRO,2024,available,A Sliding Window Filter With GNSS-State Constraint for RTK-Visual-Inertial Navigation,https://github.com/xiaohong-huang/RTK-Visual-Inertial-Navigation,match,1.00,True
+10.1109/TRO.2024.3352969,TRO,2024,promised,General-Purpose Sim2Real Protocol for Learning Contact-Rich Manipulation With Marker-Based Visuotactile Sensors,https://github.com/callmeray/ManiSkill-ViTac2024,match,1.00,True
+10.1109/TRO.2025.3629786,TRO,2025,available,"SlideSLAM: Sparse, Lightweight, Decentralized Metric-Semantic SLAM for Multirobot Navigation",https://github.com/KumarRobotics/SLIDE_SLAM,match,0.99,True
+10.1109/TRO.2025.3582809,TRO,2025,promised,"GS-LIVO: Real-Time LiDAR, Inertial, and Visual Multisensor Fused Odometry With Gaussian Mapping",https://github.com/HKUST-Aerial-Robotics/GS-LIVO,title_only,0.90,False
+10.1109/TRO.2025.3577054,TRO,2025,available,BotVIO: A Lightweight Transformer-Based Visual–Inertial Odometry for Robotics,https://github.com/wenhuiwei-ustc/BotVIO,match,0.99,True
+10.1109/TRO.2025.3562048,TRO,2025,promised,"ACSim: A Novel Acoustic Camera Simulator With Recursive Ray Tracing, Artifact Modeling, and Ground Truthing",https://github.com/sollynoay/ACSim,match,1.00,True
+10.1109/TRO.2025.3554437,TRO,2025,available,ProxDDP: Proximal Constrained Trajectory Optimization,https://github.com/Simple-Robotics/aligator,match,1.00,True
+10.1109/TRO.2024.3502198,TRO,2025,available,"FAST-LIVO2: Fast, Direct LiDAR–Inertial–Visual Odometry",https://github.com/hku-mars/FAST-LIVO2,match,0.98,True
+10.1109/TRO.2025.3621418,TRO,2025,available,Irrotational Contact Fields,https://github.com/RobotLocomotion/drake,weak,0.56,False
+10.1109/TRO.2024.3502515,TRO,2025,available,Constrained Articulated Body Dynamics Algorithms,https://github.com/stack-of-tasks/pinocchio,match,1.00,True
+10.1109/TRO.2026.3716113,TRO,2026,available,MagRobot: An Open Simulator for Magnetically Navigated Robots,https://github.com/MagRobotics/MagRobot,match,1.00,True
+10.1109/TRO.2026.3653881,TRO,2026,available,A Fifth-Order POE-Based Method for Kinematic Identification and Inverse Kinematics of Serial Robots,https://github.com/fengyu1993/DMH,match,1.00,True
+10.1109/TRO.2026.3695992,TRO,2026,available,Kinematically Constrained Marching for Optimal Reeds–Shepp Nonholonomic Path Planning on 2-D Cartesian Grids,https://github.com/IbrahimSquared/reeds-shepp-marching,none,,
+10.1109/TRO.2026.3677912,TRO,2026,promised,Toward Deep Representation Learning for Event-Enhanced Visual Autonomous Perception: The eAP Dataset,https://github.com/NAIL-HNU/eAP_dataset,none,,
+10.1109/TRO.2018.2861911,TRO,2018,available,Robust Planar Odometry Based on Symmetric Range Flow and Multiscan Alignment,https://github.com/MAPIRlab/srf_laser_odometry,none,,

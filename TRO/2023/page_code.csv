@@ -1,0 +1,2 @@
+doi,website,code_url,note,candidates
+10.1109/TRO.2022.3228130,https://sites.google.com/view/learning-stable-koopman,https://github.com/MurpheyLab/StableKoopmanOperators,"repository named after the paper (stable Koopman operators); the other link is the authors' earlier LDS code","https://github.com/MurpheyLab/StableKoopmanOperators https://github.com/giorgosmamakoukas/MemoryEfficientStableLDS"

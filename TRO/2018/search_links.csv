@@ -1,0 +1,3 @@
+doi,code_url,match,note
+10.1109/TRO.2018.2819658,https://github.com/humanoid-path-planner/hpp-rbprm,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/TRO.2018.2861911,https://github.com/MAPIRlab/srf_laser_odometry,none,checked by hand: the authors' lab (MAPIR); the repository's description is the paper's title (the search found nothing)

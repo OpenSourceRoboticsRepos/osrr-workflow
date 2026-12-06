@@ -1,0 +1,3 @@
+doi,code_url,match,note
+10.1109/TRO.2019.2943061,https://github.com/FWen/emc,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/TRO.2020.3002432,https://github.com/mit-acl/clear,match,"checked by hand: the search pick joisino/clear is unrelated; mit-acl/clear is ""CLEAR algorithm for multi-view data association"""

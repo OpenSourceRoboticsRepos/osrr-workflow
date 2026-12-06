@@ -1,0 +1,9 @@
+doi,code_url,match,note
+10.1109/TRO.2025.3629786,https://github.com/KumarRobotics/SLIDE_SLAM,match,checked by hand: the authors' official repository (the search pick Srrrrini/SlideSLAM is a 1-star copy)
+10.1109/TRO.2025.3582809,https://github.com/HKUST-Aerial-Robotics/GS-LIVO,title_only,checked by hand: title in README; the authors' lab account (no author name matched)
+10.1109/TRO.2025.3577054,https://github.com/wenhuiwei-ustc/BotVIO,match,"title in README/description, author matched (similarity 0.99)"
+10.1109/TRO.2025.3562048,https://github.com/sollynoay/ACSim,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/TRO.2025.3554437,https://github.com/Simple-Robotics/aligator,match,checked by hand: ProxDDP is implemented in the authors' aligator library
+10.1109/TRO.2024.3502198,https://github.com/hku-mars/FAST-LIVO2,match,"title in README/description, author matched (similarity 0.98)"
+10.1109/TRO.2025.3621418,https://github.com/RobotLocomotion/drake,weak,checked by hand: the abstract says the method is implemented in Drake
+10.1109/TRO.2024.3502515,https://github.com/stack-of-tasks/pinocchio,match,checked by hand: the abstract says the algorithms are implemented inside Pinocchio

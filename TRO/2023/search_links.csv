@@ -1,0 +1,4 @@
+doi,code_url,match,note
+10.1109/TRO.2023.3277282,https://github.com/idiap/gafro,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/TRO.2023.3262186,https://github.com/loco-3d/crocoddyl,match,checked by hand: the abstract says the method is released inside Crocoddyl
+10.1109/TRO.2022.3209077,https://github.com/RobotLocomotion/drake,title_only,checked by hand: the abstract says the method is implemented in Drake (the search pick sap_warp is not the authors')

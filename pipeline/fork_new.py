@@ -18,6 +18,17 @@ os.chdir(TOP)
 
 
 def repo_root(u):   # as in common.py, which only runs from a conference folder
+    """https://host/owner/repo. On a GitLab server a project can sit in subgroups
+    (host/group/subgroup/project), so the path is kept up to GitLab's route markers."""
+    m = re.match(r'^https://([^/]*gitlab[^/]*)/(.*)$', u)
+    if m:
+        parts = []
+        for p in m.group(2).split('/'):
+            if p in ('-', 'tree', 'blob', 'raw', 'wikis', 'issues', 'merge_requests', 'releases', 'commits') or not p or p.startswith('#') or '?' in p:
+                break
+            parts.append(re.sub(r'[#?].*', '', p))
+        if len(parts) >= 2:
+            return f'https://{m.group(1)}/' + '/'.join(parts)
     return re.sub(r'^(https://[^/]+/[^/]+/[^/]+).*', r'\1', u)
 
 ORG = 'OpenSourceRoboticsRepos'

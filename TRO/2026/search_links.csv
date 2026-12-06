@@ -1,0 +1,5 @@
+doi,code_url,match,note
+10.1109/TRO.2026.3716113,https://github.com/MagRobotics/MagRobot,match,"checked by hand: the authors' organization (the search pick, ParthaDatta/..., is a 0-star local adaptation)"
+10.1109/TRO.2026.3653881,https://github.com/fengyu1993/DMH,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/TRO.2026.3695992,https://github.com/IbrahimSquared/reeds-shepp-marching,none,checked by hand: found among the first author's repositories (his TRO 2025 Reeds-Shepp paper links the same account); the README cites this paper
+10.1109/TRO.2026.3677912,https://github.com/NAIL-HNU/eAP_dataset,none,"checked by hand: the IEEE PDF links the project page nail-hnu.github.io/eAP_dataset, which links this repository (dataset README and release_visualizer)"

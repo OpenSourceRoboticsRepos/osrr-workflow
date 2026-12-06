@@ -1,8 +1,11 @@
 source	fork_url	kind
+https://bitbucket.org/FangBai/cycleBasedPGO	https://github.com/OpenSourceRoboticsRepos/FangBai__cycleBasedPGO	mirror
 https://bitbucket.org/freelist/gm_handeye	https://github.com/OpenSourceRoboticsRepos/freelist__gm_handeye	mirror
 https://bitbucket.org/jesusbriales/cartan-sync	https://github.com/OpenSourceRoboticsRepos/jesusbriales__cartan-sync	mirror
+https://bitbucket.org/jmangelson/lie	https://github.com/OpenSourceRoboticsRepos/jmangelson__lie	mirror
 https://bitbucket.org/taucgl/vb-fdml-public	https://github.com/OpenSourceRoboticsRepos/taucgl__vb-fdml-public	mirror
 https://bitbucket.org/tsandy/confusion	https://github.com/OpenSourceRoboticsRepos/tsandy__confusion	mirror
+https://bitbucket.org/unizg-fer-lamor/calirad	https://github.com/OpenSourceRoboticsRepos/unizg-fer-lamor__calirad	mirror
 https://cau-git.rz.uni-kiel.de/inf-ag-koeser/colmap_underwater	https://github.com/OpenSourceRoboticsRepos/inf-ag-koeser__colmap_underwater	mirror
 https://collaborating.tuhh.de/ilt/airfisheye-dataset	https://github.com/OpenSourceRoboticsRepos/ilt__airfisheye-dataset	mirror
 https://gitee.com/rosdx/detection-for-harvesting	https://github.com/OpenSourceRoboticsRepos/rosdx__detection-for-harvesting	mirror
@@ -22,6 +25,7 @@ https://github.com/87361/TransTac	https://github.com/OpenSourceRoboticsRepos/873
 https://github.com/9woods123/online_motion_planner	https://github.com/OpenSourceRoboticsRepos/9woods123__online_motion_planner	fork
 https://github.com/A2R-Lab/FoAC	https://github.com/OpenSourceRoboticsRepos/A2R-Lab__FoAC	fork
 https://github.com/A2R-Lab/TAG-K	https://github.com/OpenSourceRoboticsRepos/A2R-Lab__TAG-K	fork
+https://github.com/ACFR-RPG/DynOSAM	https://github.com/OpenSourceRoboticsRepos/ACFR-RPG__DynOSAM	fork
 https://github.com/AIR-DISCOVER/Driving-Intellenge-Evaluation-Framework	https://github.com/OpenSourceRoboticsRepos/AIR-DISCOVER__Driving-Intellenge-Evaluation-Framework	fork
 https://github.com/AIR-DISCOVER/Driving-Thinking-Dataset	https://github.com/OpenSourceRoboticsRepos/AIR-DISCOVER__Driving-Thinking-Dataset	fork
 https://github.com/AIR-DISCOVER/ICRA_ASP	https://github.com/OpenSourceRoboticsRepos/AIR-DISCOVER__ICRA_ASP	fork
@@ -250,6 +254,7 @@ https://github.com/DeFisch/UVT	https://github.com/OpenSourceRoboticsRepos/DeFisc
 https://github.com/DeanJY/FACET	https://github.com/OpenSourceRoboticsRepos/DeanJY__FACET	fork
 https://github.com/Debojit-D/Consensus-DS	https://github.com/OpenSourceRoboticsRepos/Debojit-D__Consensus-DS	fork
 https://github.com/DeepSoRo/DeepSoRoSim2Real	https://github.com/OpenSourceRoboticsRepos/DeepSoRo__DeepSoRoSim2Real	fork
+https://github.com/DeepakPrakashKumar/Motion-planning-on-sphere	https://github.com/OpenSourceRoboticsRepos/DeepakPrakashKumar__Motion-planning-on-sphere	fork
 https://github.com/DeeperIntrospectiveSLAM/Avoiding-Tracking-Failures-of-SLAM-over-longer-routes	https://github.com/OpenSourceRoboticsRepos/DeeperIntrospectiveSLAM__Avoiding-Tracking-Failures-of-SLAM-over-longer-routes	fork
 https://github.com/DengKaiCQ/VGGT-Long	https://github.com/OpenSourceRoboticsRepos/DengKaiCQ__VGGT-Long	fork
 https://github.com/DennisRotondi/FunGraph	https://github.com/OpenSourceRoboticsRepos/DennisRotondi__FunGraph	fork
@@ -307,6 +312,7 @@ https://github.com/FINS-Fines/FineCycle	https://github.com/OpenSourceRoboticsRep
 https://github.com/FINS-Fines/FineNav	https://github.com/OpenSourceRoboticsRepos/FINS-Fines__FineNav	fork
 https://github.com/FORTH-ICS-CVRL-HCCV/Y-MAP-Net	https://github.com/OpenSourceRoboticsRepos/FORTH-ICS-CVRL-HCCV__Y-MAP-Net	fork
 https://github.com/FQYQC/ConTranPlan	https://github.com/OpenSourceRoboticsRepos/FQYQC__ConTranPlan	fork
+https://github.com/FWen/emc	https://github.com/OpenSourceRoboticsRepos/FWen__emc	fork
 https://github.com/Faduo-Liang/PCCBF-MPC	https://github.com/OpenSourceRoboticsRepos/Faduo-Liang__PCCBF-MPC	fork
 https://github.com/FanryZ/S3LAM	https://github.com/OpenSourceRoboticsRepos/FanryZ__S3LAM	fork
 https://github.com/Faryal-Batool/ImpedanceGPT	https://github.com/OpenSourceRoboticsRepos/Faryal-Batool__ImpedanceGPT	fork
@@ -362,6 +368,9 @@ https://github.com/HKBU-HPML/FADNet	https://github.com/OpenSourceRoboticsRepos/H
 https://github.com/HKUST-Aerial-Robotics/Btraj	https://github.com/OpenSourceRoboticsRepos/HKUST-Aerial-Robotics__Btraj	fork
 https://github.com/HKUST-Aerial-Robotics/DSP	https://github.com/OpenSourceRoboticsRepos/HKUST-Aerial-Robotics__DSP	fork
 https://github.com/HKUST-Aerial-Robotics/DenseSurfelMapping	https://github.com/OpenSourceRoboticsRepos/HKUST-Aerial-Robotics__DenseSurfelMapping	fork
+https://github.com/HKUST-Aerial-Robotics/ESVO	https://github.com/OpenSourceRoboticsRepos/HKUST-Aerial-Robotics__ESVO	fork
+https://github.com/HKUST-Aerial-Robotics/FALCON	https://github.com/OpenSourceRoboticsRepos/HKUST-Aerial-Robotics__FALCON	fork
+https://github.com/HKUST-Aerial-Robotics/FINT	https://github.com/OpenSourceRoboticsRepos/HKUST-Aerial-Robotics__FINT	fork
 https://github.com/HKUST-Aerial-Robotics/Fast-Planner	https://github.com/OpenSourceRoboticsRepos/HKUST-Aerial-Robotics__Fast-Planner	fork
 https://github.com/HKUST-Aerial-Robotics/MIND	https://github.com/OpenSourceRoboticsRepos/HKUST-Aerial-Robotics__MIND	fork
 https://github.com/HKUST-Aerial-Robotics/MonoLaneMapping	https://github.com/OpenSourceRoboticsRepos/HKUST-Aerial-Robotics__MonoLaneMapping	fork
@@ -370,6 +379,7 @@ https://github.com/HKUST-Aerial-Robotics/Pagor	https://github.com/OpenSourceRobo
 https://github.com/HKUST-Aerial-Robotics/Pinhole-Fisheye-Mapping	https://github.com/OpenSourceRoboticsRepos/HKUST-Aerial-Robotics__Pinhole-Fisheye-Mapping	fork
 https://github.com/HKUST-Aerial-Robotics/PredRecon	https://github.com/OpenSourceRoboticsRepos/HKUST-Aerial-Robotics__PredRecon	fork
 https://github.com/HKUST-Aerial-Robotics/SLABIM	https://github.com/OpenSourceRoboticsRepos/HKUST-Aerial-Robotics__SLABIM	fork
+https://github.com/HKUST-Aerial-Robotics/Teach-Repeat-Replan	https://github.com/OpenSourceRoboticsRepos/HKUST-Aerial-Robotics__Teach-Repeat-Replan	fork
 https://github.com/HKUST-Aerial-Robotics/TimeOptimizer	https://github.com/OpenSourceRoboticsRepos/HKUST-Aerial-Robotics__TimeOptimizer	fork
 https://github.com/HKUST-Aerial-Robotics/VINS-Mobile	https://github.com/OpenSourceRoboticsRepos/HKUST-Aerial-Robotics__VINS-Mobile	fork
 https://github.com/HKUST-Aerial-Robotics/VINS-Mono	https://github.com/OpenSourceRoboticsRepos/HKUST-Aerial-Robotics__VINS-Mono	fork
@@ -437,6 +447,8 @@ https://github.com/ISEE-Technology/CamVox	https://github.com/OpenSourceRoboticsR
 https://github.com/ISEE-Technology/lidar-with-velocity	https://github.com/OpenSourceRoboticsRepos/ISEE-Technology__lidar-with-velocity	fork
 https://github.com/IacopomC/rheos	https://github.com/OpenSourceRoboticsRepos/IacopomC__rheos	fork
 https://github.com/IamWangYunKai/DG-TrajGen	https://github.com/OpenSourceRoboticsRepos/IamWangYunKai__DG-TrajGen	fork
+https://github.com/IbrahimSquared/accelerated-RS-planner	https://github.com/OpenSourceRoboticsRepos/IbrahimSquared__accelerated-RS-planner	fork
+https://github.com/IbrahimSquared/reeds-shepp-marching	https://github.com/OpenSourceRoboticsRepos/IbrahimSquared__reeds-shepp-marching	fork
 https://github.com/IbrahimSquared/visibility-based-marching	https://github.com/OpenSourceRoboticsRepos/IbrahimSquared__visibility-based-marching	fork
 https://github.com/IbrahimSquared/visibility-heuristic-path-planner	https://github.com/OpenSourceRoboticsRepos/IbrahimSquared__visibility-heuristic-path-planner	fork
 https://github.com/IbrahimUWA/UnLoc	https://github.com/OpenSourceRoboticsRepos/IbrahimUWA__UnLoc	fork
@@ -535,6 +547,7 @@ https://github.com/Kshitizbansal/shenron-radar-simulator	https://github.com/Open
 https://github.com/KubeEdge4Robotics/ScaleNav	https://github.com/OpenSourceRoboticsRepos/KubeEdge4Robotics__ScaleNav	fork
 https://github.com/Kuioma/Forecast-MAPF	https://github.com/OpenSourceRoboticsRepos/Kuioma__Forecast-MAPF	fork
 https://github.com/KumarRobotics/MOCHA	https://github.com/OpenSourceRoboticsRepos/KumarRobotics__MOCHA	fork
+https://github.com/KumarRobotics/SLIDE_SLAM	https://github.com/OpenSourceRoboticsRepos/KumarRobotics__SLIDE_SLAM	fork
 https://github.com/KumarRobotics/SPINE-HT	https://github.com/OpenSourceRoboticsRepos/KumarRobotics__SPINE-HT	fork
 https://github.com/KumarRobotics/kr_mp_design	https://github.com/OpenSourceRoboticsRepos/KumarRobotics__kr_mp_design	fork
 https://github.com/KumarRobotics/msckf_vio	https://github.com/OpenSourceRoboticsRepos/KumarRobotics__msckf_vio	fork
@@ -593,6 +606,7 @@ https://github.com/LuoXubo/StepNav	https://github.com/OpenSourceRoboticsRepos/Lu
 https://github.com/Luu-Yao/PA-AWCNN	https://github.com/OpenSourceRoboticsRepos/Luu-Yao__PA-AWCNN	fork
 https://github.com/MACSCLAB/LLM_MARL_FCCA	https://github.com/OpenSourceRoboticsRepos/MACSCLAB__LLM_MARL_FCCA	fork
 https://github.com/MAPIRlab/rf2o_laser_odometry	https://github.com/OpenSourceRoboticsRepos/MAPIRlab__rf2o_laser_odometry	fork
+https://github.com/MAPIRlab/srf_laser_odometry	https://github.com/OpenSourceRoboticsRepos/MAPIRlab__srf_laser_odometry	fork
 https://github.com/MARVL-Lab/MERLION	https://github.com/OpenSourceRoboticsRepos/MARVL-Lab__MERLION	fork
 https://github.com/MCZhi/DTPP	https://github.com/OpenSourceRoboticsRepos/MCZhi__DTPP	fork
 https://github.com/METU-KALFA/AssembleRL	https://github.com/OpenSourceRoboticsRepos/METU-KALFA__AssembleRL	fork
@@ -603,10 +617,13 @@ https://github.com/MIT-CLEAR-Lab/GIFT	https://github.com/OpenSourceRoboticsRepos
 https://github.com/MIT-CLEAR-Lab/Masked-IRL	https://github.com/OpenSourceRoboticsRepos/MIT-CLEAR-Lab__Masked-IRL	fork
 https://github.com/MIT-REALM/architect	https://github.com/OpenSourceRoboticsRepos/MIT-REALM__architect	fork
 https://github.com/MIT-REALM/density_planner	https://github.com/OpenSourceRoboticsRepos/MIT-REALM__density_planner	fork
+https://github.com/MIT-REALM/gcbfplus	https://github.com/OpenSourceRoboticsRepos/MIT-REALM__gcbfplus	fork
 https://github.com/MIT-SPARK/Hydra	https://github.com/OpenSourceRoboticsRepos/MIT-SPARK__Hydra	fork
 https://github.com/MIT-SPARK/Kimera	https://github.com/OpenSourceRoboticsRepos/MIT-SPARK__Kimera	fork
 https://github.com/MIT-SPARK/Kimera-Multi-Data	https://github.com/OpenSourceRoboticsRepos/MIT-SPARK__Kimera-Multi-Data	fork
 https://github.com/MIT-SPARK/Loc-NeRF	https://github.com/OpenSourceRoboticsRepos/MIT-SPARK__Loc-NeRF	fork
+https://github.com/MIT-SPARK/PACE	https://github.com/OpenSourceRoboticsRepos/MIT-SPARK__PACE	fork
+https://github.com/MIT-SPARK/TEASER-plusplus	https://github.com/OpenSourceRoboticsRepos/MIT-SPARK__TEASER-plusplus	fork
 https://github.com/MKong17/DGLSS-NL	https://github.com/OpenSourceRoboticsRepos/MKong17__DGLSS-NL	fork
 https://github.com/MMintLab/CTTP	https://github.com/OpenSourceRoboticsRepos/MMintLab__CTTP	fork
 https://github.com/MMintLab/VIRDO	https://github.com/OpenSourceRoboticsRepos/MMintLab__VIRDO	fork
@@ -614,6 +631,7 @@ https://github.com/MMintLab/scope	https://github.com/OpenSourceRoboticsRepos/MMi
 https://github.com/MMintLab/tactile_functasets	https://github.com/OpenSourceRoboticsRepos/MMintLab__tactile_functasets	fork
 https://github.com/MRLoghmani/rcfusion	https://github.com/OpenSourceRoboticsRepos/MRLoghmani__rcfusion	fork
 https://github.com/MRLoghmani/relative-rotation	https://github.com/OpenSourceRoboticsRepos/MRLoghmani__relative-rotation	fork
+https://github.com/MagRobotics/MagRobot	https://github.com/OpenSourceRoboticsRepos/MagRobotics__MagRobot	fork
 https://github.com/Malefikus/ada-depth	https://github.com/OpenSourceRoboticsRepos/Malefikus__ada-depth	fork
 https://github.com/MarbleSolver/Marble	https://github.com/OpenSourceRoboticsRepos/MarbleSolver__Marble	fork
 https://github.com/MarianoJT88/Joint-VO-SF	https://github.com/OpenSourceRoboticsRepos/MarianoJT88__Joint-VO-SF	fork
@@ -645,9 +663,12 @@ https://github.com/MoonBlvd/tad-IROS2019	https://github.com/OpenSourceRoboticsRe
 https://github.com/MrKeee/COHERENT	https://github.com/OpenSourceRoboticsRepos/MrKeee__COHERENT	fork
 https://github.com/MrPicklesGG/DVT	https://github.com/OpenSourceRoboticsRepos/MrPicklesGG__DVT	fork
 https://github.com/Multi-Agent-Robotics-and-Autonomy-Lab/DM3_Nav	https://github.com/OpenSourceRoboticsRepos/Multi-Agent-Robotics-and-Autonomy-Lab__DM3_Nav	fork
+https://github.com/MurpheyLab/CPL-SLAM	https://github.com/OpenSourceRoboticsRepos/MurpheyLab__CPL-SLAM	fork
+https://github.com/MurpheyLab/StableKoopmanOperators	https://github.com/OpenSourceRoboticsRepos/MurpheyLab__StableKoopmanOperators	fork
 https://github.com/MurpheyLab/vec	https://github.com/OpenSourceRoboticsRepos/MurpheyLab__vec	fork
 https://github.com/MyoHub/myosuite	https://github.com/OpenSourceRoboticsRepos/MyoHub__myosuite	fork
 https://github.com/NAIL-HNU/ESVIO_AA	https://github.com/OpenSourceRoboticsRepos/NAIL-HNU__ESVIO_AA	fork
+https://github.com/NAIL-HNU/ESVO2	https://github.com/OpenSourceRoboticsRepos/NAIL-HNU__ESVO2	fork
 https://github.com/NAIL-HNU/EvMotionSeg	https://github.com/OpenSourceRoboticsRepos/NAIL-HNU__EvMotionSeg	fork
 https://github.com/NEU-REAL/EverySync-Hardware-Suite	https://github.com/OpenSourceRoboticsRepos/NEU-REAL__EverySync-Hardware-Suite	fork
 https://github.com/NHirose/Learning-to-Drive-Anywhere-via-MBRA	https://github.com/OpenSourceRoboticsRepos/NHirose__Learning-to-Drive-Anywhere-via-MBRA	fork
@@ -666,6 +687,7 @@ https://github.com/NVlabs/DOPE-Uncertainty	https://github.com/OpenSourceRobotics
 https://github.com/NVlabs/DREAM	https://github.com/OpenSourceRoboticsRepos/NVlabs__DREAM	fork
 https://github.com/NVlabs/DefGraspSim	https://github.com/OpenSourceRoboticsRepos/NVlabs__DefGraspSim	fork
 https://github.com/NVlabs/HANDAL	https://github.com/OpenSourceRoboticsRepos/NVlabs__HANDAL	fork
+https://github.com/NVlabs/PoseRBPF	https://github.com/OpenSourceRoboticsRepos/NVlabs__PoseRBPF	fork
 https://github.com/NVlabs/SMERF	https://github.com/OpenSourceRoboticsRepos/NVlabs__SMERF	fork
 https://github.com/NVlabs/ScheduleStream	https://github.com/OpenSourceRoboticsRepos/NVlabs__ScheduleStream	fork
 https://github.com/NVlabs/SoftMimicGen	https://github.com/OpenSourceRoboticsRepos/NVlabs__SoftMimicGen	fork
@@ -772,6 +794,7 @@ https://github.com/RIVeR-Lab/Stochastic-MPPI	https://github.com/OpenSourceRoboti
 https://github.com/RIVeR-Lab/stereovoxelnet	https://github.com/OpenSourceRoboticsRepos/RIVeR-Lab__stereovoxelnet	fork
 https://github.com/RIVeR-Lab/tentabot	https://github.com/OpenSourceRoboticsRepos/RIVeR-Lab__tentabot	fork
 https://github.com/RMDLO/trackdlo	https://github.com/OpenSourceRoboticsRepos/RMDLO__trackdlo	fork
+https://github.com/ROAM-Lab-ND/generalized_rbda	https://github.com/OpenSourceRoboticsRepos/ROAM-Lab-ND__generalized_rbda	fork
 https://github.com/ROUJINN/SDGPA	https://github.com/OpenSourceRoboticsRepos/ROUJINN__SDGPA	fork
 https://github.com/RPL-CS-UCL/DiPPER_code_public	https://github.com/OpenSourceRoboticsRepos/RPL-CS-UCL__DiPPER_code_public	fork
 https://github.com/RPL-CS-UCL/STEPP-Code	https://github.com/OpenSourceRoboticsRepos/RPL-CS-UCL__STEPP-Code	fork
@@ -787,6 +810,7 @@ https://github.com/ReSET2025Paper/ReSET	https://github.com/OpenSourceRoboticsRep
 https://github.com/RecognizeEverything/Re0	https://github.com/OpenSourceRoboticsRepos/RecognizeEverything__Re0	fork
 https://github.com/Refined-Policy-Distillation/RPD	https://github.com/OpenSourceRoboticsRepos/Refined-Policy-Distillation__RPD	fork
 https://github.com/Rex-sys-hk/AWSPlanning	https://github.com/OpenSourceRoboticsRepos/Rex-sys-hk__AWSPlanning	fork
+https://github.com/RflyBUAA/DegradedControl	https://github.com/OpenSourceRoboticsRepos/RflyBUAA__DegradedControl	fork
 https://github.com/Rice-RobotPI-Lab/ManiDreams	https://github.com/OpenSourceRoboticsRepos/Rice-RobotPI-Lab__ManiDreams	fork
 https://github.com/Ricky-Zhu/IRDEC	https://github.com/OpenSourceRoboticsRepos/Ricky-Zhu__IRDEC	fork
 https://github.com/RobVisLab-NJUST/CVLGSA	https://github.com/OpenSourceRoboticsRepos/RobVisLab-NJUST__CVLGSA	fork
@@ -884,6 +908,8 @@ https://github.com/Sillear/ULAD-Depth	https://github.com/OpenSourceRoboticsRepos
 https://github.com/SimarKareer/EgoMimic	https://github.com/OpenSourceRoboticsRepos/SimarKareer__EgoMimic	fork
 https://github.com/SimarKareer/ViNL	https://github.com/OpenSourceRoboticsRepos/SimarKareer__ViNL	fork
 https://github.com/SimonSchwaiger/otas	https://github.com/OpenSourceRoboticsRepos/SimonSchwaiger__otas	fork
+https://github.com/Simple-Robotics/aligator	https://github.com/OpenSourceRoboticsRepos/Simple-Robotics__aligator	fork
+https://github.com/Simple-Robotics/contactbench	https://github.com/OpenSourceRoboticsRepos/Simple-Robotics__contactbench	fork
 https://github.com/SiyuanHuang95/ManipVQA	https://github.com/OpenSourceRoboticsRepos/SiyuanHuang95__ManipVQA	fork
 https://github.com/SkyRainWind/ViTaS	https://github.com/OpenSourceRoboticsRepos/SkyRainWind__ViTaS	fork
 https://github.com/Soappyooo/RefGrasp	https://github.com/OpenSourceRoboticsRepos/Soappyooo__RefGrasp	fork
@@ -903,6 +929,7 @@ https://github.com/StanfordASL/PBDS.jl	https://github.com/OpenSourceRoboticsRepo
 https://github.com/StanfordASL/oscbf	https://github.com/OpenSourceRoboticsRepos/StanfordASL__oscbf	fork
 https://github.com/StanfordASL/reachbot_manipulation	https://github.com/OpenSourceRoboticsRepos/StanfordASL__reachbot_manipulation	fork
 https://github.com/StanfordMSL/Neural-Network-Reach	https://github.com/OpenSourceRoboticsRepos/StanfordMSL__Neural-Network-Reach	fork
+https://github.com/StanfordMSL/conformal-safety-learning	https://github.com/OpenSourceRoboticsRepos/StanfordMSL__conformal-safety-learning	fork
 https://github.com/StanfordVL/ARPL	https://github.com/OpenSourceRoboticsRepos/StanfordVL__ARPL	fork
 https://github.com/StanfordVL/GibsonEnvV2	https://github.com/OpenSourceRoboticsRepos/StanfordVL__GibsonEnvV2	fork
 https://github.com/StanfordVL/HMS	https://github.com/OpenSourceRoboticsRepos/StanfordVL__HMS	fork
@@ -920,12 +947,14 @@ https://github.com/StiphyJay/MVCTrack	https://github.com/OpenSourceRoboticsRepos
 https://github.com/StironjaVlaho/FGO-RIO-T	https://github.com/OpenSourceRoboticsRepos/StironjaVlaho__FGO-RIO-T	fork
 https://github.com/StoreBlank/KUDA	https://github.com/OpenSourceRoboticsRepos/StoreBlank__KUDA	fork
 https://github.com/Streaming-Diffusion-Policy/streaming_diffusion_policy	https://github.com/OpenSourceRoboticsRepos/Streaming-Diffusion-Policy__streaming_diffusion_policy	fork
+https://github.com/StrokeAIRobotics/Diffusion-Based-Impedance-Learning_T-RO	https://github.com/OpenSourceRoboticsRepos/StrokeAIRobotics__Diffusion-Based-Impedance-Learning_T-RO	fork
 https://github.com/StructuresComp/Multi-class-Weed-Classification	https://github.com/OpenSourceRoboticsRepos/StructuresComp__Multi-class-Weed-Classification	fork
 https://github.com/StudyingFuFu/L2COcc	https://github.com/OpenSourceRoboticsRepos/StudyingFuFu__L2COcc	fork
 https://github.com/Sunlighted/RbSL	https://github.com/OpenSourceRoboticsRepos/Sunlighted__RbSL	fork
 https://github.com/SupersPig/myLGTR	https://github.com/OpenSourceRoboticsRepos/SupersPig__myLGTR	fork
 https://github.com/SuzyZhou27/Equally-weighted-Focal-U-Net	https://github.com/OpenSourceRoboticsRepos/SuzyZhou27__Equally-weighted-Focal-U-Net	fork
 https://github.com/SuzyZhou27/Stent-Graft-3D-Instantiation	https://github.com/OpenSourceRoboticsRepos/SuzyZhou27__Stent-Graft-3D-Instantiation	fork
+https://github.com/SvenLilge/Continuum-MultiRobot-Estimation	https://github.com/OpenSourceRoboticsRepos/SvenLilge__Continuum-MultiRobot-Estimation	fork
 https://github.com/Sylva-Lin/SWCF-Net	https://github.com/OpenSourceRoboticsRepos/Sylva-Lin__SWCF-Net	fork
 https://github.com/SysCV/soccer-player	https://github.com/OpenSourceRoboticsRepos/SysCV__soccer-player	fork
 https://github.com/T2I-Mirror-Object/PhysMirror	https://github.com/OpenSourceRoboticsRepos/T2I-Mirror-Object__PhysMirror	fork
@@ -999,6 +1028,7 @@ https://github.com/UCR-Robotics/ACD-EDMD	https://github.com/OpenSourceRoboticsRe
 https://github.com/UESTC-ARS/MERSYS	https://github.com/OpenSourceRoboticsRepos/UESTC-ARS__MERSYS	fork
 https://github.com/UGA-MOBILITY-LAB/dino_link	https://github.com/OpenSourceRoboticsRepos/UGA-MOBILITY-LAB__dino_link	fork
 https://github.com/UMN-ZhaoLab/Pocket-SLAM	https://github.com/OpenSourceRoboticsRepos/UMN-ZhaoLab__Pocket-SLAM	fork
+https://github.com/UMich-BipedLab/CLF_reactive_planning_system	https://github.com/OpenSourceRoboticsRepos/UMich-BipedLab__CLF_reactive_planning_system	fork
 https://github.com/UMich-BipedLab/Cassie_CFROST	https://github.com/OpenSourceRoboticsRepos/UMich-BipedLab__Cassie_CFROST	fork
 https://github.com/UMich-BipedLab/IMOMD-RRTStar	https://github.com/OpenSourceRoboticsRepos/UMich-BipedLab__IMOMD-RRTStar	fork
 https://github.com/UMich-BipedLab/LiDARTag	https://github.com/OpenSourceRoboticsRepos/UMich-BipedLab__LiDARTag	fork
@@ -1022,11 +1052,13 @@ https://github.com/UT-Austin-RobIn/BUMBLE	https://github.com/OpenSourceRoboticsR
 https://github.com/UT-Austin-RobIn/bariflex_code	https://github.com/OpenSourceRoboticsRepos/UT-Austin-RobIn__bariflex_code	fork
 https://github.com/UT-Austin-RobIn/interactive_audio	https://github.com/OpenSourceRoboticsRepos/UT-Austin-RobIn__interactive_audio	fork
 https://github.com/UTAustin-SwarmLab/PEERNet	https://github.com/OpenSourceRoboticsRepos/UTAustin-SwarmLab__PEERNet	fork
+https://github.com/UTNuclearRoboticsPublic/closed-chain-affordance	https://github.com/OpenSourceRoboticsRepos/UTNuclearRoboticsPublic__closed-chain-affordance	fork
 https://github.com/UTS-CAS/gp_comet	https://github.com/OpenSourceRoboticsRepos/UTS-CAS__gp_comet	fork
 https://github.com/UTS-RI/RPV-SemNav	https://github.com/OpenSourceRoboticsRepos/UTS-RI__RPV-SemNav	fork
 https://github.com/UVA-DSA/telesurgery-qos-analysis	https://github.com/OpenSourceRoboticsRepos/UVA-DSA__telesurgery-qos-analysis	fork
 https://github.com/UW-CTRL/PHRI.jl	https://github.com/OpenSourceRoboticsRepos/UW-CTRL__PHRI.jl	fork
 https://github.com/UZ-SLAMLab/Endo-Depth-and-Motion	https://github.com/OpenSourceRoboticsRepos/UZ-SLAMLab__Endo-Depth-and-Motion	fork
+https://github.com/UZ-SLAMLab/ORB_SLAM3	https://github.com/OpenSourceRoboticsRepos/UZ-SLAMLab__ORB_SLAM3	fork
 https://github.com/UeFan/Drone_Patrolling_UAVPatrolNet	https://github.com/OpenSourceRoboticsRepos/UeFan__Drone_Patrolling_UAVPatrolNet	fork
 https://github.com/UkcheolShin/CRM_RGBTSeg	https://github.com/OpenSourceRoboticsRepos/UkcheolShin__CRM_RGBTSeg	fork
 https://github.com/UniBwTAS/BEVMatch	https://github.com/OpenSourceRoboticsRepos/UniBwTAS__BEVMatch	fork
@@ -1084,6 +1116,7 @@ https://github.com/YOUNG-bit/OpenGS-Fusion	https://github.com/OpenSourceRobotics
 https://github.com/YOUNG-bit/open_semantic_slam	https://github.com/OpenSourceRoboticsRepos/YOUNG-bit__open_semantic_slam	fork
 https://github.com/YWL0720/I2EKF-LO	https://github.com/OpenSourceRoboticsRepos/YWL0720__I2EKF-LO	fork
 https://github.com/Yang-Li-2000/one-stage	https://github.com/OpenSourceRoboticsRepos/Yang-Li-2000__one-stage	fork
+https://github.com/YangSONG-SLAM/Affine-EKF	https://github.com/OpenSourceRoboticsRepos/YangSONG-SLAM__Affine-EKF	fork
 https://github.com/YangSONG-SLAM/RIEKF_objectSLAM	https://github.com/OpenSourceRoboticsRepos/YangSONG-SLAM__RIEKF_objectSLAM	fork
 https://github.com/YanjieZe/GMR	https://github.com/OpenSourceRoboticsRepos/YanjieZe__GMR	fork
 https://github.com/YanjieZe/Humanoid-Teleoperation	https://github.com/OpenSourceRoboticsRepos/YanjieZe__Humanoid-Teleoperation	fork
@@ -1134,6 +1167,7 @@ https://github.com/ZeMA-gGmbH/FAST	https://github.com/OpenSourceRoboticsRepos/Ze
 https://github.com/Zengyi-Qin/bcbf	https://github.com/OpenSourceRoboticsRepos/Zengyi-Qin__bcbf	fork
 https://github.com/Zeying-Gong/FLUX	https://github.com/OpenSourceRoboticsRepos/Zeying-Gong__FLUX	fork
 https://github.com/ZeyuGao-2022/DAG-Plan	https://github.com/OpenSourceRoboticsRepos/ZeyuGao-2022__DAG-Plan	fork
+https://github.com/Zhang-Chaofan/TacFlex	https://github.com/OpenSourceRoboticsRepos/Zhang-Chaofan__TacFlex	fork
 https://github.com/Zhang-VISLab/IROS2024-LossDistillationWeightedCD	https://github.com/OpenSourceRoboticsRepos/Zhang-VISLab__IROS2024-LossDistillationWeightedCD	fork
 https://github.com/ZhangZhiyuanZhang/GelRoller	https://github.com/OpenSourceRoboticsRepos/ZhangZhiyuanZhang__GelRoller	fork
 https://github.com/ZhangZhiyuanZhang/lerobot-equibim	https://github.com/OpenSourceRoboticsRepos/ZhangZhiyuanZhang__lerobot-equibim	fork
@@ -1259,6 +1293,7 @@ https://github.com/andvg3/eVGGT	https://github.com/OpenSourceRoboticsRepos/andvg
 https://github.com/andyzeng/apc-vision-toolbox	https://github.com/OpenSourceRoboticsRepos/andyzeng__apc-vision-toolbox	fork
 https://github.com/andyzeng/arc-robot-vision	https://github.com/OpenSourceRoboticsRepos/andyzeng__arc-robot-vision	fork
 https://github.com/andyzeng/visual-pushing-grasping	https://github.com/OpenSourceRoboticsRepos/andyzeng__visual-pushing-grasping	fork
+https://github.com/angli66/simsense	https://github.com/OpenSourceRoboticsRepos/angli66__simsense	fork
 https://github.com/ankile/imitation-juicer	https://github.com/OpenSourceRoboticsRepos/ankile__imitation-juicer	fork
 https://github.com/ankile/robust-rearrangement	https://github.com/OpenSourceRoboticsRepos/ankile__robust-rearrangement	fork
 https://github.com/anonmosaic123/mosaic	https://github.com/OpenSourceRoboticsRepos/anonmosaic123__mosaic	fork
@@ -1328,6 +1363,7 @@ https://github.com/benjaminalt/dpse	https://github.com/OpenSourceRoboticsRepos/b
 https://github.com/bennevans/iida	https://github.com/OpenSourceRoboticsRepos/bennevans__iida	fork
 https://github.com/bentferrari/IRE_ARCGym	https://github.com/OpenSourceRoboticsRepos/bentferrari__IRE_ARCGym	fork
 https://github.com/bentferrari/Online-Planning-CR	https://github.com/OpenSourceRoboticsRepos/bentferrari__Online-Planning-CR	fork
+https://github.com/bertabescos/EmptyCities_SLAM	https://github.com/OpenSourceRoboticsRepos/bertabescos__EmptyCities_SLAM	fork
 https://github.com/bethalageetachandraraju/llm-social-navigation-bot	https://github.com/OpenSourceRoboticsRepos/bethalageetachandraraju__llm-social-navigation-bot	fork
 https://github.com/bev-gorry/underloc	https://github.com/OpenSourceRoboticsRepos/bev-gorry__underloc	fork
 https://github.com/bhattner143/mesh_gat_dataset_generation	https://github.com/OpenSourceRoboticsRepos/bhattner143__mesh_gat_dataset_generation	fork
@@ -1340,6 +1376,7 @@ https://github.com/boschresearch/DELTA	https://github.com/OpenSourceRoboticsRepo
 https://github.com/brentyi/dfgo	https://github.com/OpenSourceRoboticsRepos/brentyi__dfgo	fork
 https://github.com/brentyi/multimodalfilter	https://github.com/OpenSourceRoboticsRepos/brentyi__multimodalfilter	fork
 https://github.com/brian-h-wang/pseudolidar-tree-detection	https://github.com/OpenSourceRoboticsRepos/brian-h-wang__pseudolidar-tree-detection	fork
+https://github.com/brytsknguyen/gptr	https://github.com/OpenSourceRoboticsRepos/brytsknguyen__gptr	fork
 https://github.com/brytsknguyen/uloc	https://github.com/OpenSourceRoboticsRepos/brytsknguyen__uloc	fork
 https://github.com/bthananjeyan/saved-rl	https://github.com/OpenSourceRoboticsRepos/bthananjeyan__saved-rl	fork
 https://github.com/btx0424/OmniDrones	https://github.com/OpenSourceRoboticsRepos/btx0424__OmniDrones	fork
@@ -1350,6 +1387,7 @@ https://github.com/bzarr/TUM-CONTROL	https://github.com/OpenSourceRoboticsRepos/
 https://github.com/c-patsch/HKI	https://github.com/OpenSourceRoboticsRepos/c-patsch__HKI	fork
 https://github.com/cage-policy/CAGE	https://github.com/OpenSourceRoboticsRepos/cage-policy__CAGE	fork
 https://github.com/calvintanama/qd-driver-activity-reco	https://github.com/OpenSourceRoboticsRepos/calvintanama__qd-driver-activity-reco	fork
+https://github.com/caomuqing/neptune	https://github.com/OpenSourceRoboticsRepos/caomuqing__neptune	fork
 https://github.com/capy8ra/Tactile-Navigation	https://github.com/OpenSourceRoboticsRepos/capy8ra__Tactile-Navigation	fork
 https://github.com/carlosferrazza/M3L	https://github.com/OpenSourceRoboticsRepos/carlosferrazza__M3L	fork
 https://github.com/carolinahiguera/NCF	https://github.com/OpenSourceRoboticsRepos/carolinahiguera__NCF	fork
@@ -1463,9 +1501,11 @@ https://github.com/cv516Buaa/HongboXie	https://github.com/OpenSourceRoboticsRepo
 https://github.com/cv516Buaa/OVGNet	https://github.com/OpenSourceRoboticsRepos/cv516Buaa__OVGNet	fork
 https://github.com/cvas-ug/flat-n-fold	https://github.com/OpenSourceRoboticsRepos/cvas-ug__flat-n-fold	fork
 https://github.com/cvg/HoloLens_ros	https://github.com/OpenSourceRoboticsRepos/cvg__HoloLens_ros	fork
+https://github.com/cvxgrp/fastpathplanning	https://github.com/OpenSourceRoboticsRepos/cvxgrp__fastpathplanning	fork
 https://github.com/cxdcxd/RRS	https://github.com/OpenSourceRoboticsRepos/cxdcxd__RRS	fork
 https://github.com/cxdcxd/SkillCPD	https://github.com/OpenSourceRoboticsRepos/cxdcxd__SkillCPD	fork
 https://github.com/cyb1212/DeformableSLAM2D	https://github.com/OpenSourceRoboticsRepos/cyb1212__DeformableSLAM2D	fork
+https://github.com/cyclops-double-blind/cyclops	https://github.com/OpenSourceRoboticsRepos/cyclops-double-blind__cyclops	fork
 https://github.com/cynerelee/SIRNet	https://github.com/OpenSourceRoboticsRepos/cynerelee__SIRNet	fork
 https://github.com/czr-gif/Guiding-Vector-Field-Generation-via-Score-based-Diffusion-Model	https://github.com/OpenSourceRoboticsRepos/czr-gif__Guiding-Vector-Field-Generation-via-Score-based-Diffusion-Model	fork
 https://github.com/d-finite/GarmentPile2	https://github.com/OpenSourceRoboticsRepos/d-finite__GarmentPile2	fork
@@ -1557,6 +1597,7 @@ https://github.com/elpis-lab/ActivePusher	https://github.com/OpenSourceRoboticsR
 https://github.com/emiliofidalgo/bimos	https://github.com/OpenSourceRoboticsRepos/emiliofidalgo__bimos	fork
 https://github.com/empriselab/CushSense	https://github.com/OpenSourceRoboticsRepos/empriselab__CushSense	fork
 https://github.com/empriselab/RCareWorld	https://github.com/OpenSourceRoboticsRepos/empriselab__RCareWorld	fork
+https://github.com/endomapper/NR-SLAM	https://github.com/OpenSourceRoboticsRepos/endomapper__NR-SLAM	fork
 https://github.com/enisimsar/instance-conv	https://github.com/OpenSourceRoboticsRepos/enisimsar__instance-conv	fork
 https://github.com/epan-utbm/lstol	https://github.com/OpenSourceRoboticsRepos/epan-utbm__lstol	fork
 https://github.com/epan-utbm/utbm_robocar_dataset	https://github.com/OpenSourceRoboticsRepos/epan-utbm__utbm_robocar_dataset	fork
@@ -1613,6 +1654,7 @@ https://github.com/febert/visual_mpc	https://github.com/OpenSourceRoboticsRepos/
 https://github.com/fei-aiart/HRICA	https://github.com/OpenSourceRoboticsRepos/fei-aiart__HRICA	fork
 https://github.com/fengdelin/FloorplanNet	https://github.com/OpenSourceRoboticsRepos/fengdelin__FloorplanNet	fork
 https://github.com/fengmingyang666/RRTformer	https://github.com/OpenSourceRoboticsRepos/fengmingyang666__RRTformer	fork
+https://github.com/fengyu1993/DMH	https://github.com/OpenSourceRoboticsRepos/fengyu1993__DMH	fork
 https://github.com/fishmarch/Stereo-Plane-SLAM	https://github.com/OpenSourceRoboticsRepos/fishmarch__Stereo-Plane-SLAM	fork
 https://github.com/fitz0401/tasc	https://github.com/OpenSourceRoboticsRepos/fitz0401__tasc	fork
 https://github.com/fjhzhixi/ECFusion	https://github.com/OpenSourceRoboticsRepos/fjhzhixi__ECFusion	fork
@@ -1626,6 +1668,7 @@ https://github.com/futurians/E-IRFS	https://github.com/OpenSourceRoboticsRepos/f
 https://github.com/fylwen/EEGP-AAE	https://github.com/OpenSourceRoboticsRepos/fylwen__EEGP-AAE	fork
 https://github.com/g1n0st/drake	https://github.com/OpenSourceRoboticsRepos/g1n0st__drake	fork
 https://github.com/galaxies99/transcg	https://github.com/OpenSourceRoboticsRepos/galaxies99__transcg	fork
+https://github.com/ganlumomo/MultiLayerMapping	https://github.com/OpenSourceRoboticsRepos/ganlumomo__MultiLayerMapping	fork
 https://github.com/ganlumomo/minicheetah-traversability-irl	https://github.com/OpenSourceRoboticsRepos/ganlumomo__minicheetah-traversability-irl	fork
 https://github.com/ganlumomo/thermal-uda-attention	https://github.com/OpenSourceRoboticsRepos/ganlumomo__thermal-uda-attention	fork
 https://github.com/gaokai15/ORLA-Star	https://github.com/OpenSourceRoboticsRepos/gaokai15__ORLA-Star	fork
@@ -1637,10 +1680,12 @@ https://github.com/generalroboticslab/DukeHumanoidv1	https://github.com/OpenSour
 https://github.com/gepetto/constraints-as-terminations	https://github.com/OpenSourceRoboticsRepos/gepetto__constraints-as-terminations	fork
 https://github.com/gestom/CosPhi	https://github.com/OpenSourceRoboticsRepos/gestom__CosPhi	fork
 https://github.com/ggosjw/RMP-YOLO	https://github.com/OpenSourceRoboticsRepos/ggosjw__RMP-YOLO	fork
+https://github.com/ghm0819/ERPoT	https://github.com/OpenSourceRoboticsRepos/ghm0819__ERPoT	fork
 https://github.com/gicheonkang/prograsp	https://github.com/OpenSourceRoboticsRepos/gicheonkang__prograsp	fork
 https://github.com/giddyyupp/annotation-free-spacecraft-segmentation	https://github.com/OpenSourceRoboticsRepos/giddyyupp__annotation-free-spacecraft-segmentation	fork
 https://github.com/gira3d/gira3d-reconstruction	https://github.com/OpenSourceRoboticsRepos/gira3d__gira3d-reconstruction	fork
 https://github.com/gisbi-kim/lt-mapper	https://github.com/OpenSourceRoboticsRepos/gisbi-kim__lt-mapper	fork
+https://github.com/gisbi-kim/scancontext	https://github.com/OpenSourceRoboticsRepos/gisbi-kim__scancontext	fork
 https://github.com/gist-ailab/GraspSAM	https://github.com/OpenSourceRoboticsRepos/gist-ailab__GraspSAM	fork
 https://github.com/gist-ailab/JSL	https://github.com/OpenSourceRoboticsRepos/gist-ailab__JSL	fork
 https://github.com/gist-ailab/ManipForce	https://github.com/OpenSourceRoboticsRepos/gist-ailab__ManipForce	fork
@@ -1665,6 +1710,7 @@ https://github.com/google-research/tiny-differentiable-simulator	https://github.
 https://github.com/gpapagiannis/r-plus-x-hand2actions	https://github.com/OpenSourceRoboticsRepos/gpapagiannis__r-plus-x-hand2actions	fork
 https://github.com/graspnet/graspnet-baseline	https://github.com/OpenSourceRoboticsRepos/graspnet__graspnet-baseline	fork
 https://github.com/grvcPerception/pa_powerline_perching	https://github.com/OpenSourceRoboticsRepos/grvcPerception__pa_powerline_perching	fork
+https://github.com/grvcPerception/prob_mesh_mapping	https://github.com/OpenSourceRoboticsRepos/grvcPerception__prob_mesh_mapping	fork
 https://github.com/gtatiya/Implicit-Knowledge-Transfer	https://github.com/OpenSourceRoboticsRepos/gtatiya__Implicit-Knowledge-Transfer	fork
 https://github.com/gtatiya/MOSAIC	https://github.com/OpenSourceRoboticsRepos/gtatiya__MOSAIC	fork
 https://github.com/gugu511yy/PTQ4RIS	https://github.com/OpenSourceRoboticsRepos/gugu511yy__PTQ4RIS	fork
@@ -1714,10 +1760,12 @@ https://github.com/hietalajulius/clothmanip	https://github.com/OpenSourceRobotic
 https://github.com/himty/taxposeD	https://github.com/OpenSourceRoboticsRepos/himty__taxposeD	fork
 https://github.com/hiroya1224/urdf_estimation_with_imus	https://github.com/OpenSourceRoboticsRepos/hiroya1224__urdf_estimation_with_imus	fork
 https://github.com/hisashiishida/SDF_based_assistance	https://github.com/OpenSourceRoboticsRepos/hisashiishida__SDF_based_assistance	fork
+https://github.com/hjhdog1/probabilisticAXYB	https://github.com/OpenSourceRoboticsRepos/hjhdog1__probabilisticAXYB	fork
 https://github.com/hjxwhy/LODM	https://github.com/OpenSourceRoboticsRepos/hjxwhy__LODM	fork
 https://github.com/hjy-u/ETRG-RGS	https://github.com/OpenSourceRoboticsRepos/hjy-u__ETRG-RGS	fork
 https://github.com/hku-mars/BALM	https://github.com/OpenSourceRoboticsRepos/hku-mars__BALM	fork
 https://github.com/hku-mars/FAST-LIVO	https://github.com/OpenSourceRoboticsRepos/hku-mars__FAST-LIVO	fork
+https://github.com/hku-mars/FAST-LIVO2	https://github.com/OpenSourceRoboticsRepos/hku-mars__FAST-LIVO2	fork
 https://github.com/hku-mars/FAST_LIO	https://github.com/OpenSourceRoboticsRepos/hku-mars__FAST_LIO	fork
 https://github.com/hku-mars/GS-SDF	https://github.com/OpenSourceRoboticsRepos/hku-mars__GS-SDF	fork
 https://github.com/hku-mars/IPC	https://github.com/OpenSourceRoboticsRepos/hku-mars__IPC	fork
@@ -1747,6 +1795,7 @@ https://github.com/hsp-iit/HannesImitation	https://github.com/OpenSourceRobotics
 https://github.com/hsp-iit/byogg	https://github.com/OpenSourceRoboticsRepos/hsp-iit__byogg	fork
 https://github.com/hsp-iit/hannes-wrist-control	https://github.com/OpenSourceRoboticsRepos/hsp-iit__hannes-wrist-control	fork
 https://github.com/hsp-iit/multifingered-force-aware-control	https://github.com/OpenSourceRoboticsRepos/hsp-iit__multifingered-force-aware-control	fork
+https://github.com/hsp-iit/online-detection	https://github.com/OpenSourceRoboticsRepos/hsp-iit__online-detection	fork
 https://github.com/hsp-iit/prosthetic-grasping-simulation	https://github.com/OpenSourceRoboticsRepos/hsp-iit__prosthetic-grasping-simulation	fork
 https://github.com/hsp-iit/rl-icub-dexterous-manipulation	https://github.com/OpenSourceRoboticsRepos/hsp-iit__rl-icub-dexterous-manipulation	fork
 https://github.com/htkseason/VOLDOR	https://github.com/OpenSourceRoboticsRepos/htkseason__VOLDOR	fork
@@ -1763,6 +1812,7 @@ https://github.com/huixiancheng/PCB-RandNet	https://github.com/OpenSourceRobotic
 https://github.com/hujch23/DaMVA	https://github.com/OpenSourceRoboticsRepos/hujch23__DaMVA	fork
 https://github.com/hulxgit/EC3R-SLAM	https://github.com/OpenSourceRoboticsRepos/hulxgit__EC3R-SLAM	fork
 https://github.com/humanoid-path-planner/hpp-bezier-com-traj	https://github.com/OpenSourceRoboticsRepos/humanoid-path-planner__hpp-bezier-com-traj	fork
+https://github.com/humanoid-path-planner/hpp-rbprm	https://github.com/OpenSourceRoboticsRepos/humanoid-path-planner__hpp-rbprm	fork
 https://github.com/humphreymunn/GCR-PPO	https://github.com/OpenSourceRoboticsRepos/humphreymunn__GCR-PPO	fork
 https://github.com/hungdche/MUSE	https://github.com/OpenSourceRoboticsRepos/hungdche__MUSE	fork
 https://github.com/hungpham2511/rapid-transport	https://github.com/OpenSourceRoboticsRepos/hungpham2511__rapid-transport	fork
@@ -1782,6 +1832,7 @@ https://github.com/iRobotVision/Hybird-NeuroSLAM	https://github.com/OpenSourceRo
 https://github.com/iago-suarez/efficient-descriptors	https://github.com/OpenSourceRoboticsRepos/iago-suarez__efficient-descriptors	fork
 https://github.com/ian-pge/GS_SLAM_teleoperation	https://github.com/OpenSourceRoboticsRepos/ian-pge__GS_SLAM_teleoperation	fork
 https://github.com/idiap/RDF	https://github.com/OpenSourceRoboticsRepos/idiap__RDF	fork
+https://github.com/idiap/gafro	https://github.com/OpenSourceRoboticsRepos/idiap__gafro	fork
 https://github.com/idsia-robotics/Collaborative-Monte-Carlo-Localization	https://github.com/OpenSourceRoboticsRepos/idsia-robotics__Collaborative-Monte-Carlo-Localization	fork
 https://github.com/idsia-robotics/uncertainty-aware-ssl-spatial-perception	https://github.com/OpenSourceRoboticsRepos/idsia-robotics__uncertainty-aware-ssl-spatial-perception	fork
 https://github.com/idslab-autosec/risk_uncertainty	https://github.com/OpenSourceRoboticsRepos/idslab-autosec__risk_uncertainty	fork
@@ -1994,6 +2045,7 @@ https://github.com/ldos-project/configbot	https://github.com/OpenSourceRoboticsR
 https://github.com/learning-and-control/core	https://github.com/OpenSourceRoboticsRepos/learning-and-control__core	fork
 https://github.com/leen-coding/TIMS_PRIVATE	https://github.com/OpenSourceRoboticsRepos/leen-coding__TIMS_PRIVATE	fork
 https://github.com/leggedrobotics/foci	https://github.com/OpenSourceRoboticsRepos/leggedrobotics__foci	fork
+https://github.com/leggedrobotics/holistic_fusion	https://github.com/OpenSourceRoboticsRepos/leggedrobotics__holistic_fusion	fork
 https://github.com/leggedrobotics/marladona-isaac-lab	https://github.com/OpenSourceRoboticsRepos/leggedrobotics__marladona-isaac-lab	fork
 https://github.com/leggedrobotics/navitrace_evaluation	https://github.com/OpenSourceRoboticsRepos/leggedrobotics__navitrace_evaluation	fork
 https://github.com/leggedrobotics/perceptive_mpc	https://github.com/OpenSourceRoboticsRepos/leggedrobotics__perceptive_mpc	fork
@@ -2115,11 +2167,13 @@ https://github.com/megvii-research/MCTrack	https://github.com/OpenSourceRobotics
 https://github.com/meng152634/CA2Point	https://github.com/OpenSourceRoboticsRepos/meng152634__CA2Point	fork
 https://github.com/mentian/object-posenet	https://github.com/OpenSourceRoboticsRepos/mentian__object-posenet	fork
 https://github.com/merlresearch/CAZSL	https://github.com/OpenSourceRoboticsRepos/merlresearch__CAZSL	fork
+https://github.com/merlresearch/LIP4RobotInverseDynamics	https://github.com/OpenSourceRoboticsRepos/merlresearch__LIP4RobotInverseDynamics	fork
 https://github.com/metadriverse/pvp4real	https://github.com/OpenSourceRoboticsRepos/metadriverse__pvp4real	fork
 https://github.com/metadriverse/trafficgen	https://github.com/OpenSourceRoboticsRepos/metadriverse__trafficgen	fork
 https://github.com/meyerjo/MultiModalContrastiveLearning	https://github.com/OpenSourceRoboticsRepos/meyerjo__MultiModalContrastiveLearning	fork
 https://github.com/mhnazeri/VertiCoder	https://github.com/OpenSourceRoboticsRepos/mhnazeri__VertiCoder	fork
 https://github.com/mic-rud/GuidedDecoding	https://github.com/OpenSourceRoboticsRepos/mic-rud__GuidedDecoding	fork
+https://github.com/miccol/TRO2021-code	https://github.com/OpenSourceRoboticsRepos/miccol__TRO2021-code	fork
 https://github.com/michaelyuancb/roboengine	https://github.com/OpenSourceRoboticsRepos/michaelyuancb__roboengine	fork
 https://github.com/micros-uav/CoFlyers	https://github.com/OpenSourceRoboticsRepos/micros-uav__CoFlyers	fork
 https://github.com/microsoft/COMPASS	https://github.com/OpenSourceRoboticsRepos/microsoft__COMPASS	fork
@@ -2131,6 +2185,7 @@ https://github.com/mileyan/AnyNet	https://github.com/OpenSourceRoboticsRepos/mil
 https://github.com/minwoo0611/HeLiOS	https://github.com/OpenSourceRoboticsRepos/minwoo0611__HeLiOS	fork
 https://github.com/minwoo0611/TreeLoc	https://github.com/OpenSourceRoboticsRepos/minwoo0611__TreeLoc	fork
 https://github.com/mioam/KnowledgeIL	https://github.com/OpenSourceRoboticsRepos/mioam__KnowledgeIL	fork
+https://github.com/mit-acl/clear	https://github.com/OpenSourceRoboticsRepos/mit-acl__clear	fork
 https://github.com/mit-acl/clipper	https://github.com/OpenSourceRoboticsRepos/mit-acl__clipper	fork
 https://github.com/mit-acl/mmda	https://github.com/OpenSourceRoboticsRepos/mit-acl__mmda	fork
 https://github.com/mit-acl/tcaff	https://github.com/OpenSourceRoboticsRepos/mit-acl__tcaff	fork
@@ -2174,6 +2229,7 @@ https://github.com/naturerobots/mesh_navigation	https://github.com/OpenSourceRob
 https://github.com/naval-group/LOTUSim	https://github.com/OpenSourceRoboticsRepos/naval-group__LOTUSim	fork
 https://github.com/nayariml/AMP_SAC	https://github.com/OpenSourceRoboticsRepos/nayariml__AMP_SAC	fork
 https://github.com/nct-tso-robotics/surgical-robot-testbed	https://github.com/OpenSourceRoboticsRepos/nct-tso-robotics__surgical-robot-testbed	fork
+https://github.com/nealseegmiller/wmrde	https://github.com/OpenSourceRoboticsRepos/nealseegmiller__wmrde	fork
 https://github.com/nematoli/hind4sight	https://github.com/OpenSourceRoboticsRepos/nematoli__hind4sight	fork
 https://github.com/nematoli/lumos	https://github.com/OpenSourceRoboticsRepos/nematoli__lumos	fork
 https://github.com/nematoli/t3vip	https://github.com/OpenSourceRoboticsRepos/nematoli__t3vip	fork
@@ -2286,6 +2342,7 @@ https://github.com/poisonwine/REGRAD	https://github.com/OpenSourceRoboticsRepos/
 https://github.com/portal-cornell/Game-Theoretic-Forecasting-Planning	https://github.com/OpenSourceRoboticsRepos/portal-cornell__Game-Theoretic-Forecasting-Planning	fork
 https://github.com/portal-cornell/interact	https://github.com/OpenSourceRoboticsRepos/portal-cornell__interact	fork
 https://github.com/portal-cornell/rhyme	https://github.com/OpenSourceRoboticsRepos/portal-cornell__rhyme	fork
+https://github.com/ppueyor/CineMPC_ros	https://github.com/OpenSourceRoboticsRepos/ppueyor__CineMPC_ros	fork
 https://github.com/prabinrath/primitive_actions	https://github.com/OpenSourceRoboticsRepos/prabinrath__primitive_actions	fork
 https://github.com/pradippramanick/coexp-iros24	https://github.com/OpenSourceRoboticsRepos/pradippramanick__coexp-iros24	fork
 https://github.com/prahlad-anand/ssl-rgb2ir	https://github.com/OpenSourceRoboticsRepos/prahlad-anand__ssl-rgb2ir	fork
@@ -2306,6 +2363,7 @@ https://github.com/proroklab/team-prompting	https://github.com/OpenSourceRobotic
 https://github.com/purdue-biorobotics/flappy	https://github.com/OpenSourceRoboticsRepos/purdue-biorobotics__flappy	fork
 https://github.com/purdue-tracelab/TTRL-ICRA2026	https://github.com/OpenSourceRoboticsRepos/purdue-tracelab__TTRL-ICRA2026	fork
 https://github.com/purdue-tracelab/hybrid_mimic	https://github.com/OpenSourceRoboticsRepos/purdue-tracelab__hybrid_mimic	fork
+https://github.com/pypose/bae	https://github.com/OpenSourceRoboticsRepos/pypose__bae	fork
 https://github.com/pythongod-exe/iGaussian	https://github.com/OpenSourceRoboticsRepos/pythongod-exe__iGaussian	fork
 https://github.com/pyun-ram/incdet3	https://github.com/OpenSourceRoboticsRepos/pyun-ram__incdet3	fork
 https://github.com/qcr/openseqslam2	https://github.com/OpenSourceRoboticsRepos/qcr__openseqslam2	fork
@@ -2333,6 +2391,8 @@ https://github.com/ralyassi/SocialNav	https://github.com/OpenSourceRoboticsRepos
 https://github.com/raphajaner/racemop	https://github.com/OpenSourceRoboticsRepos/raphajaner__racemop	fork
 https://github.com/raptor-ethz/raptor_setup	https://github.com/OpenSourceRoboticsRepos/raptor-ethz__raptor_setup	fork
 https://github.com/rasmushaugaard/ttpose	https://github.com/OpenSourceRoboticsRepos/rasmushaugaard__ttpose	fork
+https://github.com/raulmur/ORB_SLAM	https://github.com/OpenSourceRoboticsRepos/raulmur__ORB_SLAM	fork
+https://github.com/raulmur/ORB_SLAM2	https://github.com/OpenSourceRoboticsRepos/raulmur__ORB_SLAM2	fork
 https://github.com/raunaqbhirangi/anyskin	https://github.com/OpenSourceRoboticsRepos/raunaqbhirangi__anyskin	fork
 https://github.com/rbdlabhaifa/Newton-PnP	https://github.com/OpenSourceRoboticsRepos/rbdlabhaifa__Newton-PnP	fork
 https://github.com/real-stanford/UMI-FT	https://github.com/OpenSourceRoboticsRepos/real-stanford__UMI-FT	fork
@@ -2397,6 +2457,7 @@ https://github.com/robotics-upo/hunav_sim	https://github.com/OpenSourceRoboticsR
 https://github.com/robotics-upo/siar_packages	https://github.com/OpenSourceRoboticsRepos/robotics-upo__siar_packages	fork
 https://github.com/robotology/online-detection	https://github.com/OpenSourceRoboticsRepos/robotology__online-detection	fork
 https://github.com/robustrobotics/multi_view_stereonet	https://github.com/OpenSourceRoboticsRepos/robustrobotics__multi_view_stereonet	fork
+https://github.com/rock-knowledge-reasoning/knowledge-reasoning-moreorg	https://github.com/OpenSourceRoboticsRepos/rock-knowledge-reasoning__knowledge-reasoning-moreorg	fork
 https://github.com/rohankotanu/py3DCal	https://github.com/OpenSourceRoboticsRepos/rohankotanu__py3DCal	fork
 https://github.com/ronuchit/LOFT_IROS_2021	https://github.com/OpenSourceRoboticsRepos/ronuchit__LOFT_IROS_2021	fork
 https://github.com/ropaaug/ROPA	https://github.com/OpenSourceRoboticsRepos/ropaaug__ROPA	fork
@@ -2413,9 +2474,11 @@ https://github.com/rpl-cmu/sonic	https://github.com/OpenSourceRoboticsRepos/rpl-
 https://github.com/rpl-cmu/underwater-acoustic-pseudoranging	https://github.com/OpenSourceRoboticsRepos/rpl-cmu__underwater-acoustic-pseudoranging	fork
 https://github.com/rpmsnu/sRGB-TIR	https://github.com/OpenSourceRoboticsRepos/rpmsnu__sRGB-TIR	fork
 https://github.com/rpng/open_vins	https://github.com/OpenSourceRoboticsRepos/rpng__open_vins	fork
+https://github.com/rpng/sqrtVINS	https://github.com/OpenSourceRoboticsRepos/rpng__sqrtVINS	fork
 https://github.com/rqnguyen100/hapticShoulder	https://github.com/OpenSourceRoboticsRepos/rqnguyen100__hapticShoulder	fork
 https://github.com/rst-tu-dortmund/CANMOT	https://github.com/OpenSourceRoboticsRepos/rst-tu-dortmund__CANMOT	fork
 https://github.com/rst-tu-dortmund/LoRD	https://github.com/OpenSourceRoboticsRepos/rst-tu-dortmund__LoRD	fork
+https://github.com/rubengooj/pl-slam	https://github.com/OpenSourceRoboticsRepos/rubengooj__pl-slam	fork
 https://github.com/rucliushuai/SupGS-SLAM	https://github.com/OpenSourceRoboticsRepos/rucliushuai__SupGS-SLAM	fork
 https://github.com/ruiguoz/Contingency-Diffusion-Planner	https://github.com/OpenSourceRoboticsRepos/ruiguoz__Contingency-Diffusion-Planner	fork
 https://github.com/ruiqizhang99/ProxFly	https://github.com/OpenSourceRoboticsRepos/ruiqizhang99__ProxFly	fork
@@ -2523,9 +2586,11 @@ https://github.com/sssshivvvv/adaptbot	https://github.com/OpenSourceRoboticsRepo
 https://github.com/sssshivvvv/pause-and-think	https://github.com/OpenSourceRoboticsRepos/sssshivvvv__pause-and-think	fork
 https://github.com/ssungchae/CaQ3D	https://github.com/OpenSourceRoboticsRepos/ssungchae__CaQ3D	fork
 https://github.com/sszxc/MultiCam-Simulation	https://github.com/OpenSourceRoboticsRepos/sszxc__MultiCam-Simulation	fork
+https://github.com/stack-of-tasks/pinocchio	https://github.com/OpenSourceRoboticsRepos/stack-of-tasks__pinocchio	fork
 https://github.com/stalhabukhari/comp-sdf-dyn-nav	https://github.com/OpenSourceRoboticsRepos/stalhabukhari__comp-sdf-dyn-nav	fork
 https://github.com/stanford-iprl-lab/ao-grasp	https://github.com/OpenSourceRoboticsRepos/stanford-iprl-lab__ao-grasp	fork
 https://github.com/star2dust/Robotics-Toolbox	https://github.com/OpenSourceRoboticsRepos/star2dust__Robotics-Toolbox	fork
+https://github.com/stephane-caron/capture-walking-pg	https://github.com/OpenSourceRoboticsRepos/stephane-caron__capture-walking-pg	fork
 https://github.com/stephane-caron/lipm_walking_controller	https://github.com/OpenSourceRoboticsRepos/stephane-caron__lipm_walking_controller	fork
 https://github.com/stepjam/ARM	https://github.com/OpenSourceRoboticsRepos/stepjam__ARM	fork
 https://github.com/stepjam/RLBench	https://github.com/OpenSourceRoboticsRepos/stepjam__RLBench	fork
@@ -2535,6 +2600,7 @@ https://github.com/sudeepdasari/dit-policy	https://github.com/OpenSourceRobotics
 https://github.com/sudraj2002/LoRA-Align	https://github.com/OpenSourceRoboticsRepos/sudraj2002__LoRA-Align	fork
 https://github.com/sundw2014/STLPlanning	https://github.com/OpenSourceRoboticsRepos/sundw2014__STLPlanning	fork
 https://github.com/sunhan1997/PanelPose	https://github.com/OpenSourceRoboticsRepos/sunhan1997__PanelPose	fork
+https://github.com/sunnyshi0310/KoopmanRobo	https://github.com/OpenSourceRoboticsRepos/sunnyshi0310__KoopmanRobo	fork
 https://github.com/sunpihai-up/FUSE	https://github.com/OpenSourceRoboticsRepos/sunpihai-up__FUSE	fork
 https://github.com/sunyuan1111/ASK-Professor-G-How-to-Grasp	https://github.com/OpenSourceRoboticsRepos/sunyuan1111__ASK-Professor-G-How-to-Grasp	fork
 https://github.com/superhumangod/Model-free-unsupervised-anomaly-detection	https://github.com/OpenSourceRoboticsRepos/superhumangod__Model-free-unsupervised-anomaly-detection	fork
@@ -2605,6 +2671,7 @@ https://github.com/tu-darmstadt-ros-pkg/robo_trace	https://github.com/OpenSource
 https://github.com/tuantdang/calib_cobot	https://github.com/OpenSourceRoboticsRepos/tuantdang__calib_cobot	fork
 https://github.com/tuantdang/simn	https://github.com/OpenSourceRoboticsRepos/tuantdang__simn	fork
 https://github.com/tuantdang/v3d-slam	https://github.com/OpenSourceRoboticsRepos/tuantdang__v3d-slam	fork
+https://github.com/tub-rip/cmax_slam	https://github.com/OpenSourceRoboticsRepos/tub-rip__cmax_slam	fork
 https://github.com/tud-airlab/mppi-isaac	https://github.com/OpenSourceRoboticsRepos/tud-airlab__mppi-isaac	fork
 https://github.com/tud-amr/SVG-MPPI	https://github.com/OpenSourceRoboticsRepos/tud-amr__SVG-MPPI	fork
 https://github.com/tud-amr/mobile-manipulator-compliance	https://github.com/OpenSourceRoboticsRepos/tud-amr__mobile-manipulator-compliance	fork
@@ -2629,6 +2696,7 @@ https://github.com/ucaszyp/MonoOcc	https://github.com/OpenSourceRoboticsRepos/uc
 https://github.com/ucaszyp/STEPS	https://github.com/OpenSourceRoboticsRepos/ucaszyp__STEPS	fork
 https://github.com/ucsd-hdsi-dvs/V2CE-Toolbox	https://github.com/OpenSourceRoboticsRepos/ucsd-hdsi-dvs__V2CE-Toolbox	fork
 https://github.com/ucsdarclab/Python-SuPer	https://github.com/OpenSourceRoboticsRepos/ucsdarclab__Python-SuPer	fork
+https://github.com/ucsdarclab/fastron	https://github.com/OpenSourceRoboticsRepos/ucsdarclab__fastron	fork
 https://github.com/ucsdarclab/suture-needle-tracking	https://github.com/OpenSourceRoboticsRepos/ucsdarclab__suture-needle-tracking	fork
 https://github.com/uditaghosh/roved	https://github.com/OpenSourceRoboticsRepos/uditaghosh__roved	fork
 https://github.com/uestc-icsp/VoxelMapPlus_Public	https://github.com/OpenSourceRoboticsRepos/uestc-icsp__VoxelMapPlus_Public	fork
@@ -2660,6 +2728,8 @@ https://github.com/ut-amrl/overseec	https://github.com/OpenSourceRoboticsRepos/u
 https://github.com/ut-amrl/robofleet	https://github.com/OpenSourceRoboticsRepos/ut-amrl__robofleet	fork
 https://github.com/utexas-bwi/scavenger_hunt_api	https://github.com/OpenSourceRoboticsRepos/utexas-bwi__scavenger_hunt_api	fork
 https://github.com/utiasASRL/dr_pogo	https://github.com/OpenSourceRoboticsRepos/utiasASRL__dr_pogo	fork
+https://github.com/utiasASRL/sdprlayer	https://github.com/OpenSourceRoboticsRepos/utiasASRL__sdprlayer	fork
+https://github.com/utiasASRL/steam_icp	https://github.com/OpenSourceRoboticsRepos/utiasASRL__steam_icp	fork
 https://github.com/utiasASRL/vtr3	https://github.com/OpenSourceRoboticsRepos/utiasASRL__vtr3	fork
 https://github.com/utiasDSL/AMSwarm	https://github.com/OpenSourceRoboticsRepos/utiasDSL__AMSwarm	fork
 https://github.com/utiasDSL/AMSwarmX	https://github.com/OpenSourceRoboticsRepos/utiasDSL__AMSwarmX	fork
@@ -2674,6 +2744,7 @@ https://github.com/utiasSTARS/vpace	https://github.com/OpenSourceRoboticsRepos/u
 https://github.com/utn-air/flownav	https://github.com/OpenSourceRoboticsRepos/utn-air__flownav	fork
 https://github.com/utn-blei/CloudTrack	https://github.com/OpenSourceRoboticsRepos/utn-blei__CloudTrack	fork
 https://github.com/uwsbel/publications-data	https://github.com/OpenSourceRoboticsRepos/uwsbel__publications-data	fork
+https://github.com/uzh-rpg/EVSnow	https://github.com/OpenSourceRoboticsRepos/uzh-rpg__EVSnow	fork
 https://github.com/uzh-rpg/dslam_open	https://github.com/OpenSourceRoboticsRepos/uzh-rpg__dslam_open	fork
 https://github.com/uzh-rpg/fault_tolerant_control	https://github.com/OpenSourceRoboticsRepos/uzh-rpg__fault_tolerant_control	fork
 https://github.com/uzh-rpg/rampvo	https://github.com/OpenSourceRoboticsRepos/uzh-rpg__rampvo	fork
@@ -2753,6 +2824,7 @@ https://github.com/wenbowen123/BundleTrack	https://github.com/OpenSourceRobotics
 https://github.com/wenbowen123/catgrasp	https://github.com/OpenSourceRoboticsRepos/wenbowen123__catgrasp	fork
 https://github.com/wenbowen123/icra20-hand-object-pose	https://github.com/OpenSourceRoboticsRepos/wenbowen123__icra20-hand-object-pose	fork
 https://github.com/wengzehang/deformable_rigid_interaction_prediction	https://github.com/OpenSourceRoboticsRepos/wengzehang__deformable_rigid_interaction_prediction	fork
+https://github.com/wenhuiwei-ustc/BotVIO	https://github.com/OpenSourceRoboticsRepos/wenhuiwei-ustc__BotVIO	fork
 https://github.com/wgcban/SPIN_RoadMapper	https://github.com/OpenSourceRoboticsRepos/wgcban__SPIN_RoadMapper	fork
 https://github.com/wh200720041/SRLCD	https://github.com/OpenSourceRoboticsRepos/wh200720041__SRLCD	fork
 https://github.com/wh200720041/SSL_SLAM	https://github.com/OpenSourceRoboticsRepos/wh200720041__SSL_SLAM	fork
@@ -2800,6 +2872,7 @@ https://github.com/xiaodonguo/CMSSM	https://github.com/OpenSourceRoboticsRepos/x
 https://github.com/xiaodonguo/TUNI	https://github.com/OpenSourceRoboticsRepos/xiaodonguo__TUNI	fork
 https://github.com/xiaodongww/IPCA	https://github.com/OpenSourceRoboticsRepos/xiaodongww__IPCA	fork
 https://github.com/xiaogangw/point-cloud-completion-shape-prior	https://github.com/OpenSourceRoboticsRepos/xiaogangw__point-cloud-completion-shape-prior	fork
+https://github.com/xiaohong-huang/RTK-Visual-Inertial-Navigation	https://github.com/OpenSourceRoboticsRepos/xiaohong-huang__RTK-Visual-Inertial-Navigation	fork
 https://github.com/xiaolijz/GAPG	https://github.com/OpenSourceRoboticsRepos/xiaolijz__GAPG	fork
 https://github.com/xiaomiaozhang/Co-MTP	https://github.com/OpenSourceRoboticsRepos/xiaomiaozhang__Co-MTP	fork
 https://github.com/xiawenhao2022/EventTPT	https://github.com/OpenSourceRoboticsRepos/xiawenhao2022__EventTPT	fork
@@ -2935,6 +3008,7 @@ https://gitlab.com/srrg-software/srrg_mpr	https://github.com/OpenSourceRoboticsR
 https://gitlab.com/srrg-software/srrg_proslam	https://github.com/OpenSourceRoboticsRepos/srrg-software__srrg_proslam	mirror
 https://gitlab.inria.fr/tangram/level-set-based-camera-pose-estimation	https://github.com/OpenSourceRoboticsRepos/tangram__level-set-based-camera-pose-estimation	mirror
 https://gitlab.kuleuven.be/meco-software/tasho	https://github.com/OpenSourceRoboticsRepos/meco-software__tasho	mirror
+https://gitlab.kuleuven.be/robotgenskill/public_code/invariants_mat	https://github.com/OpenSourceRoboticsRepos/robotgenskill__public_code__invariants_mat	mirror
 https://gitlab.lrz.de/tum-cps/timor-python	https://github.com/OpenSourceRoboticsRepos/tum-cps__timor-python	mirror
 https://gitlab.surrey.ac.uk/rf00350/BeeTLe	https://github.com/OpenSourceRoboticsRepos/rf00350__BeeTLe	mirror
 https://gricad-gitlab.univ-grenoble-alpes.fr/dnn-safety/m-hood	https://github.com/OpenSourceRoboticsRepos/dnn-safety__m-hood	mirror

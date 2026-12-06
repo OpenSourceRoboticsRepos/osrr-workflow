@@ -1,0 +1,2 @@
+doi,code_url,match,note
+10.1109/TRO.2015.2463671,https://github.com/raulmur/ORB_SLAM,match,checked by hand: the authors' original ORB-SLAM repository (the search pick was ORB_SLAM2)

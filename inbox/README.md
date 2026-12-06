@@ -12,9 +12,10 @@ the promise was kept.
 need their IEEE PDF.
 
 `wanted_pdfs.html` (and `.csv`) is the download page for the papers still without a link (421 on
-2026-12-02: those in `wanted.csv` whose IEEE PDF has not been scanned yet), sorted by citations,
+2026-12-06, none of them TRO: those in `wanted.csv` whose IEEE PDF has not been scanned yet), sorted by citations,
 with direct PDF links and a note saying whether the arXiv version was already scanned or the paper
-is not on arXiv. It is not regenerated automatically.
+is not on arXiv. Rebuild it with `python3 pipeline/make_wanted_pdfs.py` (from the top level) after
+`scan_pdfs.py` has rewritten `wanted.csv` and the database CSV is up to date.
 
 `RAL_2023_2026_pdfs.html` (and `.csv`) lists the 176 RA-L papers of 2023–2026 whose abstract says
 code is available or promised, by citations, with direct PDF links: IEEE Xplore removes the URLs

@@ -1,0 +1,2 @@
+doi,title,website,final_url,status,candidates,best_repo,evidence
+10.1109/TRO.2022.3228130,Learning Stable Models for Prediction and Control,https://sites.google.com/view/learning-stable-koopman,https://sites.google.com/view/learning-stable-koopman,ok,https://github.com/MurpheyLab/StableKoopmanOperators https://github.com/giorgosmamakoukas/MemoryEfficientStableLDS,https://github.com/MurpheyLab/StableKoopmanOperators,The paper is complemented with a video: https://sites.google.com/view/learning-stable-koopman.

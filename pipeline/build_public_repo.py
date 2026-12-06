@@ -4,7 +4,7 @@
 
     python3 pipeline/build_public_repo.py        # then commit and push in ../OSRR_workflow
 
-Left out: the IEEE Xplore exports (export*.csv and the concatenated <CONF>/<CONF>_<YEAR>.csv), which
+Left out: the IEEE Xplore exports (export*.csv, the concatenated <CONF>/<CONF>_<YEAR>.csv and TRO/not_TRO_rows.csv), which
 hold IEEE's abstracts; the papers' PDFs (<CONF>/<YEAR>/pdfs/, inbox/, inbox/arxiv/), IEEE's and
 arXiv's; the saved project web pages (websites/); the clones (repos/: other people's code); the
 browser data with abstracts (database/web/papers.json is replaced by the abstract-free copy that
@@ -20,8 +20,8 @@ OUT = os.path.join(os.path.dirname(TOP), 'OSRR_workflow')
 
 SKIP_DIRS = {'repos', 'pdfs', 'websites', '__pycache__', '.git'}
 SKIP_FILE = re.compile(r'(^|/)(export[^/]*\.csv|resume_this_session_with\.txt|[^/]*\.log|[^/]*\.pdf|[^/]*\.PDF|[^/]*\.err|[^/]*\.pyc)$')
-SKIP_PATH = re.compile(r'^((ICRA|IROS|RAL)/(ICRA|IROS|RAL)_\d{4}\.csv|database/pages/.*|database/web/papers\.json|inbox/arxiv/.*\.pdf)$')
-STRIP_ABSTRACT = re.compile(r'(^(ICRA|IROS|RAL)/\d{4}/(ICRA|IROS|RAL)_\d{4}_code_available\.csv|^database/code_available_2015_2026\.csv)$')
+SKIP_PATH = re.compile(r'^(([A-Z]+)/\2_\d{4}\.csv|TRO/not_TRO_rows\.csv|database/pages/.*|database/web/papers\.json|inbox/arxiv/.*\.pdf)$')
+STRIP_ABSTRACT = re.compile(r'(^([A-Z]+)/\d{4}/\2_\d{4}_code_available\.csv|^database/code_available_2015_2026\.csv)$')
 
 
 def main():

@@ -4,11 +4,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A data-only folder (no code, no build, no tests, not a git repo) holding `code_available_2015_2026.csv`: 3,888 robotics papers (ICRA 1,815, IROS 1,604, RA-L 469; 2015–2026): 3,344 whose abstract says source code is, or will be, available, and since 2026-12-02 544 whose abstract only links a project page that links the code (`page_code`), plus what was found in each linked repository (Docker, ROS, pixi). One row per paper; `DOI` is unique and is the record key.
+A data-only folder (no code, no build, no tests, not a git repo) holding `code_available_2015_2026.csv`: 3,990 robotics papers (ICRA 1,815, IROS 1,604, RA-L 469, and since 2026-12-06 T-RO 102; 2015–2026): 3,444 whose abstract says source code is, or will be, available, and since 2026-12-02 546 whose abstract only links a project page that links the code (`page_code`), plus what was found in each linked repository (Docker, ROS, pixi). One row per paper; `DOI` is unique and is the record key.
 
 ## Provenance: do not edit the CSV by hand
 
-The CSV is generated from the 35 per-venue/year CSVs of the parent folder (`../<CONF>/<YEAR>/<CONF>_<YEAR>_code_available.csv`) by `pipeline/export_all.py`. Corrections belong in `../<CONF>/<YEAR>/curation.py` or `../pipeline/`, never here. To regenerate it, from the top-level folder (`..`):
+The CSV is generated from the 47 per-venue/year CSVs of the parent folder (`../<CONF>/<YEAR>/<CONF>_<YEAR>_code_available.csv`) by `pipeline/export_all.py`. Corrections belong in `../<CONF>/<YEAR>/curation.py` or `../pipeline/`, never here. To regenerate it, from the top-level folder (`..`):
 
 ```bash
 python3 pipeline/export_all.py database/code_available_2015_2026.csv
@@ -39,9 +39,9 @@ See `../CLAUDE.md` for the pipeline, `../pipeline/README.md` for the rules, and 
 | `fork_url` | the copy of the repository in the GitHub organization OpenSourceRoboticsRepos (filled for 2,973 papers on 2026-12-04; empty for `promised`/`data_only` papers, empty repositories and unlicensed non-GitHub ones). See `../pipeline/README.md` |
 
 - The repository columns (`readme_*`, `ros_packages`) are filled only for cloned repositories, so use cloned rows as the denominator for Docker/ROS/pixi shares. Since 2026-11-30 `promised` papers' repositories are cloned too; the READMEs and `../summary_2015_2026.md` report `available` papers' repositories separately from them, so filter on `code_status` to match their numbers.
-- A few repositories are shared by several papers (the 3,443 non-empty `code_url` values hold 3,412 distinct URLs on 2026-12-04), so dedupe on `repo_folder` when counting repositories rather than papers.
+- A few repositories are shared by several papers (the 3,535 non-empty `code_url` values hold 3,496 distinct URLs on 2026-12-06), so dedupe on `repo_folder` when counting repositories rather than papers.
 - Every Docker and ROS keyword match was reviewed by hand, so the `readme_docker`/`readme_ros` values are curated, not raw keyword hits.
-- RA-L is not comparable with the conferences after 2022: IEEE Xplore strips the URLs from RA-L abstracts from 2023 on, so far fewer RA-L papers are detected (see `../summary_2015_2026.md`).
+- RA-L is not comparable with the conferences after 2022: IEEE Xplore strips the URLs from RA-L abstracts from 2023 on, so far fewer RA-L papers are detected (see `../summary_2015_2026.md`). T-RO abstracts almost never carry links (21 of 2,603 name a code host), so most T-RO links come from the papers' PDFs and the GitHub search.
 
 ## Layout on this machine (since 2026-11-30)
 
@@ -49,8 +49,8 @@ This folder was built on another computer, where it sat next to `OSRR_repos/` (t
 
 | Path | Content |
 |---|---|
-| `../<CONF>/<YEAR>/` | The 35 folders: IEEE Xplore exports, the per-folder CSV, `curation.py`, `websites/`, `repos/` |
-| `../<CONF>/<YEAR>/repos/` | The clones: one folder for each of the 3,282 `cloned` rows of this CSV (3,252 distinct repository names, 350 GB in all on 2026-12-04, stored in `/data/ecervera/OSRR` behind symlinks; 303 of the rows are `promised` papers), and no other folders (checked on 2026-11-30) |
+| `../<CONF>/<YEAR>/` | The 47 folders (`TRO/` since 2026-12-06): IEEE Xplore exports, the per-folder CSV, `curation.py`, `websites/`, `repos/` |
+| `../<CONF>/<YEAR>/repos/` | The clones: one folder for each of the 3,374 `cloned` rows of this CSV (3,336 distinct repository names, 369 GB in all on 2026-12-06, stored in `/data/ecervera/OSRR` behind symlinks; 313 of the rows are `promised` papers), and no other folders (checked on 2026-11-30) |
 | `../pipeline/` | The shared scripts, including `export_all.py` |
 | `database/` | This CSV and the web browser |
 

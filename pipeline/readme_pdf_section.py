@@ -46,6 +46,19 @@ def section(folder):
              "code status `page_code` (since 2026-12-02) say nothing about code in their abstract but link a "
              "project page that links the paper's own repository (`pipeline/find_page_code.py`, checked by hand, "
              "list in `page_code.csv`); they are counted apart from the papers whose abstract mentions code.", '']
+    if conf == 'TRO':   # added 2026-12-06 in one pass: the tables above already include these links
+        lines[0] = START + ' (2026-12-06)'
+        lines[2] = ("T-RO abstracts almost never contain a link (21 of the 2,603 in 2015–2026 name a code host), "
+                    "so for the papers without one the arXiv versions (downloaded by `pipeline/find_arxiv.py`) and "
+                    "the IEEE PDFs (downloaded by hand) were scanned (`pipeline/scan_pdfs.py`), and GitHub was "
+                    "searched by title (`pipeline/find_github.py`). This was done on 2026-12-06, when T-RO was "
+                    "added, so the tables above include these links. Every pick was checked by hand (`pdf_links.csv`), "
+                    "and every Docker and ROS match of the clones reviewed (overrides in `curation.py`). Links from the "
+                    "GitHub search (`search_links.csv`) are **not given by the paper**: the repository gives the "
+                    "paper's title and is tied to an author, or was found by hand (the note in `search_links.csv` "
+                    "says how); they are counted apart from the authors' own links. Papers with code status "
+                    "`page_code` say nothing about code in their abstract but link a project page that links the "
+                    "paper's own repository (`page_code.csv`).")
     lines[2] = textwrap.fill(lines[2], 100)
     gs = p.code_url_source.isin(['github_search', 'project_page'])
     src = pd.Series({i: ('GitHub search' if p.loc[i, 'code_url_source'] == 'github_search' else 'project page') if gs[i]

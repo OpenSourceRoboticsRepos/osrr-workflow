@@ -1,0 +1,4 @@
+doi,code_url,match,note
+10.1109/TRO.2024.3422004,https://github.com/endomapper/NR-SLAM,match,"title in README/description, author matched (similarity 0.98)"
+10.1109/TRO.2024.3365008,https://github.com/xiaohong-huang/RTK-Visual-Inertial-Navigation,match,"title in README/description, author matched (similarity 1.00)"
+10.1109/TRO.2024.3352969,https://github.com/callmeray/ManiSkill-ViTac2024,match,checked by hand: the challenge repository built on the paper's simulation protocol; its README cites the paper

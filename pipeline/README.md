@@ -1,9 +1,9 @@
 # Shared pipeline: papers with available source code
 
-These scripts find the papers of a robotics conference whose abstract says the source code is
+These scripts find the papers of a robotics conference or journal whose abstract says the source code is
 available, locate and clone each repository, and check whether it uses Docker, ROS or pixi.
-They are shared by every conference folder (ICRA and IROS 2015–2026, RA-L 2016–2026; e.g.
-`ICRA/2025`, `RAL/2022`). The method and every column are described in full in `../ICRA/2025/README.md`;
+They are shared by every venue folder (ICRA, IROS and T-RO 2015–2026, RA-L 2016–2026; e.g.
+`ICRA/2025`, `RAL/2022`, `TRO/2023`). The method and every column are described in full in `../ICRA/2025/README.md`;
 each folder's README has that conference's corrections and results.
 
 ## Running
@@ -111,6 +111,11 @@ this section).
   that can't be fetched keeps the candidates of the previous `website_repos.csv`.
 - **Invalid URLs (step 3a):** a URL without an owner/repo path (an organization link) is not
   cloned and is recorded as `invalid_url`. A `URL_FIX` to `''` removes a wrong URL.
+- **Repository root (step 3a, `common.repo_root`):** `https://host/owner/repo`, the rest of the
+  URL cut off. On a GitLab server the path is kept up to GitLab's route words (`-`, `tree`,
+  `blob`, …), since a project can sit in subgroups (since 2026-12-06; it changed only
+  `gitlab.kuleuven.be/robotgenskill/public_code/invariants_mat` in TRO 2023). The clone folder
+  is named after the last two parts of the path (`public_code__invariants_mat`).
 - **What is cloned (step 3a):** the repositories of `available` and `promised` papers (the
   latter since 2026-11-30). Those of `data_only` papers are not cloned, since they are often
   datasets of many GB; step 4 records them as `not_attempted`.
@@ -172,7 +177,9 @@ Not copied: 5 empty GitHub repositories (`spider-tronix/RepAr-Net`,
 `ShaneTransue/generative_deformation` and `CDF-Glove/CDF-Glove`), which GitHub refuses to fork, and 6
 repositories on other hosts with no open license. One name longer than GitHub's 100-character
 limit was cut (`DafaRen__Learning_Bifunctional_…_Goal-oriente`). `promised` and `data_only`
-repositories were not copied. `../forks.tsv` (source, fork_url, kind) lists the 2,944 copies (2026-12-04);
+repositories were not copied. `../forks.tsv` (source, fork_url, kind) lists the 2,944 copies (2026-12-04; 3,018 on 2026-12-06, after
+the T-RO repositories: 70 forks and 4 mirrors of openly licensed Bitbucket and GitLab projects, the
+empty `DLR-RM/PK-ROKED` not copied);
 it was made from the organization's repository list, matching each name to its source, and
 step 8 (`add_forks.py`) fills `fork_url` from it for 2,973 papers. Repositories added later (for example from the
 papers' PDFs) are forked the same way, one at a time, and added to `../forks.tsv`. The scripts and logs are

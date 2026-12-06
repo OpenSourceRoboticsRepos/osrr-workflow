@@ -444,3 +444,12 @@ RAL,2026,https://ieeexplore.ieee.org/document/11417735,10.1109/LRA.2026.3669068,
 RAL,2026,https://ieeexplore.ieee.org/document/11417436,10.1109/LRA.2026.3668579,UNITE-NBV: Uncertainty-Driven and Information-Enhanced Gain Estimation for Next Best View,promised,11417436.pdf
 RAL,2026,https://ieeexplore.ieee.org/document/11299408,10.1109/LRA.2025.3643337,Human-Like Autonomous Driving Car-Following Behavior Learning Based on Adversarial Training and Uncertainty-Aware DDPG,promised,11299408.pdf
 RAL,2026,https://ieeexplore.ieee.org/document/11266912,10.1109/LRA.2025.3636031,Risk Map as Middleware: Toward Interpretable Cooperative End-to-End Autonomous Driving for Risk-Aware Planning,promised,11266912.pdf
+TRO,2015,https://ieeexplore.ieee.org/document/7119600,10.1109/TRO.2015.2428512,Fast Visual Odometry for 3-D Range Sensors,available,7119600.pdf
+TRO,2020,https://ieeexplore.ieee.org/document/9051795,10.1109/TRO.2020.2974108,Accurate Energetic Constraints for Passive Grasp Stability Analysis,available,9051795.pdf
+TRO,2021,https://ieeexplore.ieee.org/document/9174658,10.1109/TRO.2020.3014022,Robust Distributed Planar Formation Control for Higher Order Holonomic and Nonholonomic Agents,available,9174658.pdf
+TRO,2023,https://ieeexplore.ieee.org/document/10026619,10.1109/TRO.2022.3233343,Robust Sampling-Based Control of Mobile Manipulators for Interaction With Articulated Objects,available,10026619.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10323202,10.1109/TRO.2023.3334642,Enabling Kubernetes Orchestration of Mixed-Criticality Software for Autonomous Mobile Robots,available,10323202.pdf
+TRO,2025,https://ieeexplore.ieee.org/document/11219212,10.1109/TRO.2025.3626601,A Static Modeling and Evaluation Framework for Soft Continuum Robots With Reinforced Chambers,available,11219212.pdf
+TRO,2025,https://ieeexplore.ieee.org/document/11049022,10.1109/TRO.2025.3582817,Help Me Through: Imitation Learning Based Active View Planning to Avoid SLAM Tracking Failures,available,11049022.pdf
+TRO,2025,https://ieeexplore.ieee.org/document/10970076,10.1109/TRO.2025.3562482,Fast Iterative Region Inflation for Computing Large 2-D/3-D Convex Regions of Obstacle-Free Space,promised,10970076.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11535428,10.1109/TRO.2026.3697167,The Unreasonable Effectiveness of Discrete-Time Gaussian Process Mixtures for Robot Policy Learning,available,11535428.pdf
