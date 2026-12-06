@@ -1,3 +1,4 @@
 doi,code_url,candidates,websites,context,pdf,matched_by
 10.1109/MRA.2025.3647246,,https://github.com/openai/gym,https://uiuckimlab.github.io/paprle-pages,"E(3). The control command is defined as the pose delta from the initial pose:  leader −1 leader Tleader Tt 0→t = T0  leader leader  (2) R0→t t0→t = , 0 1 1 https://github.com/openai/gym 4 TABLE I: Supported Leader Devices. Type Name Cmd Typ",pdfs/11358814_arXiv.pdf,"file name, arXiv 2507.05555v1"
 10.1109/MRA.2026.3693135,,,https://snt-arg.github.io/iMarkers,,pdfs/11539973_arXiv.pdf,"file name, arXiv 2501.15505v5"
+10.1109/MRA.2025.3543957,https://github.com/laiyuzhi/NMM-HRI,https://github.com/laiyuzhi/NMM-HRI,,"Set by hand 2026-12-06: ""our system design, algorithms, and solutions are open source, at https://github.com/laiyuzhi/NMM-HRI"" (the URL is split across a line, so the scan saw only the hyperlink). (scan's pick: none)",pdfs/10910098.pdf,DOI

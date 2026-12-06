@@ -46,7 +46,8 @@ applied unchanged.
   abstract does not say the library is released) and five sentences of "One-Click Reproducibility of
   Robotics Software" (open source as a topic; no release of its own code stated).
 - **Kept:** HuBotVerse ("For codes ... please check our website"; the Google Sites page links no
-  repository, and the search found none), GAFRO ("our library gafro") and EAGERx ("its code is
+  repository, the search found none, and its IEEE PDF names only a third-party ROS package,
+  `abhinavjain241/comm_tcp`, and says "the software architecture will be open sourced"), GAFRO ("our library gafro") and EAGERx ("its code is
   available at https://eagerx.readthedocs.io", whose page links `eager-dev/eagerx`). The GitHub
   search found `idiap/gafro`.
 - **Docker and ROS (`ROS_MANUAL` 1):** gafro "can be used either standalone or within a catkin
@@ -126,6 +127,8 @@ repository gives the paper's title and is tied to an author, or was found by han
 | `curation.py` | Hand-reviewed corrections read by the shared scripts |
 | `page_code_candidates.csv` | Unselected papers whose abstract links a web page, and any repository on it (none kept) |
 | `website_repos.csv` | Per website: final URL, HTTP status, every repository candidate, the chosen repository |
+| `pdf_links.csv` | Links found in the scanned PDFs, with the candidates and the context of each |
 | `search_links.csv` | Links found by the GitHub search or by hand, each with a note |
+| `pdfs/` | The scanned PDFs (IEEE's and arXiv's files: keep them local) |
 | `repos/urls.txt`, `repos/clone_log.tsv` | Repositories to clone, and the result of each clone |
 | `repos/<owner>__<repo>/` | Cloned repositories (171 MB; on `/data`, not meant to be committed) |

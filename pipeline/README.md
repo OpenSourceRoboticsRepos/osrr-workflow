@@ -181,7 +181,7 @@ repositories on other hosts with no open license. One name longer than GitHub's 
 limit was cut (`DafaRen__Learning_Bifunctional_…_Goal-oriente`). `promised` and `data_only`
 repositories were not copied. `../forks.tsv` (source, fork_url, kind) lists the 2,944 copies (2026-12-04; 3,018 on 2026-12-06, after
 the T-RO repositories: 70 forks and 4 mirrors of openly licensed Bitbucket and GitLab projects, the
-empty `DLR-RM/PK-ROKED` not copied; 3,037 after the RAM repositories: 18 forks and the mirror of the
+empty `DLR-RM/PK-ROKED` not copied; 3,039 after the RAM repositories: 20 forks and the mirror of the
 MIT-licensed RWTH GitLab project `quanser-vision/furuta-pixel-to-torque-control`);
 it was made from the organization's repository list, matching each name to its source, and
 step 8 (`add_forks.py`) fills `fork_url` from it for 2,973 papers. Repositories added later (for example from the

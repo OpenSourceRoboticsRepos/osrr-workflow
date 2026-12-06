@@ -11,8 +11,8 @@ the promise was kept.
 `../pipeline/README.md`). Only papers not on arXiv, or whose arXiv version gives no link, still
 need their IEEE PDF.
 
-`wanted_pdfs.html` (and `.csv`) is the download page for the papers still without a link (425 on
-2026-12-06, none of them TRO, 4 RAM: those in `wanted.csv` whose IEEE PDF has not been scanned yet), sorted by citations,
+`wanted_pdfs.html` (and `.csv`) is the download page for the papers still without a link (421 on
+2026-12-06, none of them TRO or RAM: those in `wanted.csv` whose IEEE PDF has not been scanned yet), sorted by citations,
 with direct PDF links and a note saying whether the arXiv version was already scanned or the paper
 is not on arXiv. Rebuild it with `python3 pipeline/make_wanted_pdfs.py` (from the top level) after
 `scan_pdfs.py` has rewritten `wanted.csv` and the database CSV is up to date.

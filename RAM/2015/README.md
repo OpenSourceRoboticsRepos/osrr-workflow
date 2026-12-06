@@ -52,8 +52,11 @@ applied unchanged.
 - **Links:** Ach's page links `golems/ach` (step 2). The GitHub search found `aauc-mechlab/JOpenShowVar`.
   PCL was set by hand to `PointCloudLibrary/pcl`, the library the article presents (as Drake at RA-L).
   SynGrasp is distributed as a download from its website; the search's candidate
-  `anandroid29/handpose` (2025) is not the authors'. Nothing was found for WHARF.
-- **Docker and ROS:** none of the three READMEs mentions either; the keyword result is right.
+  `anandroid29/handpose` (2025) is not the authors', and the IEEE PDF also points only to the website
+  ("the relative code can be found in the Syngrasp guide"). WHARF's IEEE PDF names
+  `centaurresearchgroup/WHARF` (the recordings and the MATLAB library) in its table of data sets;
+  set by hand in `pdf_links.csv`, as the scan found no code sentence near it.
+- **Docker and ROS:** none of the four READMEs mentions either; the keyword result is right.
 
 ## Results (2026-12-06)
 
@@ -73,16 +76,16 @@ applied unchanged.
 |---|---|
 | Repository URL in the abstract | 0 |
 | Repository found on the project website (1 of the 2 websites checked) | 1 |
-| Repository found in the paper's PDF (arXiv or IEEE) | 0 |
+| Repository found in the paper's PDF (arXiv or IEEE) | 1 |
 | Repository found by the GitHub search or by hand (not given by the paper) | 2 |
-| No repository URL | 2 |
-| **Cloned** | **3** (220 MB with the other clones of this folder) |
+| No repository URL | 1 |
+| **Cloned** | **4** (230 MB with the other clones of this folder) |
 | Repository not found / invalid URL | 0 / 0 |
 
-### Docker, ROS and pixi (3 cloned repositories of `available` papers)
+### Docker, ROS and pixi (4 cloned repositories of `available` papers)
 
 - **Docker in the README:** 0; Docker files of its own: 0.
-- **ROS (`readme_ros`):** `no` 3.
+- **ROS (`readme_ros`):** `no` 4.
 - **pixi:** none.
 
 ### Papers
@@ -93,7 +96,7 @@ applied unchanged.
 | Registration with the Point Cloud Library: A Modular Framework for Aligning in 3-D | available | `PointCloudLibrary/pcl` | GitHub search / by hand | no | no |
 | SynGrasp: A MATLAB Toolbox for Underactuated and Compliant Hands | available | — | — |  |  |
 | The Ach Library: A New Framework for Real-Time Communication | available | `golems/ach` | website | no | no |
-| Wearable Inertial Sensors: Applications, Challenges, and Public Test Benches | available | — | — |  |  |
+| Wearable Inertial Sensors: Applications, Challenges, and Public Test Benches | available | `centaurresearchgroup/WHARF` | PDF | no | no |
 
 ## Repositories found in PDFs, by GitHub search and on project pages (2026-12-06)
 
@@ -107,21 +110,22 @@ repository gives the paper's title and is tied to an author, or was found by han
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 0 (arXiv 0, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 1 (arXiv 0, IEEE PDF 1) |
 | `available` papers with a link from the GitHub search | 2 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 0 |
 | `page_code` papers (code only on the project page) | 0 (0 cloned) |
-| `available` papers with a repository link now (all sources) | 3 of 5 |
-| … cloned and inspected | 3 |
+| `available` papers with a repository link now (all sources) | 4 of 5 |
+| … cloned and inspected | 4 |
 | … linked, not cloned | 0 |
 | … repository not found | 0 |
-| Cloned `available` repositories with Docker in the README | 0 of 3 |
-| … that need ROS (README) | 0 of 3 |
+| Cloned `available` repositories with Docker in the README | 0 of 4 |
+| … that need ROS (README) | 0 of 4 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
 | Controlling Kuka Industrial Robots: Flexible Communication … | available | `aauc-mechlab/JOpenShowVar` | GitHub search (checked by hand) | cloned |
 | Registration with the Point Cloud Library: A Modular … | available | `PointCloudLibrary/pcl` | GitHub search (checked by hand) | cloned |
+| Wearable Inertial Sensors: Applications, Challenges, and … | available | `centaurresearchgroup/WHARF` | IEEE PDF (by hand) | cloned |
 
 ## Files
 
@@ -132,6 +136,8 @@ repository gives the paper's title and is tied to an author, or was found by han
 | `curation.py` | Hand-reviewed corrections read by the shared scripts |
 | `page_code_candidates.csv` | Unselected papers whose abstract links a web page, and any repository on it (none kept) |
 | `website_repos.csv` | Per website: final URL, HTTP status, every repository candidate, the chosen repository |
+| `pdf_links.csv` | Links found in the scanned PDFs, with the candidates and the context of each |
 | `search_links.csv` | Links found by the GitHub search or by hand, each with a note |
+| `pdfs/` | The scanned PDFs (IEEE's and arXiv's files: keep them local) |
 | `repos/urls.txt`, `repos/clone_log.tsv` | Repositories to clone, and the result of each clone |
-| `repos/<owner>__<repo>/` | Cloned repositories (220 MB; on `/data`, not meant to be committed) |
+| `repos/<owner>__<repo>/` | Cloned repositories (230 MB; on `/data`, not meant to be committed) |

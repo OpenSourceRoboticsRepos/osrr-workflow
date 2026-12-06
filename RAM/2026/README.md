@@ -54,11 +54,13 @@ applied unchanged.
   detector, which includes the others as submodules, was kept). Set by hand: `ielmakri/PhysioSense`
   (the first author's repository; the search's pick was an unrelated game),
   `vinayakkapoor/vision_based_grasping_benchmarking` ("the official repository for A Benchmarking
-  Study of Vision-based Robotic Grasping Algorithms") and `ompl/ompl`. Nothing was found for the
-  voice-and-pointing HRI article ("we made our code and design open source").
+  Study of Vision-based Robotic Grasping Algorithms") and `ompl/ompl`. The voice-and-pointing HRI
+  article's IEEE PDF gives `laiyuzhi/NMM-HRI` ("our system design, algorithms, and solutions are
+  open source, at ..."); the URL is split across a line, so it was set by hand in `pdf_links.csv`.
 - **Docker and ROS (`ROS_MANUAL` 3):** `optional` for PAPRLE (MuJoCo, Isaac Gym, or ROS 1/ROS 2),
   PhysioSense (LSL streams; ROS named only as a possible output) and the iMarker detector (ROS only in
-  the separate `iMarker_detector_ros`).
+  the separate `iMarker_detector_ros`). `NMM-HRI` is a small catkin workspace (ROS messages and
+  rosbags), but its README mentions neither ROS nor catkin, so by the README rule it stays `no`.
 
 ## Results (2026-12-06)
 
@@ -78,16 +80,16 @@ applied unchanged.
 |---|---|
 | Repository URL in the abstract | 0 |
 | Repository found on the project website (1 of the 1 websites checked) | 1 |
-| Repository found in the paper's PDF (arXiv or IEEE) | 0 |
+| Repository found in the paper's PDF (arXiv or IEEE) | 1 |
 | Repository found by the GitHub search or by hand (not given by the paper) | 4 |
-| No repository URL | 1 |
-| **Cloned** | **5** (1891 MB with the other clones of this folder) |
+| No repository URL | 0 |
+| **Cloned** | **6** (1892 MB with the other clones of this folder) |
 | Repository not found / invalid URL | 0 / 0 |
 
-### Docker, ROS and pixi (5 cloned repositories of `available` papers)
+### Docker, ROS and pixi (6 cloned repositories of `available` papers)
 
 - **Docker in the README:** 1; Docker files of its own: 1.
-- **ROS (`readme_ros`):** `no` 2, `optional` 2, `yes` 1.
+- **ROS (`readme_ros`):** `no` 3, `optional` 2, `yes` 1.
 - **pixi:** none.
 
 ### Papers
@@ -96,7 +98,7 @@ applied unchanged.
 |---|---|---|---|---|---|
 | A Comparative Analysis A Benchmarking Study of Vision-Based Robotic Grasping Algorithms | available | `vinayakkapoor/vision_based_grasping_benchmarking` | GitHub search / by hand | yes | yes (ROS 1) |
 | Cooperative Aerial Robot Inspection Challenge: A Benchmark for Heterogeneous Multi-Uncrewed-Aerial-Vehicle Planning and Lessons Learned | available | `ntu-aris/caric_mission` | website | no | no |
-| Natural Multimodal Fusion-Based Human–Robot Interaction: Application With Voice and Deictic Posture via Large Language Model | available | — | — |  |  |
+| Natural Multimodal Fusion-Based Human–Robot Interaction: Application With Voice and Deictic Posture via Large Language Model | available | `laiyuzhi/NMM-HRI` | PDF | no | no |
 | PAPRLE: Plug-And-Play Robotic Limb Environment: A Modular Ecosystem for Robotic Limbs | promised | `uiuckimlab/PAPRLE` | GitHub search / by hand | no | optional (ROS 1+ROS 2) |
 | PhysioSense: An Open Source Multimodal Monitoring Framework for Human Movement and Behavior Analysis | available | `ielmakri/PhysioSense` | GitHub search / by hand | no | optional |
 | The Open Motion Planning Library 2.0: Introducing a Major Evolution | available | `ompl/ompl` | GitHub search / by hand | no | no |
@@ -114,20 +116,21 @@ repository gives the paper's title and is tied to an author, or was found by han
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 0 (arXiv 0, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 1 (arXiv 0, IEEE PDF 1) |
 | `available` papers with a link from the GitHub search | 4 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 1 |
 | `page_code` papers (code only on the project page) | 0 (0 cloned) |
-| `available` papers with a repository link now (all sources) | 5 of 6 |
-| … cloned and inspected | 5 |
+| `available` papers with a repository link now (all sources) | 6 of 6 |
+| … cloned and inspected | 6 |
 | … linked, not cloned | 0 |
 | … repository not found | 0 |
-| Cloned `available` repositories with Docker in the README | 1 of 5 |
-| … that need ROS (README) | 1 of 5 |
+| Cloned `available` repositories with Docker in the README | 1 of 6 |
+| … that need ROS (README) | 1 of 6 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
 | A Comparative Analysis A Benchmarking Study of … | available | `vinayakkapoor/vision_based_grasping_benchmarking` | GitHub search (checked by hand) | cloned |
+| Natural Multimodal Fusion-Based Human–Robot Interaction: … | available | `laiyuzhi/NMM-HRI` | IEEE PDF (by hand) | cloned |
 | PhysioSense: An Open Source Multimodal Monitoring … | available | `ielmakri/PhysioSense` | GitHub search (checked by hand) | cloned |
 | The Open Motion Planning Library 2.0: Introducing a Major … | available | `ompl/ompl` | GitHub search (checked by hand) | cloned |
 | Unveiling the Potential of iMarkers: Invisible Fiducial … | available | `snt-arg/iMarker_detector_standalone` | GitHub search (checked by hand) | cloned |
@@ -146,4 +149,4 @@ repository gives the paper's title and is tied to an author, or was found by han
 | `search_links.csv` | Links found by the GitHub search or by hand, each with a note |
 | `pdfs/` | The scanned PDFs (IEEE's and arXiv's files: keep them local) |
 | `repos/urls.txt`, `repos/clone_log.tsv` | Repositories to clone, and the result of each clone |
-| `repos/<owner>__<repo>/` | Cloned repositories (1891 MB; on `/data`, not meant to be committed) |
+| `repos/<owner>__<repo>/` | Cloned repositories (1892 MB; on `/data`, not meant to be committed) |

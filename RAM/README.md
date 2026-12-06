@@ -41,9 +41,9 @@ corrections, its results and every paper with code. The combined tables are in
   "One-Click Reproducibility of Robotics Software", 2025) are not R-articles and do not say in their
   abstract that their own code is available, so they are not counted.
 - **Links outside the abstract.** As for T-RO, the arXiv versions (3 found, none with a link), the
-  IEEE PDFs of the R-articles and the GitHub search were used, and every pick was checked by hand;
-  most links (13 of 20) come from the search or a search by hand, and are counted as **not given by
-  the paper**.
+  IEEE PDFs (the four R-articles and the four papers still without a link) and the GitHub search
+  were used, and every pick was checked by hand; most links (13 of 22) come from the search or a
+  search by hand, and are counted as **not given by the paper**.
 - **No `page_code` papers:** the 12 unselected abstracts that link a web page link society or project
   sites with no repository of theirs.
 
@@ -51,7 +51,7 @@ corrections, its results and every paper with code. The combined tables are in
 
 | Year | Articles | Code mentioned | `available` | With a link | Cloned repos | README Docker | README ROS |
 |---|---|---|---|---|---|---|---|
-| 2015 | 129 | 5 (3.9%) | 5 | 3 | 3 | 0 | 0 |
+| 2015 | 129 | 5 (3.9%) | 5 | 4 | 4 | 0 | 0 |
 | 2016 | 128 | 0 (0.0%) | 0 | 0 | 0 | 0 | 0 |
 | 2017 | 141 | 0 (0.0%) | 0 | 0 | 0 | 0 | 0 |
 | 2018 | 122 | 3 (2.5%) | 3 | 3 | 3 | 0 | 0 |
@@ -62,24 +62,25 @@ corrections, its results and every paper with code. The combined tables are in
 | 2023 | 92 | 0 (0.0%) | 0 | 0 | 0 | 0 | 0 |
 | 2024 | 97 | 3 (3.1%) | 3 | 3 | 3 | 1 | 1 |
 | 2025 | 65 | 3 (4.6%) | 3 | 2 | 2 | 1 | 0 |
-| 2026 | 70 | 7 (10.0%) | 6 | 5 | 5 | 1 | 1 |
-| **Total** | 1,319 | 27 (2.0%) | 26 | 20 | 20 | 3 | 3 |
+| 2026 | 70 | 7 (10.0%) | 6 | 6 | 6 | 1 | 1 |
+| **Total** | 1,319 | 27 (2.0%) | 26 | 22 | 22 | 3 | 3 |
 
-- **Where the 20 links of `available` papers come from:** the abstract 2, a project website 4
+- **Where the 22 links of `available` papers come from:** the abstract 2, a project website 4
   (Ach, the multiarm platform's SmartArmStack, EAGERx, CARIC; two corrected with `URL_FIX`), the
-  IEEE PDF 1 (an R-article), the GitHub search or a search by hand 13. The 6 papers without a link:
-  the two 2021 R-articles (DataPort and Code Ocean only), SynGrasp (a download from its website),
-  WHARF (2015), HuBotVerse (2025) and the voice-and-pointing HRI article (2026).
+  IEEE PDF 3 (the 2022 R-article, WHARF and the voice-and-pointing HRI article), the GitHub search
+  or a search by hand 13. The 4 papers without a link: the two 2021 R-articles (DataPort and Code
+  Ocean only), SynGrasp (a download from its website; its PDF names no repository) and HuBotVerse
+  (its PDF names only a third-party package and says the software "will be open sourced").
 - **`promised`:** 1 paper (PAPRLE, 2026), whose code is now on GitHub (`uiuckimlab/PAPRLE`, cloned).
-- **ROS:** 3 of the 20 cloned repositories of `available` papers need ROS by their README; 4 more
-  were set to `optional` by hand (a ROS wrapper or one option among several). Two repositories that
-  are ROS code (`mav_dji_ros_interface`, 2018, and the 2019 R-article's code) say nothing about ROS in
-  their README, so by the README rule they count as `no`.
+- **ROS:** 3 of the 22 cloned repositories of `available` papers need ROS by their README; 4 more
+  were set to `optional` by hand (a ROS wrapper or one option among several). Three repositories that
+  are ROS code (`mav_dji_ros_interface`, 2018, the 2019 R-article's code, and `NMM-HRI`, 2026) say
+  nothing about ROS in their README, so by the README rule they count as `no`.
 - **Clones:** 3.6 GB in all (on `/data/ecervera/OSRR/RAM`); the largest are `double_pendulum` (1.2 GB),
   `vision_based_grasping_benchmarking` (977 MB), PAPRLE (601 MB) and PCL (209 MB).
-- **Copies in the GitHub organization (2026-12-06):** 18 GitHub repositories forked and 1 mirrored
+- **Copies in the GitHub organization (2026-12-06):** 20 GitHub repositories forked and 1 mirrored
   (the RWTH GitLab repository of the 2022 R-article, MIT); `idiap/gafro` was copied already for
-  T-RO 2023. All 20 cloned repositories of `available` papers have a copy; the `promised` PAPRLE
+  T-RO 2023. All 22 cloned repositories of `available` papers have a copy; the `promised` PAPRLE
   repository is not copied.
 
 ## Shared rules changed for RAM

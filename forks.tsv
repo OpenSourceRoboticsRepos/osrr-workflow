@@ -8,6 +8,7 @@ https://bitbucket.org/tsandy/confusion	https://github.com/OpenSourceRoboticsRepo
 https://bitbucket.org/unizg-fer-lamor/calirad	https://github.com/OpenSourceRoboticsRepos/unizg-fer-lamor__calirad	mirror
 https://cau-git.rz.uni-kiel.de/inf-ag-koeser/colmap_underwater	https://github.com/OpenSourceRoboticsRepos/inf-ag-koeser__colmap_underwater	mirror
 https://collaborating.tuhh.de/ilt/airfisheye-dataset	https://github.com/OpenSourceRoboticsRepos/ilt__airfisheye-dataset	mirror
+https://git.rwth-aachen.de/quanser-vision/furuta-pixel-to-torque-control	https://github.com/OpenSourceRoboticsRepos/quanser-vision__furuta-pixel-to-torque-control	mirror
 https://gitee.com/rosdx/detection-for-harvesting	https://github.com/OpenSourceRoboticsRepos/rosdx__detection-for-harvesting	mirror
 https://github.com/12w2/DopplerTrack	https://github.com/OpenSourceRoboticsRepos/12w2__DopplerTrack	fork
 https://github.com/200010231118/Fiber-Optic-Tactile-Sensing-FOTS-for-Robot-Perception	https://github.com/OpenSourceRoboticsRepos/200010231118__Fiber-Optic-Tactile-Sensing-FOTS-for-Robot-Perception	fork
@@ -1410,6 +1411,7 @@ https://github.com/castacks/tigris	https://github.com/OpenSourceRoboticsRepos/ca
 https://github.com/castacks/trajairnet	https://github.com/OpenSourceRoboticsRepos/castacks__trajairnet	fork
 https://github.com/casted/SCEM_code	https://github.com/OpenSourceRoboticsRepos/casted__SCEM_code	fork
 https://github.com/cchester25/MS-Fusion	https://github.com/OpenSourceRoboticsRepos/cchester25__MS-Fusion	fork
+https://github.com/centaurresearchgroup/WHARF	https://github.com/OpenSourceRoboticsRepos/centaurresearchgroup__WHARF	fork
 https://github.com/chahyon-ku/geometric-peg-in-hole	https://github.com/OpenSourceRoboticsRepos/chahyon-ku__geometric-peg-in-hole	fork
 https://github.com/changhaonan/DPS	https://github.com/OpenSourceRoboticsRepos/changhaonan__DPS	fork
 https://github.com/changhaonan/LGMCTS-D	https://github.com/OpenSourceRoboticsRepos/changhaonan__LGMCTS-D	fork
@@ -2045,6 +2047,7 @@ https://github.com/labicon/ORASP-Code	https://github.com/OpenSourceRoboticsRepos
 https://github.com/labicon/UDON	https://github.com/OpenSourceRoboticsRepos/labicon__UDON	fork
 https://github.com/labicon/dp-ilqr	https://github.com/OpenSourceRoboticsRepos/labicon__dp-ilqr	fork
 https://github.com/lagadic/visp	https://github.com/OpenSourceRoboticsRepos/lagadic__visp	fork
+https://github.com/laiyuzhi/NMM-HRI	https://github.com/OpenSourceRoboticsRepos/laiyuzhi__NMM-HRI	fork
 https://github.com/lakehanne/youbot	https://github.com/OpenSourceRoboticsRepos/lakehanne__youbot	fork
 https://github.com/lalithjets/Global-reasoned-multi-task-model	https://github.com/OpenSourceRoboticsRepos/lalithjets__Global-reasoned-multi-task-model	fork
 https://github.com/laliwang/LCP-Fusion	https://github.com/OpenSourceRoboticsRepos/laliwang__LCP-Fusion	fork
@@ -3035,4 +3038,3 @@ https://www.github.com/HRI-EU/merge	https://github.com/OpenSourceRoboticsRepos/H
 https://www.github.com/forzaeth/rlpp	https://github.com/OpenSourceRoboticsRepos/forzaeth__rlpp	fork
 https://www.github.com/gestom/stroll_bearnav	https://github.com/OpenSourceRoboticsRepos/gestom__stroll_bearnav	fork
 https://www.github.com/kopp-j/clutter-ds	https://github.com/OpenSourceRoboticsRepos/kopp-j__clutter-ds	fork
-https://git.rwth-aachen.de/quanser-vision/furuta-pixel-to-torque-control	https://github.com/OpenSourceRoboticsRepos/quanser-vision__furuta-pixel-to-torque-control	mirror

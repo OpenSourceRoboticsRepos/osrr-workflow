@@ -1,0 +1,2 @@
+doi,code_url,candidates,websites,context,pdf,matched_by
+10.1109/MRA.2024.3417090,,https://github.com/abhinavjain241/comm_tcp,https://sites.google.com/view/iohirtplusmr/home,"Checked by hand 2026-12-06: no repository of its own; abhinavjain241/comm_tcp is a third-party ROS TCP package it can use, and ""the software architecture will be open sourced"".",pdfs/10654327.pdf,DOI
