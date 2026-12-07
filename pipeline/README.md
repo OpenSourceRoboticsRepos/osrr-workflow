@@ -40,7 +40,9 @@ After all folders are done, `python3 pipeline/summarize.py` (run from the top-le
 prints the combined table of every folder (repository columns for `available` papers only),
 plus tables for the repositories of `promised` and `page_code` papers and (since 2026-12-06) for the Docker
 replications in `../inbox/replications.csv`; it goes into `../summary_2015_2026.md`, whose
-last section lists the known problems in these rules.
+last section lists the known problems in these rules. `python3 pipeline/plot_summary.py` (also from the
+top-level folder) draws the chart at the top of its Results, `../summary_2015_2026_chart.svg`: the share of
+each year's papers whose abstract mentions code, one line per venue; rerun it with `summarize.py`.
 `python3 pipeline/export_all.py database/code_available_2015_2026.csv` (also from the
 top-level folder) joins every folder's CSV into one, with `venue`, `year` and `code_status`
 as the first columns; it feeds the paper browser in `../database/` (see its CLAUDE.md).
