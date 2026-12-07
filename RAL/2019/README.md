@@ -59,6 +59,7 @@ all website picks were reviewed by hand.
   names ROS Kinetic and Melodic only in URL-encoded CI badges (`%20ROS%20kinetic`), which
   the keyword match misses, and sends installation to the wiki; the repository is a catkin
   workspace with a `.rosinstall` file and 2 ROS packages.
+- **IEEE PDF links (2026-12-07, `ROS_MANUAL`):** `DLR-RM/RAFCON` set to `optional` for ROS: the README only links a tutorial for using it with ROS 2.
 
 ## Results (November 2026)
 
@@ -122,22 +123,24 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 5 (arXiv 5, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 7 (arXiv 5, IEEE PDF 2) |
 | `available` papers with a link from the GitHub search | 4 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 1 |
 | `page_code` papers (code only on the project page) | 0 (0 cloned) |
-| `available` papers with a repository link now (all sources) | 15 of 22 |
-| … cloned and inspected | 15 |
+| `available` papers with a repository link now (all sources) | 17 of 22 |
+| … cloned and inspected | 17 |
 | … linked, not cloned | 0 |
 | … repository not found | 0 |
-| Cloned `available` repositories with Docker in the README | 2 of 15 |
-| … that need ROS (README) | 3 of 15 |
+| Cloned `available` repositories with Docker in the README | 2 of 17 |
+| … that need ROS (README) | 3 of 17 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
 | A Convex Optimization-Based Dynamic Model Identification … | available | `WPI-AIM/dvrk_dynamics_identification` | GitHub search (checked by hand) | cloned |
+| A Reliable Gravity Compensation Control Strategy for dVRK … | available | `CUHK-BRME/dvrk_gravity_comp_icra_ws` | IEEE PDF (scan) | cloned |
 | AgriColMap: Aerial-Ground Collaborative 3D Mapping for … | available | `cirpote/AgriColMap` | GitHub search (checked by hand) | cloned |
 | Automatic Multi-Sensor Extrinsic Calibration For Mobile … | available | `dzunigan/robot_autocalibration` | arXiv (by hand) | cloned |
+| Autonomous Parallelization of Resource-Aware Robotic Task … | available | `DLR-RM/RAFCON` | IEEE PDF (scan) | cloned |
 | Collaborative Visual SLAM Using Compressed Feature Exchange | available | `d-vo/collab_orb_slam2` | GitHub search (checked by hand) | cloned |
 | ConFusion: Sensor Fusion for Complex Robotic Systems Using … | available | `https://bitbucket.org/tsandy/confusion` | arXiv (scan) | cloned |
 | MAVNet: An Effective Semantic Segmentation Micro-Network … | available | `tynguyen/MAVNet` | arXiv (scan) | cloned |

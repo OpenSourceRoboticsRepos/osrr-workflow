@@ -36,6 +36,7 @@ URL_FIX = {
 
 # Repo folder -> readme_docker, from a manual review of every README line mentioning Docker.
 DOCKER_MANUAL = {
+    'robotics-upo__mr-radio-localization': 'planned',  # "COMING SOON: ... docker images" (PDF link, 2026-12-07)
     'rirolab__DiSPo': 'no',                          # "tested ... with docker environment": no instructions
     'RobotControlStack__robot-control-stack': 'no',  # "installed on your system/conda/docker": passing mention
     'shaoyifei96__Symskill': 'no',                   # Docker section is inside an HTML comment

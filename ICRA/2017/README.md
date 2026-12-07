@@ -103,23 +103,25 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 1 (arXiv 1, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 3 (arXiv 1, IEEE PDF 2) |
 | `available` papers with a link from the GitHub search | 3 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 0 |
 | `page_code` papers (code only on the project page) | 0 (0 cloned) |
-| `available` papers with a repository link now (all sources) | 7 of 12 |
-| … cloned and inspected | 7 |
+| `available` papers with a repository link now (all sources) | 9 of 12 |
+| … cloned and inspected | 9 |
 | … linked, not cloned | 0 |
 | … repository not found | 0 |
-| Cloned `available` repositories with Docker in the README | 1 of 7 |
-| … that need ROS (README) | 3 of 7 |
+| Cloned `available` repositories with Docker in the README | 1 of 9 |
+| … that need ROS (README) | 4 of 9 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
 | Driving in the Matrix: Can virtual worlds replace … | available | `umautobots/driving-in-the-matrix` | arXiv (scan) | cloned |
 | Fast odometry and scene flow from RGB-D cameras based on … | available | `MarianoJT88/Joint-VO-SF` | GitHub search (checked by hand) | cloned |
+| Gesture-based robot control: Design challenges and … | available | `EmaroLab/HMPy` | IEEE PDF (scan) | cloned |
 | Real-time monocular dense mapping on aerial robots using … | available | `dvorak0/VI-MEAN` | GitHub search (checked by hand) | cloned |
 | SegMatch: Segment based place recognition in 3D point clouds | available | `ethz-asl/segmap` | GitHub search (checked by hand) | cloned |
+| Towards real-time 3D sound sources mapping with linear … | available | `daobilige-su/SSM_LinearArray` | IEEE PDF (scan) | cloned |
 
 ## Files
 

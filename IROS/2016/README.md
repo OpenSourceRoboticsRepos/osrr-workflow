@@ -110,16 +110,16 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 0 (arXiv 0, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 3 (arXiv 0, IEEE PDF 3) |
 | `available` papers with a link from the GitHub search | 5 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 0 |
 | `page_code` papers (code only on the project page) | 0 (0 cloned) |
-| `available` papers with a repository link now (all sources) | 5 of 10 |
-| … cloned and inspected | 5 |
+| `available` papers with a repository link now (all sources) | 8 of 10 |
+| … cloned and inspected | 8 |
 | … linked, not cloned | 0 |
 | … repository not found | 0 |
-| Cloned `available` repositories with Docker in the README | 0 of 5 |
-| … that need ROS (README) | 1 of 5 |
+| Cloned `available` repositories with Docker in the README | 0 of 8 |
+| … that need ROS (README) | 2 of 8 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
@@ -127,7 +127,10 @@ from the papers whose abstract mentions code.
 | Fast range image-based segmentation of sparse 3D laser … | available | `PRBonn/depth_clustering` | GitHub search (checked by hand) | cloned |
 | Log-space harmonic function path planning | available | `kylewray/epic` | GitHub search (checked by hand) | cloned |
 | Map2DFusion: Real-time incremental UAV image mosaicing … | available | `zdzhaoyong/Map2DFusion` | GitHub search (checked by hand) | cloned |
+| Omni-directional person tracking on a flying robot using … | available | `bennihepp/uwb_tracker_ros` | IEEE PDF (scan) | cloned |
 | OpenSwarm: An event-driven embedded operating system for … | available | `OpenSwarm/OpenSwarm` | GitHub search (checked by hand) | cloned |
+| Particle filter framework for 6D seam tracking under large … | available | `baggepinnen/PFSeamTracking.jl` | IEEE PDF (scan) | cloned |
+| Probabilistic multi-class segmentation for the Amazon … | available | `https://gitlab.tubit.tu-berlin.de/rbo-lab/rbo-apc-object-segmentation` | IEEE PDF (scan) | cloned |
 
 ## Files
 

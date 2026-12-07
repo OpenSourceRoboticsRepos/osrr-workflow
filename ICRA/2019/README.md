@@ -144,24 +144,27 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 7 (arXiv 7, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 10 (arXiv 7, IEEE PDF 3) |
 | `available` papers with a link from the GitHub search | 6 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 0 |
 | `page_code` papers (code only on the project page) | 2 (2 cloned) |
-| `available` papers with a repository link now (all sources) | 27 of 39 |
-| … cloned and inspected | 27 |
+| `available` papers with a repository link now (all sources) | 30 of 39 |
+| … cloned and inspected | 30 |
 | … linked, not cloned | 0 |
 | … repository not found | 0 |
-| Cloned `available` repositories with Docker in the README | 4 of 27 |
-| … that need ROS (README) | 11 of 27 |
+| Cloned `available` repositories with Docker in the README | 4 of 30 |
+| … that need ROS (README) | 13 of 30 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
 | A Maximum Likelihood Approach to Extract Finite Planes … | available | `acschaefer/ppe` | arXiv (by hand) | cloned |
 | ATLAS FaST: Fast and Simple Scheduled TDOA for Reliable … | available | `tudo-cni-atlas/atlas_rtls` | GitHub search (checked by hand) | cloned |
+| An Extrinsic Calibration Tool for Radar, Camera and Lidar | available | `tudelft-iv/multi_sensor_calibration` | IEEE PDF (scan) | cloned |
 | Beyond Point Clouds: Fisher Information Field for Active … | available | `uzh-rpg/rpg_information_field` | GitHub search (checked by hand) | cloned |
+| Bioinspired Direct Visual Estimation of Attitude Rates … | available | `robotics-upo/OCELLIMAV-Project` | IEEE PDF (scan) | cloned |
 | Bonnet: An Open-Source Training and Deployment Framework … | available | `PRBonn/bonnet` | arXiv (scan) | cloned |
 | Critically fast pick-and-place with suction cups | available | `hungpham2511/rapid-transport` | arXiv (by hand) | cloned |
+| Dynamically-consistent Generalized Hierarchical Control | available | `ndehio/2019_ICRA` | IEEE PDF (scan) | cloned |
 | Flappy Hummingbird: An Open Source Dynamic Simulation of … | available | `purdue-biorobotics/flappy` | arXiv (scan) | cloned |
 | GPS-Denied UAV Localization using Pre-existing Satellite … | available | `hmgoforth/gps-denied-uav-localization` | GitHub search (checked by hand) | cloned |
 | Generative Deformation: Procedural Perforation for Elastic … | available | `ShaneTransue/generative_deformation` | GitHub search (checked by hand) | cloned |

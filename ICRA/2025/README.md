@@ -291,37 +291,45 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 21 (arXiv 21, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 29 (arXiv 21, IEEE PDF 8) |
 | `available` papers with a link from the GitHub search | 5 |
 | `promised` papers with a link from a PDF / the GitHub search | 13 / 1 |
 | `page_code` papers (code only on the project page) | 92 (89 cloned) |
-| `available` papers with a repository link now (all sources) | 250 of 277 |
-| … cloned and inspected | 238 |
+| `available` papers with a repository link now (all sources) | 258 of 277 |
+| … cloned and inspected | 246 |
 | … linked, not cloned | 0 |
 | … repository not found | 9 |
-| Cloned `available` repositories with Docker in the README | 23 of 238 |
-| … that need ROS (README) | 29 of 238 |
+| Cloned `available` repositories with Docker in the README | 24 of 246 |
+| … that need ROS (README) | 31 of 246 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
 | Air-FAR: Fast and Adaptable Routing for Aerial Navigation … | available | `Bottle101/Air-FAR` | arXiv (scan) | cloned |
 | AnyCar to Anywhere: Learning Universal Dynamics Model for … | available | `LeCAR-Lab/anycar` | arXiv (by hand) | cloned |
+| AstroLoc2: Fast Sequential Depth-Enhanced Localization for … | available | `nasa/astrobee` | IEEE PDF (scan) | cloned |
 | Bring Your Own Grasp Generator: Leveraging Robot Grasp … | available | `hsp-iit/byogg` | arXiv (by hand) | cloned |
 | CapBot: Enabling Battery-Free Swarm Robotics | available | `mknock-ctl/nrf5340-cpuapp` | GitHub search (checked by hand) | cloned |
 | DVM-SLAM: Decentralized Visual Monocular Simultaneous … | available | `jyjblrd/DVM-SLAM` | arXiv (by hand) | cloned |
 | Deep Learning Based Topography Aware Gas Source … | available | `CHTiansweet/Topography-aware-Gas-Source-Localization` | GitHub search (checked by hand) | cloned |
 | Digiforests: a Longitudinal Lidar Dataset for Forestry … | available | `PRBonn/digiforests` | GitHub search (checked by hand) | cloned |
+| Dual-Conditioned Temporal Diffusion Modeling for Driving … | available | `PeteBai/DcTDM` | IEEE PDF (scan) | cloned |
+| Evaluating Human-Robot Skill Gaps in Electrical Circuit … | available | `peterso/robotlearningblock` | IEEE PDF (scan) | cloned |
 | Fast Global Localization on Neural Radiance Field | available | `kmk97/Fast-Loc-NeRF` | arXiv (scan) | cloned |
 | FlightForge: Advancing UAV Research with Procedural … | available | `ctu-mrs/flight_forge` | arXiv (by hand) | cloned |
+| Fully Differentiable Adaptive Informative Path Planning | available | `itskalvik/SGP-Tools` | IEEE PDF (scan) | cloned |
 | Fusionsense: Bridging Common Sense, Vision, and Touch for … | available | `ai4ce/FusionSense` | arXiv (by hand) | cloned |
 | GET-Zero: Graph Embodiment Transformer for Zero-Shot … | available | `real-stanford/get_zero` | arXiv (by hand) | cloned |
 | GraspSAM: When Segment Anything Model Meets Grasp Detection | available | `gist-ailab/GraspSAM` | arXiv (by hand) | cloned |
+| In-Pipe Navigation Development Environment and a Smooth … | available | `AutoSyst/In-Pipe-Navigation-Development-Environment` | IEEE PDF (scan) | cloned |
 | Learning Visuotactile Skills With Two Multifingered Hands | available | `toruowo/hato` | arXiv (by hand) | cloned |
 | MARLadona - Towards Cooperative Team Play Using … | available | `leggedrobotics/marladona-isaac-lab` | arXiv (scan) | cloned |
 | MVCTrack: Boosting 3D Point Cloud Tracking via … | available | `StiphyJay/MVCTrack` | arXiv (scan) | cloned |
+| MochiSwarm: A Testbed for Robotic Micro-Blimps in … | available | `LehighBlimpGroup/BlimpSwarm` | IEEE PDF (scan) | cloned |
 | Multi-Agent Inverse Q-Learning from Demonstrations | available | `USC-Lira/MAMQL` | arXiv (by hand) | cloned |
 | One-Shot Imitation Under Mismatched Execution | available | `portal-cornell/rhyme` | arXiv (by hand) | cloned |
 | Online Diffusion-Based 3D Occupancy Prediction at the … | available | `arpg/sceneSense` | arXiv (scan) | cloned |
+| Partial-to-Full Registration based on Gradient-SDF for … | available | `utsTianchengLi/Bone-registration-for-CAOS` | IEEE PDF (scan) | cloned |
+| Reliable Aerial Manipulation: Combining Visual Tracking … | available | `raptor-ethz/raptor_setup` | IEEE PDF (scan) | cloned |
 | SaViD: Spectravista Aesthetic Vision Integration for … | available | `sanjay-810/SAVID` | arXiv (scan) | cloned |
 | Semi-Elastic LiDAR-Inertial Odometry | available | `ZikangYuan/semi_elastic_lio` | arXiv (by hand) | cloned |
 | SuPLE: Robot Learning with Lyapunov Rewards | available | `phunguyen1195/TruncLE` | arXiv (scan) | cloned |

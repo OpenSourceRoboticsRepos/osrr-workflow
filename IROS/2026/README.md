@@ -185,19 +185,20 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 22 (arXiv 22, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 26 (arXiv 22, IEEE PDF 4) |
 | `available` papers with a link from the GitHub search | 7 |
 | `promised` papers with a link from a PDF / the GitHub search | 7 / 4 |
 | `page_code` papers (code only on the project page) | 58 (57 cloned) |
-| `available` papers with a repository link now (all sources) | 182 of 197 |
-| … cloned and inspected | 173 |
+| `available` papers with a repository link now (all sources) | 186 of 197 |
+| … cloned and inspected | 177 |
 | … linked, not cloned | 0 |
 | … repository not found | 9 |
-| Cloned `available` repositories with Docker in the README | 19 of 173 |
-| … that need ROS (README) | 18 of 173 |
+| Cloned `available` repositories with Docker in the README | 19 of 177 |
+| … that need ROS (README) | 20 of 177 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
+| A Generative Partially Specified Finite State Machine … | available | `CollaborativeRoboticsLab/gpsfsm-2026` | IEEE PDF (scan) | cloned |
 | An Open-Source Robotics Research Platform for Autonomous … | available | `nct-tso-robotics/surgical-robot-testbed` | arXiv (by hand) | cloned |
 | BronchoTop: Bronchoscopy Navigation via RGB-Only … | available | `ropertunizar/bronchotop` | GitHub search (checked by hand) | cloned |
 | Calousel: Extrinsic Calibration of Non-overlapping … | available | `Isornorphism/calousel` | arXiv (scan) | cloned |
@@ -208,15 +209,18 @@ from the papers whose abstract mentions code.
 | Function-based Parametric Co-Design Optimization of … | available | `aminmirz/HandCDO` | arXiv (by hand) | cloned |
 | Fusion-Poly: A Polyhedral Framework Based on … | available | `K544-AD/Fusion-Poly` | arXiv (scan) | cloned |
 | GLAM-SLAM: Real-time Gaussian Large-scale Mapping via Flow … | available | `pmermigkas/GLAM-SLAM` | arXiv (scan) | cloned |
+| GRACE: A Tunable Metric Unifying Accuracy and Efficiency … | available | `tohoku-nlp/grace` | IEEE PDF (scan) | cloned |
 | GS-CPE: Unified 6-Degree-of-Freedom Camera Pose Estimation … | available | `cviss-lab/GS-CPE` | arXiv (scan) | **not found** |
 | HJCD-IK: GPU-Accelerated Inverse Kinematics through … | available | `a2r-lab/HJCD-IK` | arXiv (scan) | cloned |
 | HapticVLA: Contact-Rich Manipulation via … | available | `Advanced-Robotic-Manipulation/crab` | GitHub search (checked by hand) | cloned |
 | IMPRINT: Image-Conditioned Query Enrichment for Long-Tail … | available | `JelinR/IMPRINT` | arXiv (scan) | cloned |
 | LOTUSim: Multi-Domain Simulator for Marine Robotics | available | `naval-group/LOTUSim` | arXiv (scan) | cloned |
 | Language-Guided Representation Learning for Robust … | available | `Mashood3624/Language_Tactile` | arXiv (by hand) | cloned |
+| MS-AIS: Multi-Sensor Autonomous Inspection System | available | `aralab-unr/MS_AIS` | IEEE PDF (scan) | cloned |
 | MoRE: Mixture of Residual Experts for Learning Multiple … | available | `TeleHuman/MoRE` | GitHub search (checked by hand) | cloned |
 | NeuroSymLand: Neuro-Symbolic Landing-Site Assessment for … | available | `Janus117/NeuroSymbolicLand` | arXiv (scan) | cloned |
 | No Adaptation Without Observation: … | available | `linlianjiang/noob` | arXiv (by hand) | cloned |
+| Probabilistic Joint Calibration of Camera, LiDAR, Radar, … | available | `UniBwTAS/sensor_calib_tas` | IEEE PDF (scan) | cloned |
 | PropHand: A Force-Aware Open-Source Dexterous Robot Hand | available | `CMUxilinzhang/prophand` | GitHub search (checked by hand) | cloned |
 | Quality-Adaptive Multi-UAV 3D Reconstruction with Sparse … | available | `Chroma-CITI/QUARTZ` | arXiv (scan) | cloned |
 | RigPI: Dynamic Parameter Identification of Rigid Body via … | available | `Eigenoperator/RigPI` | GitHub search (checked by hand) | cloned |

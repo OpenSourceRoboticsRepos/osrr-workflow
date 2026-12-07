@@ -78,6 +78,7 @@ software, and all website picks were reviewed by hand.
   (`NASA-JSC-Robotics`), and is recorded as `invalid_url`.
 - **Docker and ROS (`DOCKER_MANUAL`, `ROS_MANUAL` and `ROS_VERSION` in `curation.py`):**
   see the notes under the results.
+- **IEEE PDF links (2026-12-07, `DOCKER_MANUAL`):** `robotics-upo/mr-radio-localization` set to `planned` for Docker: "COMING SOON: … docker images".
 
 ## Results (November 2026)
 
@@ -204,22 +205,23 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 26 (arXiv 25, IEEE PDF 1) |
+| `available` papers with a link from a PDF | 29 (arXiv 25, IEEE PDF 4) |
 | `available` papers with a link from the GitHub search | 13 |
-| `promised` papers with a link from a PDF / the GitHub search | 6 / 2 |
+| `promised` papers with a link from a PDF / the GitHub search | 8 / 2 |
 | `page_code` papers (code only on the project page) | 129 (124 cloned) |
-| `available` papers with a repository link now (all sources) | 289 of 315 |
-| … cloned and inspected | 280 |
+| `available` papers with a repository link now (all sources) | 292 of 315 |
+| … cloned and inspected | 283 |
 | … linked, not cloned | 0 |
 | … repository not found | 8 |
-| Cloned `available` repositories with Docker in the README | 29 of 280 |
-| … that need ROS (README) | 28 of 280 |
+| Cloned `available` repositories with Docker in the README | 30 of 283 |
+| … that need ROS (README) | 30 of 283 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
 | A Comprehensive Analysis of the Effects of Network Quality … | available | `UVA-DSA/telesurgery-qos-analysis` | IEEE PDF (scan) | cloned |
 | Beyond Collision Cones: Dynamic Obstacle Avoidance for … | available | `tkkim-robot/safe_control` | arXiv (scan) | cloned |
 | Beyond Domain Randomization: Event-Inspired Perception for … | available | `VittorioGiammarino/Eb-LAIfO` | arXiv (scan) | cloned |
+| Bridging the Sim-to-Real Gap with multipanda_ros2: A … | available | `tenfoldpaper/multipanda_ros2` | IEEE PDF (scan) | cloned |
 | CDF-Glove: A Cable-Driven Force Feedback Glove for … | available | `CDF-Glove/CDF-Glove` | GitHub search (checked by hand) | cloned |
 | CFEAR-Teach-and-Repeat: Fast and Accurate Radar-only … | available | `TUM-PercInS/CFEAR-TR` | GitHub search (checked by hand) | cloned |
 | COMPAct: Computational Optimization and Automated Modular … | available | `singhaman1750/COMPAct` | arXiv (scan) | cloned |
@@ -231,6 +233,7 @@ from the papers whose abstract mentions code.
 | FineNav: A Versatile Framework Enhancing Ground Robot … | available | `FINS-Fines/FineNav` | GitHub search (checked by hand) | cloned |
 | GATO: GPU-Accelerated and Batched Trajectory Optimization … | available | `a2r-lab/GATO` | arXiv (scan) | cloned |
 | GaussianCaR: Gaussian Splatting for Efficient Camera-Radar … | available | `santimontiel/gaussiancar` | arXiv (scan) | cloned |
+| How to Model Your Crazyflie Brushless | available | `Data-Science-in-Mechanical-Engineering/CrazyflieBrushJAX` | IEEE PDF (by hand) | cloned |
 | Human Motion Intent Inferencing in Teleoperation Through a … | available | `namwob44/Psychic` | arXiv (scan) | cloned |
 | I-FailSense: Towards General Robotic Failure Detection … | available | `clemgris/I-FailSense` | arXiv (by hand) | cloned |
 | LEAR: Learning Edge-Aware Representations for … | available | `EasonChen99/LEAR` | arXiv (scan) | cloned |
@@ -240,6 +243,7 @@ from the papers whose abstract mentions code.
 | PinPoint3D: Fine-Grained 3D Part Segmentation from a Few … | available | `Quit123/PinPoint3D` | GitHub search (checked by hand) | cloned |
 | PokeNet: Learning Kinematic Models of Articulated Objects … | available | `gupta-anmol99/Object-Kinematic-Modeling` | arXiv (by hand) | cloned |
 | ROOM: A Physics-Based Continuum Robot Simulator for … | available | `iamsalvatore/room` | arXiv (by hand) | **not found** |
+| Radio-based Multi-Robot Odometry and Relative Localization | available | `robotics-upo/mr-radio-localization` | IEEE PDF (scan) | cloned |
 | SE(3)-LIO: Smooth IMU Propagation With Jointly Distributed … | available | `url-kaist/se3-lio` | GitHub search (checked by hand) | cloned |
 | Safe Model Predictive Diffusion with Shielding | available | `cps-atlas/safe-mpd` | arXiv (scan) | cloned |
 | SeFA-Policy: Fast and Accurate Visuomotor Policy Learning … | available | `RongXueZoe/SeFA` | arXiv (scan) | cloned |
@@ -387,9 +391,11 @@ from the papers whose abstract mentions code.
 | World Model Failure Classification and Anomaly Detection … | page_code | `autoinspection-classification/GaugeFailClassification` | project page (checked by hand) | cloned |
 | CMoE: Contrastive Mixture of Experts for Motion Control … | promised | `Hoshi-No-Ai/CMoE` | arXiv (by hand) | cloned |
 | Enhancing Vision-Based Policies with Omni-View and … | promised | `xiaowei1015/robot-kd` | arXiv (scan) | cloned |
+| Learning Collision-free Object Goal Pushing for Quadruped … | promised | `gabrilai3/ICRA2026-Object-Push-Safe-Corridor` | IEEE PDF (scan) | cloned |
 | Learning Visuomotor Policy for Multi-Robot Laser Tag Game | promised | `woodyhaki/laser-tag` | arXiv (scan) | cloned |
 | MotionTrans: Human VR Data Enable Motion-Level Learning … | promised | `michaelyuancb/motiontrans` | arXiv (by hand) | cloned |
 | Multi-Robot Trajectory Planning via Constrained Bayesian … | promised | `AiRLab-UNO/STLcBoT-KCBS` | arXiv (by hand) | cloned |
+| Re-MAE: Rethinking Masked Autoencoders towards … | promised | `JH-Research/Re-MAE` | IEEE PDF (scan) | cloned |
 | Relative Position Matters: Trajectory Prediction and … | promised | `LogosIntelligenceLab/Polaris` | GitHub search (checked by hand) | cloned |
 | Rethinking the Practicality of Vision-language-action … | promised | `OpenHelix-Team/LLaVA-VLA` | arXiv (scan) | cloned |
 | SRCF-UAV: Sparse Radar-Camera Fusion for 3D UAV Detection | promised | `zhaoyiming/SRCF-UAV` | GitHub search (checked by hand) | cloned |

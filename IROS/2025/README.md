@@ -189,25 +189,29 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 21 (arXiv 21, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 29 (arXiv 21, IEEE PDF 8) |
 | `available` papers with a link from the GitHub search | 14 |
-| `promised` papers with a link from a PDF / the GitHub search | 8 / 6 |
+| `promised` papers with a link from a PDF / the GitHub search | 10 / 6 |
 | `page_code` papers (code only on the project page) | 59 (58 cloned) |
-| `available` papers with a repository link now (all sources) | 286 of 314 |
-| … cloned and inspected | 282 |
+| `available` papers with a repository link now (all sources) | 294 of 314 |
+| … cloned and inspected | 290 |
 | … linked, not cloned | 0 |
 | … repository not found | 4 |
-| Cloned `available` repositories with Docker in the README | 22 of 282 |
-| … that need ROS (README) | 47 of 282 |
+| Cloned `available` repositories with Docker in the README | 22 of 290 |
+| … that need ROS (README) | 52 of 290 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
 | A Convex Formulation of Material Points and Rigid Bodies … | available | `g1n0st/drake` | arXiv (by hand) | cloned |
+| A Novel Large-Scale Collaborative Mapping Framework with … | available | `luanshuang/AGCMapping` | IEEE PDF (scan) | cloned |
+| AgiBot World Colosseo: A Large-Scale Manipulation Platform … | available | `OpenDriveLab/AgiBot-World` | IEEE PDF (scan) | cloned |
+| An Adaptive ROS2 Node Deployment Framework in Mobile … | available | `ShredderYang/ARDF` | IEEE PDF (scan) | cloned |
 | An Online Motion Planning Framework for Navigating … | available | `9woods123/online_motion_planner` | GitHub search (checked by hand) | cloned |
 | An Open-Source Snake Hole-Digging Inspired Safety-Critical … | available | `bentferrari/Online-Planning-CR` | GitHub search (checked by hand) | cloned |
 | CLEA: Closed-Loop Embodied Agent for Enhancing Task … | available | `SP4595/CLEA-Closed-Loop-Embodied-Agent` | GitHub search (checked by hand) | cloned |
 | CM-LIUW-Odometry: Robust and High-Precision … | available | `KJ-Falloutlast/CM-LIUW-Odometry` | arXiv (scan) | cloned |
 | Code-as-Symbolic-Planner: Foundation Model-Based Robot … | available | `yongchao98/Code-as-Symbolic-Planner` | arXiv (by hand) | cloned |
+| Collaborative Dynamic 3D Scene Graphs for Open-Vocabulary … | available | `TimSteinke/multi_robotcar` | IEEE PDF (scan) | cloned |
 | Collective Behavior Clone with Visual Attention via Neural … | available | `WindyLab/CBC` | arXiv (scan) | cloned |
 | DPGLA: Bridging the Gap between Synthetic and Real Data … | available | `lichonger2/DPGLA` | arXiv (scan) | cloned |
 | Design of Q8bot: A Miniature, Low-Cost, Dynamic Quadruped … | available | `EricYufengWu/q8bot` | arXiv (scan) | cloned |
@@ -217,6 +221,7 @@ from the papers whose abstract mentions code.
 | IGDrivSim: A Benchmark for the Imitation Gap in Autonomous … | available | `clemgris/IGDrivSim` | arXiv (scan) | cloned |
 | Interactive Navigation for Legged Manipulators with … | available | `Zhihaibi/Interactive-Navigation-for-legged-manipulator` | arXiv (by hand) | cloned |
 | KISS-SLAM: A Simple, Robust, and Accurate 3D LiDAR SLAM … | available | `PRBonn/kiss-slam` | arXiv (scan) | cloned |
+| Learning Distributed End-to-End Hunting Locomotion for … | available | `YeungYuiii/legged_hunt` | IEEE PDF (scan) | cloned |
 | Learning Force Distribution Estimation for the GelSight … | available | `feats-ai/feats` | GitHub search (checked by hand) | cloned |
 | LensDFF: Language-enhanced Sparse Feature Distillation for … | available | `david-s-martinez/LensDFF` | GitHub search (checked by hand) | cloned |
 | LiDAR-Inertial Odometry in Dynamic Driving Scenarios using … | available | `ZikangYuan/dynamic_lio` | arXiv (by hand) | cloned |
@@ -226,7 +231,9 @@ from the papers whose abstract mentions code.
 | Perception-aware Planning for Quadrotor Flight in Unknown … | available | `Robotics-STAR-Lab/LA-Planner` | GitHub search (checked by hand) | cloned |
 | Point Cloud-Based Control Barrier Functions for Model … | available | `Faduo-Liang/PCCBF-MPC` | arXiv (scan) | cloned |
 | QLIO: Quantized LiDAR-Inertial Odometry | available | `luobodan/QLIO` | arXiv (scan) | cloned |
+| RAVES-Calib: Robust, Accurate and Versatile Extrinsic Self … | available | `haoxinnihao/LiDAR_camera_calibration` | IEEE PDF (scan) | cloned |
 | REGRACE: A Robust and Efficient Graph-based … | available | `ethz-mrl/regrace` | arXiv (scan) | cloned |
+| Real-Time Initialization of Unknown Anchors for UWB-aided … | available | `aau-cns/uwb_init` | IEEE PDF (scan) | cloned |
 | RoboCAP: Robotic Classification and Precision Pouring of … | available | `RCHI-Lab/cap-liquid-sensing` | arXiv (by hand) | cloned |
 | Robust and Efficient Embedded Convex Optimization through … | available | `A2R-Lab/FoAC` | arXiv (scan) | cloned |
 | SORT3D: Spatial Object-centric Reasoning Toolbox for … | available | `nzantout/SORT3D` | arXiv (scan) | cloned |
@@ -237,6 +244,7 @@ from the papers whose abstract mentions code.
 | The Duke Humanoid: Design and Control for Energy-Efficient … | available | `generalroboticslab/DukeHumanoidv1` | GitHub search (checked by hand) | cloned |
 | Towards Robust Sensor-Fusion Ground SLAM: A Comprehensive … | available | `SJTU-ViSYS/Ground-Fusion` | GitHub search (checked by hand) | cloned |
 | Transformer-Based Spatio-Temporal Association of Apple … | available | `Kantor-Lab/fruit_associator` | GitHub search (checked by hand) | cloned |
+| Ultra-Wideband assisted Visual-Inertial Localization … | available | `SKBT-lab/UVINS-Ultra-Wideband-assisted-VIO-Correction-System` | IEEE PDF (scan) | cloned |
 | A Unified Framework to Learn Collision-Free … | page_code | `yhykid/loco-manipulation-AMP` | project page (checked by hand) | cloned |
 | Adaptive Visuo-Tactile Fusion with Predictive Force … | page_code | `kingchou007/adaptac-dex` | project page (checked by hand) | cloned |
 | Application of LLM Guided Reinforcement Learning in … | page_code | `MACSCLAB/LLM_MARL_FCCA` | project page (checked by hand) | cloned |
@@ -306,8 +314,10 @@ from the papers whose abstract mentions code.
 | Neural MP: A Neural Motion Planner | promised | `mihdalal/neuralmotionplanner` | GitHub search (checked by hand) | cloned |
 | OptiGrasp: Optimized Grasp Pose Detection Using RGB Images … | promised | `au-rmr/optigrasp` | GitHub search (checked by hand) | cloned |
 | REACT: Real-time Efficient Attribute Clustering and … | promised | `aalto-intelligent-robotics/REACT` | arXiv (scan) | cloned |
+| SFExplorer: A Surface-Frontier-based Efficient UAV … | promised | `DwanMing/SFExplorer` | IEEE PDF (scan) | cloned |
 | SILM: A Subjective Intent Based Low-Latency Framework for … | promised | `ziyue-YING/SILM` | GitHub search (checked by hand) | cloned |
 | STORM: Spatial-Temporal Iterative Optimization for … | promised | `HITSZ-MAS/STORM` | arXiv (by hand) | cloned |
+| Seamless Transition Control in Spring-Legged Quadrotors: A … | promised | `sysu19351064/Spring-legged-quadrotor` | IEEE PDF (scan) | cloned |
 | TCNet: A Temporally Consistent Network for Self-supervised … | promised | `Kimsure/TCNet` | GitHub search (checked by hand) | cloned |
 | UAV Video Deblurring via Motion-Aware Diffusion: A Path to … | promised | `ZHIQIANGHU2021/Motion-Aware-Diffusion` | arXiv (scan) | cloned |
 

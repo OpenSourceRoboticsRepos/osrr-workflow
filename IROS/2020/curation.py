@@ -31,6 +31,7 @@ DOCKER_MANUAL = {
 
 # Repo folder -> readme_ros, from a manual review of every README matching ROS.
 ROS_MANUAL = {
+    'CenekAlbl__mvus': 'no',  # "kinetic energy" (a regularization), not ROS Kinetic (PDF link, 2026-12-07)
     'ivipsourcecode__dxslam': 'no',               # ROS version is in a separate repo (dxslam_ros)
     'xinshuoweng__AB3DMOT': 'no',                 # ROS version is someone else's separate repo
     'uzh-rpg__vilib': 'optional',                 # CUDA library; ROS node is an add-on

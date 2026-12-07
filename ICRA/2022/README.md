@@ -176,19 +176,20 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 10 (arXiv 10, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 11 (arXiv 10, IEEE PDF 1) |
 | `available` papers with a link from the GitHub search | 1 |
 | `promised` papers with a link from a PDF / the GitHub search | 1 / 1 |
 | `page_code` papers (code only on the project page) | 11 (10 cloned) |
-| `available` papers with a repository link now (all sources) | 66 of 73 |
-| … cloned and inspected | 64 |
+| `available` papers with a repository link now (all sources) | 67 of 73 |
+| … cloned and inspected | 65 |
 | … linked, not cloned | 0 |
 | … repository not found | 2 |
-| Cloned `available` repositories with Docker in the README | 4 of 64 |
-| … that need ROS (README) | 11 of 64 |
+| Cloned `available` repositories with Docker in the README | 4 of 65 |
+| … that need ROS (README) | 12 of 65 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
+| AstroLoc: An Efficient and Robust Localizer for a … | available | `nasa/astrobee` | IEEE PDF (scan) | cloned |
 | Autonomous Exploration Development Environment and the … | available | `HongbiaoZ/autonomous_exploration_development_environment` | arXiv (by hand) | cloned |
 | CT-ICP: Real-time Elastic LiDAR Odometry with Loop Closure | available | `jedeschaud/ct_icp` | arXiv (scan) | cloned |
 | ComOpT: Combination and Optimization for Testing … | available | `safeautonomy/ComOpT` | arXiv (scan) | cloned |

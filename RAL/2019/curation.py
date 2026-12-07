@@ -28,6 +28,7 @@ DOCKER_MANUAL = {
 
 # Repo folder -> readme_ros, from a manual review of every README matching ROS.
 ROS_MANUAL = {
+    'DLR-RM__RAFCON': 'optional',  # "Usage with ROS2" tutorial; RAFCON runs without ROS (PDF link, 2026-12-07)
     'ethz-asl__voxblox-plusplus': 'yes',  # ROS Kinetic/Melodic only in URL-encoded CI badges; catkin packages, install on the wiki
     'WPI-AIM__dvrk_dynamics_identification': 'optional',  # ROS (the dVRK stack) only to excite the robot (reviewed 2026-12-02)
     'd-vo__collab_orb_slam2': 'optional',  # "If you want to use ROS to run the compression" (reviewed 2026-12-02)

@@ -9,7 +9,7 @@ images and similar; see CODE_EXT), and their Docker/ROS use. Papers with code_st
 abstract says nothing about code but links a project page that links the repository; since 2026-12-02)
 are left out of the venue tables and get their own table. The last table (since 2026-12-06) counts the Docker
 replications of inbox/replications.csv (results of the separate Replication project) by folder."""
-import glob, os
+import glob, os, subprocess
 import pandas as pd
 
 def row(folder):
@@ -47,10 +47,18 @@ CODE_EXT = {'.py', '.ipynb', '.c', '.cc', '.cpp', '.cxx', '.h', '.hh', '.hpp', '
             '.xacro', '.launch', '.yaml', '.yml', '.toml', '.cmake', '.mat', '.slx', '.ino'}
 CODE_NAMES = {'CMakeLists.txt', 'Makefile', 'setup.py', 'package.xml', 'Dockerfile'}
 
+def untracked(path):
+    # as in common.untracked (common.py can't be imported from the top level)
+    out = subprocess.run(['git', '-C', path, 'ls-files', '--others', '-z'], capture_output=True, text=True)
+    return set(out.stdout.split('\0')) - {''} if out.returncode == 0 else set()
+
 def has_code(path):
+    # files git does not track and submodules initialized later are not the clone's (see common.walk_files)
+    skip = untracked(path)
     for root, dirs, files in os.walk(path):
-        dirs[:] = [d for d in dirs if d != '.git']
-        if any(f in CODE_NAMES or os.path.splitext(f)[1].lower() in CODE_EXT for f in files):
+        dirs[:] = [d for d in dirs if d != '.git' and not os.path.exists(os.path.join(root, d, '.git'))]
+        if any((f in CODE_NAMES or os.path.splitext(f)[1].lower() in CODE_EXT)
+               and os.path.relpath(os.path.join(root, f), path) not in skip for f in files):
             return True
     return False
 

@@ -1,7 +1,8 @@
 # inbox: PDFs of papers whose code link is missing
 
 `wanted.csv` lists the `available` and (since 2026-12-01) `promised` papers with no repository link
-(681 on 2026-12-01, after the arXiv scan: 555 available, 126 promised): venue, year, IEEE Xplore page, DOI, title,
+(681 on 2026-12-01, after the arXiv scan: 555 available, 126 promised; 345 on 2026-12-07, after the
+IEEE PDFs: 260 available, 85 promised): venue, year, IEEE Xplore page, DOI, title,
 code status, and the file name to save the PDF as (`<arnumber>.pdf`; other names work too, since
 PDFs are also matched by DOI or title). For a `promised` paper, a link in the PDF shows whether
 the promise was kept.
@@ -12,7 +13,8 @@ the promise was kept.
 need their IEEE PDF.
 
 `wanted_pdfs.html` (and `.csv`) is the download page for the papers still without a link (421 on
-2026-12-06, none of them TRO or RAM: those in `wanted.csv` whose IEEE PDF has not been scanned yet), sorted by citations,
+2026-12-06; 14 on 2026-12-07, after 407 IEEE PDFs were scanned in nine batches and gave 131 links;
+none of them TRO or RAM: those in `wanted.csv` whose IEEE PDF has not been scanned yet), sorted by citations,
 with direct PDF links and a note saying whether the arXiv version was already scanned or the paper
 is not on arXiv. Rebuild it with `python3 pipeline/make_wanted_pdfs.py` (from the top level) after
 `scan_pdfs.py` has rewritten `wanted.csv` and the database CSV is up to date.
@@ -35,7 +37,11 @@ Copy it again from there when new replications are logged, then rebuild the brow
 2. From the top-level folder run `python3 pipeline/scan_pdfs.py`. It matches each PDF to its paper,
    looks for repository links before the References section, records them in
    `<CONF>/<YEAR>/pdf_links.csv` and moves the PDF to `<CONF>/<YEAR>/pdfs/`. It prints each pick
-   with the sentence around it: check them. Unmatched PDFs stay here, with the reason.
+   with the sentence around it: check them. Unmatched PDFs stay here, with the reason. A PDF whose
+   paper was already scanned (usually its arXiv version, with no link) also stays here: delete that
+   paper's row in `pdf_links.csv` and run the scan again, since the IEEE version can differ (on
+   2026-12-07, about 20 of 203 such rescans gave a link the arXiv scan had not). Check the candidates
+   the scan did not pick too: links in footnotes and author blocks are often the paper's own code.
 3. Fix a wrong pick by editing `pdf_links.csv` (clear `code_url`, or paste one of the `candidates`).
 4. Run `python3 pipeline/scan_pdfs.py --run` (or steps 2b-8 by hand in the changed folders) to add
    the links, clone the repositories and regenerate the database. Then review the Docker/ROS

@@ -128,28 +128,33 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 3 (arXiv 3, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 8 (arXiv 3, IEEE PDF 5) |
 | `available` papers with a link from the GitHub search | 6 |
 | `promised` papers with a link from a PDF / the GitHub search | 1 / 0 |
 | `page_code` papers (code only on the project page) | 3 (2 cloned) |
-| `available` papers with a repository link now (all sources) | 22 of 29 |
-| … cloned and inspected | 21 |
+| `available` papers with a repository link now (all sources) | 27 of 29 |
+| … cloned and inspected | 26 |
 | … linked, not cloned | 0 |
 | … repository not found | 1 |
-| Cloned `available` repositories with Docker in the README | 2 of 21 |
-| … that need ROS (README) | 4 of 21 |
+| Cloned `available` repositories with Docker in the README | 2 of 26 |
+| … that need ROS (README) | 4 of 26 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
 | BeBOT: Bernstein Polynomial Toolkit for Trajectory … | available | `caslabuiowa/BeBOT` | GitHub search (checked by hand) | cloned |
+| Data Flow ORB-SLAM for Real-time Performance on Embedded … | available | `xaldyz/dataflow-orbslam` | IEEE PDF (scan) | cloned |
+| Eigen-Factors: Plane Estimation for Multi-Frame and … | available | `https://gitlab.com/gferrer/eigen-factors-iros2019` | IEEE PDF (scan) | cloned |
 | INFER: INtermediate representations for FuturE pRediction | available | `talsperre/INFER` | GitHub search (checked by hand) | cloned |
 | Improved Planetary Rover Inertial Navigation and Wheel … | available | `wvu-navLab/CLN` | arXiv (scan) | cloned |
+| Inferring Distributions Over Depth from a Single Image | available | `gengshan-y/monodepth-uncertainty` | IEEE PDF (scan) | cloned |
 | Multi Robot Route Planning (MRRP): Extended … | available | `tuw-robotics/tuw_multi_robot` | GitHub search (checked by hand) | cloned |
 | Outlier-Robust State Estimation for Humanoid Robots | available | `mrsp/serow` | GitHub search (checked by hand) | cloned |
 | Rapid Trajectory optimization Using C-FROST with … | available | `UMich-BipedLab/Cassie_CFROST` | arXiv (scan) | cloned |
 | ReFusion: 3D Reconstruction in Dynamic Environments for … | available | `PRBonn/refusion` | arXiv (scan) | cloned |
 | The CoSTAR Block Stacking Dataset: Learning with Workspace … | available | `jhu-lcsr/costar_plan` | GitHub search (checked by hand) | cloned |
 | Towards Autonomous Industrial-Scale Bathymetric Surveying | available | `ignaciotb/bathymetric_slam` | GitHub search (checked by hand) | cloned |
+| Towards an Open-Source Micro Robot Oceanarium: A Low-Cost, … | available | `danielduecker/ext_auv_localization` | IEEE PDF (scan) | cloned |
+| Trajectory Estimation for Geo-Fencing Applications on … | available | `theilem/uavAP` | IEEE PDF (scan) | cloned |
 | Forecasting Time-to-Collision from Monocular Video: … | page_code | `aashi7/NearCollision` | project page (checked by hand) | cloned |
 | Sim-to-(Multi)-Real: Transfer of Low-Level Robust Control … | page_code | `amolchanov86/quad_sim2multireal` | project page (checked by hand) | cloned |
 | Variable Impedance Control in End-Effector Space: An … | page_code | `StanfordVL/vices` | project page (checked by hand) | **not found** |

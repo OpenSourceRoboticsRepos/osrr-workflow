@@ -103,21 +103,23 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 0 (arXiv 0, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 2 (arXiv 0, IEEE PDF 2) |
 | `available` papers with a link from the GitHub search | 5 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 0 |
 | `page_code` papers (code only on the project page) | 1 (1 cloned) |
-| `available` papers with a repository link now (all sources) | 7 of 12 |
-| … cloned and inspected | 7 |
+| `available` papers with a repository link now (all sources) | 9 of 12 |
+| … cloned and inspected | 8 |
 | … linked, not cloned | 0 |
-| … repository not found | 0 |
-| Cloned `available` repositories with Docker in the README | 0 of 7 |
-| … that need ROS (README) | 4 of 7 |
+| … repository not found | 1 |
+| Cloned `available` repositories with Docker in the README | 0 of 8 |
+| … that need ROS (README) | 4 of 8 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
+| Aggressive quadrotor flight using dense visual-inertial … | available | `ygling2008/dense_new` | IEEE PDF (scan) | **not found** |
 | An information gain formulation for active volumetric 3D … | available | `uzh-rpg/rpg_ig_active_reconstruction` | GitHub search (checked by hand) | cloned |
 | Fast image mosaicing using incremental bags of binary words | available | `emiliofidalgo/bimos` | GitHub search (checked by hand) | cloned |
+| Learning convolutional action primitives for fine-grained … | available | `colincsl/LCTM` | IEEE PDF (scan) | cloned |
 | Planar odometry from a radial laser scanner. A range … | available | `MAPIRlab/rf2o_laser_odometry` | GitHub search (checked by hand) | cloned |
 | Reactive high-level behavior synthesis for an Atlas … | available | `team-vigir/flexbe_behavior_engine` | GitHub search (checked by hand) | cloned |
 | Room segmentation: Survey, implementation, and analysis | available | `ipa320/ipa_coverage_planning` | GitHub search (checked by hand) | cloned |

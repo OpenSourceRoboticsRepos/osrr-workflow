@@ -1,5 +1,13 @@
 doi,code_url,candidates,websites,context,pdf,matched_by
 10.1109/IROS.2017.8202315,,,,,pdfs/8202315_arXiv.pdf,"file name, arXiv 1611.03631v2"
-10.1109/IROS.2017.8206422,,,,,pdfs/8206422_arXiv.pdf,"file name, arXiv 1703.07736v1"
-10.1109/IROS.2017.8206438,,,,,pdfs/8206438_arXiv.pdf,"file name, arXiv 1702.08695v2"
 10.1109/IROS.2017.8206593,https://github.com/alejocb/rgbdtam,https://github.com/alejocb/rgbdtam,,"mostly use the depth Alejo Concha and Javier Civera are with I3A, Universidad de Zaragoza, Spain alejocb,jcivera@unizar.es 1 Our code can be found in this link https://github.com/alejocb/rgbdtam 2 https://www.youtube.com/watch?v=sc-hqtJtHD4 (c) 3D map a",pdfs/8206593_arXiv.pdf,"file name, arXiv 1703.00754v4"
+10.1109/IROS.2017.8206575,,,,,pdfs/8206575.pdf,title
+10.1109/IROS.2017.8202268,https://github.com/ethz-asl/segmatch,https://github.com/ethz-asl/segmatch https://github.com/ethz-asl/libpointmatcher https://github.com/ethz-asl/libnabo,,ce code of the proposed system is open-sourced and demonstrations including a newly available dataset for multi-robot mapping in SaR scenarios are available at https://github.com/ethz-asl/segmatch. A video demonstration is available at https://www. youtube.,pdfs/8202268.pdf,title
+10.1109/IROS.2017.8202316,,,,,pdfs/8202316.pdf,title
+10.1109/IROS.2017.8202233,,https://github.com/gctronic/epuck https://github.com/mn416/QPULib https://github.com/nineties/py-videocore,,"t Operating System,” in ICRA workshop on open source software, vol. 3, no. 3.2, 2009, p. 5. [25] GCtronic C++ ROS driver for e-puck robot. [Online]. Available: https://github.com/gctronic/epuck driver cpp [26] G. Bradski, “The OpenCV Library,” Dr. Dobb’",pdfs/8202233.pdf,title
+10.1109/IROS.2017.8206422,,,,,pdfs/8206422.pdf,title
+10.1109/IROS.2017.8206438,,,,,pdfs/8206438.pdf,title
+10.1109/IROS.2017.8206576,https://github.com/OpenPTrack/open_ptrack,https://github.com/OpenPTrack/open_ptrack,,"window size (l, w) is calculated as outlined in Equations 3, 4:  M20  − x2c a =  M  00   M11 b=2×( − xc × yc )  M00     c = M02 − yc2 M00 (3) 1 https://github.com/OpenPTrack/open_ptrack/tree/ with_object_tracking 6626 Authorized licensed use li",pdfs/8206576.pdf,title
+10.1109/IROS.2017.8206192,,,,,pdfs/8206192.pdf,title
+10.1109/IROS.2017.8206227,,,,,pdfs/8206227.pdf,title
+10.1109/IROS.2017.8206081,,,,,pdfs/8206081.pdf,title

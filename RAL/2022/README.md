@@ -75,6 +75,7 @@ reviewed by hand.
   (linked from its project page) doesn't exist.
 - **Docker and ROS (`DOCKER_MANUAL`, `ROS_MANUAL`, `ROS_VERSION`):** see the notes under
   the results.
+- **IEEE PDF links (2026-12-07, `ROS_MANUAL`):** `ARQ-CRISP/tactile_object_recognition` set to `optional` for ROS: ROS Kinetic is needed only to read the original rosbags.
 
 ## Results (November 2026)
 
@@ -171,35 +172,43 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 19 (arXiv 19, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 31 (arXiv 19, IEEE PDF 12) |
 | `available` papers with a link from the GitHub search | 10 |
 | `promised` papers with a link from a PDF / the GitHub search | 4 / 2 |
 | `page_code` papers (code only on the project page) | 6 (6 cloned) |
-| `available` papers with a repository link now (all sources) | 75 of 95 |
-| … cloned and inspected | 74 |
+| `available` papers with a repository link now (all sources) | 87 of 95 |
+| … cloned and inspected | 86 |
 | … linked, not cloned | 0 |
 | … repository not found | 1 |
-| Cloned `available` repositories with Docker in the README | 4 of 74 |
-| … that need ROS (README) | 8 of 74 |
+| Cloned `available` repositories with Docker in the README | 4 of 86 |
+| … that need ROS (README) | 9 of 86 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
+| 3CROSSNet: Cross-Level Cross-Scale Cross-Attention Network … | available | `hxf-666/3CROSSNet` | IEEE PDF (scan) | cloned |
 | A Modular and Portable Black Box Recorder for Increased … | available | `tu-darmstadt-ros-pkg/robo_trace` | GitHub search (checked by hand) | cloned |
 | A Right Invariant Extended Kalman Filter for Object Based … | available | `YangSONG-SLAM/RIEKF_objectSLAM` | arXiv (by hand) | cloned |
+| Adaptive Cost Volume Fusion Network for Multi-Modal Depth … | available | `zzangjinsun/MMDCE_RAL22` | IEEE PDF (scan) | cloned |
 | An Algorithm for the SE(3)-Transformation on Neural … | available | `Jarrome/IMT_Mapping` | arXiv (by hand) | cloned |
+| Anytime 3D Object Reconstruction Using Multi-Modal … | available | `bogus2000/anytime-3D-reconstruction` | IEEE PDF (scan) | cloned |
 | Bodies Uncovered: Learning to Manipulate Real Blankets … | available | `RCHI-Lab/bodies-uncovered` | arXiv (scan) | cloned |
 | CALVIN: A Benchmark for Language-Conditioned Policy … | available | `mees/calvin` | arXiv (by hand) | cloned |
 | CapSense: A Real-Time Capacitive Sensor Simulation … | available | `chstetco/capsense` | GitHub search (checked by hand) | cloned |
+| Comparing Single Touch to Dynamic Exploratory Procedures … | available | `ARQ-CRISP/tactile_object_recognition` | IEEE PDF (scan) | cloned |
 | Constrained Motion Planning of a Cable-Driven Soft Robot … | available | `samlaipolyu/ncc_motion_planning` | GitHub search (checked by hand) | cloned |
+| Continuous-Time Stereo-Inertial Odometry | available | `VIS4ROB-lab/HyperSLAM` | IEEE PDF (scan) | cloned |
 | Continuous-Time Vs. Discrete-Time Vision-Based SLAM: A … | available | `uzh-rpg/rpg_vision-based_slam` | arXiv (by hand) | cloned |
 | Data-Efficient Collaborative Decentralized … | available | `jpl-x/x` | arXiv (scan) | cloned |
+| Deep Tri-Training for Semi-Supervised Image Segmentation | available | `anshan-ar/DTT` | IEEE PDF (scan) | cloned |
 | DeepFusionMOT: A 3D Multi-Object Tracking Framework Based … | available | `wangxiyang2022/DeepFusionMOT` | arXiv (scan) | cloned |
 | DefGraspSim: Physics-Based Simulation of Grasp Outcomes … | available | `NVlabs/DefGraspSim` | GitHub search (checked by hand) | cloned |
 | Efficient and Probabilistic Adaptive Voxel Mapping for … | available | `hku-mars/VoxelMap` | arXiv (scan) | cloned |
 | EgoNN: Egocentric Neural Network for Point Cloud Based … | available | `jac99/Egonn` | GitHub search (checked by hand) | cloned |
 | Energy-Based Legged Robots Terrain Traversability Modeling … | available | `ganlumomo/minicheetah-traversability-irl` | arXiv (scan) | cloned |
 | GAMMA: A General Agent Motion Model for Autonomous Driving | available | `AdaCompNUS/GAMMA` | arXiv (scan) | cloned |
+| Geometric Calibration of Single-Pixel Distance Sensors | available | `uwgraphics/SPD-Geometric-Calibration` | IEEE PDF (scan) | cloned |
 | Global-Reasoned Multi-Task Learning Model for Surgical … | available | `lalithjets/Global-reasoned-multi-task-model` | arXiv (by hand) | cloned |
+| High-Performance Morphing Wing for Large-Scale … | available | `camUrban/PteraSoftware` | IEEE PDF (scan) | cloned |
 | Indirect Point Cloud Registration: Aligning Distance … | available | `Jarrome/IFR` | arXiv (by hand) | cloned |
 | LOCUS 2.0: Robust and Computationally Efficient Lidar … | available | `NeBula-Autonomy/LOCUS` | GitHub search (checked by hand) | cloned |
 | Lidar With Velocity: Correcting Moving Objects Point Cloud … | available | `ISEE-Technology/lidar-with-velocity` | arXiv (scan) | cloned |
@@ -207,7 +216,11 @@ from the papers whose abstract mentions code.
 | Minimum-Time Quadrotor Waypoint Flight in Cluttered … | available | `uzh-rpg/sb_min_time_quadrotor_planning` | GitHub search (checked by hand) | cloned |
 | MotionBenchMaker: A Tool to Generate and Benchmark Motion … | available | `KavrakiLab/motion_bench_maker` | arXiv (by hand) | cloned |
 | Open Simulation Environment for Learning and Practice of … | available | `surgical-robotics-ai/surgical_robotics_challenge` | GitHub search (checked by hand) | cloned |
+| Optimal Task-Space Tracking With Minimum Manipulator … | available | `ZJUTongYang/minReconfigTaskSpaceTracking` | IEEE PDF (scan) | cloned |
+| Passive Inverse Dynamics Control Using a Global Energy … | available | `NoelieRamuzat/talos-torque-control` | IEEE PDF (scan) | cloned |
+| Point Cloud Registration Leveraging Structural Regularity … | available | `liu-jc18/StructRegistration` | IEEE PDF (scan) | cloned |
 | REGRAD: A Large-Scale Relational Grasp Dataset for Safe … | available | `poisonwine/REGRAD` | arXiv (scan) | cloned |
+| Real-Time Dynamics of Concentric Tube Robots With … | available | `smhadisadati/TMTDyn` | IEEE PDF (scan) | cloned |
 | Safe-Control-Gym: A Unified Benchmark Suite for Safe … | available | `utiasDSL/safe-control-gym` | arXiv (scan) | cloned |
 | TACTO: A Fast, Flexible, and Open-Source Simulator for … | available | `facebookresearch/tacto` | arXiv (scan) | cloned |
 | UFOExplorer: Fast and Scalable Sampling-Based Exploration … | available | `UnknownFreeOccupied/UFOExplorer` | GitHub search (checked by hand) | cloned |

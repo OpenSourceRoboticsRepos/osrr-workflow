@@ -66,6 +66,7 @@ reviewed by hand.
   versions are separate repositories); vilib and SBPL-Cruz/perception set to `optional`
   (a ROS node or robot interface on top of code that runs without ROS); JRMOT_ROS and
   perception set to ROS 1 (catkin packages; the READMEs just say "ROS").
+- **IEEE PDF links (2026-12-07, `ROS_MANUAL`):** `CenekAlbl/mvus` set to `no` for ROS: the README's "kinetic energy" (a regularization) matched ROS Kinetic.
 
 ## Results (November 2026)
 
@@ -134,16 +135,16 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 5 (arXiv 5, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 13 (arXiv 5, IEEE PDF 8) |
 | `available` papers with a link from the GitHub search | 4 |
 | `promised` papers with a link from a PDF / the GitHub search | 1 / 3 |
 | `page_code` papers (code only on the project page) | 5 (5 cloned) |
-| `available` papers with a repository link now (all sources) | 38 of 48 |
-| … cloned and inspected | 38 |
+| `available` papers with a repository link now (all sources) | 46 of 48 |
+| … cloned and inspected | 46 |
 | … linked, not cloned | 0 |
 | … repository not found | 0 |
-| Cloned `available` repositories with Docker in the README | 2 of 38 |
-| … that need ROS (README) | 7 of 38 |
+| Cloned `available` repositories with Docker in the README | 2 of 46 |
+| … that need ROS (README) | 8 of 46 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
@@ -152,8 +153,16 @@ from the papers whose abstract mentions code.
 | Crop Height and Plot Estimation for Phenotyping from … | available | `hsd1121/PointCloudProcessing` | arXiv (scan) | cloned |
 | DR-SPAAM: A Spatial-Attention and Auto-regressive Model … | available | `RWTHVision/2D_lidar_person_detection` | GitHub search (checked by hand) | cloned |
 | DeepURL: Deep Pose Estimation Framework for Underwater … | available | `joshi-bharat/deep_underwater_localization` | arXiv (scan) | cloned |
+| End-to-end Autonomous Driving Perception with Sequential … | available | `cjy1992/detect-loc-map` | IEEE PDF (scan) | cloned |
 | HouseExpo: A Large-scale 2D Indoor Layout Dataset for … | available | `TeaganLi/HouseExpo` | arXiv (scan) | cloned |
+| LAVAPilot: Lightweight UAV Trajectory Planner with … | available | `AdelaideAuto-IDLab/TrackerBots` | IEEE PDF (scan) | cloned |
+| ROSflight: A Lean Open-Source Research Autopilot | available | `rosflight/rosflight` | IEEE PDF (scan) | cloned |
+| Reconstruction of 3D flight trajectories from ad-hoc … | available | `CenekAlbl/mvus` | IEEE PDF (scan) | cloned |
+| Robust Ego and Object 6-DoF Motion Estimation and Tracking | available | `halajun/multimot_track` | IEEE PDF (scan) | cloned |
+| Soft Tissue Simulation Environment to Learn Manipulation … | available | `https://gitlab.com/altairLab/unityflexml` | IEEE PDF (scan) | cloned |
 | The Pluggable Distributed Resource Allocator (PDRA): a … | available | `nasa/mosaic` | arXiv (scan) | cloned |
+| The VCU-RVI Benchmark: Evaluating Visual Inertial Odometry … | available | `rising-turtle/VCU_RVI_Benchmark` | IEEE PDF (scan) | cloned |
+| Traffic Control Gesture Recognition for Autonomous Vehicles | available | `againerju/tcg_recognition` | IEEE PDF (scan) | cloned |
 | UWB-based System for UAV Localization in GNSS-Denied … | available | `TIERS/uwb-drone-dataset` | GitHub search (checked by hand) | cloned |
 | robo-gym – An Open Source Toolkit for Distributed Deep … | available | `jr-robotics/robo-gym` | arXiv (by hand) | cloned |
 | Cloth Region Segmentation for Robust Grasp Selection | page_code | `thomasweng15/cloth-segmentation` | project page (checked by hand) | cloned |

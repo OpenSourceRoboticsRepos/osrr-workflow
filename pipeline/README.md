@@ -129,6 +129,11 @@ this section).
 - **Docker (step 5):** a container file counts as the repository's own (`own_docker`) at the
   root or in a top-level folder whose name contains `docker` (`docker/`, `seq_docker/`),
   `.devcontainer/` or `.github/`.
+- **Only the clone's own files are read (steps 5–7, since 2026-12-07):** files git does not track
+  and submodule folders are skipped (`common.walk_files`). The separate Replication project writes a
+  `Dockerfile`, `docker/` and `CLAUDE.md` into the clones it runs and initializes submodules, which
+  `clone.sh` never fetches; without this rule a rerun counted 285 repositories as having their own
+  Docker files. `summarize.py` skips them too when it looks for code files.
 - **ROS (step 6):** `catkin` also matches `catkin_make` and `catkin_tools` but not
   `catkin_pkg`; "ROS 2" must be on one line, so a "ROS" heading followed by a numbered list
   item doesn't count as ROS 2; negated mentions ("without ROS", "do not need … ROS",
@@ -182,9 +187,10 @@ limit was cut (`DafaRen__Learning_Bifunctional_…_Goal-oriente`). `promised` an
 repositories were not copied. `../forks.tsv` (source, fork_url, kind) lists the 2,944 copies (2026-12-04; 3,018 on 2026-12-06, after
 the T-RO repositories: 70 forks and 4 mirrors of openly licensed Bitbucket and GitLab projects, the
 empty `DLR-RM/PK-ROKED` not copied; 3,039 after the RAM repositories: 20 forks and the mirror of the
-MIT-licensed RWTH GitLab project `quanser-vision/furuta-pixel-to-torque-control`);
+MIT-licensed RWTH GitLab project `quanser-vision/furuta-pixel-to-torque-control`; 3,146 on 2026-12-07, after
+107 forks of the repositories found in the IEEE PDFs; the new ones on other hosts are not mirrored yet);
 it was made from the organization's repository list, matching each name to its source, and
-step 8 (`add_forks.py`) fills `fork_url` from it for 2,973 papers. Repositories added later (for example from the
+step 8 (`add_forks.py`) fills `fork_url` from it for 3,191 papers (2026-12-07). Repositories added later (for example from the
 papers' PDFs) are forked the same way, one at a time, and added to `../forks.tsv`. The scripts and logs are
 in `../../OSRR_fork_work/` (`run_forks.py`, `fork_log.tsv`); GitHub's limit on new
 repositories (about one every 12 seconds, with long pauses after bursts) made the run take

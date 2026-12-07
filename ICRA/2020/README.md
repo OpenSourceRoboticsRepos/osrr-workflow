@@ -78,6 +78,7 @@ reviewed by hand.
   (`tu-chemnitz.de`, a zip file), and DF-VO, whose abstract says "available at here: DF-VO"
   with the link lost.
 - **Docker and ROS (`ROS_MANUAL` in `curation.py`):** see the notes under the results.
+- **IEEE PDF links (2026-12-07, `URL_FIX`):** the SubT-Tunnel paper links `bitbucket.org/jgrogers/subt`, which no longer exists; it points to `jgrogers/subt_reference_datasets` (same owner, the dataset and code repository).
 
 ## Results (November 2026)
 
@@ -170,16 +171,16 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 11 (arXiv 10, IEEE PDF 1) |
+| `available` papers with a link from a PDF | 12 (arXiv 10, IEEE PDF 2) |
 | `available` papers with a link from the GitHub search | 3 |
-| `promised` papers with a link from a PDF / the GitHub search | 1 / 0 |
+| `promised` papers with a link from a PDF / the GitHub search | 2 / 0 |
 | `page_code` papers (code only on the project page) | 7 (7 cloned) |
-| `available` papers with a repository link now (all sources) | 30 of 38 |
-| … cloned and inspected | 29 |
+| `available` papers with a repository link now (all sources) | 31 of 38 |
+| … cloned and inspected | 30 |
 | … linked, not cloned | 0 |
 | … repository not found | 1 |
-| Cloned `available` repositories with Docker in the README | 2 of 29 |
-| … that need ROS (README) | 5 of 29 |
+| Cloned `available` repositories with Docker in the README | 3 of 30 |
+| … that need ROS (README) | 6 of 30 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
@@ -195,6 +196,7 @@ from the papers whose abstract mentions code.
 | Kimera: an Open-Source Library for Real-Time … | available | `MIT-SPARK/Kimera` | arXiv (scan) | cloned |
 | Loam livox: A fast, robust, high-precision LiDAR odometry … | available | `hku-mars/loam_livox` | GitHub search (checked by hand) | cloned |
 | OpenVINS: A Research Platform for Visual-Inertial Estimation | available | `rpng/open_vins` | GitHub search (checked by hand) | cloned |
+| Test Your SLAM! The SubT-Tunnel dataset and metric for … | available | `https://bitbucket.org/jgrogers/subt_reference_datasets` | IEEE PDF (scan) | cloned |
 | Visual Odometry Revisited: What Should Be Learnt? | available | `Huangying-Zhan/DF-VO` | arXiv (by hand) | cloned |
 | Visual Servoing-based Navigation for Monitoring Row-Crop … | available | `PRBonn/visual-crop-row-navigation` | arXiv (scan) | cloned |
 | 360SD-Net: 360° Stereo Depth Estimation with Learnable … | page_code | `albert100121/360SD-Net` | project page (checked by hand) | cloned |
@@ -204,6 +206,7 @@ from the papers whose abstract mentions code.
 | Learning Rope Manipulation Policies Using Dense Object … | page_code | `priyasundaresan/rope-rendering` | project page (checked by hand) | cloned |
 | MulRan: Multimodal Range Dataset for Urban Place Recognition | page_code | `irapkaist/file_player_mulran` | project page (checked by hand) | cloned |
 | OpenLORIS-Object: A Robotic Vision Dataset and Benchmark … | page_code | `lifelong-robotic-vision/OpenLORIS-Object` | project page (checked by hand) | cloned |
+| Natural Scene Facial Expression Recognition with Dimension … | promised | `hsh41/Dimension-Reduction-Network` | IEEE PDF (scan) | cloned |
 | Robust Real-time UAV Replanning Using Guided … | promised | `HKUST-Aerial-Robotics/Fast-Planner` | arXiv (by hand) | cloned |
 
 ## Files

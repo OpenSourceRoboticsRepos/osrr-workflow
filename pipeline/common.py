@@ -1,6 +1,6 @@
 """Shared helpers. Every pipeline script runs from a conference folder (e.g. ICRA/2025) that holds
 the IEEE Xplore exports and a curation.py with that conference's hand-reviewed lists."""
-import os, re, runpy, sys
+import os, re, runpy, subprocess, sys
 from urllib.parse import unquote
 
 PREFIX = '_'.join(os.path.normpath(os.getcwd()).split(os.sep)[-2:])  # ICRA/2025 -> ICRA_2025
@@ -38,11 +38,25 @@ def readme_text(d):
     # URL-decoded too, so badge URLs such as 'ROS%202-Humble' read as 'ROS 2-Humble'
     return None if not rs else ' '.join(unquote(open(os.path.join(base, f), errors='ignore').read()) for f in rs)
 
+def untracked(base):
+    """Paths git does not track in a clone: files added after cloning, such as the Dockerfile, docker/
+    and CLAUDE.md that the separate Replication project writes into the clones (since 2026-12-06)."""
+    try:
+        out = subprocess.run(['git', '-C', base, 'ls-files', '--others', '-z'], capture_output=True, text=True, timeout=120)
+    except subprocess.TimeoutExpired:
+        return set()
+    return set(out.stdout.split('\0')) - {''} if out.returncode == 0 else set()
+
 def walk_files(d):
-    """(relative path, absolute path) of every file in a repo, skipping .git."""
+    """(relative path, absolute path) of every file in a repo, skipping .git, submodules and files git
+    does not track (added after cloning, see untracked), so that only the files of the clone count."""
     base = os.path.join(REPOS, d)
+    skip = untracked(base)
     for root, dirs, files in os.walk(base):
-        dirs[:] = [x for x in dirs if x != '.git']
+        # submodules are not fetched by clone.sh; skip any initialized later (a folder holding its own .git)
+        dirs[:] = [x for x in dirs if x != '.git' and not os.path.exists(os.path.join(root, x, '.git'))]
         for f in files:
             p = os.path.join(root, f)
-            yield os.path.relpath(p, base), p
+            rel = os.path.relpath(p, base)
+            if rel not in skip:
+                yield rel, p

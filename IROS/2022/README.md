@@ -84,6 +84,7 @@ reviewed by hand.
   `unbiased_aic`. Three don't exist: `MAPS-Lab/OdomBeyondVision`,
   `PKU-MARL/Model-Based-MARL` and `yangyu-cuhk/PGV-CL`.
 - **Docker and ROS (`ROS_MANUAL`):** see the notes under the results.
+- **IEEE PDF links (2026-12-07, `ROS_MANUAL`):** `semroco/giskardpy` set to `optional` for ROS: its ROS interfaces are in the separate `giskardpy_ros` repositories.
 
 ## Results (November 2026)
 
@@ -180,29 +181,36 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 4 (arXiv 4, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 11 (arXiv 4, IEEE PDF 7) |
 | `available` papers with a link from the GitHub search | 6 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 2 |
 | `page_code` papers (code only on the project page) | 10 (10 cloned) |
-| `available` papers with a repository link now (all sources) | 100 of 117 |
-| … cloned and inspected | 97 |
+| `available` papers with a repository link now (all sources) | 107 of 117 |
+| … cloned and inspected | 104 |
 | … linked, not cloned | 0 |
 | … repository not found | 3 |
-| Cloned `available` repositories with Docker in the README | 8 of 97 |
-| … that need ROS (README) | 19 of 97 |
+| Cloned `available` repositories with Docker in the README | 9 of 104 |
+| … that need ROS (README) | 22 of 104 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
 | Accurate Vision-based Flight with Fixed-Wing Drones | available | `lis-epfl/lis-vision-flight` | GitHub search (checked by hand) | cloned |
+| Active SLAM in 3D deformable environments | available | `MengyaXu/activeSLAM-in-deformable-environments` | IEEE PDF (scan) | cloned |
+| An open-source motion planning framework for mobile … | available | `semroco/giskardpy` | IEEE PDF (scan) | cloned |
+| Containerization and Orchestration of Software for … | available | `FrancescoL96/k3s` | IEEE PDF (scan) | cloned |
 | DGBench: An Open-Source, Reproducible Benchmark for … | available | `BenBurgessLimerick/DGBench` | arXiv (scan) | cloned |
 | DeltaZ: An Accessible Compliant Delta Robot Manipulator … | available | `ZoomLabCMU/DeltaZ` | arXiv (scan) | cloned |
 | EVOPS Benchmark: Evaluation of Plane Segmentation from … | available | `MobileRoboticsSkoltech/3D-plane-segmentation` | arXiv (scan) | cloned |
 | Elevation State-Space: Surfel-Based Navigation in Uneven … | available | `NMBURobotics/vox_nav` | GitHub search (checked by hand) | cloned |
 | FSM: Correspondenceless scan-matching of panoramic 2D … | available | `fourier-scan-matcher/fsm-lidar-odometry` | GitHub search (checked by hand) | cloned |
+| Gazebo Fluids: SPH-based simulation of fluid interaction … | available | `https://bitbucket.org/hbpneurorobotics/splishsplash` | IEEE PDF (scan) | cloned |
 | Geometric Savitzky-Golay Filtering of Noisy Rotations on … | available | `elegracer/savitzky-golay-filtering-on-so3` | GitHub search (checked by hand) | cloned |
+| Gravity-constrained point cloud registration | available | `ethz-asl/libpointmatcher` | IEEE PDF (scan) | cloned |
 | MD-SLAM: Multi-cue Direct SLAM | available | `rvp-group/mdslam` | GitHub search (checked by hand) | cloned |
 | NDD: A 3D Point Cloud Descriptor Based on Normal … | available | `zhouruihao1001/NDD` | arXiv (scan) | cloned |
 | Newton-PnP: Real-time Visual Navigation for Autonomous … | available | `rbdlabhaifa/Newton-PnP` | GitHub search (checked by hand) | cloned |
+| Towards High-Definition Maps: a Framework Leveraging … | available | `https://gitlab.com/fgi_nls/public/hd-map` | IEEE PDF (scan) | cloned |
+| UWRange: An Open ROS Framework for Simulating Acoustic … | available | `HippoCampusRobotics/UWRange_acoustic_simulator` | IEEE PDF (scan) | cloned |
 | A Deep-Learning-based System for Indoor Active Cleaning | page_code | `gaussianopensource/dl_active_cleaning` | project page (checked by hand) | cloned |
 | Active Exploration for Robotic Manipulation | page_code | `TimSchneider42/aerm` | project page (checked by hand) | cloned |
 | Controlling the Cascade: Kinematic Planning for N-ball … | page_code | `kploeger/controlling_the_cascade_iros2022_presentation` | project page (checked by hand) | cloned |

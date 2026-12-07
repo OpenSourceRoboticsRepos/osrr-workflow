@@ -163,16 +163,16 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 4 (arXiv 4, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 5 (arXiv 4, IEEE PDF 1) |
 | `available` papers with a link from the GitHub search | 7 |
 | `promised` papers with a link from a PDF / the GitHub search | 1 / 0 |
 | `page_code` papers (code only on the project page) | 3 (3 cloned) |
-| `available` papers with a repository link now (all sources) | 39 of 40 |
-| … cloned and inspected | 38 |
+| `available` papers with a repository link now (all sources) | 40 of 40 |
+| … cloned and inspected | 39 |
 | … linked, not cloned | 0 |
 | … repository not found | 1 |
-| Cloned `available` repositories with Docker in the README | 2 of 38 |
-| … that need ROS (README) | 6 of 38 |
+| Cloned `available` repositories with Docker in the README | 2 of 39 |
+| … that need ROS (README) | 6 of 39 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
@@ -180,6 +180,7 @@ from the papers whose abstract mentions code.
 | Benchmark for Human-to-Robot Handovers of Unseen … | available | `CORSMAL/Benchmark` | GitHub search (checked by hand) | cloned |
 | Benchmarking In-Hand Manipulation | available | `balakumar-s/bih_dataset` | arXiv (by hand) | cloned |
 | Deep Reinforcement Learning for Tactile Robotics: Learning … | available | `ac-93/braille_RL` | arXiv (scan) | cloned |
+| Efficient Spatial-Temporal Normalization of SAE … | available | `eleboss/chain` | IEEE PDF (scan) | cloned |
 | Invariant Transform Experience Replay: Data Augmentation … | available | `huangjiancong1/gym_baxter` | arXiv (scan) | cloned |
 | LiPMatch: LiDAR Point Cloud Plane Based Loop-Closure | available | `ahandsomeperson/LiPMatch` | GitHub search (checked by hand) | cloned |
 | Localization of Ionizing Radiation Sources by Cooperating … | available | `rospix/rospix3` | GitHub search (checked by hand) | cloned |

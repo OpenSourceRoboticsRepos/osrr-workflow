@@ -119,22 +119,24 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 1 (arXiv 1, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 3 (arXiv 1, IEEE PDF 2) |
 | `available` papers with a link from the GitHub search | 3 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 0 |
 | `page_code` papers (code only on the project page) | 0 (0 cloned) |
-| `available` papers with a repository link now (all sources) | 5 of 15 |
-| … cloned and inspected | 5 |
+| `available` papers with a repository link now (all sources) | 7 of 15 |
+| … cloned and inspected | 7 |
 | … linked, not cloned | 0 |
 | … repository not found | 0 |
-| Cloned `available` repositories with Docker in the README | 0 of 5 |
-| … that need ROS (README) | 3 of 5 |
+| Cloned `available` repositories with Docker in the README | 0 of 7 |
+| … that need ROS (README) | 5 of 7 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
+| An online multi-robot SLAM system for 3D LiDARs | available | `ethz-asl/segmatch` | IEEE PDF (scan) | cloned |
 | RGBD-based robot localization in sewer networks | available | `robotics-upo/siar_packages` | GitHub search (checked by hand) | cloned |
 | RGBDTAM: A cost-effective and accurate RGB-D tracking and … | available | `alejocb/rgbdtam` | arXiv (scan) | cloned |
 | Robust initialization of monocular visual-inertial … | available | `HKUST-Aerial-Robotics/VINS-Mobile` | GitHub search (checked by hand) | cloned |
+| Robust multiple object tracking in RGB-D camera networks | available | `OpenPTrack/open_ptrack` | IEEE PDF (scan) | cloned |
 | Voxblox: Incremental 3D Euclidean Signed Distance Fields … | available | `ethz-asl/voxblox` | GitHub search (checked by hand) | cloned |
 
 ## Files

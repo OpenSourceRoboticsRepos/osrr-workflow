@@ -187,22 +187,24 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 20 (arXiv 20, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 28 (arXiv 20, IEEE PDF 8) |
 | `available` papers with a link from the GitHub search | 14 |
 | `promised` papers with a link from a PDF / the GitHub search | 7 / 6 |
 | `page_code` papers (code only on the project page) | 56 (56 cloned) |
-| `available` papers with a repository link now (all sources) | 198 of 221 |
-| … cloned and inspected | 192 |
+| `available` papers with a repository link now (all sources) | 206 of 221 |
+| … cloned and inspected | 199 |
 | … linked, not cloned | 0 |
-| … repository not found | 4 |
-| Cloned `available` repositories with Docker in the README | 13 of 191 |
-| … that need ROS (README) | 28 of 191 |
+| … repository not found | 5 |
+| Cloned `available` repositories with Docker in the README | 14 of 198 |
+| … that need ROS (README) | 32 of 198 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
+| A Trajectory-based Flight Assistive System for Novice … | available | `ZJU-FAST-Lab/Assistive-Racing` | IEEE PDF (scan) | cloned |
 | A Two-step Nonlinear Factor Sparsification for Scalable … | available | `lewisjiang/ops` | GitHub search (checked by hand) | cloned |
 | AMSwarmX: Safe Swarm Coordination in CompleX Environments … | available | `utiasDSL/AMSwarmX` | arXiv (scan) | cloned |
 | An Efficient Solution to the 2D Visibility Problem in … | available | `IbrahimSquared/visibility-heuristic-path-planner` | arXiv (by hand) | cloned |
+| An Open-Source Solution for Fast and Accurate Underwater … | available | `constructor-robotics/underwaterSLAM_2D_lowCost` | IEEE PDF (scan) | cloned |
 | AutoTAMP: Autoregressive Task and Motion Planning with … | available | `yongchao98/AutoTAMP` | arXiv (by hand) | cloned |
 | Benchmarking Classical and Learning-Based Multibeam Point … | available | `luxiya01/mbes-registration-data` | GitHub search (checked by hand) | cloned |
 | Colmap-PCD: An Open-source Tool for Fine Image-to-point … | available | `XiaoBaiiiiii/colmap-pcd` | arXiv (scan) | cloned |
@@ -218,19 +220,25 @@ from the papers whose abstract mentions code.
 | InteRACT: Transformer Models for Human Intent Prediction … | available | `portal-cornell/interact` | arXiv (by hand) | cloned |
 | Learning Emergent Gaits with Decentralized Phase … | available | `mit-biomimetics/ORCAgym` | GitHub search (checked by hand) | cloned |
 | MateRobot: Material Recognition in Wearable Robotics for … | available | `JunweiZheng93/MATERobot` | arXiv (by hand) | cloned |
+| N-MPC for Deep Neural Network-Based Collision Avoidance … | available | `ntnu-arl/colpred_nmpc` | IEEE PDF (scan) | cloned |
+| Online Trajectory Deformation and Tracking for … | available | `jiangpin-legend/T-TDT` | IEEE PDF (scan) | **not found** |
 | OpenAnnotate3D: Open-Vocabulary Auto-Labeling System for … | available | `Fudan-ProjectTitan/OpenAnnotate3D` | arXiv (scan) | cloned |
+| Optimal Task Allocation for Heterogeneous Multi-robot … | available | `multirobot-use/task_planner` | IEEE PDF (scan) | cloned |
 | PCB-RandNet: Rethinking Random Sampling for LiDAR Semantic … | available | `huixiancheng/PCB-RandNet` | arXiv (scan) | cloned |
 | Probabilistic 3D Multi-Object Cooperative Tracking for … | available | `eddyhkchiu/DMSTrack` | arXiv (scan) | cloned |
 | Quadcopter Trajectory Time Minimization and Robust … | available | `Zhefan-Xu/CERLAB-UAV-Autonomy` | GitHub search (checked by hand) | cloned |
 | RB5 Low-Cost Explorer: Implementing Autonomous Long-Term … | available | `adamseew/rb5` | GitHub search (checked by hand) | cloned |
 | RIC: Rotate-Inpaint-Complete for Generalizable Scene … | available | `submagr/RIC` | GitHub search (checked by hand) | cloned |
 | Risk-aware Control for Robots with Non-Gaussian Belief … | available | `mattivahs/pfcbf_ros2` | arXiv (by hand) | cloned |
+| RobotPerf: An Open-Source, Vendor-Agnostic, Benchmarking … | available | `robotperf/benchmarks` | IEEE PDF (scan) | cloned |
 | SPOTS: Stable Placement of Objects with Reasoning in … | available | `joonhyung-lee/spots` | GitHub search (checked by hand) | cloned |
 | STARK: A Unified Framework for Strongly Coupled Simulation … | available | `InteractiveComputerGraphics/stark` | GitHub search (checked by hand) | cloned |
 | Scalable Multi-Robot Collaboration with Large Language … | available | `yongchao98/multi-agent-framework` | arXiv (by hand) | cloned |
+| Semantically Guided Feature Matching for Visual SLAM | available | `oguzhanilter/Semantically-Guided-Feature-Matching-for-Visual-SLAM` | IEEE PDF (scan) | cloned |
 | Statler: State-Maintaining Language Models for Embodied … | available | `ripl/statler` | arXiv (scan) | cloned |
 | The New Dexterity Modular, Dexterous, Anthropomorphic, … | available | `newdexterity/Open-Biomanual-Manipulation-System` | GitHub search (checked by hand) | cloned |
 | Tree-based Representation of Locally Shortest Paths for 2D … | available | `ZJUTongYang/raystar` | GitHub search (checked by hand) | cloned |
+| Uncertainty-aware Reinforcement Learning for Autonomous … | available | `OscarHuangWind/Learning-from-Intervention` | IEEE PDF (scan) | cloned |
 | Uncertainty-aware hybrid paradigm of nonlinear MPC and … | available | `FARAZLOTFI/offroad_autonomous_navigation` | arXiv (by hand) | cloned |
 | Waverider: Leveraging Hierarchical, Multi-Resolution Maps … | available | `ethz-asl/waverider` | GitHub search (checked by hand) | cloned |
 | nvblox: GPU-Accelerated Incremental Signed Distance Field … | available | `nvidia-isaac/nvblox` | arXiv (scan) | cloned |

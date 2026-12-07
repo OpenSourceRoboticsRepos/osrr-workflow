@@ -1,0 +1,6 @@
+doi,code_url,candidates,websites,context,pdf,matched_by
+10.1109/ICRA.2016.7487305,https://github.com/colincsl/LCTM,https://github.com/colincsl/LCTM,,within each action. Tao et al. [15] propose a Markov Semi-Markov model for joint segmentation and action classification. Their actions are modeled using the 1 https://github.com/colincsl/LCTM mean of features within a segment and do not capture how t,pdfs/7487305.pdf,title
+10.1109/ICRA.2016.7487653,,,,,pdfs/7487653.pdf,title
+10.1109/ICRA.2016.7487286,https://github.com/ygling2008/dense_new,https://github.com/ygling2008/dense_new,,the convergence property during aggressive motions. We release our code as open-source ROS packages with relevant video demonstrations. There are available at: https://github.com/ygling2008/dense_new. The estimator of our proposed system is an extension of our,pdfs/7487286.pdf,title
+10.1109/ICRA.2016.7487511,,,,,pdfs/7487511.pdf,title
+10.1109/ICRA.2016.7487271,,,,,pdfs/7487271.pdf,title

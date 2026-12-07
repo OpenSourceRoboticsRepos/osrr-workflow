@@ -7,13 +7,18 @@ doi,code_url,candidates,websites,context,pdf,matched_by
 10.1109/ICRA40945.2020.9196885,https://github.com/MIT-SPARK/Kimera,https://github.com/MIT-SPARK/Kimera,,"(e.g., VIO, SLAM, 3D reconstruction, segmentation) to benchmark and prototype their own efforts without having to start from scratch. S UPPLEMENTARY M ATERIAL https://github.com/MIT-SPARK/Kimera https://www.youtube.com/watch?v=-5XxXRABXJs A. Rosinol, M.",pdfs/9196885_arXiv.pdf,"file name, arXiv 1910.02490v3"
 10.1109/ICRA40945.2020.9196934,https://github.com/SaschaHornauer/Batvision,https://github.com/SaschaHornauer/Batvision,,"the best of our knowledge, our BatVision is the first work that generates scene depth maps from binaural sound only. Our code, model, and data are available at https://github.com/SaschaHornauer/Batvision. II. R ELATED W ORKS Biosonar Imaging and Echolocation. Insp",pdfs/9196934_arXiv.pdf,"file name, arXiv 1912.07011v3"
 10.1109/ICRA40945.2020.9196996,https://github.com/HKUST-Aerial-Robotics/Fast-Planner,https://github.com/HKUST-Aerial-Robotics/Fast-Planner https://github.com/HKUST-Aerial-Robotics/TopoTraj,,"Set by hand 2026-12-01: ""The open-source code will be released at https://github.com/HKUST-Aerial-Robotics/Fast-Planner and .../TopoTraj""; Fast-Planner holds the method. (scan's pick: https://github.com/HKUST-Aerial-Robotics/Fast-Planner)",pdfs/9196996_arXiv.pdf,"file name, arXiv 1912.12644v2"
-10.1109/ICRA40945.2020.9197044,,,,,pdfs/9197044_arXiv.pdf,"file name, arXiv 2001.08960v1"
-10.1109/ICRA40945.2020.9197053,,,,,pdfs/9197053_arXiv.pdf,"file name, arXiv 2003.11766v1"
 10.1109/ICRA40945.2020.9197114,https://github.com/PRBonn/visual-crop-row-navigation,https://github.com/PRBonn/visual-crop-row-navigation,,"-defined parameters. Note that the source code of our approach, the data from the real-world experiments as well as the simulated environment are available at: http://github.com/PRBonn/visual-crop-row-navigation. Fig. 2: Scheme for navigation in a crop field: the robot",pdfs/9197114_arXiv.pdf,"file name, arXiv 1909.12754v1"
-10.1109/ICRA40945.2020.9197155,,,,,pdfs/9197155_arXiv.pdf,"file name, arXiv 1912.12101v1"
 10.1109/ICRA40945.2020.9197302,https://github.com/HKUST-Aerial-Robotics/eudm_planner,https://github.com/HKUST-Aerial-Robotics/eudm_planner,,Set by hand 2026-12-01: linked only through a hyperlink in the PDF. (scan's pick: https://github.com/HKUST-Aerial-Robotics/eudm_planner),pdfs/9197302_arXiv.pdf,"file name, arXiv 2003.02746v1"
-10.1109/ICRA40945.2020.9197320,,,,,pdfs/9197320_arXiv.pdf,"file name, arXiv 1909.12908v2"
-10.1109/ICRA40945.2020.9197324,,,https://sites.google.com/view/motion2vec,,pdfs/9197324_arXiv.pdf,"file name, arXiv 2006.00545v1"
 10.1109/ICRA40945.2020.9197374,https://github.com/Huangying-Zhan/DF-VO,,,"Set by hand 2026-12-01: ""Code is available at here: DF-VO"", a hyperlink in the PDF. (scan's pick: https://github.com/Huangying-Zhan/DF-VO)",pdfs/9197374_arXiv.pdf,"file name, arXiv 1909.09803v4"
 10.1109/ICRA40945.2020.9197411,https://github.com/Healthcare-Robotics/assistive-gym,https://github.com/Healthcare-Robotics/assistive-gym,,"Stanford University, Stanford, CA., USA. Ariel Kapusta is with Enway GmbH, Berlin, Germany. Zackory Erickson is the corresponding author zackory@gatech.edu. 1 https://github.com/Healthcare-Robotics/assistive-gym Fig. 1. Four collaborative robots in Assistive Gym providi",pdfs/9197411_arXiv.pdf,"file name, arXiv 1910.04700v1"
-10.1109/ICRA40945.2020.9197465,,,,,pdfs/9197465_arXiv.pdf,"file name, arXiv 1911.01562v1"
+10.1109/ICRA40945.2020.9197518,,,https://sites.google.com/view/cleargrasp1,,pdfs/9197518.pdf,title
+10.1109/ICRA40945.2020.9197156,https://bitbucket.org/jgrogers/subt,https://bitbucket.org/jgrogers/subt,,in addition to visible light. 3 Instructions for downloading the SubT-Tunnel dataset and the supporting code repository described in this paper can be found at https://bitbucket.org/jgrogers/subt reference datasets 956 Authorized licensed use limited to:,pdfs/9197156.pdf,title
+10.1109/ICRA40945.2020.9197465,,,,,pdfs/9197465.pdf,title
+10.1109/ICRA40945.2020.9197155,,,,,pdfs/9197155.pdf,title
+10.1109/ICRA40945.2020.9197320,,,,,pdfs/9197320.pdf,title
+10.1109/ICRA40945.2020.9197053,,,,,pdfs/9197053.pdf,title
+10.1109/ICRA40945.2020.9197324,,,https://sites.google.com/view/motion2vec,,pdfs/9197324.pdf,title
+10.1109/ICRA40945.2020.9197044,,,,,pdfs/9197044.pdf,title
+10.1109/ICRA40945.2020.9197573,,,,,pdfs/9197573.pdf,title
+10.1109/ICRA40945.2020.9197514,,,,,pdfs/9197514.pdf,title
+10.1109/ICRA40945.2020.9197547,https://github.com/hsh41/Dimension-Reduction-Network,https://github.com/hsh41/Dimension-Reduction-Network,,"Beijing, China. {qingyi.gu}@ia.ac.cn 2 The authors are with the School of Artificial Intelligence, University of Chinese Academy of Sciences, Beijing, China 3 https://github.com/hsh41/Dimension-Reduction-Network 978-1-7281-7395-5/20/$31.00 ©2020 IEEE 987 Authorized li",pdfs/9197547.pdf,title

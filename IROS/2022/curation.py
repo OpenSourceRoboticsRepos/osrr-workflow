@@ -40,6 +40,7 @@ DOCKER_MANUAL = {
 
 # Repo folder -> readme_ros, from a manual review of every README matching ROS.
 ROS_MANUAL = {
+    'semroco__giskardpy': 'optional',  # ROS interfaces are in the separate giskardpy_ros repositories (PDF link, 2026-12-07)
     'CMURoboTouch__Taxim': 'data',  # optional ROS usb-cam driver only to collect tactile images
     'versatran01__dso': 'no',  # "to use DSO interactively without ROS"
     'url-kaist__patchwork-plusplus': 'optional',  # C++/Python library; ROS 2 is one of three example front ends

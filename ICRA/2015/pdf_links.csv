@@ -8,3 +8,5 @@ doi,code_url,candidates,websites,context,pdf,matched_by
 10.1109/ICRA.2015.7140074,,,,,pdfs/7140074.pdf,file name
 10.1109/ICRA.2015.7140101,,,,,pdfs/7140101.pdf,file name
 10.1109/ICRA.2015.7140009,,https://github.com/GerhardR/kfusion,,"hyperlink in the PDF (page 8), not in its text; the only repository in the PDF",pdfs/7140009_arXiv.pdf,"file name, arXiv 1410.2167v2"
+10.1109/ICRA.2015.7140072,,,,,pdfs/7140072.pdf,title
+10.1109/ICRA.2015.7139701,,,,,pdfs/7139701.pdf,title

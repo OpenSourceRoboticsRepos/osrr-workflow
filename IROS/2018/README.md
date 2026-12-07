@@ -117,16 +117,16 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 3 (arXiv 3, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 11 (arXiv 3, IEEE PDF 8) |
 | `available` papers with a link from the GitHub search | 10 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 0 |
 | `page_code` papers (code only on the project page) | 0 (0 cloned) |
-| `available` papers with a repository link now (all sources) | 21 of 33 |
-| … cloned and inspected | 20 |
+| `available` papers with a repository link now (all sources) | 29 of 33 |
+| … cloned and inspected | 28 |
 | … linked, not cloned | 0 |
 | … repository not found | 1 |
-| Cloned `available` repositories with Docker in the README | 2 of 20 |
-| … that need ROS (README) | 4 of 20 |
+| Cloned `available` repositories with Docker in the README | 3 of 28 |
+| … that need ROS (README) | 9 of 28 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
@@ -135,14 +135,22 @@ from the papers whose abstract mentions code.
 | Adaptive Baseline Monocular Dense Mapping with Inter-Frame … | available | `HKUST-Aerial-Robotics/Pinhole-Fisheye-Mapping` | GitHub search (checked by hand) | cloned |
 | CROC: Convex Resolution of Centroidal Dynamics … | available | `humanoid-path-planner/hpp-bezier-com-traj` | GitHub search (checked by hand) | cloned |
 | Cost Adaptation for Robust Decentralized Swarm Behaviour | available | `Breakend/SocraticSwarm` | GitHub search (checked by hand) | cloned |
+| HTC Vive: Analysis and Accuracy Improvement | available | `asymingt/deepdive` | IEEE PDF (scan) | cloned |
+| Hands and Faces, Fast: Mono-Camera User Detection Robust … | available | `AutonomyLab/autonomy_hri` | IEEE PDF (scan) | cloned |
 | Intelligent Robotic IoT System (IRIS)Testbed | available | `ANRGUSC/iris-testbed` | GitHub search (checked by hand) | cloned |
+| Interaction System Based on an Avatar Projected on a … | available | `DLMdevelopments/Hologram-pyramid` | IEEE PDF (scan) | cloned |
 | LIMO: Lidar-Monocular Visual Odometry | available | `johannesgraeter/limo` | arXiv (scan) | **not found** |
 | Minimax Iterative Dynamic Game: Application to Nonlinear … | available | `lakehanne/youbot` | arXiv (scan) | cloned |
 | Modular Sensor Fusion for Semantic Segmentation | available | `ethz-asl/modular_semantic_segmentation` | arXiv (scan) | cloned |
+| Move Base Flex A Highly Flexible Navigation Framework for … | available | `magazino/move_base_flex` | IEEE PDF (scan) | cloned |
 | Online Temporal Calibration for Monocular Visual-Inertial … | available | `HKUST-Aerial-Robotics/VINS-Mono` | GitHub search (checked by hand) | cloned |
 | OpenSeqSLAM2.0: An Open Source Toolbox for Visual Place … | available | `qcr/openseqslam2` | GitHub search (checked by hand) | cloned |
 | Optimal Time Allocation for Quadrotor Trajectory Generation | available | `HKUST-Aerial-Robotics/TimeOptimizer` | GitHub search (checked by hand) | cloned |
+| ROS Reality: A Virtual Reality Framework Using … | available | `h2r/ros_reality` | IEEE PDF (scan) | cloned |
+| Real-Time Segmentation with Appearance, Motion and Geometry | available | `MSiam/RTMotSeg_Geom` | IEEE PDF (scan) | cloned |
+| The HRC Model Set for Human-Robot Collaboration Research | available | `scazlab/human_robot_collaboration` | IEEE PDF (scan) | cloned |
 | Towards Automatic 3D Shape Instantiation for Deployed … | available | `SuzyZhou27/Equally-weighted-Focal-U-Net` | GitHub search (checked by hand) | cloned |
+| UNDERWORLDS: Cascading Situation Assessment for Robots | available | `underworlds-robot/underworlds` | IEEE PDF (scan) | cloned |
 
 ## Files
 

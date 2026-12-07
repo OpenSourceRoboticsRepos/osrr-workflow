@@ -114,22 +114,23 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 0 (arXiv 0, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 1 (arXiv 0, IEEE PDF 1) |
 | `available` papers with a link from the GitHub search | 3 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 0 |
 | `page_code` papers (code only on the project page) | 0 (0 cloned) |
-| `available` papers with a repository link now (all sources) | 4 of 7 |
-| … cloned and inspected | 4 |
+| `available` papers with a repository link now (all sources) | 5 of 7 |
+| … cloned and inspected | 5 |
 | … linked, not cloned | 0 |
 | … repository not found | 0 |
-| Cloned `available` repositories with Docker in the README | 0 of 4 |
-| … that need ROS (README) | 0 of 4 |
+| Cloned `available` repositories with Docker in the README | 0 of 5 |
+| … that need ROS (README) | 0 of 5 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
 | 3DHoPD: A Fast Low-Dimensional 3-D Descriptor | available | `saimanoj18/3DHoPD` | GitHub search (checked by hand) | cloned |
 | ARK: Augmented Reality for Kilobots | available | `DiODeProject/KilobotArena` | GitHub search (checked by hand) | cloned |
 | An Analytic Approach to Converting POE Parameters Into D–H … | available | `star2dust/Robotics-Toolbox` | GitHub search (checked by hand) | cloned |
+| Design and Adaptive Depth Control of a Micro Diving Agent | available | `JohannLange/ADA_AFFL` | IEEE PDF (scan) | cloned |
 
 ## Files
 

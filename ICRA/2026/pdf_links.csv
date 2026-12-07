@@ -1,13 +1,8 @@
 doi,code_url,candidates,websites,context,pdf,matched_by
 10.1109/ICRA57385.2026.11696827,https://github.com/UVA-DSA/telesurgery-qos-analysis,https://github.com/UVA-DSA/telesurgery-qos-analysis,,"inia, Charlottesville, VA 22093, USA {sus7sv,ydq9ag,ha4d}@virginia.edu The source code and dataset used for this paper are available in our GitHub repository: https://github.com/UVA-DSA/telesurgery-qos-analysis. 979-8-3315-8160-2/26/$31.00 ©2026 IEEE Network Quality of",pdfs/11696827.pdf,file name
-10.1109/ICRA57385.2026.11695850,,https://github.com/TimSchneider42/franky https://github.com/huggingface/lerobot,https://tactile-farm.github.io,"hyperlink in the PDF (page 9), not in its text",pdfs/11695850_arXiv.pdf,"file name, arXiv 2510.13324v1"
 10.1109/ICRA57385.2026.11695888,https://github.com/woodyhaki/laser-tag,https://github.com/woodyhaki/laser-tag,,"ejiang University, Hangzhou, China. 2 School of Engineering at Westlake University, Hangzhou, China. {likai,zhaoshiyu}@westlake.edu.cn 3 Code is at this link: https://github.com/woodyhaki/laser-tag Fig. 1: Illustration of the multi-robot laser tag game. Th",pdfs/11695888_arXiv.pdf,"file name, arXiv 2603.11980v1"
 10.1109/ICRA57385.2026.11695892,https://github.com/pitin-ev/YOPO,,https://mikigom.github.io/YOPO-project-page,Set by hand 2026-12-01: the project page named in the abstract or linked from the PDF links this repository.,pdfs/11695892_arXiv.pdf,"file name, arXiv 2508.14965v3"
-10.1109/ICRA57385.2026.11695899,,https://github.com/bitcraze/crazyflie-firmware https://github.com/Data-Science-in-Mechanical-Engineering/CrazyflieBrushJAX https://github.com/jax-ml/jax https://github.com/utiasDSL/crazyflow https://github.com/google/brax https://github.com/Data-Science-in-MechanicalEngineering/CrazyflieBrushJAX,,"hyperlink in the PDF (page 9), not in its text",pdfs/11695899_arXiv.pdf,"file name, arXiv 2603.05944v1"
-10.1109/ICRA57385.2026.11695932,,,https://sites.google.com/view/vitac-tracing,,pdfs/11695932_arXiv.pdf,"file name, arXiv 2603.18784v1"
 10.1109/ICRA57385.2026.11695934,https://github.com/clemgris/I-FailSense,,https://clemgris.github.io/I-FailSense,Set by hand 2026-12-01: the project page named in the abstract or linked from the PDF links this repository.,pdfs/11695934_arXiv.pdf,"file name, arXiv 2509.16072v3"
-10.1109/ICRA57385.2026.11695955,,,,,pdfs/11695955_arXiv.pdf,"file name, arXiv 2602.02831v1"
-10.1109/ICRA57385.2026.11695987,,,https://sites.google.com/view/mo-segman,,pdfs/11695987_arXiv.pdf,"file name, arXiv 2511.01476v1"
 10.1109/ICRA57385.2026.11695992,https://github.com/tadpo-algorithm/tadpo,https://github.com/tadpo-algorithm/tadpo,,"hyperlink in the PDF (page 1), not in its text; the only repository in the PDF",pdfs/11695992_arXiv.pdf,"file name, arXiv 2603.05995v2"
 10.1109/ICRA57385.2026.11696024,https://github.com/Hoshi-No-Ai/CMoE,,https://hoshi-no-ai.github.io/CMoE,Set by hand 2026-12-01: the project page named in the abstract or linked from the PDF links this repository.,pdfs/11696024_arXiv.pdf,"file name, arXiv 2603.03067v2"
 10.1109/ICRA57385.2026.11696032,https://github.com/DTU-PAS/clustvit,https://github.com/DTU-PAS/clustvit https://github.com/open-mmlab/mmsegmentation,,"re with the Department of Electrical and Photonics Engineering, DTU - Technical University of Denmark, Kgs. Lyngby, Denmark. {fabmo, ronjag, lanalpa}@dtu.dk 1 https://github.com/DTU-PAS/clustvit Fig. 1. Comparison of segmentation speed (img/s) across th",pdfs/11696032_arXiv.pdf,"file name, arXiv 2510.01948v2"
@@ -19,26 +14,12 @@ doi,code_url,candidates,websites,context,pdf,matched_by
 10.1109/ICRA57385.2026.11696194,,,,,pdfs/11696194_arXiv.pdf,"file name, arXiv 2509.25970v1"
 10.1109/ICRA57385.2026.11696229,https://github.com/InternRobotics/AdaMimic,https://github.com/InternRobotics/AdaMimic,https://taohuang13.github.io/adamimic.github.io https://adamimic.github.io,"Zhang1 Junfeng Long1 Jingbo Wang1,† Jiangmiao Pang1,† Shanghai AI Laboratory 2 Shanghai Jiao Tong University † Equal Advising Website: adamimic.github.io Code: https://github.com/InternRobotics/AdaMimic arXiv:2510.14454v1 [cs.RO] 16 Oct 2025 1 Fig. 1: Overvie",pdfs/11696229_arXiv.pdf,"file name, arXiv 2510.14454v1"
 10.1109/ICRA57385.2026.11696246,https://github.com/namwob44/Psychic,https://github.com/namwob44/Psychic,,"er, the framework identifies potential goals, changes in goals, and reachability sets during trajectories. Our open-source codebase is called Psychic (found at https://github.com/namwob44/Psychic). We will use an actual operator trajectory to illustrate t",pdfs/11696246_arXiv.pdf,"file name, arXiv 2511.08377v1"
-10.1109/ICRA57385.2026.11696290,,,https://aunmesh.github.io/ovtas,,pdfs/11696290_arXiv.pdf,"file name, arXiv 2602.21406v1"
 10.1109/ICRA57385.2026.11696309,,,https://cdfglove.github.io,,pdfs/11696309_arXiv.pdf,"file name, arXiv 2603.05804v1"
-10.1109/ICRA57385.2026.11696314,,,,,pdfs/11696314_arXiv.pdf,"file name, arXiv 2606.28371v1"
-10.1109/ICRA57385.2026.11696448,,,https://ogpoyrazoglu.github.io/cuniform_sampling,,pdfs/11696448_arXiv.pdf,"file name, arXiv 2604.12149v1"
 10.1109/ICRA57385.2026.11696463,,,,,pdfs/11696463_arXiv.pdf,"file name, arXiv 2509.17080v1"
 10.1109/ICRA57385.2026.11696478,https://github.com/VittorioGiammarino/Eb-LAIfO,https://github.com/VittorioGiammarino/Eb-LAIfO,,"Munich, Germany, 3 Purdue University, USA, 4 Space Robotics Research Group, SnT, University of Luxembourg, 5 Torc Robotics, USA, 6 Princeton University, USA, 7 https://github.com/VittorioGiammarino/Eb-LAIfO unavailable in certain domains or computationally prohibit",pdfs/11696478_arXiv.pdf,"file name, arXiv 2505.18899v1"
-10.1109/ICRA57385.2026.11696482,,,https://sites.google.com/view/bigraspformer,,pdfs/11696482_arXiv.pdf,"file name, arXiv 2509.19142v2"
-10.1109/ICRA57385.2026.11696567,,,,,pdfs/11696567_arXiv.pdf,"file name, arXiv 2510.07882v2"
-10.1109/ICRA57385.2026.11696641,,,,,pdfs/11696641_arXiv.pdf,"file name, arXiv 2509.14565v2"
-10.1109/ICRA57385.2026.11696763,,,https://d-robotics-ai-lab.github.io/vodp https://sapien-sim.github.io/docs,,pdfs/11696763_arXiv.pdf,"file name, arXiv 2510.15530v4"
-10.1109/ICRA57385.2026.11696767,,https://github.com/robotics-upo/mr-radio-localization,,"velocities using a radar ego-motion estimation algorithm [11]. In robotics, radar-based systems have only recently seen significant development. Notably, the 1 https://github.com/robotics-upo/mr-radio-localization Fig. 1: Each robot describes a trajectory in its own local",pdfs/11696767_arXiv.pdf,"file name, arXiv 2509.26558v2"
-10.1109/ICRA57385.2026.11696842,,,https://mldxy.github.io/Project-VLA-long-tail,,pdfs/11696842_arXiv.pdf,"file name, arXiv 2602.06512v1"
 10.1109/ICRA57385.2026.11696876,https://github.com/EasonChen99/LEAR,https://github.com/EasonChen99/LEAR https://github.com/vlarsson/PoseLib,,"Automation and Intelligence Lab (NAIL), School of Artificial Intelligence and Robotics, Hunan University, Changsha 410012, China. E-mail: eeyzhou@hnu.edu.cn 1 https://github.com/EasonChen99/LEAR Yi Zhou Friedrich Fraundorfer Fig. 1. Our method (bottom",pdfs/11696876_arXiv.pdf,"file name, arXiv 2603.01839v1"
-10.1109/ICRA57385.2026.11696883,,,https://timeli-icra.github.io,,pdfs/11696883_arXiv.pdf,"file name, arXiv 2609.05596v1"
 10.1109/ICRA57385.2026.11696896,,https://github.com/YanjieZe/GMR https://github.com/redis/redis,https://twist-data.github.io https://twistdata.github.io,"hyperlink in the PDF (page 11), not in its text",pdfs/11696896_arXiv.pdf,"file name, arXiv 2511.02832v1"
 10.1109/ICRA57385.2026.11696901,https://github.com/CoMMALab/pRRTC,https://github.com/CoMMALab/pRRTC,,"4 DoF dual Franka Panda arm setup and demonstrate real-time, collision-free motion planning with dynamic obstacles (see Fig. 7). We open-source our planner at: https://github.com/CoMMALab/pRRTC . II. BACKGROUND AND R ELATED W ORK A. The RRT-Connect Plan",pdfs/11696901_arXiv.pdf,"file name, arXiv 2503.06757v2"
-10.1109/ICRA57385.2026.11696921,,,,,pdfs/11696921_arXiv.pdf,"file name, arXiv 2604.21914v1"
-10.1109/ICRA57385.2026.11696926,,https://github.com/Physical-Intelligence/openpi,,"hyperlink in the PDF (page 6), not in its text; the only repository in the PDF",pdfs/11696926_arXiv.pdf,"file name, arXiv 2510.13375v1"
-10.1109/ICRA57385.2026.11696935,,https://huggingface.co/datasets/InternRobotics,https://steinate.github.io/logoplanner.github.io,"hyperlink in the PDF (page 8), not in its text; the only repository in the PDF",pdfs/11696935_arXiv.pdf,"file name, arXiv 2512.19629v2"
-10.1109/ICRA57385.2026.11696937,,,https://close-representation.github.io,,pdfs/11696937_arXiv.pdf,"file name, arXiv 2504.05033v3"
 10.1109/ICRA57385.2026.11697002,https://github.com/tkkim-robot/safe_control,https://github.com/tkkim-robot/safe_control,,"hyperlink in the PDF (page 1), not in its text; the only repository in the PDF",pdfs/11697002_arXiv.pdf,"file name, arXiv 2510.01402v2"
 10.1109/ICRA57385.2026.11697041,https://github.com/arpg/CU-Multi,https://github.com/arpg/CU-Multi,,"provides a strong foundation for reproducible evaluation in multi-robot collaborative perception tasks. The dataset, support code, and updates are available at https://github.com/arpg/CU-Multi. I. I NTRODUCTION Multi-robot systems significantly enhance",pdfs/11697041_arXiv.pdf,"file name, arXiv 2509.19463v2"
 10.1109/ICRA57385.2026.11697071,https://github.com/santimontiel/gaussiancar,https://github.com/santimontiel/gaussiancar,,"hyperlink in the PDF (page 1), not in its text; the only repository in the PDF",pdfs/11697071_arXiv.pdf,"file name, arXiv 2602.08784v2"
@@ -47,7 +28,6 @@ doi,code_url,candidates,websites,context,pdf,matched_by
 10.1109/ICRA57385.2026.11697199,https://github.com/michaelyuancb/motiontrans,,https://motiontrans.github.io,Set by hand 2026-12-01: the project page named in the abstract or linked from the PDF links this repository.,pdfs/11697199_arXiv.pdf,"file name, arXiv 2509.17759v1"
 10.1109/ICRA57385.2026.11697212,https://github.com/xieyuser/Semi-SMD,https://github.com/xieyuser/Semi-SMD,,"Shen is with the Department of Electronic and Computer Engineering, The Hong Kong University of Science and Technology, Hong Kong SAR, China eeshaojie@ust.hk 1 https://github.com/xieyuser/Semi-SMD in insufficient accuracy and poor generalization. Addition",pdfs/11697212_arXiv.pdf,"file name, arXiv 2503.19713v3"
 10.1109/ICRA57385.2026.11697214,https://github.com/cps-atlas/safe-mpd,https://github.com/cps-atlas/safe-mpd,,"hyperlink in the PDF (page 1), not in its text; the only repository in the PDF",pdfs/11697214_arXiv.pdf,"file name, arXiv 2512.06261v2"
-10.1109/ICRA57385.2026.11697218,,https://github.com/isaac-sim/IsaacSim,https://mouadabrini.github.io/clue,"hyperlink in the PDF (page 8), not in its text; the only repository in the PDF",pdfs/11697218_arXiv.pdf,"file name, arXiv 2602.08999v1"
 10.1109/ICRA57385.2026.11697226,https://github.com/RongXueZoe/SeFA,https://github.com/RongXueZoe/SeFA,https://rongxuezoe.github.io/SeFAPolicy-homepage,"hyperlink in the PDF (page 1), not in its text; the only repository in the PDF",pdfs/11697226_arXiv.pdf,"file name, arXiv 2511.08583v2"
 10.1109/ICRA57385.2026.11697231,,https://github.com/TUM-PercInS/CFEAR-TR https://github.com/ceres-solver/ceres-solver,,"der-confident covariance estimates. To mitigate incorrect loopclosures, Adolfsson et al. [2] use an introspective loop closure detection approach that uses a 1 www.github.com/TUM-PercInS/CFEAR-TR combination of alignment verification, appearance similari",pdfs/11697231_arXiv.pdf,"file name, arXiv 2603.06501v1"
 10.1109/ICRA57385.2026.11697241,https://github.com/srl-ethz/fishsim,,https://srl-ethz.github.io/website_fishsim,Set by hand 2026-12-01: the project page named in the abstract or linked from the PDF links this repository.,pdfs/11697241_arXiv.pdf,"file name, arXiv 2602.23283v1"
@@ -55,10 +35,43 @@ doi,code_url,candidates,websites,context,pdf,matched_by
 10.1109/ICRA57385.2026.11697280,https://github.com/alexglzg/corridor_navigation,https://github.com/alexglzg/corridor_navigation,,"n-source implementation: The framework is implemented in ROS 2 and designed for reproducibility. The source code, and simulation environments are available at: https://github.com/alexglzg/corridor_navigation. ẏ = v sin θ , θ̇ = ω. (1) The environment is represent",pdfs/11697280_arXiv.pdf,"file name, arXiv 2602.09714v1"
 10.1109/ICRA57385.2026.11697301,,https://github.com/MichaelGrupp/evo https://github.com/HViktorTsoi/PV-LIO,https://se3-lio.github.io,"Rejected by hand 2026-12-01: the scan picked evo, an evaluation tool; the abstract's project page (se3-lio.github.io) links no repository. (scan's pick: https://github.com/MichaelGrupp/evo)",pdfs/11697301_arXiv.pdf,"file name, arXiv 2603.16118v1"
 10.1109/ICRA57385.2026.11697381,https://github.com/DISCOWER/space_validation,,https://DISCOWER.github.io/space_validation,Set by hand 2026-12-01: the project page named in the abstract or linked from the PDF links this repository.,pdfs/11697381_arXiv.pdf,"file name, arXiv 2603.00628v1"
-10.1109/ICRA57385.2026.11697382,,,https://sites.google.com/view/neural-maglev,,pdfs/11697382_arXiv.pdf,"file name, arXiv 2509.01388v2"
 10.1109/ICRA57385.2026.11697424,https://github.com/UMich-RobotExploration/variable-projection,https://github.com/UMich-RobotExploration/variable-projection,,"hyperlink in the PDF (page 2), not in its text; the only repository in the PDF",pdfs/11697424_arXiv.pdf,"file name, arXiv 2512.07969v1"
-10.1109/ICRA57385.2026.11697481,,,,,pdfs/11697481_arXiv.pdf,"file name, arXiv 2511.09958v1"
 10.1109/ICRA57385.2026.11697513,https://github.com/singhaman1750/COMPAct,https://github.com/singhaman1750/COMPAct,,"hyperlink in the PDF (page 1), not in its text; the only repository in the PDF",pdfs/11697513_arXiv.pdf,"file name, arXiv 2510.07197v2"
-10.1109/ICRA57385.2026.11697537,,,,,pdfs/11697537_arXiv.pdf,"file name, arXiv 2607.17876v1"
 10.1109/ICRA57385.2026.11697538,https://github.com/xiaowei1015/robot-kd,https://github.com/xiaowei1015/robot-kd,,"ejiang University, Hangzhou, China. 2 School of Engineering at Westlake University, Hangzhou, China. {likai,zhaoshiyu}@westlake.edu.cn 3 Code is at this link: https://github.com/xiaowei1015/robot-kd Fig. 1: The teacher policy (left) leverages appearance-inv",pdfs/11697538_arXiv.pdf,"file name, arXiv 2603.20679v1"
-10.1109/ICRA57385.2026.11697544,,,,,pdfs/11697544_arXiv.pdf,"file name, arXiv 2512.24428v1"
+10.1109/ICRA57385.2026.11696089,,,https://sites.google.com/view/dex-fbi,,pdfs/11696089.pdf,DOI
+10.1109/ICRA57385.2026.11696535,,,,,pdfs/11696535.pdf,DOI
+10.1109/ICRA57385.2026.11697382,,,https://sites.google.com/view/neural-maglev,,pdfs/11697382.pdf,DOI
+10.1109/ICRA57385.2026.11696935,,,,,pdfs/11696935.pdf,DOI
+10.1109/ICRA57385.2026.11696767,https://github.com/robotics-upo/mr-radio-localization,https://github.com/robotics-upo/mr-radio-localization,,"velocities using a radar ego-motion estimation algorithm [11]. In robotics, radar-based systems have only recently seen significant development. Notably, the 1 https://github.com/robotics-upo/mr-radio-localization Fig. 1: Each robot describes a trajectory in its own local",pdfs/11696767.pdf,DOI
+10.1109/ICRA57385.2026.11695850,,,https://tactile-farm.github.io,,pdfs/11695850.pdf,DOI
+10.1109/ICRA57385.2026.11696763,,,https://sapien-sim.github.io/docs,,pdfs/11696763.pdf,DOI
+10.1109/ICRA57385.2026.11697215,,,,,pdfs/11697215.pdf,DOI
+10.1109/ICRA57385.2026.11696149,https://github.com/tenfoldpaper/multipanda_ros2,https://github.com/tenfoldpaper/multipanda_ros2,,"ive tutorials and examples to further aid this effort. The multimode controller (MC), shown in the blue block of Fig. 2, plays a central role in the proposed 1 https://github.com/tenfoldpaper/multipanda_ros2 framework. It is implemented as a typical ros2 control con",pdfs/11696149.pdf,DOI
+10.1109/ICRA57385.2026.11696820,,,https://followeverything.github.io,,pdfs/11696820.pdf,DOI
+10.1109/ICRA57385.2026.11697249,,,,,pdfs/11697249.pdf,DOI
+10.1109/ICRA57385.2026.11696700,,,,,pdfs/11696700.pdf,DOI
+10.1109/ICRA57385.2026.11697323,https://github.com/JH-Research/Re-MAE,https://github.com/JH-Research/Re-MAE,,"with the Daegu Gyeongbuk Institute of Science & Technology, Daegu 42988, Republic of Korea (email: {yhcheon, lejk8104, soonyk, jhlee07, yslim73}@dgist.ac.kr) 1 https://github.com/JH-Research/Re-MAE 979-8-3315-8160-2/26/$31.00 ©2026 IEEE Fig. 1. Qualitativ",pdfs/11697323.pdf,DOI
+10.1109/ICRA57385.2026.11696488,,,https://berkeleyautomation.github.io/robosq,,pdfs/11696488.pdf,DOI
+10.1109/ICRA57385.2026.11696367,,,,,pdfs/11696367.pdf,DOI
+10.1109/ICRA57385.2026.11696791,,,https://shifted-flow-policy.github.io,,pdfs/11696791.pdf,DOI
+10.1109/ICRA57385.2026.11695955,,,,,pdfs/11695955.pdf,DOI
+10.1109/ICRA57385.2026.11697481,,,,,pdfs/11697481.pdf,DOI
+10.1109/ICRA57385.2026.11696842,,,https://mldxy.github.io/Project-VLA-long-tail,,pdfs/11696842.pdf,DOI
+10.1109/ICRA57385.2026.11696482,,,,,pdfs/11696482.pdf,DOI
+10.1109/ICRA57385.2026.11697218,,,https://mouadabrini.github.io/clue,,pdfs/11697218.pdf,DOI
+10.1109/ICRA57385.2026.11696937,,,https://close-representation.github.io,,pdfs/11696937.pdf,DOI
+10.1109/ICRA57385.2026.11696926,,,,,pdfs/11696926.pdf,DOI
+10.1109/ICRA57385.2026.11696641,,,,,pdfs/11696641.pdf,DOI
+10.1109/ICRA57385.2026.11696314,,,,,pdfs/11696314.pdf,DOI
+10.1109/ICRA57385.2026.11695899,https://github.com/Data-Science-in-Mechanical-Engineering/CrazyflieBrushJAX,https://github.com/Data-Science-in-MechanicalEngineering/CrazyflieBrushJAX,,"Set by hand 2026-12-07: the PDF writes the organization without its hyphen (Data-Science-in-MechanicalEngineering). , including the model, its parameters and a simulator based on JAX [7] and MuJoCo XLA (MJX) [8] for highly parallelized simulations on GPUs, is available under github.com/Data-Science-in-MechanicalEngineering/CrazyflieBrushJAX. Additionally, an accompanying video demonstrating the hardw",pdfs/11695899.pdf,DOI
+10.1109/ICRA57385.2026.11697537,,,,,pdfs/11697537.pdf,DOI
+10.1109/ICRA57385.2026.11695987,,,https://sites.google.com/view/mo-segman,,pdfs/11695987.pdf,DOI
+10.1109/ICRA57385.2026.11697544,,,https://apollo-lab-yale.github.io/26-ICRA-subsecond-mesh-gen-website,,pdfs/11697544.pdf,DOI
+10.1109/ICRA57385.2026.11696883,,,https://timeli-icra.github.io,,pdfs/11696883.pdf,DOI
+10.1109/ICRA57385.2026.11696567,,,,,pdfs/11696567.pdf,DOI
+10.1109/ICRA57385.2026.11696448,,,,,pdfs/11696448.pdf,DOI
+10.1109/ICRA57385.2026.11695932,,,https://sites.google.com/view/vitac-tracing,,pdfs/11695932.pdf,DOI
+10.1109/ICRA57385.2026.11697217,,,https://tacdiffrend.github.io,,pdfs/11697217.pdf,DOI
+10.1109/ICRA57385.2026.11695755,https://github.com/gabrilai3/ICRA2026-Object-Push-Safe-Corridor,https://github.com/gabrilai3/ICRA2026-Object-Push-Safe-Corridor,,"ong 2 Department of Decisions, Operations and Technology, CUHK Business School, The Chinese University of Hong Kong The implementation code will be released at https://github.com/gabrilai3/ICRA2026-Object-Push-Safe-Corridor. 979-8-3315-8160-2/26/$31.00 ©2026 IEEE (b) We propose a",pdfs/11695755.pdf,DOI
+10.1109/ICRA57385.2026.11696290,,,,,pdfs/11696290.pdf,DOI
+10.1109/ICRA57385.2026.11696921,,,,,pdfs/11696921.pdf,DOI

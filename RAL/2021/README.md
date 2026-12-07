@@ -161,19 +161,20 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 10 (arXiv 9, IEEE PDF 1) |
+| `available` papers with a link from a PDF | 11 (arXiv 9, IEEE PDF 2) |
 | `available` papers with a link from the GitHub search | 9 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 2 |
 | `page_code` papers (code only on the project page) | 5 (5 cloned) |
-| `available` papers with a repository link now (all sources) | 59 of 65 |
-| … cloned and inspected | 59 |
+| `available` papers with a repository link now (all sources) | 60 of 65 |
+| … cloned and inspected | 60 |
 | … linked, not cloned | 0 |
 | … repository not found | 0 |
-| Cloned `available` repositories with Docker in the README | 9 of 59 |
-| … that need ROS (README) | 22 of 59 |
+| Cloned `available` repositories with Docker in the README | 9 of 60 |
+| … that need ROS (README) | 23 of 60 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
+| A Real-Time-Capable Closed-Form Multi-Objective Redundancy … | available | `KITrobotics/rll_sdk` | IEEE PDF (scan) | cloned |
 | A Unified Approach for Autonomous Volumetric Exploration … | available | `ethz-asl/glocal_exploration` | arXiv (by hand) | cloned |
 | Advancing Mixture Models for Least Squares Optimization | available | `TUC-ProAut/libmix4sam` | arXiv (by hand) | cloned |
 | An Analytical Solution to the IMU Initialization Problem … | available | `dzunigan/imu_initialization` | arXiv (by hand) | cloned |

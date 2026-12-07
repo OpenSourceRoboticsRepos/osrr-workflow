@@ -40,6 +40,7 @@ DOCKER_MANUAL = {
 
 # Repo folder -> readme_ros, from a manual review of every README matching ROS.
 ROS_MANUAL = {
+    'ZJUTongYang__seftpp': 'no',  # "will be re-written ... into a ROS package" (not yet) (PDF link, 2026-12-07)
     'RIVeR-Lab__stereovoxelnet': 'optional',  # "ROS Noetic (Optional)"
     'PeterFWS__Structure-PLP-SLAM': 'no',  # "does not support using ROS and Docker"
     'HaojHuang__Edge-Grasp-Network': 'no',  # ROS package listed under Future Updates

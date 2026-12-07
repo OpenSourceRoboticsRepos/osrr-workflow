@@ -44,6 +44,7 @@ DOCKER_MANUAL = {
 
 # Repo folder -> readme_ros, from a manual review of every README matching ROS.
 ROS_MANUAL = {
+    'ARQ-CRISP__tactile_object_recognition': 'optional',  # ROS Kinetic only to read the original rosbags (PDF link, 2026-12-07)
     'url-kaist__TRAVEL': 'optional',                   # header-only core without ROS; ROS 2 wrapper in ros/
     'WangShaoSUN__grasp-transformer': 'no',            # ROS implementation is in a separate repo (SimGrasp)
     'SJTU-ViSYS__M2DGR': 'data',                       # dataset distributed as rosbags

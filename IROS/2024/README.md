@@ -181,32 +181,39 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 18 (arXiv 18, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 30 (arXiv 18, IEEE PDF 12) |
 | `available` papers with a link from the GitHub search | 15 |
-| `promised` papers with a link from a PDF / the GitHub search | 3 / 2 |
+| `promised` papers with a link from a PDF / the GitHub search | 4 / 2 |
 | `page_code` papers (code only on the project page) | 39 (38 cloned) |
-| `available` papers with a repository link now (all sources) | 216 of 238 |
-| … cloned and inspected | 209 |
+| `available` papers with a repository link now (all sources) | 228 of 238 |
+| … cloned and inspected | 220 |
 | … linked, not cloned | 0 |
-| … repository not found | 7 |
-| Cloned `available` repositories with Docker in the README | 19 of 209 |
-| … that need ROS (README) | 33 of 209 |
+| … repository not found | 8 |
+| Cloned `available` repositories with Docker in the README | 21 of 220 |
+| … that need ROS (README) | 38 of 220 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
 | A Deep Reinforcement Learning Framework and Methodology … | available | `luisfelipewb/RL4WasteCapture` | arXiv (scan) | cloned |
+| A Multi-model Fusion of LiDAR-inertial Odometry via … | available | `aralab-unr/IMM_LIO` | IEEE PDF (scan) | cloned |
 | BuzzRacer: A Palm-sized Autonomous Vehicle Platform for … | available | `Nick-Zhang1996/BuzzRacer` | GitHub search (checked by hand) | cloned |
 | CAIS: Culvert Autonomous Inspection Robotic System | available | `aralab-unr/CAIS` | GitHub search (checked by hand) | cloned |
 | CBGL: Fast Monte Carlo Passive Global Localisation of 2D … | available | `li9i/cbgl` | arXiv (scan) | cloned |
+| Camera-Based Belief Space Planning in Discrete … | available | `janisfreund/path-tree-optimization` | IEEE PDF (scan) | cloned |
+| Continual Learning for Autonomous Robots: A … | available | `elvinhajizada/CLP` | IEEE PDF (scan) | cloned |
 | DiffusionNOCS: Managing Symmetry and Uncertainty in … | available | `woven-by-toyota/DiffusionNOCS` | GitHub search (checked by hand) | cloned |
 | Driving Style Alignment for LLM-powered Driver Agent | available | `AIR-DISCOVER/Driving-Thinking-Dataset` | arXiv (scan) | cloned |
+| Efficient Dynamic LiDAR Odometry for Mobile Robots with … | available | `tu-darmstadt-ros-pkg/dynamic_direct_lidar_odometry` | IEEE PDF (scan) | cloned |
+| Embedded Valves for Distributed Control of Soft Pneumatic … | available | `free-laboratory/valve-embedded-McKibben` | IEEE PDF (scan) | cloned |
 | EverySync: An Open Hardware Time Synchronization Sensor … | available | `NEU-REAL/EverySync-Hardware-Suite` | GitHub search (checked by hand) | cloned |
 | FF-SRL: High Performance GPU-Based Surgical Simulation For … | available | `SanoScience/FF-SRL` | GitHub search (checked by hand) | cloned |
+| Fixing symbolic plans with reinforcement learning in … | available | `cst0/object_space_solver` | IEEE PDF (scan) | **not found** |
 | GMMCalib: Extrinsic Calibration of LiDAR Sensors using … | available | `TUMFTM/GMMCalib` | arXiv (scan) | cloned |
 | HM3D-OVON: A Dataset and Benchmark for Open-Vocabulary … | available | `naokiyokoyama/ovon` | GitHub search (checked by hand) | cloned |
 | I2EKF-LO: A Dual-Iteration Extended Kalman Filter Based … | available | `YWL0720/I2EKF-LO` | arXiv (scan) | cloned |
 | Indoor Scene Change Understanding (SCU): Segment, … | available | `mariiak2021/EmbSCU` | GitHub search (checked by hand) | cloned |
 | Interactive Learning of Physical Object Properties Through … | available | `ctu-vras/actsel` | arXiv (scan) | cloned |
+| Interactive-FAR:Interactive, Fast and Adaptable Routing … | available | `Bottle101/Interactive-FAR` | IEEE PDF (scan) | cloned |
 | MCGMapper: Light-Weight Incremental Structure from Motion … | available | `xieyuser/MCGMapper` | arXiv (scan) | cloned |
 | MEMROC: Multi-Eye to Mobile RObot Calibration | available | `davidea97/MEMROC` | arXiv (scan) | cloned |
 | MERSYS: A Collaborative Estimation and Dense Mapping … | available | `UESTC-ARS/MERSYS` | GitHub search (checked by hand) | cloned |
@@ -221,11 +228,16 @@ from the papers whose abstract mentions code.
 | Resource-Aware Collaborative Monte Carlo Localization with … | available | `idsia-robotics/Collaborative-Monte-Carlo-Localization` | arXiv (by hand) | cloned |
 | SDPL-SLAM: Introducing Lines in Dynamic Visual SLAM and … | available | `argyrissm/SDPL-SLAM` | GitHub search (checked by hand) | cloned |
 | SGOR: Outlier Removal by Leveraging Semantic and Geometric … | available | `GuiyuZhao/SGOR` | arXiv (scan) | cloned |
+| SR-LIO: LiDAR-Inertial Odometry with Sweep Reconstruction | available | `ZikangYuan/sr_lio` | IEEE PDF (scan) | cloned |
 | SceneSense: Diffusion Models for 3D Occupancy Synthesis … | available | `lorinachey/generative-3d-occupancy` | GitHub search (checked by hand) | cloned |
 | SeeBelow: Sub-dermal 3D Reconstruction of Tumors with … | available | `raghavauppuluri13/seebelow` | arXiv (scan) | cloned |
+| SiSCo: Signal Synthesis for Effective Human-Robot … | available | `ir-lab/SiSCo` | IEEE PDF (scan) | cloned |
 | SwiftEagle: An Advanced Open-Source, Miniaturized FPGA UAS … | available | `ETH-PBL/SwiftEagle` | GitHub search (checked by hand) | cloned |
+| Synergizing Morphological Computation and Generative … | available | `aimclub/rostok` | IEEE PDF (scan) | cloned |
 | Text3DAug - Prompted Instance Augmentation for LiDAR … | available | `CeMOS-IS/Text3DAug-Augmentation` | GitHub search (checked by hand) | cloned |
 | The Power of the Senses: Generalizable Manipulation from … | available | `carlosferrazza/M3L` | GitHub search (checked by hand) | cloned |
+| Time-Ordered Ad-hoc Resource Sharing for Independent … | available | `open-rmf/rmf_reservation` | IEEE PDF (scan) | cloned |
+| Uncertainty-Aware Semi-Supervised Semantic Key Point … | available | `WindyLab/semi-super-skp` | IEEE PDF (scan) | cloned |
 | Visual-Geometry GP-based Navigable Space for Autonomous … | available | `mahmoud-a-ali/vg-nav` | arXiv (scan) | cloned |
 | AO-Grasp: Articulated Object Grasp Generation | page_code | `stanford-iprl-lab/ao-grasp` | project page (checked by hand) | cloned |
 | ActNeRF: Uncertainty-aware Active Learning of NeRF-based … | page_code | `ActNeRF/ActNeRF` | project page (checked by hand) | cloned |
@@ -269,6 +281,7 @@ from the papers whose abstract mentions code.
 | BaSeNet: A Learning-based Mobile Manipulator Base Pose … | promised | `Lakshadeep/basenet` | GitHub search (checked by hand) | cloned |
 | Fast and Communication-Efficient Multi-UAV Exploration Via … | promised | `NKU-MobFly-Robotics/GVP-MREP` | arXiv (by hand) | cloned |
 | HPHS: Hierarchical Planning based on Hybrid Frontier … | promised | `bit-lsj/HPHS` | arXiv (scan) | cloned |
+| SparseGTN: Human Trajectory Forecasting with Sparsely … | promised | `Henry1iu/SparseGCN` | IEEE PDF (scan) | cloned |
 | Transcrib3D: 3D Referring Expression Resolution through … | promised | `ripl/Transcrib3D` | arXiv (by hand) | cloned |
 | WSCLoc: Weakly-Supervised Sparse-View Camera … | promised | `jialuwang123321/wscloc` | GitHub search (checked by hand) | cloned |
 

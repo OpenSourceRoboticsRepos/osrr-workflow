@@ -79,6 +79,7 @@ reviewed by hand.
 - **Chronos and CRS (`gitlab.ethz.ch/ics/crs`, from the arXiv PDF):** the repository exists (checked with `git ls-remote` on
   2026-12-01), but ETH's GitLab later answered every automated request with HTTP 429 behind a
   bot check, so step 3b logs it as failed and it shows as `not_found`.
+- **IEEE PDF links (2026-12-07, `ROS_MANUAL`):** `ZJUTongYang/seftpp` set to `no` for ROS: its README says the code "will be re-written … into a ROS package" later.
 
 ## Results (November 2026)
 
@@ -198,30 +199,34 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 9 (arXiv 9, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 13 (arXiv 9, IEEE PDF 4) |
 | `available` papers with a link from the GitHub search | 4 |
 | `promised` papers with a link from a PDF / the GitHub search | 1 / 0 |
 | `page_code` papers (code only on the project page) | 23 (23 cloned) |
-| `available` papers with a repository link now (all sources) | 159 of 173 |
-| … cloned and inspected | 154 |
+| `available` papers with a repository link now (all sources) | 163 of 173 |
+| … cloned and inspected | 158 |
 | … linked, not cloned | 0 |
 | … repository not found | 5 |
-| Cloned `available` repositories with Docker in the README | 16 of 154 |
-| … that need ROS (README) | 22 of 154 |
+| Cloned `available` repositories with Docker in the README | 17 of 158 |
+| … that need ROS (README) | 24 of 158 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
 | 3D VSG: Long-term Semantic Scene Change Prediction through … | available | `ethz-asl/3d_vsg` | arXiv (by hand) | cloned |
+| A Benchmark for Multi-Robot Planning in Realistic, Complex … | available | `boschresearch/mrp_bench` | IEEE PDF (scan) | cloned |
 | A Graph-Based Optimization Framework for Hand-Eye … | available | `https://bitbucket.org/freelist/gm_handeye` | arXiv (scan) | cloned |
 | AIMY: An Open-source Table Tennis Ball Launcher for … | available | `intelligent-soft-robots/aimy_target_shooting` | GitHub search (checked by hand) | cloned |
 | AMSwarm: An Alternating Minimization Approach for Safe … | available | `utiasDSL/AMSwarm` | arXiv (scan) | cloned |
 | COVINS-G: A Generic Back-end for Collaborative … | available | `v4rl-ucy/covins` | GitHub search (checked by hand) | cloned |
-| Chronos and CRS: Design of a miniature car-like robot and … | available | `https://gitlab.ethz.ch/ics/crs` | arXiv (by hand) | **not found** |
+| Chronos and CRS: Design of a miniature car-like robot and … | available | `https://gitlab.ethz.ch/ics/crs` | arXiv (by hand) | cloned |
 | Continuous-Time Gaussian Process Motion-Compensation for … | available | `UTS-CAS/gp_comet` | arXiv (by hand) | cloned |
 | Data-driven Loop Closure Detection in Bathymetric Point … | available | `tjr16/bathy_nn_learning` | GitHub search (checked by hand) | cloned |
 | Differentiable Collision Detection for a Set of Convex … | available | `kevin-tracy/DifferentiableCollisions.jl` | arXiv (scan) | cloned |
 | General, Single-shot, Target-less, and Automatic … | available | `koide3/direct_visual_lidar_calibration` | arXiv (scan) | cloned |
+| Large-Scale Radar Localization using Online Public Maps | available | `perception-and-robotics-group/radarOSM` | IEEE PDF (scan) | **not found** |
 | Model-Agnostic Multi-Agent Perception Framework | available | `DerrickXuNu/model_anostic` | arXiv (scan) | cloned |
+| On Legible and Predictable Robot Navigation in Multi-Agent … | available | `jlbas/LPSNav` | IEEE PDF (scan) | cloned |
+| Self-Entanglement-Free Tethered Path Planning for … | available | `ZJUTongYang/seftpp` | IEEE PDF (scan) | cloned |
 | The Sum of Its Parts: Visual Part Segmentation for … | available | `utiasSTARS/inertial-identification-with-part-segmentation` | arXiv (by hand) | cloned |
 | Using Registration with Fourier-SOFT in 2D (FS2D) for … | available | `constructor-robotics/fourier-soft-2d` | GitHub search (checked by hand) | cloned |
 | An Architecture for Reactive Mobile Manipulation On-The-Move | page_code | `BenBurgessLimerick/ManipulationOnTheMove` | project page (checked by hand) | cloned |

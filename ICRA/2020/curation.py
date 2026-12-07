@@ -27,6 +27,7 @@ URL_FIX = {
     'https://github.com/HaonanPeng/RAVEN': 'https://github.com/HaonanPeng/RAVEN_Neural_Network_Estimator',  # 'RAVEN Neural Network Estimator' split by spaces
     'https://github.com/wliu88/railsemanticgrasping': 'https://github.com/wliu88/rail_semantic_grasping',     # underscores lost
     'http://github.com/ethz-asl/camera_miscalib_detection': 'https://github.com/ethz-asl/camera_miscalib_detection',  # http -> https so repo_root matches
+    'https://bitbucket.org/jgrogers/subt': 'https://bitbucket.org/jgrogers/subt_reference_datasets',  # SubT-Tunnel paper (PDF link, 2026-12-07): bitbucket.org/jgrogers/subt is gone; its dataset and code repository is now subt_reference_datasets (same owner)
 }
 
 # Repo folder -> readme_docker, from a manual review of every README line mentioning Docker.

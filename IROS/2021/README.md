@@ -153,24 +153,27 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 6 (arXiv 6, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 11 (arXiv 6, IEEE PDF 5) |
 | `available` papers with a link from the GitHub search | 9 |
 | `promised` papers with a link from a PDF / the GitHub search | 1 / 0 |
 | `page_code` papers (code only on the project page) | 2 (2 cloned) |
-| `available` papers with a repository link now (all sources) | 56 of 67 |
-| … cloned and inspected | 55 |
+| `available` papers with a repository link now (all sources) | 61 of 67 |
+| … cloned and inspected | 60 |
 | … linked, not cloned | 0 |
 | … repository not found | 1 |
-| Cloned `available` repositories with Docker in the README | 2 of 55 |
-| … that need ROS (README) | 9 of 55 |
+| Cloned `available` repositories with Docker in the README | 2 of 60 |
+| … that need ROS (README) | 10 of 60 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
+| A Low-Cost Modular System of Customizable, Versatile, and … | available | `TAMS-Group/tams_tactile_sensor_array` | IEEE PDF (scan) | cloned |
 | A Wearable, Open-Source, Lightweight Forcemyography … | available | `newdexterity/FMGinterface` | GitHub search (checked by hand) | cloned |
+| Active Perception for Ambiguous Objects Classification | available | `safoex/aoc` | IEEE PDF (scan) | cloned |
 | An Open-Source, Fiducial-Based, Underwater Stereo … | available | `CASIA-RoboticFish/FBUS-EKF` | GitHub search (checked by hand) | cloned |
 | Coxgraph: Multi-Robot Collaborative, Globally Consistent, … | available | `zju3dv/coxgraph` | GitHub search (checked by hand) | cloned |
 | DLL: Direct LIDAR Localization. A map-based localization … | available | `robotics-upo/dll` | arXiv (by hand) | cloned |
 | DSVP: Dual-Stage Viewpoint Planner for Rapid Exploration … | available | `HongbiaoZ/dsv_planner` | GitHub search (checked by hand) | cloned |
+| Embedded Stochastic Field Exploration with Micro Diving … | available | `danielduecker/CBTS-GMRF` | IEEE PDF (scan) | cloned |
 | F-LOAM : Fast LiDAR Odometry and Mapping | available | `wh200720041/floam` | GitHub search (checked by hand) | cloned |
 | FIDNet: LiDAR Point Cloud Semantic Segmentation with Fully … | available | `placeforyiming/IROS21-FIDNet-SemanticKITTI` | arXiv (by hand) | cloned |
 | HOPPY: An Open-source Kit for Education with Dynamic … | available | `robodesignlab/hoppy-project` | arXiv (scan) | cloned |
@@ -180,7 +183,9 @@ from the papers whose abstract mentions code.
 | RP-VIO: Robust Plane-based Visual-Inertial Odometry for … | available | `karnikram/rp-vio` | GitHub search (checked by hand) | cloned |
 | RTVS: A Lightweight Differentiable MPC Framework for … | available | `BonJovi1/RTVS` | GitHub search (checked by hand) | cloned |
 | Robofleet: Open Source Communication and Management for … | available | `ut-amrl/robofleet` | arXiv (scan) | cloned |
+| Robust Pose Estimation Based on Normalized Information … | available | `arpg/NID-Pose-Estimation` | IEEE PDF (scan) | cloned |
 | Scalable Distributed Planning for Multi-Robot, … | available | `mcorah/MultiAgentSensing` | arXiv (scan) | cloned |
+| Visibility-aware Trajectory Optimization with Application … | available | `ZJU-FAST-Lab/visPlanner` | IEEE PDF (scan) | cloned |
 | ChangeSim: Towards End-to-End Online Scene Change … | page_code | `SAMMiCA/ChangeSim` | project page (checked by hand) | cloned |
 | ROBI: A Multi-View Dataset for Reflective Objects in … | page_code | `junyang224/ROBI_Toolkit` | project page (checked by hand) | cloned |
 | FAST-Dynamic-Vision: Detection and Tracking Dynamic … | promised | `ZJU-FAST-Lab/FAST-Dynamic-Vision` | arXiv (scan) | cloned |

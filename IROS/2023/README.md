@@ -190,34 +190,42 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 10 (arXiv 10, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 18 (arXiv 10, IEEE PDF 8) |
 | `available` papers with a link from the GitHub search | 5 |
 | `promised` papers with a link from a PDF / the GitHub search | 2 / 2 |
 | `page_code` papers (code only on the project page) | 12 (12 cloned) |
-| `available` papers with a repository link now (all sources) | 121 of 136 |
-| … cloned and inspected | 116 |
+| `available` papers with a repository link now (all sources) | 129 of 136 |
+| … cloned and inspected | 124 |
 | … linked, not cloned | 0 |
 | … repository not found | 4 |
-| Cloned `available` repositories with Docker in the README | 12 of 116 |
-| … that need ROS (README) | 22 of 116 |
+| Cloned `available` repositories with Docker in the README | 12 of 124 |
+| … that need ROS (README) | 24 of 124 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
+| A Small Form Factor Aerial Research Vehicle for … | available | `jhu-asco/aerial_autonomy` | IEEE PDF (scan) | cloned |
+| AcTag: Opti-Acoustic Fiducial Markers for Underwater … | available | `https://bitbucket.org/frostlab/actag` | IEEE PDF (scan) | cloned |
 | AirVO: An Illumination-Robust Point-Line Visual Odometry | available | `sair-lab/AirVO` | arXiv (scan) | cloned |
+| Autonomous Power Line Inspection with Drones via … | available | `uzh-rpg/pampc_for_power_line` | IEEE PDF (scan) | cloned |
 | CAT-RRT: Motion Planning that Admits Contact One Link at a … | available | `HIRO-group/cat-rrt` | GitHub search (checked by hand) | cloned |
+| Combinatorial Disjunctive Constraints for Obstacle … | available | `raulgarcia66/ClutteredEnvPathOpt.jl` | IEEE PDF (scan) | cloned |
 | Constructing Metric-Semantic Maps Using Floor Plan Priors … | available | `PRBonn/SIMP` | arXiv (scan) | cloned |
 | FATROP: A Fast Constrained Optimal Control Problem Solver … | available | `meco-group/fatrop` | arXiv (scan) | cloned |
 | Fully Proprioceptive Slip-Velocity-Aware State Estimation … | available | `UMich-CURLY/slip_detection_DOB` | arXiv (scan) | cloned |
 | Fusing Visual Appearance and Geometry for Multi-Modality … | available | `DLR-RM/3DObjectTracking` | GitHub search (checked by hand) | cloned |
+| IF-Based Trajectory Planning and Cooperative Control for … | available | `CaoDong-street/IF-ROS` | IEEE PDF (scan) | cloned |
 | Improving Surgical Situational Awareness with Signed … | available | `hisashiishida/SDF_based_assistance` | arXiv (scan) | cloned |
 | Long-Range UAV Thermal Geo-Localization with Satellite … | available | `arplaboratory/satellite-thermal-geo-localization` | arXiv (by hand) | cloned |
 | Object Goal Navigation with Recursive Implicit Maps | available | `cshizhe/onav_rim` | GitHub search (checked by hand) | cloned |
+| Optimizing the Extended Fourier Mellin Transformation … | available | `STAR-Center/o-eFMT` | IEEE PDF (scan) | cloned |
 | Pyramid Semantic Graph-Based Global Point Cloud … | available | `HKUST-Aerial-Robotics/Pagor` | arXiv (by hand) | cloned |
 | RAMP: Hierarchical Reactive Motion Planning for … | available | `KehanLong/RAMP` | GitHub search (checked by hand) | cloned |
 | Resilient and Distributed Multi-Robot Visual SLAM: … | available | `MIT-SPARK/Kimera-Multi-Data` | arXiv (scan) | cloned |
 | Structure from Action: Learning Interactions for 3D … | available | `columbia-ai-robotics/SfA` | arXiv (by hand) | **not found** |
 | T-Top, an Open Source Tabletop Robot with Advanced Onboard … | available | `introlab/t-top` | GitHub search (checked by hand) | cloned |
+| TOP-UAV: Open-Source Time-Optimal Trajectory Planner for … | available | `fzi-forschungszentrum-informatik/top_uav_py` | IEEE PDF (scan) | cloned |
 | Timor Python: A Toolbox for Industrial Modular Robotics | available | `https://gitlab.lrz.de/tum-cps/timor-python` | arXiv (scan) | cloned |
+| eViper: A Scalable Platform for Untethered Modular Soft … | available | `zhiwuz/sfers` | IEEE PDF (scan) | cloned |
 | Attention for Robot Touch: Tactile Saliency Prediction for … | page_code | `yijionglin/tactile_saliency` | project page (checked by hand) | cloned |
 | EventTransAct: A Video Transformer-Based Framework for … | page_code | `tristandb8/EventTransAct` | project page (checked by hand) | cloned |
 | HANDAL: A Dataset of Real-World Manipulable Object … | page_code | `NVlabs/HANDAL` | project page (checked by hand) | cloned |

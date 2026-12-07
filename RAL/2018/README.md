@@ -120,22 +120,24 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 2 (arXiv 2, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 4 (arXiv 2, IEEE PDF 2) |
 | `available` papers with a link from the GitHub search | 5 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 0 |
 | `page_code` papers (code only on the project page) | 1 (1 cloned) |
-| `available` papers with a repository link now (all sources) | 10 of 15 |
-| … cloned and inspected | 10 |
+| `available` papers with a repository link now (all sources) | 12 of 15 |
+| … cloned and inspected | 12 |
 | … linked, not cloned | 0 |
 | … repository not found | 0 |
-| Cloned `available` repositories with Docker in the README | 0 of 10 |
-| … that need ROS (README) | 4 of 10 |
+| Cloned `available` repositories with Docker in the README | 0 of 12 |
+| … that need ROS (README) | 5 of 12 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
 | DroNet: Learning to Fly by Driving | available | `uzh-rpg/rpg_public_dronet` | GitHub search (checked by hand) | cloned |
 | Gait and Trajectory Optimization for Legged Systems … | available | `ethz-adrl/towr` | GitHub search (checked by hand) | cloned |
+| HBST: A Hamming Distance Embedding Binary Search Tree for … | available | `https://gitlab.com/srrg-software/srrg_hbst` | IEEE PDF (scan) | cloned |
 | Maplab: An Open Framework for Research in Visual-Inertial … | available | `ethz-asl/maplab` | arXiv (scan) | cloned |
+| Nonlinear State Estimation for Humanoid Robot Walking | available | `mrsp/serow` | IEEE PDF (scan) | cloned |
 | QuEst: A Quaternion-Based Approach for Camera Motion … | available | `KavehFathian/QuEst` | GitHub search (checked by hand) | cloned |
 | Real-Time 3-D Shape Instantiation From Single Fluoroscopy … | available | `SuzyZhou27/Stent-Graft-3D-Instantiation` | GitHub search (checked by hand) | cloned |
 | VI-RPE: Visual-Inertial Relative Pose Estimation for … | available | `v4rl-ucy/vi_rpe` | GitHub search (checked by hand) | cloned |

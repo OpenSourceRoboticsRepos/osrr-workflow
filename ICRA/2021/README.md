@@ -167,24 +167,27 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 17 (arXiv 17, IEEE PDF 0) |
+| `available` papers with a link from a PDF | 21 (arXiv 17, IEEE PDF 4) |
 | `available` papers with a link from the GitHub search | 10 |
 | `promised` papers with a link from a PDF / the GitHub search | 2 / 2 |
 | `page_code` papers (code only on the project page) | 9 (8 cloned) |
-| `available` papers with a repository link now (all sources) | 76 of 86 |
-| … cloned and inspected | 74 |
+| `available` papers with a repository link now (all sources) | 80 of 86 |
+| … cloned and inspected | 78 |
 | … linked, not cloned | 0 |
 | … repository not found | 2 |
-| Cloned `available` repositories with Docker in the README | 7 of 74 |
-| … that need ROS (README) | 19 of 74 |
+| Cloned `available` repositories with Docker in the README | 7 of 78 |
+| … that need ROS (README) | 21 of 78 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
+| A Hybrid Collision Model for Safety Collision Control | available | `thibnoel/solo-collisions` | IEEE PDF (scan) | cloned |
+| A Multi-Level Network for Human Pose Estimation | available | `perryshao/MLPE` | IEEE PDF (scan) | cloned |
 | A New Framework for Registration of Semantic Point Clouds … | available | `UMich-CURLY/unified_cvo` | arXiv (by hand) | cloned |
 | A Scavenger Hunt for Service Robots | available | `utexas-bwi/scavenger_hunt_api` | arXiv (scan) | cloned |
 | CVaR-based Flight Energy Risk Assessment for Multirotor … | available | `castacks/cvar-energy-risk-deep-model` | arXiv (by hand) | cloned |
 | CamVox: A Low-cost and Accurate Lidar-assisted Visual SLAM … | available | `ISEE-Technology/CamVox` | arXiv (scan) | cloned |
 | Composable Geometric Motion Policies using Multi-Task … | available | `StanfordASL/PBDS.jl` | arXiv (by hand) | cloned |
+| Composing HARMONI: An Open-source Tool for Human and Robot … | available | `interaction-lab/HARMONI` | IEEE PDF (scan) | cloned |
 | Congestion-aware Multi-agent Trajectory Prediction for … | available | `xuxie1031/CollisionFreeMultiAgentTrajectoryPrediciton` | arXiv (by hand) | cloned |
 | Contact-GraspNet: Efficient 6-DoF Grasp Generation in … | available | `NVlabs/contact_graspnet` | GitHub search (checked by hand) | cloned |
 | Continuous Shortest Path Vector Field Navigation on 3D … | available | `naturerobots/mesh_navigation` | GitHub search (checked by hand) | cloned |
@@ -192,6 +195,7 @@ from the papers whose abstract mentions code.
 | EVA-Planner: Environmental Adaptive Quadrotor Planning | available | `ZJU-FAST-Lab/EVA-planner` | arXiv (scan) | cloned |
 | Fast Object Segmentation Learning with Kernel-based … | available | `robotology/online-detection` | arXiv (by hand) | cloned |
 | Freyja: A Full Multirotor System for Agile & Precise … | available | `unl-nimbus-lab/Freyja` | GitHub search (checked by hand) | cloned |
+| Fuzz Testing in Behavior-Based Robotics | available | `rdelgadov/fuzz_testing` | IEEE PDF (scan) | cloned |
 | Greedy-Based Feature Selection for Efficient LiDAR SLAM | available | `gogojjh/M-LOAM` | GitHub search (checked by hand) | cloned |
 | Interpretability in Contact-Rich Manipulation via … | available | `imitsioni/interpretable_manipulation` | arXiv (by hand) | cloned |
 | Inverse Dynamics Control of Compliant Hybrid Zero Dynamic … | available | `jpreher/cassie_documentation` | arXiv (by hand) | cloned |
