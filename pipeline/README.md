@@ -270,7 +270,7 @@ published as https://github.com/OpenSourceRoboticsRepos/osrr-workflow (landing p
 `PUBLIC_README.md`). It leaves out copyrighted and third-party material: the IEEE Xplore exports and
 the abstracts (the folder and database CSVs are copied without their `Abstract` column, and the
 browser gets the abstract-free `papers.json`), the papers' PDFs, IEEE's and arXiv's, the saved
-project web pages and the clones. Rebuild it, then commit and push in that folder, after changes.
+project web pages and the clones. Rebuild it, then commit and push in that folder, after changes. Its licences (MIT for the code, CC BY 4.0 for the data and documentation) and `CITATION.cff` come from `PUBLIC_LICENSE`, `PUBLIC_LICENSE-DATA.md` and `PUBLIC_CITATION.cff` here. Version 1.0.0 (2026-12-07, tag `v1.0.0`) is archived on Zenodo: DOI 10.5281/zenodo.24945691 (this version) and 10.5281/zenodo.24945690 (all versions, always the latest).
 
 **Clones on /data, cloning resumed (2026-12-02).** The clones moved to `/data/ecervera/OSRR`, a
 mirror of this workspace on a larger disk; each `<CONF>/<YEAR>/repos` is now a symlink there, so the
