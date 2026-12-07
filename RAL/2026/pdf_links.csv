@@ -24,13 +24,14 @@ doi,code_url,candidates,websites,context,pdf,matched_by
 10.1109/LRA.2026.3739027,https://github.com/TongxingJin/SAOG,https://github.com/TongxingJin/SAOG,,ial reasoning ability under viewpointdependent scenarios by developing a view-conditioned spatial normalization strategy. Our code will be publicly released at https://github.com/TongxingJin/SAOG. To avoid task-specific training and improve interpretabili,pdfs/11716669.pdf,DOI
 10.1109/LRA.2026.3711848,https://github.com/cchester25/MS-Fusion,https://github.com/cchester25/MS-Fusion,,"echatronics and Control Engineering, Shenzhen University, Shenzhen 518060, China (e-mail: cuiyukang@gmail.com). The code and dataset are publicly available at: https://github.com/cchester25/MS-Fusion.git Digital Object Identifier 10.1109/LRA.2026.3711848 mobilit",pdfs/11601004.pdf,DOI
 10.1109/LRA.2025.3630884,https://github.com/scenecomplete/SceneComplete,,https://scenecomplete.github.io,Set by hand 2026-12-01: the project page named in the abstract or linked from the PDF links this repository.,pdfs/11235964_arXiv.pdf,"file name, arXiv 2410.23643v5"
-10.1109/LRA.2025.3636031,,,,,pdfs/11266912_arXiv.pdf,"file name, arXiv 2508.07686v2"
 10.1109/LRA.2026.3662654,https://github.com/ahaffemayer/diffusion_warmstart_slot,,https://ahaffemayer.github.io/diffusion_warmstart_slot,Set by hand 2026-12-01: the project page named in the abstract or linked from the PDF links this repository.,pdfs/11373857_arXiv.pdf,"file name, arXiv 2601.02873v2"
 10.1109/LRA.2026.3685966,https://github.com/PRBonn/rko_lio,https://github.com/PRBonn/rko https://github.com/PRBonn/rko_lio,https://prbonn.github.io/rko_lio/suppl.html,"Corrected by hand 2026-12-01: an underscore lost at a line break in the PDF text (rko ...). . We demonstrate that our system achieves odometry results on par with, or better than, state-of-the-art methods. Finally, we open-source our implementation at https://github.com/PRBonn/rko lio and further supplementary material is available at http",pdfs/11488555_arXiv.pdf,"file name, arXiv 2509.06593v2"
-10.1109/LRA.2026.3688065,,,,,pdfs/11495415_arXiv.pdf,"file name, arXiv 2512.20355v2"
-10.1109/LRA.2026.3692026,,,,,pdfs/11513737_arXiv.pdf,"file name, arXiv 2604.23033v1"
-10.1109/LRA.2026.3707356,,,,,pdfs/11578335_arXiv.pdf,"file name, arXiv 2606.24767v1"
-10.1109/LRA.2026.3711478,,,https://darkqa-benchmark.github.io,,pdfs/11599615_arXiv.pdf,"file name, arXiv 2512.24985v4"
 10.1109/LRA.2026.3726372,https://github.com/v4rl-ucy/ellipselio,https://github.com/v4rl-ucy/ellipselio,,on average than the secondbest approach and is the only approach that does not diverge in any experiment. An open-source version of EllipseLIO is available at https://github.com/v4rl-ucy/ellipselio. I. I NTRODUCTION M OBILE robots require a positioning sy,pdfs/11661668_arXiv.pdf,"file name, arXiv 2605.21150v2"
-10.1109/LRA.2026.3732898,,,,,pdfs/11685312_arXiv.pdf,"file name, arXiv 2504.15776v2"
 10.1109/LRA.2026.3734878,,,,,pdfs/11692618_arXiv.pdf,"file name, arXiv 2604.11991v2"
+10.1109/LRA.2026.3678463,https://github.com/RobotnikAutomation/robotnik_sim_benchmark,https://github.com/RobotnikAutomation/robotnik_sim_benchmark https://github.com/yaswanth1701/simulation_benchmark https://github.com/knmcguire/best-of-robot-simulators,,"The source code and documentation are available at RobotnikAutomation/robotnik_sim_benchmark and permanently archived on Zenodo (DOI: 10.5281/zenodo.18879495). (page 3, owner/repo without URL, entered by hand)",pdfs/11457326.pdf,DOI
+10.1109/LRA.2026.3707356,,,,,pdfs/11578335.pdf,DOI
+10.1109/LRA.2026.3711478,,,https://darkqa-benchmark.github.io,,pdfs/11599615.pdf,DOI
+10.1109/LRA.2026.3692026,,,,,pdfs/11513737.pdf,DOI
+10.1109/LRA.2026.3688065,,,,,pdfs/11495415.pdf,DOI
+10.1109/LRA.2026.3732898,,,,,pdfs/11685312.pdf,DOI
+10.1109/LRA.2025.3636031,,,,,pdfs/11266912.pdf,DOI

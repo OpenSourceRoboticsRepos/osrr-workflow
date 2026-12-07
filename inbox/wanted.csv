@@ -72,7 +72,6 @@ ICRA,2024,https://ieeexplore.ieee.org/document/10611191,10.1109/ICRA57147.2024.1
 ICRA,2024,https://ieeexplore.ieee.org/document/10610017,10.1109/ICRA57147.2024.10610017,Towards Real-World Efficiency: Domain Randomization in Reinforcement Learning for Pre-Capture of Free-Floating Moving Targets by Autonomous Robots,available,10610017.pdf
 ICRA,2024,https://ieeexplore.ieee.org/document/10611669,10.1109/ICRA57147.2024.10611669,Autonomous Mapless Navigation on Uneven Terrains,available,10611669.pdf
 ICRA,2024,https://ieeexplore.ieee.org/document/10611311,10.1109/ICRA57147.2024.10611311,Thermal Voyager: A Comparative Study of RGB and Thermal Cameras for Night-Time Autonomous Navigation,available,10611311.pdf
-ICRA,2024,https://ieeexplore.ieee.org/document/10611150,10.1109/ICRA57147.2024.10611150,Online Trajectory Deformation and Tracking for Self-entanglement-free Differential-Driven Robots,available,10611150.pdf
 ICRA,2024,https://ieeexplore.ieee.org/document/10611521,10.1109/ICRA57147.2024.10611521,Dive Deeper into Rectifying Homography for Stereo Camera Online Self-Calibration,available,10611521.pdf
 ICRA,2024,https://ieeexplore.ieee.org/document/10610560,10.1109/ICRA57147.2024.10610560,SGCalib: A Two-stage Camera-LiDAR Calibration Method Using Semantic Information and Geometric Features,promised,10610560.pdf
 ICRA,2024,https://ieeexplore.ieee.org/document/10610366,10.1109/ICRA57147.2024.10610366,Physics-Encoded Graph Neural Networks for Deformation Prediction under Contact,available,10610366.pdf
@@ -90,7 +89,6 @@ ICRA,2025,https://ieeexplore.ieee.org/document/11128270,10.1109/ICRA55743.2025.1
 ICRA,2025,https://ieeexplore.ieee.org/document/11128064,10.1109/ICRA55743.2025.11128064,Endpoint-Explicit Differential Dynamic Programming via Exact Resolution,available,11128064.pdf
 ICRA,2025,https://ieeexplore.ieee.org/document/11128731,10.1109/ICRA55743.2025.11128731,3D Lane Detection Based on Projection-Consistent Reference Points and Intra- & Inter-lane Context,promised,11128731.pdf
 ICRA,2025,https://ieeexplore.ieee.org/document/11127571,10.1109/ICRA55743.2025.11127571,Panoptic-Depth Forecasting,available,11127571.pdf
-ICRA,2025,https://ieeexplore.ieee.org/document/11128056,10.1109/ICRA55743.2025.11128056,Dual-Conditioned Temporal Diffusion Modeling for Driving Scene Generation,available,11128056.pdf
 ICRA,2025,https://ieeexplore.ieee.org/document/11127457,10.1109/ICRA55743.2025.11127457,Task-Oriented Pre-Training for Drivable Area Detection,available,11127457.pdf
 ICRA,2025,https://ieeexplore.ieee.org/document/11128575,10.1109/ICRA55743.2025.11128575,High-Performance Reinforcement Learning on Spot: Optimizing Simulation Parameters with Distributional Measures,available,11128575.pdf
 ICRA,2025,https://ieeexplore.ieee.org/document/11128551,10.1109/ICRA55743.2025.11128551,Deformable Gaussian Splatting for Efficient and High-Fidelity Reconstruction of Surgical Scenes,promised,11128551.pdf
@@ -107,7 +105,6 @@ ICRA,2026,https://ieeexplore.ieee.org/document/11697215,10.1109/ICRA57385.2026.1
 ICRA,2026,https://ieeexplore.ieee.org/document/11697537,10.1109/ICRA57385.2026.11697537,Leveraging Two Robotic Arms for Tight Assembly Performance Gains,available,11697537.pdf
 ICRA,2026,https://ieeexplore.ieee.org/document/11695850,10.1109/ICRA57385.2026.11695850,Tactile-Conditioned Diffusion Policy for Force-Aware Robotic Manipulation,available,11695850.pdf
 ICRA,2026,https://ieeexplore.ieee.org/document/11696367,10.1109/ICRA57385.2026.11696367,Safety-Critical Dynamic Motion Generation for Manipulators Using Differentiable Distance Fields in Configuration Space,available,11696367.pdf
-ICRA,2026,https://ieeexplore.ieee.org/document/11695899,10.1109/ICRA57385.2026.11695899,How to Model Your Crazyflie Brushless,available,11695899.pdf
 ICRA,2026,https://ieeexplore.ieee.org/document/11696314,10.1109/ICRA57385.2026.11696314,GeoISF: Instance Semantic Forest Inspired Large-Scale Cross-View Geo-Localization via Ground LiDAR-to-Satellite Image,promised,11696314.pdf
 ICRA,2026,https://ieeexplore.ieee.org/document/11696926,10.1109/ICRA57385.2026.11696926,DepthVLA: Enhancing Vision-Language-Action Models with Depth-Aware Spatial Reasoning,promised,11696926.pdf
 ICRA,2026,https://ieeexplore.ieee.org/document/11695987,10.1109/ICRA57385.2026.11695987,MO-SeGMan: A Rearrangement Planning Framework for Multi-Objective Sequential and Guided Manipulation in Constrained Environments,available,11695987.pdf
@@ -116,7 +113,6 @@ ICRA,2026,https://ieeexplore.ieee.org/document/11697218,10.1109/ICRA57385.2026.1
 ICRA,2026,https://ieeexplore.ieee.org/document/11696937,10.1109/ICRA57385.2026.11696937,CloSE: A Geometric Shape-Agnostic Cloth State Representation,available,11696937.pdf
 ICRA,2026,https://ieeexplore.ieee.org/document/11696448,10.1109/ICRA57385.2026.11696448,Uncertainty Guided Exploratory Trajectory Optimization for Sampling-Based Model Predictive Control,available,11696448.pdf
 ICRA,2026,https://ieeexplore.ieee.org/document/11696820,10.1109/ICRA57385.2026.11696820,Follow Everything: Goal-Aware Adaptation and Graph-Based Planning Towards Arbitrary Leader Following,available,11696820.pdf
-ICRA,2026,https://ieeexplore.ieee.org/document/11696149,10.1109/ICRA57385.2026.11696149,Bridging the Sim-to-Real Gap with multipanda_ros2: A Real-Time ROS 2 Framework for Multimanual Systems,available,11696149.pdf
 ICRA,2026,https://ieeexplore.ieee.org/document/11697481,10.1109/ICRA57385.2026.11697481,Audio-VLA: Adding Contact Audio Perception to Vision-Language-Action Model for Robotic Manipulation,available,11697481.pdf
 ICRA,2026,https://ieeexplore.ieee.org/document/11696763,10.1109/ICRA57385.2026.11696763,VO-DP: Semantic-Geometric Adaptive Diffusion Policy for Vision-Only Robotic Manipulation,promised,11696763.pdf
 ICRA,2026,https://ieeexplore.ieee.org/document/11696842,10.1109/ICRA57385.2026.11696842,Beyond the Majority: Long-tail Imitation Learning for Robotic Manipulation,available,11696842.pdf
@@ -129,15 +125,12 @@ ICRA,2026,https://ieeexplore.ieee.org/document/11697544,10.1109/ICRA57385.2026.1
 ICRA,2026,https://ieeexplore.ieee.org/document/11696641,10.1109/ICRA57385.2026.11696641,DiffVL: Diffusion-Based Visual Localization on 2D Maps via BEV-Conditioned GPS Denoising,promised,11696641.pdf
 ICRA,2026,https://ieeexplore.ieee.org/document/11697249,10.1109/ICRA57385.2026.11697249,Learnable Conformal Prediction for Safe and Efficient Robotics under Perception and Planning Uncertainties,available,11697249.pdf
 ICRA,2026,https://ieeexplore.ieee.org/document/11696791,10.1109/ICRA57385.2026.11696791,Shifted Flow Policy: Uncertainty-aware Time Reparameterization for Visuomotor Learning,available,11696791.pdf
-ICRA,2026,https://ieeexplore.ieee.org/document/11697323,10.1109/ICRA57385.2026.11697323,Re-MAE: Rethinking Masked Autoencoders towards Geometry-Aware Self-Supervised LiDAR-based 3D Object Detection,promised,11697323.pdf
 ICRA,2026,https://ieeexplore.ieee.org/document/11695932,10.1109/ICRA57385.2026.11695932,ViTac-Tracing: Visual-Tactile Imitation Learning of Deformable Object Tracing,available,11695932.pdf
-ICRA,2026,https://ieeexplore.ieee.org/document/11696767,10.1109/ICRA57385.2026.11696767,Radio-based Multi-Robot Odometry and Relative Localization,available,11696767.pdf
 ICRA,2026,https://ieeexplore.ieee.org/document/11696935,10.1109/ICRA57385.2026.11696935,LoGoPlanner: Localization Grounded Navigation Policy with Metric-aware Visual Geometry,available,11696935.pdf
 ICRA,2026,https://ieeexplore.ieee.org/document/11696535,10.1109/ICRA57385.2026.11696535,Galaxy Open-World Dataset and G0 Dual-System VLA Model,promised,11696535.pdf
 ICRA,2026,https://ieeexplore.ieee.org/document/11696700,10.1109/ICRA57385.2026.11696700,Offline reinforced finetuning for chunk-based VLA via real-world RL policy distillation with vision-guided copilot,promised,11696700.pdf
 ICRA,2026,https://ieeexplore.ieee.org/document/11696290,10.1109/ICRA57385.2026.11696290,Exploring Vision-Language Models for Open-Vocabulary Zero-Shot Action Segmentation,available,11696290.pdf
 ICRA,2026,https://ieeexplore.ieee.org/document/11696921,10.1109/ICRA57385.2026.11696921,VistaBot: View-Robust Robot Manipulation via Spatiotemporal-Aware View Synthesis,promised,11696921.pdf
-ICRA,2026,https://ieeexplore.ieee.org/document/11695755,10.1109/ICRA57385.2026.11695755,Learning Collision-free Object Goal Pushing for Quadruped Robots with Safe Corridors,promised,11695755.pdf
 ICRA,2026,https://ieeexplore.ieee.org/document/11697217,10.1109/ICRA57385.2026.11697217,Automatic Physically-Based Sim2Real for Tactile Images through Differentiable Path-Tracing Rendering *,available,11697217.pdf
 ICRA,2026,https://ieeexplore.ieee.org/document/11697382,10.1109/ICRA57385.2026.11697382,End-to-End Low-Level Neural Control of an Industrial-Grade 6D Magnetic Levitation System,available,11697382.pdf
 IROS,2015,https://ieeexplore.ieee.org/document/7353450,10.1109/IROS.2015.7353450,Rotation and translation invariant 3D descriptor for surfaces,available,7353450.pdf
@@ -147,7 +140,6 @@ IROS,2015,https://ieeexplore.ieee.org/document/7353848,10.1109/IROS.2015.7353848
 IROS,2015,https://ieeexplore.ieee.org/document/7354021,10.1109/IROS.2015.7354021,Robot Web Tools: Efficient messaging for cloud robotics,available,7354021.pdf
 IROS,2016,https://ieeexplore.ieee.org/document/7759083,10.1109/IROS.2016.7759083,HPP: A new software for constrained motion planning,available,7759083.pdf
 IROS,2016,https://ieeexplore.ieee.org/document/7759331,10.1109/IROS.2016.7759331,mROBerTO: A modular millirobot for swarm-behavior studies,available,7759331.pdf
-IROS,2016,https://ieeexplore.ieee.org/document/7759549,10.1109/IROS.2016.7759549,Particle filter framework for 6D seam tracking under large external forces using 2D laser sensors,available,7759549.pdf
 IROS,2017,https://ieeexplore.ieee.org/document/8202233,10.1109/IROS.2017.8202233,The Pi-puck extension board: A raspberry Pi interface for the e-puck robot platform,available,8202233.pdf
 IROS,2017,https://ieeexplore.ieee.org/document/8202316,10.1109/IROS.2017.8202316,Building maps for autonomous navigation using sparse visual SLAM features,available,8202316.pdf
 IROS,2017,https://ieeexplore.ieee.org/document/8206081,10.1109/IROS.2017.8206081,A preliminary study of an intent-recognition-based traded control architecture for high latency telemanipulation,available,8206081.pdf
@@ -187,7 +179,6 @@ IROS,2022,https://ieeexplore.ieee.org/document/9981119,10.1109/IROS47612.2022.99
 IROS,2022,https://ieeexplore.ieee.org/document/9982256,10.1109/IROS47612.2022.9982256,Gathering Physical Particles with a Global Magnetic Field Using Reinforcement Learning,available,9982256.pdf
 IROS,2022,https://ieeexplore.ieee.org/document/9981802,10.1109/IROS47612.2022.9981802,A System for Imitation Learning of Contact-Rich Bimanual Manipulation Policies,available,9981802.pdf
 IROS,2022,https://ieeexplore.ieee.org/document/9981539,10.1109/IROS47612.2022.9981539,Real-time Footstep Planning and Control of the Solo Quadruped Robot in 3D Environments,available,9981539.pdf
-IROS,2023,https://ieeexplore.ieee.org/document/10342117,10.1109/IROS55552.2023.10342117,Combinatorial Disjunctive Constraints for Obstacle Avoidance in Path Planning,available,10342117.pdf
 IROS,2023,https://ieeexplore.ieee.org/document/10341841,10.1109/IROS55552.2023.10341841,Bag All You Need: Learning a Generalizable Bagging Strategy for Heterogeneous Objects,promised,10341841.pdf
 IROS,2023,https://ieeexplore.ieee.org/document/10342471,10.1109/IROS55552.2023.10342471,Robust Visual Sim-to-Real Transfer for Robotic Manipulation,available,10342471.pdf
 IROS,2023,https://ieeexplore.ieee.org/document/10341860,10.1109/IROS55552.2023.10341860,D-PALI: A Low-Cost Open Source Robotic Gripper Platform for Planar In-Hand-Manipulation,available,10341860.pdf
@@ -200,7 +191,6 @@ IROS,2023,https://ieeexplore.ieee.org/document/10342015,10.1109/IROS55552.2023.1
 IROS,2023,https://ieeexplore.ieee.org/document/10342128,10.1109/IROS55552.2023.10342128,evoBOT – Design and Learning-Based Control of a Two-Wheeled Compound Inverted Pendulum Robot,available,10342128.pdf
 IROS,2023,https://ieeexplore.ieee.org/document/10341511,10.1109/IROS55552.2023.10341511,6D Object Pose Estimation from Approximate 3D Models for Orbital Robotics,promised,10341511.pdf
 IROS,2024,https://ieeexplore.ieee.org/document/10801406,10.1109/IROS58592.2024.10801406,Design of Stickbug: a Six-Armed Precision Pollination Robot,available,10801406.pdf
-IROS,2024,https://ieeexplore.ieee.org/document/10801395,10.1109/IROS58592.2024.10801395,Uncertainty-Aware Semi-Supervised Semantic Key Point Detection via Bundle Adjustment,available,10801395.pdf
 IROS,2024,https://ieeexplore.ieee.org/document/10801824,10.1109/IROS58592.2024.10801824,Event-based Few-shot Fine-grained Human Action Recognition,promised,10801824.pdf
 IROS,2024,https://ieeexplore.ieee.org/document/10801409,10.1109/IROS58592.2024.10801409,Vinymap: a Vineyard Inspection and 3D Reconstruction Framework for Agricultural Robots,available,10801409.pdf
 IROS,2024,https://ieeexplore.ieee.org/document/10801598,10.1109/IROS58592.2024.10801598,A Convex Formulation of Frictional Contact for the Material Point Method and Rigid Bodies,available,10801598.pdf
@@ -212,15 +202,12 @@ IROS,2024,https://ieeexplore.ieee.org/document/10801542,10.1109/IROS58592.2024.1
 IROS,2024,https://ieeexplore.ieee.org/document/10802155,10.1109/IROS58592.2024.10802155,Fine-tuning the Diffusion Model and Distilling Informative Priors for Sparse-view 3D Reconstruction,available,10802155.pdf
 IROS,2024,https://ieeexplore.ieee.org/document/10801792,10.1109/IROS58592.2024.10801792,3D Affordance Keypoint Detection for Robotic Manipulation,promised,10801792.pdf
 IROS,2024,https://ieeexplore.ieee.org/document/10801631,10.1109/IROS58592.2024.10801631,Recurrent Non-Rigid Point Cloud Registration,promised,10801631.pdf
-IROS,2024,https://ieeexplore.ieee.org/document/10802363,10.1109/IROS58592.2024.10802363,Camera-Based Belief Space Planning in Discrete Partially-Observable Domains,available,10802363.pdf
 IROS,2024,https://ieeexplore.ieee.org/document/10802809,10.1109/IROS58592.2024.10802809,A Low-Texture Robust Hybrid Feature Based Visual Odometry,promised,10802809.pdf
-IROS,2024,https://ieeexplore.ieee.org/document/10801489,10.1109/IROS58592.2024.10801489,Synergizing Morphological Computation and Generative Design: Automatic Synthesis of Tendon-Driven Grippers,available,10801489.pdf
 IROS,2024,https://ieeexplore.ieee.org/document/10802367,10.1109/IROS58592.2024.10802367,Adaptive Visual-Aided 4D Radar Odometry Through Transformer-Based Feature Fusion,promised,10802367.pdf
 IROS,2024,https://ieeexplore.ieee.org/document/10802463,10.1109/IROS58592.2024.10802463,Det-Recon-Reg: An Intelligent Framework Towards Automated Large-Scale Infrastructure Inspection,available,10802463.pdf
 IROS,2024,https://ieeexplore.ieee.org/document/10801544,10.1109/IROS58592.2024.10801544,Learning Generalizable Manipulation Policy with Adapter-Based Parameter Fine-Tuning,available,10801544.pdf
 IROS,2025,https://ieeexplore.ieee.org/document/11246436,10.1109/IROS60139.2025.11246436,LR2Depth: Large-Region Aggregation at Low Resolution for Efficient Monocular Depth Estimation,available,11246436.pdf
 IROS,2025,https://ieeexplore.ieee.org/document/11247167,10.1109/IROS60139.2025.11247167,Annotation-Free Curb Detection Leveraging Altitude Difference Image,promised,11247167.pdf
-IROS,2025,https://ieeexplore.ieee.org/document/11246437,10.1109/IROS60139.2025.11246437,QBIT: Quality-Aware Cloud-Based Benchmarking for Robotic Insertion Tasks,available,11246437.pdf
 IROS,2025,https://ieeexplore.ieee.org/document/11247474,10.1109/IROS60139.2025.11247474,Botany-Bot: Digital Twin Monitoring of Occluded and Underleaf Plant Structures with Gaussian Splats,available,11247474.pdf
 IROS,2025,https://ieeexplore.ieee.org/document/11246265,10.1109/IROS60139.2025.11246265,Learning Appearance and Motion Cues for Panoptic Tracking,available,11246265.pdf
 IROS,2025,https://ieeexplore.ieee.org/document/11247608,10.1109/IROS60139.2025.11247608,Multi-PrefDrive: Optimizing Large Language Models for Autonomous Driving Through Multi-Preference Tuning,promised,11247608.pdf
@@ -230,7 +217,6 @@ IROS,2025,https://ieeexplore.ieee.org/document/11247239,10.1109/IROS60139.2025.1
 IROS,2025,https://ieeexplore.ieee.org/document/11246277,10.1109/IROS60139.2025.11246277,Deep Learning-based Proactive Hazard Prediction for Human-Robot Collaboration with Sensor Malfunctions,available,11246277.pdf
 IROS,2025,https://ieeexplore.ieee.org/document/11246824,10.1109/IROS60139.2025.11246824,Efficient Navigation for Quadruped Robots in Post-Disaster Scenarios,available,11246824.pdf
 IROS,2025,https://ieeexplore.ieee.org/document/11246610,10.1109/IROS60139.2025.11246610,Building Hybrid Omnidirectional Visual-Lidar Map for Visual-Only Localization,promised,11246610.pdf
-IROS,2025,https://ieeexplore.ieee.org/document/11246941,10.1109/IROS60139.2025.11246941,Seamless Transition Control in Spring-Legged Quadrotors: A Hybrid Dynamics Perspective with Guaranteed Feasibility,promised,11246941.pdf
 IROS,2025,https://ieeexplore.ieee.org/document/11246681,10.1109/IROS60139.2025.11246681,"ORCA: An Open-Source, Reliable, Cost-Effective, Anthropomorphic Robotic Hand for Uninterrupted Dexterous Task Learning",available,11246681.pdf
 IROS,2025,https://ieeexplore.ieee.org/document/11246193,10.1109/IROS60139.2025.11246193,SuperMag: Vision-based Tactile Data Guided High-resolution Tactile Shape Reconstruction for Magnetic Tactile Sensors,available,11246193.pdf
 IROS,2025,https://ieeexplore.ieee.org/document/11247103,10.1109/IROS60139.2025.11247103,CoDifFu: Diffusion-Based Collaborative Perception with Efficient Heterogeneous Feature Fusion,promised,11247103.pdf
@@ -238,7 +224,6 @@ IROS,2025,https://ieeexplore.ieee.org/document/11247081,10.1109/IROS60139.2025.1
 IROS,2025,https://ieeexplore.ieee.org/document/11246099,10.1109/IROS60139.2025.11246099,A Multi-Modal Benchmark for Long-Range Depth Evaluation in Adverse Weather Conditions,promised,11246099.pdf
 IROS,2025,https://ieeexplore.ieee.org/document/11247578,10.1109/IROS60139.2025.11247578,TRACE: A Self-Improving Framework for Robot Behavior Forecasting with Vision-Language Models,available,11247578.pdf
 IROS,2025,https://ieeexplore.ieee.org/document/11247390,10.1109/IROS60139.2025.11247390,3DWSNet: A Novel 3D Wavelet Spiking Neural Network for Event-based Action Recognition,promised,11247390.pdf
-IROS,2025,https://ieeexplore.ieee.org/document/11247728,10.1109/IROS60139.2025.11247728,An Adaptive ROS2 Node Deployment Framework in Mobile Edge-Robot Systems,available,11247728.pdf
 IROS,2025,https://ieeexplore.ieee.org/document/11246384,10.1109/IROS60139.2025.11246384,Fully Autonomous Dual Arm Aerial Delivery Robot for Intralogistics: the euROBIN Nancy Competition Flight Dataset,available,11246384.pdf
 IROS,2025,https://ieeexplore.ieee.org/document/11247098,10.1109/IROS60139.2025.11247098,Heterogeneous Multi-Agent Learning in Isaac Lab: Scalable Simulation for Robotic Collaboration,available,11247098.pdf
 IROS,2025,https://ieeexplore.ieee.org/document/11246186,10.1109/IROS60139.2025.11246186,SAC(λ): Efficient Reinforcement Learning for Sparse-Reward Autonomous Car Racing using Imperfect Demonstrations,available,11246186.pdf
@@ -253,7 +238,6 @@ IROS,2025,https://ieeexplore.ieee.org/document/11246470,10.1109/IROS60139.2025.1
 IROS,2026,https://ieeexplore.ieee.org/document/11776825,10.1109/IROS61738.2026.11776825,Event-Triggered Coverage Planning for Towable Sensing Systems,available,11776825.pdf
 IROS,2026,https://ieeexplore.ieee.org/document/11777363,10.1109/IROS61738.2026.11777363,VECTOR: Decentralized Task Planning with Verification and Adaptive Execution for Multi-Robot Systems,available,11777363.pdf
 IROS,2026,https://ieeexplore.ieee.org/document/11777019,10.1109/IROS61738.2026.11777019,Online Learning of Deceptive Policies under Intermittent Observation,available,11777019.pdf
-IROS,2026,https://ieeexplore.ieee.org/document/11777214,10.1109/IROS61738.2026.11777214,"Probabilistic Joint Calibration of Camera, LiDAR, Radar, and GNSS-Based Navigation Systems for Georeferenced Sensor Extrinsics",available,11777214.pdf
 IROS,2026,https://ieeexplore.ieee.org/document/11777284,10.1109/IROS61738.2026.11777284,Geometry-Aware Online Mapping for 3D Gaussian Splatting SLAM,promised,11777284.pdf
 IROS,2026,https://ieeexplore.ieee.org/document/11776487,10.1109/IROS61738.2026.11776487,A multi-modal tactile fingertip design for robotic hands to enhance dexterous manipulation,promised,11776487.pdf
 IROS,2026,https://ieeexplore.ieee.org/document/11776146,10.1109/IROS61738.2026.11776146,Closed-loop Diffusion Planning over Multi-Modal Distributions for Robot Follow-Ahead,available,11776146.pdf
@@ -266,7 +250,6 @@ IROS,2026,https://ieeexplore.ieee.org/document/11776232,10.1109/IROS61738.2026.1
 IROS,2026,https://ieeexplore.ieee.org/document/11777042,10.1109/IROS61738.2026.11777042,LibraryNav: Vision-Language Navigation for Quadruped Robots in Library Environments,available,11777042.pdf
 IROS,2026,https://ieeexplore.ieee.org/document/11777566,10.1109/IROS61738.2026.11777566,Frontier-as-Token: Structured Spatial Reasoning for Zero-shot Object Navigation,promised,11777566.pdf
 IROS,2026,https://ieeexplore.ieee.org/document/11776201,10.1109/IROS61738.2026.11776201,Stroke Planning with Hitting Position Optimizing in Robotic Table Tennis with a Collaborative Robot,available,11776201.pdf
-IROS,2026,https://ieeexplore.ieee.org/document/11776437,10.1109/IROS61738.2026.11776437,A Generative Partially Specified Finite State Machine Approach to Complex Behaviour Planning,available,11776437.pdf
 IROS,2026,https://ieeexplore.ieee.org/document/11776463,10.1109/IROS61738.2026.11776463,Multi-Scale Nonlinear Wrench Allocation for Jet-Powered VTOL,available,11776463.pdf
 IROS,2026,https://ieeexplore.ieee.org/document/11776696,10.1109/IROS61738.2026.11776696,IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner,available,11776696.pdf
 IROS,2026,https://ieeexplore.ieee.org/document/11777278,10.1109/IROS61738.2026.11777278,Kinematic Nonlinear Spatio-Temporal Trajectory Warping for Contact-Rich Dexterous Manipulation Demonstrations,promised,11777278.pdf
@@ -274,8 +257,6 @@ IROS,2026,https://ieeexplore.ieee.org/document/11776161,10.1109/IROS61738.2026.1
 IROS,2026,https://ieeexplore.ieee.org/document/11776174,10.1109/IROS61738.2026.11776174,PRISM: Privileged Probabilistic Latent Supervision for End-to-End Autonomous Driving Motion Planning,promised,11776174.pdf
 IROS,2026,https://ieeexplore.ieee.org/document/11776268,10.1109/IROS61738.2026.11776268,MAMMOTH: A Multi-Modal End-to-End Policy for Off-Road Mobility Robust to Missing Modality,promised,11776268.pdf
 IROS,2026,https://ieeexplore.ieee.org/document/11777014,10.1109/IROS61738.2026.11777014,Evidential-LIO: Uncertainty-Aware Resource Allocation and Information-Theoretic Mapping for Dynamic Environments,promised,11777014.pdf
-IROS,2026,https://ieeexplore.ieee.org/document/11776938,10.1109/IROS61738.2026.11776938,MS-AIS: Multi-Sensor Autonomous Inspection System,available,11776938.pdf
-IROS,2026,https://ieeexplore.ieee.org/document/11776515,10.1109/IROS61738.2026.11776515,GRACE: A Tunable Metric Unifying Accuracy and Efficiency for Robotics Evaluation,available,11776515.pdf
 IROS,2026,https://ieeexplore.ieee.org/document/11776907,10.1109/IROS61738.2026.11776907,RIX: A Minimal POSIX-compliant Robot Operating System for Portable Robotics Education,available,11776907.pdf
 IROS,2026,https://ieeexplore.ieee.org/document/11776948,10.1109/IROS61738.2026.11776948,GRACE: Grounded Recovery via Action-based Conflict-directed Execution for Long-Horizon Robotic Manipulation,promised,11776948.pdf
 RAL,2016,https://ieeexplore.ieee.org/document/7399670,10.1109/LRA.2016.2526072,Efficient Computation of Inverse Dynamics and Feedback Linearization for VSA-Based Robots,available,7399670.pdf
@@ -318,7 +299,6 @@ RAL,2025,https://ieeexplore.ieee.org/document/11192687,10.1109/LRA.2025.3617727,
 RAL,2025,https://ieeexplore.ieee.org/document/11202253,10.1109/LRA.2025.3620618,FLARE: Fast Large-Scale Autonomous Exploration Guided by Unknown Regions,promised,11202253.pdf
 RAL,2025,https://ieeexplore.ieee.org/document/10924764,10.1109/LRA.2025.3550829,Semantic-Geometric Triple Constraint-Based Graph Matching for Robust Multi-Robot Global Localization in Large-Scale Environments,promised,10924764.pdf
 RAL,2025,https://ieeexplore.ieee.org/document/11077378,10.1109/LRA.2025.3587843,HIF: Height Interval Filtering for Efficient Dynamic Points Removal,promised,11077378.pdf
-RAL,2025,https://ieeexplore.ieee.org/document/11015247,10.1109/LRA.2025.3573622,Task-Driven Co-Design of Mobile Manipulators,available,11015247.pdf
 RAL,2025,https://ieeexplore.ieee.org/document/10960627,10.1109/LRA.2025.3559841,RGB-Based Category-Level Object Pose Estimation via Depth Recovery and Adaptive Refinement,available,10960627.pdf
 RAL,2025,https://ieeexplore.ieee.org/document/10971931,10.1109/LRA.2025.3563131,"Spline-FRIDA: Towards Diverse, Humanlike Robot Painting Styles With a Sample-Efficient, Differentiable Brush Stroke Model",available,10971931.pdf
 RAL,2026,https://ieeexplore.ieee.org/document/11685312,10.1109/LRA.2026.3732898,Refining Ground Truth Poses in Autonomous Driving Datasets via Neural Rendering,available,11685312.pdf
@@ -326,7 +306,6 @@ RAL,2026,https://ieeexplore.ieee.org/document/11599615,10.1109/LRA.2026.3711478,
 RAL,2026,https://ieeexplore.ieee.org/document/11578335,10.1109/LRA.2026.3707356,Compact Object-Level Representations With Open-Vocabulary Understanding for Indoor Visual Relocalization,promised,11578335.pdf
 RAL,2026,https://ieeexplore.ieee.org/document/11495415,10.1109/LRA.2026.3688065,FAR-AVIO: Fast and Robust Schur-Complement Based Acoustic-Visual-Inertial Fusion Odometry With Sensor Calibration,available,11495415.pdf
 RAL,2026,https://ieeexplore.ieee.org/document/11513737,10.1109/LRA.2026.3692026,Equivariant Filter for Radar-Inertial Odometry,available,11513737.pdf
-RAL,2026,https://ieeexplore.ieee.org/document/11457326,10.1109/LRA.2026.3678463,Benchmarking Full-Stack ROS 2 Simulation Platforms for Mobile Robots,available,11457326.pdf
 RAL,2026,https://ieeexplore.ieee.org/document/11417735,10.1109/LRA.2026.3669068,Class-Relational Approach for Visual Place Recognition under Extreme Appearance Changes,promised,11417735.pdf
 RAL,2026,https://ieeexplore.ieee.org/document/11417436,10.1109/LRA.2026.3668579,UNITE-NBV: Uncertainty-Driven and Information-Enhanced Gain Estimation for Next Best View,promised,11417436.pdf
 RAL,2026,https://ieeexplore.ieee.org/document/11299408,10.1109/LRA.2025.3643337,Human-Like Autonomous Driving Car-Following Behavior Learning Based on Adversarial Training and Uncertainty-Aware DDPG,promised,11299408.pdf

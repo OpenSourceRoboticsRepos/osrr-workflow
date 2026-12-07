@@ -201,16 +201,16 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 19 (arXiv 3, IEEE PDF 16) |
+| `available` papers with a link from a PDF | 20 (arXiv 3, IEEE PDF 17) |
 | `available` papers with a link from the GitHub search | 1 |
 | `promised` papers with a link from a PDF / the GitHub search | 5 / 1 |
 | `page_code` papers (code only on the project page) | 2 (2 cloned) |
-| `available` papers with a repository link now (all sources) | 32 of 37 |
-| … cloned and inspected | 32 |
+| `available` papers with a repository link now (all sources) | 33 of 37 |
+| … cloned and inspected | 33 |
 | … linked, not cloned | 0 |
 | … repository not found | 0 |
-| Cloned `available` repositories with Docker in the README | 3 of 32 |
-| … that need ROS (README) | 7 of 32 |
+| Cloned `available` repositories with Docker in the README | 3 of 33 |
+| … that need ROS (README) | 8 of 33 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
@@ -219,6 +219,7 @@ from the papers whose abstract mentions code.
 | A Differentiable Distance Metric for Robotics Through … | available | `viniciusmgn/gap_diff_distance` | IEEE PDF (scan) | cloned |
 | A General Approach to Path Planning Within C-Space Safe … | available | `PathPlanningProject/pp-cs-sc` | IEEE PDF (scan) | cloned |
 | ARCGym: Benchmarking Deep Reinforcement Learning in … | available | `bentferrari/IRE_ARCGym` | IEEE PDF (scan) | cloned |
+| Benchmarking Full-Stack ROS 2 Simulation Platforms for … | available | `RobotnikAutomation/robotnik_sim_benchmark` | IEEE PDF (scan) | cloned |
 | Collision Detection With Analytical Derivatives of Contact … | available | `GVSRobotics/iDCOL` | IEEE PDF (by hand) | cloned |
 | Complementarity by Construction: A Lie-Group Approach to … | available | `MarbleSolver/Marble` | GitHub search (checked by hand) | cloned |
 | DLODepth: Real-Time Depth Recovery for 3D Reflective … | available | `hhhhhli/DLODepth` | IEEE PDF (scan) | cloned |

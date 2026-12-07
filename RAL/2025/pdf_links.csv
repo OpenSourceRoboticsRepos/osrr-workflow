@@ -27,6 +27,6 @@ doi,code_url,candidates,websites,context,pdf,matched_by
 10.1109/LRA.2025.3612226,,,,,pdfs/11173993.pdf,DOI
 10.1109/LRA.2025.3623002,https://github.com/JixinGao/HR2-KILO,https://github.com/JixinGao/HR2-KILO,,"he constant-velocity assumption, often violated in aggressive motions, causing LiDAR degradation. However, humanoid robots frequently experience such motions 1 https://github.com/JixinGao/HR2-KILO 12709 TABLE I SOME NOTATIONS due to the ground impacts.",pdfs/11206479.pdf,DOI
 10.1109/LRA.2025.3573628,https://github.com/rvp-group/mad-ba,https://github.com/rvp-group/mad-ba,,"Set by hand 2026-12-01: the only repository in the PDF, named after the method (footnote), with no code word next to it.",pdfs/11015251.pdf,DOI
-10.1109/LRA.2025.3563131,,,,,pdfs/10971931_arXiv.pdf,"file name, arXiv 2412.00597v2"
-10.1109/LRA.2025.3573622,,,,,pdfs/11015247_arXiv.pdf,"file name, arXiv 2412.16635v2"
-10.1109/LRA.2025.3587843,,,,,pdfs/11077378_arXiv.pdf,"file name, arXiv 2503.06863v1"
+10.1109/LRA.2025.3587843,,,,,pdfs/11077378.pdf,DOI
+10.1109/LRA.2025.3563131,,,,,pdfs/10971931.pdf,DOI
+10.1109/LRA.2025.3573622,https://github.com/robot-learning-freiburg/mobile-rl/tree/moma-codesign,https://github.com/robot-learning-freiburg/mobile-rl/tree/moma-codesign,,"We make the code publicly available at https://momacodesign.cs.uni-freiburg.de (page 2). That host does not resolve; the project page is https://moma-codesign.cs.uni-freiburg.de, whose Code button links this branch (entered by hand, 2026-12-07; robot-learning-freiburg/MoMa-Codesign holds only a README)",pdfs/11015247.pdf,DOI

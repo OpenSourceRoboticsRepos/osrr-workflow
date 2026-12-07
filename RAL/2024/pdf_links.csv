@@ -39,6 +39,6 @@ doi,code_url,candidates,websites,context,pdf,matched_by
 10.1109/LRA.2024.3445635,https://github.com/TRI-ML/stochastic_verification,https://github.com/TRI-ML/stochastic_verification https://github.com/TRI-ML/binomial_cis,https://tri-ml.github.io/stochastic_verification,"Set by hand 2026-12-01: ""Letter Repository: https://github.com/TRI-ML/stochastic_verification"" (binomial_cis is a companion library).",pdfs/10638686.pdf,DOI
 10.1109/LRA.2023.3343629,https://github.com/Kshitizbansal/shenron-radar-simulator,https://github.com/radarsimx/radarsimpy,,"Set by hand 2026-12-01: the scan picked RadarSimPy, the existing simulator the paper compares with; the PDF says ""SHENRON is open-source and available at https://wcsng.ucsd.edu/shenron/"", which links this repository.",pdfs/10361276.pdf,DOI
 10.1109/LRA.2023.3330611,,,,,pdfs/10310102_arXiv.pdf,"file name, arXiv 2305.09644v2"
-10.1109/LRA.2024.3379805,,,https://sites.google.com/view/safe-fusion,,pdfs/10476686_arXiv.pdf,"file name, arXiv 2311.10747v3"
 10.1109/LRA.2024.3405335,https://github.com/tlpss/synthetic-cloth-data,https://github.com/tlpss/synthetic-cloth-data https://github.com/rwightman/pytorch-image-models,,"hyperlink in the PDF (page 1), not in its text",pdfs/10538385_arXiv.pdf,"file name, arXiv 2401.01734v2"
-10.1109/LRA.2024.3474477,,https://github.com/open-mmlab/mmdetection3d,,"hyperlink in the PDF (page 8), not in its text; the only repository in the PDF",pdfs/10705078_arXiv.pdf,"file name, arXiv 2405.01016v4"
+10.1109/LRA.2024.3474477,,https://github.com/open-mmlab/mmdetection3d,,"hyperlink in the PDF (page 8), not in its text; the only repository in the PDF",pdfs/10705078.pdf,DOI
+10.1109/LRA.2024.3379805,,,,,pdfs/10476686.pdf,DOI

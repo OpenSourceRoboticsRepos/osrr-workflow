@@ -195,9 +195,9 @@ ones on other hosts, `frostlab/actag` (BSD-2), `hbpneurorobotics/splishsplash` (
 commit with the files of the local shallow clone (author, date and message kept), without four
 generated data caches over GitHub's 100 MB file limit. Not copied, for want of an open licence:
 `jgrogers/subt_reference_datasets`, `altairLab/unityflexml`, `fgi_nls/public/hd-map` and
-`gferrer/eigen-factors-iros2019`);
+`gferrer/eigen-factors-iros2019`; 3,154 after 3 forks from the last IEEE PDF batch);
 it was made from the organization's repository list, matching each name to its source, and
-step 8 (`add_forks.py`) fills `fork_url` from it for 3,196 papers (2026-12-07). Repositories added later (for example from the
+step 8 (`add_forks.py`) fills `fork_url` from it for 3,199 papers (2026-12-07). Repositories added later (for example from the
 papers' PDFs) are forked the same way, one at a time, and added to `../forks.tsv`. The scripts and logs are
 in `../../OSRR_fork_work/` (`run_forks.py`, `fork_log.tsv`); GitHub's limit on new
 repositories (about one every 12 seconds, with long pauses after bursts) made the run take

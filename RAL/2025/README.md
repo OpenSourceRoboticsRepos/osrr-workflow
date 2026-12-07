@@ -89,7 +89,10 @@ picks were reviewed by hand.
   (`shushuai3/cf_onboard_swarm`, from the project website the PDF links) and the invariant
   filter for visual-inertial-GNSS (`zpf103/InGBVIO`, the only link in the PDF, which does not
   exist: `not_found`). No link of the paper's own in the other four: the mobile-manipulator
-  co-design (its website links only the group's earlier `mobile-rl` and `CURB-SG`), the FMCW
+  co-design (read then as linking only the group's earlier `mobile-rl` and `CURB-SG`; corrected
+  2026-12-07: its project page's Code button links the branch `mobile-rl/tree/moma-codesign`, the
+  `CURB-SG` link is in an HTML comment, and the IEEE PDF mistypes the page's address as
+  `momacodesign.cs.uni-freiburg.de`, so the link was entered by hand in `pdf_links.csv`), the FMCW
   radar detector ("Our code is available at here", the link lost), Spline-FRIDA and the
   RGB-based pose estimation. Of two more `promised` papers, SLOT-MPC gives
   `HITSZ-NRSL/SLOT-MPC` (which holds no code yet) and Aqua-Splat still promises its code.
@@ -188,16 +191,16 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 17 (arXiv 0, IEEE PDF 17) |
+| `available` papers with a link from a PDF | 18 (arXiv 0, IEEE PDF 18) |
 | `available` papers with a link from the GitHub search | 0 |
 | `promised` papers with a link from a PDF / the GitHub search | 4 / 2 |
 | `page_code` papers (code only on the project page) | 3 (3 cloned) |
-| `available` papers with a repository link now (all sources) | 26 of 31 |
-| … cloned and inspected | 25 |
+| `available` papers with a repository link now (all sources) | 27 of 31 |
+| … cloned and inspected | 26 |
 | … linked, not cloned | 0 |
 | … repository not found | 1 |
-| Cloned `available` repositories with Docker in the README | 4 of 25 |
-| … that need ROS (README) | 8 of 25 |
+| Cloned `available` repositories with Docker in the README | 5 of 26 |
+| … that need ROS (README) | 9 of 26 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
@@ -217,6 +220,7 @@ from the papers whose abstract mentions code.
 | REACTER: Perception-Informed Adaptive Tracker in Cluttered … | available | `zqx789/REACTER` | IEEE PDF (scan) | cloned |
 | Sampling-Based Model Predictive Control Leveraging … | available | `tud-airlab/mppi-isaac` | IEEE PDF (by hand) | cloned |
 | Sparse Hierarchical LiDAR Bundle Adjustment for Online … | available | `jiangpin-legend/MR-HBA` | IEEE PDF (scan) | cloned |
+| Task-Driven Co-Design of Mobile Manipulators | available | `robot-learning-freiburg/mobile-rl/tree/moma-codesign` | IEEE PDF (scan) | cloned |
 | What Matters in Learning a Zero-Shot Sim-to-Real RL Policy … | available | `thu-uav/SimpleFlight` | IEEE PDF (by hand) | cloned |
 | Hierarchical Planning for Long-Horizon Multi-Target … | page_code | `yuanjunbin/hp_tracking` | project page (checked by hand) | cloned |
 | Select2Plan: Training-Free ICL-Based Planning Through VQA … | page_code | `lambdavi/S2P` | project page (checked by hand) | cloned |

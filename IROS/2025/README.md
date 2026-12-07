@@ -189,16 +189,16 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 29 (arXiv 21, IEEE PDF 8) |
+| `available` papers with a link from a PDF | 30 (arXiv 21, IEEE PDF 9) |
 | `available` papers with a link from the GitHub search | 14 |
 | `promised` papers with a link from a PDF / the GitHub search | 10 / 6 |
 | `page_code` papers (code only on the project page) | 59 (58 cloned) |
-| `available` papers with a repository link now (all sources) | 294 of 314 |
-| … cloned and inspected | 290 |
+| `available` papers with a repository link now (all sources) | 295 of 314 |
+| … cloned and inspected | 291 |
 | … linked, not cloned | 0 |
 | … repository not found | 4 |
-| Cloned `available` repositories with Docker in the README | 22 of 290 |
-| … that need ROS (README) | 52 of 290 |
+| Cloned `available` repositories with Docker in the README | 23 of 291 |
+| … that need ROS (README) | 52 of 291 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
@@ -230,6 +230,7 @@ from the papers whose abstract mentions code.
 | PEACE: Prompt Engineering Automation for CLIPSeg … | available | `MISTLab/PEACE` | GitHub search (checked by hand) | cloned |
 | Perception-aware Planning for Quadrotor Flight in Unknown … | available | `Robotics-STAR-Lab/LA-Planner` | GitHub search (checked by hand) | cloned |
 | Point Cloud-Based Control Barrier Functions for Model … | available | `Faduo-Liang/PCCBF-MPC` | arXiv (scan) | cloned |
+| QBIT: Quality-Aware Cloud-Based Benchmarking for Robotic … | available | `djumpstre/Qbit` | IEEE PDF (scan) | cloned |
 | QLIO: Quantized LiDAR-Inertial Odometry | available | `luobodan/QLIO` | arXiv (scan) | cloned |
 | RAVES-Calib: Robust, Accurate and Versatile Extrinsic Self … | available | `haoxinnihao/LiDAR_camera_calibration` | IEEE PDF (scan) | cloned |
 | REGRACE: A Robust and Efficient Graph-based … | available | `ethz-mrl/regrace` | arXiv (scan) | cloned |
