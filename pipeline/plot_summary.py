@@ -36,19 +36,23 @@ def share(folder):
 
 
 def add_dark_mode(path):
-    """Add a stylesheet that swaps every colour for its dark-theme value when the viewer prefers a
+    """Fit the SVG to a page's text width, and add a stylesheet that swaps every colour for its dark-theme value when the viewer prefers a
     dark colour scheme (browsers, GitHub); renderers without CSS media queries (LibreOffice) keep
     the light colours written in each element's style."""
     rules = ''.join(f'[style*="{prop}: {light}"]{{{prop}:{dark}!important}}'
                     for light, dark in DARK.items() for prop in ('fill', 'stroke'))
     svg = open(path).read()
+    # print size: 6.5 in wide (the text width of a Letter or A4 page with 1-inch margins, as in
+    # pandoc's .odt and .docx), so the chart fits the page there; the viewBox keeps the drawing
+    w, h = (float(svg.split(f'{k}="', 1)[1].split('pt"', 1)[0]) for k in ('width', 'height'))
+    svg = svg.replace(f'width="{w:g}pt" height="{h:g}pt"', f'width="468pt" height="{468 * h / w:.1f}pt"', 1)
     i = svg.index('>', svg.index('<svg')) + 1
     svg = svg[:i] + f'\n <style>@media (prefers-color-scheme: dark){{{rules}}}</style>' + svg[i:]
     open(path, 'w').write(svg)
 
 
 def main():
-    plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 10, 'svg.fonttype': 'none'})
+    plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 10, 'svg.fonttype': 'path'})
     fig, ax = plt.subplots(figsize=(9, 5.2), dpi=100)
     fig.patch.set_facecolor('white')
     ends = []
