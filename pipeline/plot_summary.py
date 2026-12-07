@@ -20,6 +20,11 @@ STYLE = [('ICRA', 'ICRA', '#257de0', '-', 2.4, 'o'),
          ('RAL', 'RA-L', '#00b894', (0, (8, 3, 2, 3)), 1.8, 'o'),
          ('TRO', 'T-RO', '#8e5fd6', (0, (5, 4)), 1.8, 'o'),
          ('RAM', 'RAM', '#c8457f', (0, (1.5, 3)), 1.8, 'o')]
+# dark-mode colours: each light colour used in the chart -> the browser's dark-theme value
+# (venue colours, --surface, --ink, --ink-2, --ink-3, --grid, --axis in database/web/index.html)
+DARK = {'#257de0': '#338ced', '#f47230': '#e76624', '#00b894': '#00a888', '#8e5fd6': '#a57ce8',
+        '#c8457f': '#e0679c', '#ffffff': '#1c1f23', '#222222': '#ececea', '#555555': '#a8abb2',
+        '#666666': '#a8abb2', '#888888': '#7d8088', '#aaaaaa': '#474a50', '#e6e6e6': '#2a2d32'}
 RAL_BREAK = 2022.5   # IEEE Xplore strips URLs from RA-L abstracts from 2023 on
 
 
@@ -28,6 +33,18 @@ def share(folder):
     papers = sum(len(pd.read_csv(f)) for f in glob.glob(f'{folder}/export*.csv'))
     k = pd.read_csv(f'{folder}/{conf}_{year}_code_available.csv', keep_default_na=False, dtype=str)
     return int(year), papers, int((k.code_status != 'page_code').sum())
+
+
+def add_dark_mode(path):
+    """Add a stylesheet that swaps every colour for its dark-theme value when the viewer prefers a
+    dark colour scheme (browsers, GitHub); renderers without CSS media queries (LibreOffice) keep
+    the light colours written in each element's style."""
+    rules = ''.join(f'[style*="{prop}: {light}"]{{{prop}:{dark}!important}}'
+                    for light, dark in DARK.items() for prop in ('fill', 'stroke'))
+    svg = open(path).read()
+    i = svg.index('>', svg.index('<svg')) + 1
+    svg = svg[:i] + f'\n <style>@media (prefers-color-scheme: dark){{{rules}}}</style>' + svg[i:]
+    open(path, 'w').write(svg)
 
 
 def main():
@@ -74,6 +91,8 @@ def main():
              '4 R-articles found from their PDFs.', color='#666', fontsize=9)
     fig.subplots_adjust(left=0.07, right=0.86, top=0.87, bottom=0.14)
     fig.savefig(OUT, facecolor='white')
+    if OUT.endswith('.svg'):
+        add_dark_mode(OUT)
     print(f'{OUT}: ' + ', '.join(e[2] for e in sorted(ends, key=lambda e: -e[0])) + ' in 2026')
 
 
