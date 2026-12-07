@@ -13,13 +13,13 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
 OUT = 'summary_2015_2026_chart.svg'
-# venue folder, label, colour, line style, width, marker (ICRA is the one accent; the rest grey)
-GREY = '#9a9a92'
-STYLE = [('ICRA', 'ICRA', '#2a74d6', '-', 2.4, 'o'),
-         ('IROS', 'IROS', GREY, '-', 2.4, 'o'),
-         ('RAL', 'RA-L', GREY, (0, (8, 3, 2, 3)), 1.5, 'o'),
-         ('TRO', 'T-RO', GREY, (0, (5, 4)), 1.8, 'o'),
-         ('RAM', 'RAM', GREY, (0, (1.5, 3)), 1.5, 'o')]
+# venue folder, label, colour, line style, width, marker; colours are the paper browser's venue
+# colours (--icra, --iros, --ral, --tro, --ram in database/web/index.html, light theme)
+STYLE = [('ICRA', 'ICRA', '#257de0', '-', 2.4, 'o'),
+         ('IROS', 'IROS', '#f47230', '-', 2.4, 'o'),
+         ('RAL', 'RA-L', '#00b894', (0, (8, 3, 2, 3)), 1.8, 'o'),
+         ('TRO', 'T-RO', '#8e5fd6', (0, (5, 4)), 1.8, 'o'),
+         ('RAM', 'RAM', '#c8457f', (0, (1.5, 3)), 1.8, 'o')]
 RAL_BREAK = 2022.5   # IEEE Xplore strips URLs from RA-L abstracts from 2023 on
 
 
@@ -52,8 +52,8 @@ def main():
     for i in range(1, len(ends)):
         ends[i][1] = max(ends[i][1], ends[i - 1][1] + 1.3)
     for y, ly, text, colour, bold in ends:
-        ax.annotate(text, (2026, y), xytext=(2026.25, ly), va='center', color=colour if bold else '#555',
-                    fontweight='bold' if bold else 'normal', annotation_clip=False)
+        ax.annotate(text, (2026, y), xytext=(2026.25, ly), va='center', color=colour,
+                    fontweight='bold', annotation_clip=False)
     ax.axvline(RAL_BREAK, color='#888', linestyle=(0, (3, 3)), linewidth=1, zorder=1)
     ax.text(RAL_BREAK - 0.1, 24.2, 'RA-L abstracts lose their URLs from 2023', ha='right', va='center', color='#555')
     ax.set_xlim(2014.6, 2026.4); ax.set_ylim(0, 25)
