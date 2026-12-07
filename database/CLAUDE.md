@@ -36,7 +36,7 @@ See `../CLAUDE.md` for the pipeline, `../pipeline/README.md` for the rules, and 
 | `readme_ros` | `yes` (setup/run needs ROS), `optional`, `data` (rosbags only), `no`, `no_readme` |
 | `ros_version`, `ros_packages` | `ROS1`, `ROS2`, `ROS1+ROS2`, `unknown` (from distro/tool names in the README); number of `package.xml` files |
 | `readme_pixi`, `pixi_files`, `pixi_text` | README mentions pixi; `pixi.toml`/`pixi.lock`/`pyproject.toml` with `[tool.pixi]`; other text files that mention pixi |
-| `fork_url` | the copy of the repository in the GitHub organization OpenSourceRoboticsRepos (filled for 3,191 papers on 2026-12-07; empty for `promised`/`data_only` papers, empty repositories and unlicensed non-GitHub ones). See `../pipeline/README.md` |
+| `fork_url` | the copy of the repository in the GitHub organization OpenSourceRoboticsRepos (filled for 3,196 papers on 2026-12-07; empty for `promised`/`data_only` papers, empty repositories and unlicensed non-GitHub ones). See `../pipeline/README.md` |
 
 - The repository columns (`readme_*`, `ros_packages`) are filled only for cloned repositories, so use cloned rows as the denominator for Docker/ROS/pixi shares. Since 2026-11-30 `promised` papers' repositories are cloned too; the READMEs and `../summary_2015_2026.md` report `available` papers' repositories separately from them, so filter on `code_status` to match their numbers.
 - A few repositories are shared by several papers (the 3,535 non-empty `code_url` values hold 3,496 distinct URLs on 2026-12-06), so dedupe on `repo_folder` when counting repositories rather than papers.

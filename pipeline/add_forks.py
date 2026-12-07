@@ -3,7 +3,8 @@ organization OpenSourceRoboticsRepos, or empty if there is none.
 Reads ../../forks.tsv (source, fork_url, kind), written when the copies were made on 2026-11-30:
 the repositories of 'available' papers, forked as <owner>__<repo> (kind 'fork'), or, when GitHub
 can't fork them (other hosts, a second repository of the same fork network), copied with all
-branches and tags (kind 'mirror'). Openly licensed repositories only for mirrors; see
+branches and tags (kind 'mirror'), or, when the original is gone, from the local clone (kind
+'snapshot'). Openly licensed repositories only for mirrors; see
 ../../pipeline/README.md."""
 import os, re
 import pandas as pd

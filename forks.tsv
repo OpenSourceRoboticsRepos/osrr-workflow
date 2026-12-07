@@ -1,6 +1,8 @@
 source	fork_url	kind
 https://bitbucket.org/FangBai/cycleBasedPGO	https://github.com/OpenSourceRoboticsRepos/FangBai__cycleBasedPGO	mirror
 https://bitbucket.org/freelist/gm_handeye	https://github.com/OpenSourceRoboticsRepos/freelist__gm_handeye	mirror
+https://bitbucket.org/frostlab/actag	https://github.com/OpenSourceRoboticsRepos/frostlab__actag	mirror
+https://bitbucket.org/hbpneurorobotics/splishsplash	https://github.com/OpenSourceRoboticsRepos/hbpneurorobotics__splishsplash	mirror
 https://bitbucket.org/jesusbriales/cartan-sync	https://github.com/OpenSourceRoboticsRepos/jesusbriales__cartan-sync	mirror
 https://bitbucket.org/jmangelson/lie	https://github.com/OpenSourceRoboticsRepos/jmangelson__lie	mirror
 https://bitbucket.org/taucgl/vb-fdml-public	https://github.com/OpenSourceRoboticsRepos/taucgl__vb-fdml-public	mirror
@@ -3132,13 +3134,16 @@ https://github.com/zzangjinsun/MMDCE_RAL22	https://github.com/OpenSourceRobotics
 https://github.com/zzr-idam/UAVFormer	https://github.com/OpenSourceRoboticsRepos/zzr-idam__UAVFormer	fork
 https://github.com/zzyrobot/DeepBHMR	https://github.com/OpenSourceRoboticsRepos/zzyrobot__DeepBHMR	fork
 https://gitlab.com/mit-mers/safe-visual-mapf	https://github.com/OpenSourceRoboticsRepos/mit-mers__safe-visual-mapf	mirror
+https://gitlab.com/srrg-software/srrg_hbst	https://github.com/OpenSourceRoboticsRepos/srrg-software__srrg_hbst	mirror
 https://gitlab.com/srrg-software/srrg_mpr	https://github.com/OpenSourceRoboticsRepos/srrg-software__srrg_mpr	mirror
 https://gitlab.com/srrg-software/srrg_proslam	https://github.com/OpenSourceRoboticsRepos/srrg-software__srrg_proslam	mirror
+https://gitlab.ethz.ch/ics/crs	https://github.com/OpenSourceRoboticsRepos/ics__crs	mirror
 https://gitlab.inria.fr/tangram/level-set-based-camera-pose-estimation	https://github.com/OpenSourceRoboticsRepos/tangram__level-set-based-camera-pose-estimation	mirror
 https://gitlab.kuleuven.be/meco-software/tasho	https://github.com/OpenSourceRoboticsRepos/meco-software__tasho	mirror
 https://gitlab.kuleuven.be/robotgenskill/public_code/invariants_mat	https://github.com/OpenSourceRoboticsRepos/robotgenskill__public_code__invariants_mat	mirror
 https://gitlab.lrz.de/tum-cps/timor-python	https://github.com/OpenSourceRoboticsRepos/tum-cps__timor-python	mirror
 https://gitlab.surrey.ac.uk/rf00350/BeeTLe	https://github.com/OpenSourceRoboticsRepos/rf00350__BeeTLe	mirror
+https://gitlab.tubit.tu-berlin.de/rbo-lab/rbo-apc-object-segmentation	https://github.com/OpenSourceRoboticsRepos/rbo-lab__rbo-apc-object-segmentation	snapshot
 https://gricad-gitlab.univ-grenoble-alpes.fr/dnn-safety/m-hood	https://github.com/OpenSourceRoboticsRepos/dnn-safety__m-hood	mirror
 https://huggingface.co/zdai257/GazeMoE	https://github.com/OpenSourceRoboticsRepos/zdai257__GazeMoE	mirror
 https://www.github.com/HRI-EU/merge	https://github.com/OpenSourceRoboticsRepos/HRI-EU__merge	fork
