@@ -7,6 +7,11 @@ links the code (counted apart). For each paper the workflow finds the code repos
 the abstract, on the project website, in the paper's PDF or its arXiv version, or, counted apart,
 by searching GitHub), and inspects the repositories for Docker, ROS and pixi.
 
+![Share of each year's papers whose abstract mentions code, by venue, 2015–2026](summary_2015_2026_chart.svg)
+
+The share of papers whose abstract mentions code rose to about 20% at ICRA and IROS by 2026; the
+journals stay far lower. The full tables are in `summary_2015_2026.md`.
+
 - **Browse the papers:** https://opensourceroboticsrepos.github.io/
 - **Copies of the repositories:** the forks and mirrors in this organization
   ([OpenSourceRoboticsRepos](https://github.com/OpenSourceRoboticsRepos)), named
