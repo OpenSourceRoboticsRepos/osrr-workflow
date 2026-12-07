@@ -28,4 +28,4 @@ notes and reports. It does not cover material by others that the files quote or 
 
 `CITATION.cff` gives the citation (GitHub shows it as "Cite this repository"): Enric Cervera
 (Universitat Jaume I), *OSRR workflow*, https://github.com/OpenSourceRoboticsRepos/osrr-workflow,
-with the date of the version you used.
+and the DOI of the version you used (version 1.0.0: https://doi.org/10.5281/zenodo.24945691).

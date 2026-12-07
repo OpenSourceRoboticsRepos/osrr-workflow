@@ -1,5 +1,7 @@
 # OSRR workflow: source code in robotics papers (ICRA, IROS, RA-L, T-RO, RAM, 2015–2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24945691.svg)](https://doi.org/10.5281/zenodo.24945691)
+
 This repository holds the workflow and the results of a survey of robotics papers whose abstract
 says their source code is, or will be, available: ICRA, IROS, T-RO and the RA Magazine (RAM) 2015–2026 and RA-L 2016–2026,
 3,471 papers in 59 venue/year folders, plus 546 papers whose abstract only links a project page that

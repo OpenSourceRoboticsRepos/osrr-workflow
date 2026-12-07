@@ -12,6 +12,12 @@ authors:
   - family-names: Cervera
     given-names: Enric
     affiliation: Universitat Jaume I
+version: "1.0.0"
+doi: 10.5281/zenodo.24945691
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24945691
+    description: "Version 1.0.0, archived on Zenodo"
 repository-code: "https://github.com/OpenSourceRoboticsRepos/osrr-workflow"
 url: "https://opensourceroboticsrepos.github.io/"
 license:
