@@ -51,6 +51,7 @@ def main():
     shutil.copy2(os.path.join(TOP, 'pipeline', 'PUBLIC_README.md'), os.path.join(OUT, 'README.md'))
     shutil.copy2(os.path.join(TOP, 'pipeline', 'PUBLIC_LICENSE'), os.path.join(OUT, 'LICENSE'))
     shutil.copy2(os.path.join(TOP, 'pipeline', 'PUBLIC_LICENSE-DATA.md'), os.path.join(OUT, 'LICENSE-DATA.md'))
+    shutil.copy2(os.path.join(TOP, 'pipeline', 'PUBLIC_CITATION.cff'), os.path.join(OUT, 'CITATION.cff'))
     open(os.path.join(OUT, '.gitignore'), 'w').write(
         '# Not part of the public copy (see README.md): clones, PDFs, saved pages, IEEE exports\n'
         'repos/\npdfs/\nwebsites/\nexport*.csv\n*.pdf\n__pycache__/\n*.log\n')

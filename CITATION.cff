@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this workflow or its data, please cite it as below."
+type: software
+title: "OSRR workflow: source code in robotics papers (ICRA, IROS, RA-L, T-RO, RAM, 2015–2026)"
+abstract: >-
+  A survey of robotics papers whose abstract says their source code is, or will be,
+  available (ICRA, IROS, T-RO and the IEEE Robotics & Automation Magazine 2015–2026,
+  RA-L 2016–2026): the workflow that finds each paper's code repository (in the abstract,
+  on the project website, in the paper's PDF or by searching GitHub), inspects it for
+  Docker, ROS and pixi, and the hand-checked results.
+authors:
+  - family-names: Cervera
+    given-names: Enric
+    affiliation: Universitat Jaume I
+repository-code: "https://github.com/OpenSourceRoboticsRepos/osrr-workflow"
+url: "https://opensourceroboticsrepos.github.io/"
+license:
+  - MIT
+  - CC-BY-4.0
+date-released: "2026-12-07"
+keywords:
+  - robotics
+  - reproducibility
+  - open source
+  - source code availability
+  - ICRA
+  - IROS
+  - RA-L
+  - T-RO
+  - Docker
+  - ROS

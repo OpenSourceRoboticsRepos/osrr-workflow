@@ -26,5 +26,6 @@ notes and reports. It does not cover material by others that the files quote or 
 
 ## How to cite
 
-Please credit "Open Source Robotics Repos (Universitat Jaume I), OSRR workflow,
-https://github.com/OpenSourceRoboticsRepos/osrr-workflow", with the date of the version you used.
+`CITATION.cff` gives the citation (GitHub shows it as "Cite this repository"): Enric Cervera
+(Universitat Jaume I), *OSRR workflow*, https://github.com/OpenSourceRoboticsRepos/osrr-workflow,
+with the date of the version you used.
