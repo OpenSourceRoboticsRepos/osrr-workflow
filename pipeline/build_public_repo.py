@@ -49,6 +49,8 @@ def main():
     if os.path.isfile(pages):
         shutil.copy2(pages, os.path.join(OUT, 'database', 'web', 'papers.json')); n += 1
     shutil.copy2(os.path.join(TOP, 'pipeline', 'PUBLIC_README.md'), os.path.join(OUT, 'README.md'))
+    shutil.copy2(os.path.join(TOP, 'pipeline', 'PUBLIC_LICENSE'), os.path.join(OUT, 'LICENSE'))
+    shutil.copy2(os.path.join(TOP, 'pipeline', 'PUBLIC_LICENSE-DATA.md'), os.path.join(OUT, 'LICENSE-DATA.md'))
     open(os.path.join(OUT, '.gitignore'), 'w').write(
         '# Not part of the public copy (see README.md): clones, PDFs, saved pages, IEEE exports\n'
         'repos/\npdfs/\nwebsites/\nexport*.csv\n*.pdf\n__pycache__/\n*.log\n')

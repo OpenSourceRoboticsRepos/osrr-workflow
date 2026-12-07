@@ -53,3 +53,14 @@ column. The workflow was run and every match reviewed by hand in November–Dece
   hand. They are counted apart from the authors' own links.
 - The data are as of the date in each file. Repositories change, move or disappear; the copies in
   this organization are snapshots.
+
+## Licence
+
+- **Code** (`*.py`, `*.sh`, the paper browser): MIT licence, `LICENSE`.
+- **Data and documentation** (CSV, TSV, JSON, Markdown, LibreOffice and SVG files): Creative Commons
+  Attribution 4.0 (CC BY 4.0), `LICENSE-DATA.md`.
+
+Both © 2026 Universitat Jaume I. Neither covers the papers' bibliographic records and the short
+excerpts quoted from them, which belong to their authors and publishers, nor the linked
+repositories and their copies in this organization, which keep their own licences
+(`LICENSE-DATA.md` gives the details).
