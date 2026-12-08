@@ -118,12 +118,12 @@ from the papers whose abstract mentions code.
 | `available` papers with a link from the GitHub search | 3 |
 | `promised` papers with a link from a PDF / the GitHub search | 0 / 0 |
 | `page_code` papers (code only on the project page) | 0 (0 cloned) |
-| `available` papers with a repository link now (all sources) | 5 of 7 |
-| … cloned and inspected | 5 |
+| `available` papers with a repository link now (all sources) | 6 of 7 |
+| … cloned and inspected | 6 |
 | … linked, not cloned | 0 |
 | … repository not found | 0 |
-| Cloned `available` repositories with Docker in the README | 0 of 5 |
-| … that need ROS (README) | 0 of 5 |
+| Cloned `available` repositories with Docker in the README | 0 of 6 |
+| … that need ROS (README) | 1 of 6 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
@@ -132,13 +132,33 @@ from the papers whose abstract mentions code.
 | An Analytic Approach to Converting POE Parameters Into D–H … | available | `star2dust/Robotics-Toolbox` | GitHub search (checked by hand) | cloned |
 | Design and Adaptive Depth Control of a Micro Diving Agent | available | `JohannLange/ADA_AFFL` | IEEE PDF (scan) | cloned |
 
+## Code known from an earlier study (2026-12-08)
+
+*Try to Start It! The Challenge of Reusing Code in Robotics Research* (E. Cervera, IEEE RA-L 4(1),
+2019) studied the code of ICRA 2017 papers, including five RA-L 2017 papers presented there. Four
+say nothing about code in their abstract and are now added by step 1c (`pipeline/add_paper_code.py`,
+list in `paper_code.csv`) with code status `paper_code` and link source `earlier_study`, counted apart
+from the papers whose abstract mentions code. The fifth, *Probabilistic Articulated Real-Time
+Tracking*, was already `available` without a link and now has the study's link. The repositories
+were cloned by the private Replication project and are forked in the organization. Hand correction:
+`KumarRobotics/jps3d` builds with plain CMake and uses catkin only as an alternative (ROS optional).
+
+| Paper | Code | Repository | Ref. | README Docker | README ROS |
+|---|---|---|---|---|---|
+| Convergence and Consistency Analysis for a 3-D Invaria … | paper_code | `RomaTeng/EKF-SLAM-on-Manifold` | [4] | no | no |
+| Direct Visual Odometry in Low Light Using Binary Descr … | paper_code | `halismai/bpvo` | [9] | no | no |
+| Planning Dynamically Feasible Trajectories for Quadrot … | paper_code | `KumarRobotics/jps3d` | [17] | no | optional (ROS1) |
+| Probabilistic Air Flow Modelling Using Turbulent and L … | paper_code | `OrebroUniversity/LT-Algorithm` | [5] | no | no |
+| Probabilistic Articulated Real-Time Tracking for Robot … | available | `bayesian-object-tracking/getting_started` | [29] | no | yes (ROS1) |
+
 ## Files
 
 | File | Content |
 |---|---|
 | `export*.csv` | IEEE Xplore exports (input) |
-| `RAL_2017_code_available.csv` | The 7 papers, with all the columns described in the ICRA 2025 README |
+| `RAL_2017_code_available.csv` | The 7 papers whose abstract mentions code and the 4 `paper_code` papers, with all the columns described in the ICRA 2025 README |
 | `website_repos.csv` | Per website: final URL, HTTP status, every repository candidate, the chosen repository |
+| `paper_code.csv` | Papers whose code link is known from *Try to Start It!* (step 1c) |
 | `curation.py` | Hand-reviewed corrections read by the shared scripts |
 | `repos/urls.txt`, `repos/clone_log.tsv` | Repositories to clone, and the result of each clone |
-| `repos/<owner>__<repo>/` | Cloned repositories (65 MB; not meant to be committed) |
+| `repos/<owner>__<repo>/` | Cloned repositories (307 MB; not meant to be committed) |

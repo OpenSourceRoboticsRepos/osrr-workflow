@@ -27,8 +27,10 @@ DOCKER_MANUAL = {
 # Repo folder -> readme_ros, from a manual review of every README matching ROS.
 ROS_MANUAL = {
     'young-geng__gps_superball_public': 'no',  # only a file path (agent/ros/agent_superball.py); no ROS instructions
+    'm4nh__skimap_ros': 'optional',  # paper_code: wrapped in a ROS package, but a header-only library that "can be easily used elsewhere"
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.
 ROS_VERSION = {
+    'USC-ACTLab__crazyswarm': 'ROS1',  # paper_code: README states no version; Crazyswarm runs on ROS 1, its ROS 2 successor is Crazyswarm2
 }

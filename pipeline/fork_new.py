@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fork into the GitHub organization OpenSourceRoboticsRepos the repositories of 'available' papers
+"""Fork into the GitHub organization OpenSourceRoboticsRepos the repositories of 'available', 'page_code' and 'paper_code' papers
 that have no copy there yet, and add them to ../forks.tsv. Run from the top level, after steps 2b-4:
 
     python3 pipeline/fork_new.py            # then step 8 (add_forks.py) in the changed folders
@@ -45,7 +45,7 @@ def main():
     todo, other = {}, set()
     for f in sorted(glob.glob('*/[12][0-9][0-9][0-9]/*_code_available.csv')):
         k = pd.read_csv(f, dtype=str, keep_default_na=False)
-        k = k[k.code_status.isin(['available', 'page_code']) & k.clone_status.isin(['cloned', 'not_cloned'])]
+        k = k[k.code_status.isin(['available', 'page_code', 'paper_code']) & k.clone_status.isin(['cloned', 'not_cloned'])]
         for u in k.code_url:
             r = re.sub(r'(\.git)?/*$', '', repo_root(u))
             if key(r) in have: continue

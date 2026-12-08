@@ -18,7 +18,7 @@ import pandas as pd
 TOP = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(os.path.dirname(TOP), 'OSRR_workflow')
 
-SKIP_DIRS = {'repos', 'pdfs', 'websites', '__pycache__', '.git'}
+SKIP_DIRS = {'.claude', 'repos', 'pdfs', 'websites', '__pycache__', '.git'}
 SKIP_FILE = re.compile(r'(^|/)(export[^/]*\.csv|resume_this_session_with\.txt|[^/]*\.log|[^/]*\.pdf|[^/]*\.PDF|[^/]*\.err|[^/]*\.pyc)$')
 SKIP_PATH = re.compile(r'^(([A-Z]+)/\2_\d{4}\.csv|TRO/not_TRO_rows\.csv|RAM/not_RAM_rows\.csv|RAM/front_matter_rows\.csv|database/pages/.*|database/web/papers\.json|inbox/arxiv/.*\.pdf)$')
 STRIP_ABSTRACT = re.compile(r'(^([A-Z]+)/\d{4}/\2_\d{4}_code_available\.csv|^database/code_available_2015_2026\.csv)$')

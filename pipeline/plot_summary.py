@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Chart for summary_2015_2026.md: the share of each year's papers whose abstract mentions code
-(code_status available, promised or data_only; page_code papers left out, as in summarize.py's
+(code_status available, promised or data_only; page_code and paper_code papers left out, as in summarize.py's
 "Code mentioned" column), one line per venue. Run from the top-level folder:
     python3 pipeline/plot_summary.py
 Writes summary_2015_2026_chart.svg (linked from summary_2015_2026.md, and embedded in its .odt copy
@@ -32,7 +32,7 @@ def share(folder):
     conf, year = folder.split(os.sep)[-2:]
     papers = sum(len(pd.read_csv(f)) for f in glob.glob(f'{folder}/export*.csv'))
     k = pd.read_csv(f'{folder}/{conf}_{year}_code_available.csv', keep_default_na=False, dtype=str)
-    return int(year), papers, int((k.code_status != 'page_code').sum())
+    return int(year), papers, int((~k.code_status.isin(['page_code', 'paper_code'])).sum())
 
 
 def add_dark_mode(path):
@@ -88,7 +88,7 @@ def main():
     fig.text(0.035, 0.955, 'Code mentions rose to about 20% at ICRA and IROS; the journals stay far lower',
              fontsize=12.5, color='#222')
     fig.text(0.035, 0.915, "Share of each year's papers whose abstract says code is available or will be "
-             '(page_code papers not counted), 2015 to 2026', color='#666')
+             '(papers found otherwise not counted), 2015 to 2026', color='#666')
     fig.text(0.035, 0.045, 'RA-L (dash-dot): IEEE Xplore strips URLs from its abstracts from 2023, so its shares '
              'after 2022 are not comparable.', color='#666', fontsize=9)
     fig.text(0.035, 0.012, 'RAM (dotted, open dots) has 65 to 141 articles a year, so its shares jump; it counts '

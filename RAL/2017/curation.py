@@ -25,6 +25,7 @@ DOCKER_MANUAL = {
 
 # Repo folder -> readme_ros, from a manual review of every README matching ROS.
 ROS_MANUAL = {
+    'KumarRobotics__jps3d': 'optional',  # paper_code: plain CMake build, catkin only as an alternative
 }
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.

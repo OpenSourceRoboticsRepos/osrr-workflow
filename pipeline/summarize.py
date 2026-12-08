@@ -7,7 +7,8 @@ A last table covers the repositories of 'promised' papers (cloned since 2026-11-
 'data_only' repositories are not cloned): how many there are, how many hold no code files yet (only README, licence,
 images and similar; see CODE_EXT), and their Docker/ROS use. Papers with code_status 'page_code' (the
 abstract says nothing about code but links a project page that links the repository; since 2026-12-02)
-are left out of the venue tables and get their own table. The last table (since 2026-12-06) counts the Docker
+are left out of the venue tables and get their own table, as do those with code_status 'paper_code' (the
+abstract says nothing about code, but the code link is known from an earlier study; since 2026-12-08). The last table (since 2026-12-06) counts the Docker
 replications of inbox/replications.csv (results of the separate Replication project) by folder."""
 import glob, os, subprocess
 import pandas as pd
@@ -20,7 +21,7 @@ def row(folder):
     c = k[(get('clone_status') == 'cloned') & (k.code_status == 'available')].drop_duplicates('repo_folder')
     col = lambda name: c[name] if name in c else pd.Series('', index=c.index)
     ros = col('readme_ros')
-    return dict(venue=conf, year=int(year), papers=papers, mentions=int((k.code_status != 'page_code').sum()),
+    return dict(venue=conf, year=int(year), papers=papers, mentions=int((~k.code_status.isin(['page_code', 'paper_code'])).sum()),
                 available=int((k.code_status == 'available').sum()),
                 cloned=len(c),
                 docker=int((col('readme_docker') == 'yes').sum()),
@@ -89,10 +90,10 @@ for r in later + [dict(venue='**Total**', year='', **{k: sum(x[k] for x in later
     print(f"| {r['venue']} {r['year']} | {r['linked']} | {r['not_found']} | {r['cloned']} | {r['code']} | {r['empty']} | {r['docker']} | {r['ros']} |")
 print()
 
-def page_row(folder):
+def page_row(folder, status='page_code'):
     conf, year = folder.split(os.sep)[-2:]
     k = pd.read_csv(f'{folder}/{conf}_{year}_code_available.csv', keep_default_na=False, dtype=str)
-    k = k[k.code_status == 'page_code']
+    k = k[k.code_status == status]
     get = lambda c: k[c] if c in k else pd.Series('', index=k.index)
     c = k[get('clone_status') == 'cloned'].drop_duplicates('repo_folder')
     col = lambda name: c[name] if name in c else pd.Series('', index=c.index)
@@ -107,6 +108,16 @@ if pages:
     print('| Folder | Papers | Cloned repos | Not found | README Docker | README ROS |')
     print('|---|---|---|---|---|---|')
     for r in pages + [dict(venue='**Total**', year='', **{k: sum(x[k] for x in pages) for k in pages[0] if k not in ('venue', 'year')})]:
+        print(f"| {r['venue']} {r['year']} | {r['papers']} | {r['cloned']} | {r['not_found']} | {pct(r['docker'], r['cloned'])} | {pct(r['ros'], r['cloned'])} |")
+    print()
+
+found = [page_row(os.path.dirname(f), 'paper_code') for f in sorted(glob.glob('*/[12][0-9][0-9][0-9]/*_code_available.csv'))]
+found = [r for r in found if r['papers']]
+if found:
+    print('### Code known from an earlier study (`paper_code`)\n')
+    print('| Folder | Papers | Cloned repos | Not found | README Docker | README ROS |')
+    print('|---|---|---|---|---|---|')
+    for r in found + ([dict(venue='**Total**', year='', **{k: sum(x[k] for x in found) for k in found[0] if k not in ('venue', 'year')})] if len(found) > 1 else []):
         print(f"| {r['venue']} {r['year']} | {r['papers']} | {r['cloned']} | {r['not_found']} | {pct(r['docker'], r['cloned'])} | {pct(r['ros'], r['cloned'])} |")
     print()
 

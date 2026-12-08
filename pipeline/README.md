@@ -14,6 +14,7 @@ Run each step from a conference folder, in this order:
 cd ICRA/2025                                   # any conference folder
 python3 ../../pipeline/filter_code_available.py   # 1.  filter the abstracts
 python3 ../../pipeline/add_page_code.py           # 1b. papers whose abstract only links a project page that links the code (page_code.csv)
+python3 ../../pipeline/add_paper_code.py          # 1c. papers whose code link is known from an earlier study (paper_code.csv)
 python3 ../../pipeline/find_repos_on_websites.py  # 2.  look for repositories on the project websites
 python3 ../../pipeline/add_pdf_links.py           # 2b. links found in the papers' PDFs (pdf_links.csv, if any)
 python3 ../../pipeline/add_search_links.py        # 2c. repositories found by searching GitHub (search_links.csv, from find_github.py)
@@ -310,3 +311,19 @@ usual columns instead of an error (RAM 2016, 2020, 2023), and the new `curation.
 R-articles (reproducible articles, each checked in its IEEE PDF). RAM was also added to the venue
 lists of `make_wanted_pdfs.py`, `readme_pdf_section.py`, `build_public_repo.py` (which leaves out
 `RAM/not_RAM_rows.csv` and `RAM/front_matter_rows.csv`) and the paper browser.
+
+**Code known from an earlier study (2026-12-08).** E. Cervera, "Try to Start It! The Challenge of
+Reusing Code in Robotics Research" (IEEE RA-L 4(1), 2019), listed the repositories of ICRA 2017
+papers, 24 of which this survey had missed because their abstracts say nothing about code: 19 ICRA
+2017 papers and 5 RA-L 2017 papers presented at ICRA 2017. The private Replication project added
+them to its queue and cloned their repositories into `ICRA/2017/repos` and `RAL/2017/repos`.
+Here the new step 1c (`add_paper_code.py`) reads each folder's `paper_code.csv` (DOI, link, the
+study's reference number) and adds those papers with code status **`paper_code`** and link source
+**`earlier_study`**; one RA-L paper whose abstract already said its code was available but gave no
+link (`10.1109/LRA.2016.2645124`) keeps its status and gets the study's link. Like `page_code`,
+`paper_code` papers are cloned, inspected and forked, are left out of the venue tables and the
+chart, and have their own table in `summarize.py`. Step 2 keeps the `earlier_study` source when
+rerun. For the ICRA 2017 paper `10.1109/ICRA.2017.7989321`, whose PDF names three repositories, the
+link in `pdf_links.csv` was changed from `EmaroLab/HMPy` to `EmaroLab/smartwatches_apps`, the one
+the study used (the author's choice). The clone log lines written by the Replication project
+(`cloned`) were changed to the value `clone.sh` writes (`ok`).

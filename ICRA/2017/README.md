@@ -118,19 +118,59 @@ from the papers whose abstract mentions code.
 |---|---|---|---|---|
 | Driving in the Matrix: Can virtual worlds replace … | available | `umautobots/driving-in-the-matrix` | arXiv (scan) | cloned |
 | Fast odometry and scene flow from RGB-D cameras based on … | available | `MarianoJT88/Joint-VO-SF` | GitHub search (checked by hand) | cloned |
-| Gesture-based robot control: Design challenges and … | available | `EmaroLab/HMPy` | IEEE PDF (scan) | cloned |
+| Gesture-based robot control: Design challenges and … | available | `EmaroLab/smartwatches_apps` | IEEE PDF (scan) | cloned |
 | Real-time monocular dense mapping on aerial robots using … | available | `dvorak0/VI-MEAN` | GitHub search (checked by hand) | cloned |
 | SegMatch: Segment based place recognition in 3D point clouds | available | `ethz-asl/segmap` | GitHub search (checked by hand) | cloned |
 | Towards real-time 3D sound sources mapping with linear … | available | `daobilige-su/SSM_LinearArray` | IEEE PDF (scan) | cloned |
+
+## Code known from an earlier study (2026-12-08)
+
+*Try to Start It! The Challenge of Reusing Code in Robotics Research* (E. Cervera, IEEE RA-L 4(1),
+2019) studied the code of ICRA 2017 papers. 19 of the ICRA papers it lists say nothing about code in
+their abstract, so step 1 never selected them. They are now added by step 1c
+(`pipeline/add_paper_code.py`, list in `paper_code.csv`) with code status `paper_code` and link source
+`earlier_study`, and are counted apart from the 13 papers whose abstract mentions code, like
+`page_code` papers. Their repositories were cloned by the private Replication project, which queued
+them for Docker replication, and are forked in the organization. Hand corrections: `m4nh/skimap_ros`
+uses ROS optionally (a header-only library "easily used elsewhere"), and `USC-ACTLab/crazyswarm`
+is ROS 1 (its README names no version). The Docker match of `ScazLab/human_robot_collaboration` is
+its Docker Hub build badge; the repository has its own Dockerfile.
+
+For the paper *Gesture-based robot control* (`available`), whose PDF names three repositories, the
+link was changed from `EmaroLab/HMPy` to `EmaroLab/smartwatches_apps`, the one the study used
+(`pdf_links.csv`, ref. [30]).
+
+| Paper | Code | Repository | Ref. | README Docker | README ROS |
+|---|---|---|---|---|---|
+| A grasping approach based on superquadric models | paper_code | `jontromanab/superquadric-grasping` | [25] | no | no |
+| Active target tracking with self-triggered communicati … | paper_code | `raaslab/Self-triggered-mechanism` | [1] | no | no |
+| AtomMap: A probabilistic amorphous 3D map representati … | paper_code | `caomw/atom_mapping` | [20] | no | yes (ROS1) |
+| CoSTAR: Instructing collaborative robots with behavior … | paper_code | `cpaxton/costar_stack` | [26] | no | yes (ROS1) |
+| Crazyswarm: A large nano-quadcopter swarm | paper_code | `USC-ACTLab/crazyswarm` | [16] | no | yes (ROS1) |
+| Fast-SeqSLAM: A fast appearance based place recognitio … | paper_code | `siam1251/Fast-SeqSLAM` | [3] | no | no |
+| Improving the reliability of service robots in the pre … | paper_code | `alex-mitrevski/delta-execution-models` | [8] | no | no |
+| Incremental contour-based topological segmentation for … | paper_code | `lfermin77/Incremental_DuDe_ROS` | [24] | no | yes (ROS1) |
+| Initialization of 3D pose graph optimization using Lag … | paper_code | `jbriales/PGO-LagInit` | [2] | no | no |
+| MSGD: Scalable back-end for indoor magnetic field-base … | paper_code | `chaogao-cam/MSGD` | [14] | no | no |
+| RRD-SLAM: Radial-distorted rolling-shutter direct SLAM | paper_code | `jaehak/rrd_slam` | [13] | no | no |
+| Real-time stochastic kinodynamic motion planning via m … | paper_code | `StanfordASL/PUMP` | [12] | no | no |
+| Reset-free guided policy search: Efficient deep reinfo … | paper_code | `cbfinn/gps` | [22] | no | no |
+| Robust sensor fusion for finding HRI partners in a cro … | paper_code | `AutonomyLab/autonomy_hri` | [18] | no_readme | no_readme |
+| Semantic web-mining and deep vision for lifelong objec … | paper_code | `jayyoung/lwAnn` | [6] | no | no |
+| SkiMap: An efficient mapping framework for robot navig … | paper_code | `m4nh/skimap_ros` | [19] | no | optional (ROS1) |
+| The ACRV picking benchmark: A robotic shelf picking be … | paper_code | `warehouse-picking-automation-challenges/team_acrv_2016` | [23] | no | yes (ROS1) |
+| Transparent role assignment and task allocation in hum … | paper_code | `ScazLab/human_robot_collaboration` | [27] | yes | yes (ROS1) |
+| What does the person feel? Learning to infer applied f … | paper_code | `gt-rad/learning-forces` | [11] | no | no |
 
 ## Files
 
 | File | Content |
 |---|---|
 | `export*.csv` | IEEE Xplore export (input) |
-| `ICRA_2017_code_available.csv` | The 13 papers, with all the columns described in the ICRA 2025 README |
+| `ICRA_2017_code_available.csv` | The 13 papers whose abstract mentions code and the 19 `paper_code` papers, with all the columns described in the ICRA 2025 README |
 | `website_repos.csv` | Per website: final URL, HTTP status, every repository candidate, the chosen repository |
+| `paper_code.csv` | Papers whose code link is known from *Try to Start It!* (step 1c) |
 | `curation.py` | Hand-reviewed corrections read by the shared scripts |
 | `repos/urls.txt`, `repos/clone_log.tsv` | Repositories to clone, and the result of each clone |
 | `pdf_links.csv`, `pdfs/` | Links found in the papers' PDFs (step 2b): IEEE PDFs and arXiv versions (`*_arXiv.pdf`); the PDFs stay local |
-| `repos/<owner>__<repo>/` | Cloned repositories (333 MB; not meant to be committed) |
+| `repos/<owner>__<repo>/` | Cloned repositories (2.9 GB; not meant to be committed) |

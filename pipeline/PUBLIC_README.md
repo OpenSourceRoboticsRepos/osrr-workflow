@@ -5,7 +5,8 @@
 This repository holds the workflow and the results of a survey of robotics papers whose abstract
 says their source code is, or will be, available: ICRA, IROS, T-RO and the RA Magazine (RAM) 2015–2026 and RA-L 2016–2026,
 3,471 papers in 59 venue/year folders, plus 546 papers whose abstract only links a project page that
-links the code (counted apart). For each paper the workflow finds the code repository (in
+links the code and 23 ICRA 2017 and RA-L 2017 papers whose code was listed in an earlier study,
+*Try to Start It!* (RA-L 2019) (both counted apart). For each paper the workflow finds the code repository (in
 the abstract, on the project website, in the paper's PDF or its arXiv version, or, counted apart,
 by searching GitHub), and inspects the repositories for Docker, ROS and pixi.
 
