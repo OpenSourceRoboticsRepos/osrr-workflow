@@ -460,9 +460,9 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
       `<span class="big">${fmt(n)}<small>${n === 1 ? 'paper' : 'papers'}</small></span>` +
       `<span class="stat"><b>${fmt(linked)}</b> with a repository link</span>` +
       `<span class="stat"><b>${fmt(forked)}</b> forked</span>` +
+      `<span class="stat"><b>${fmt(ros)}</b> need ROS${pct(ros, inspected)}</span>` +
       `<span class="brk"></span>` +
       `<span class="stat"><b>${fmt(docker)}</b> Docker in README${pct(docker, inspected)}</span>` +
-      `<span class="stat"><b>${fmt(ros)}</b> need ROS${pct(ros, inspected)}</span>` +
       `<span class="stat"><b>${fmt(repl)}</b> replicated</span>` +
       `<span class="stat"><b>${fmt(part)}</b> partly replicated</span>` +
       `<span class="stat" title="Replicated plus partly replicated"><b>${fmt(repl + part)}</b> run in Docker in all</span>`;
