@@ -603,7 +603,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     else if (r.rr === 'data') out.push(badge('', 'ROS for data'));
     if (r.rx === 'yes' || r.pf) out.push(badge('acc', 'pixi'));
     if (r.xr) {
-      const [cls, txt] = { success: ['good', 'Replicated'], partial: ['warn', 'Partly replicated'], failed: ['bad', 'Replication failed'], not_replicable: ['', 'Not replicable'], skipped_nn: ['', 'Replication skipped'] }[r.xr] || ['', r.xr];
+      const [cls, txt] = { success: ['good', 'Replicated'], partial: ['warn', 'Partly replicated'], not_replicable: ['', 'Not replicable'], skipped_nn: ['', 'Replication skipped'] }[r.xr] || ['', r.xr];
       const tip = `Docker replication, ${r.xt || ''}: ${r.xd || ''}`;
       out.push(safeUrl(r.xl) ? `<a class="b ${cls}" href="${esc(r.xl)}" target="_blank" rel="noopener" title="${esc(tip)}">${txt}</a>` : badge(cls, txt, tip));
     }
@@ -870,6 +870,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     }
     DATA.forEach((r, i) => {
       r._i = i;
+      if (r.xr === 'failed') r.xr = 'not_replicable';   // shown together: the code could not be made to run
       r.fs = r.fk ? 'forked' : (r.cs === 'cloned' || r.cs === 'not_cloned') ? 'not_forked' : (r.cs || '');
       r._h = [r.t, r.a, r.af, r.ab, r.it, r.kw, r.u, r.doi, r.rf].filter(Boolean).join(' \u0001 ').toLowerCase();
     });
