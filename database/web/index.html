@@ -95,6 +95,15 @@ main { min-width: 0; display: flex; flex-direction: column; gap: 18px; }
 .facet input { margin: 0; accent-color: var(--accent); }
 .facet .n { font-family: var(--f-mono); font-size: 12px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
 .facet li.zero label { color: var(--ink-3); }
+.fold > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 6px; margin: 0 0 6px; border-radius: 4px; }
+.fold > summary::-webkit-details-marker { display: none; }
+.fold > summary::before { content: ''; width: 6px; height: 6px; flex: none; border-right: 1.5px solid var(--ink-3); border-bottom: 1.5px solid var(--ink-3); transform: rotate(-45deg); transition: transform .12s; margin: 0 3px 0 1px; }
+.fold[open] > summary::before { transform: rotate(45deg); }
+.fold > summary h3 { margin: 0; }
+.fold > summary:hover h3 { color: var(--ink); }
+.fold > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.fold:not([open]) > summary { margin-bottom: 0; }
+.fold .cnt { font-family: var(--f-mono); font-size: 11px; color: var(--accent); margin-left: auto; }
 .facet .toggle { margin-top: 4px; border-top: 1px dashed var(--line); padding-top: 4px; }
 .sw { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 6px; vertical-align: 0; }
 
@@ -245,14 +254,14 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
       <input id="q" type="search" placeholder="Title, author, abstract, repo…" autocomplete="off">
       <p class="hint">All words must match. Use "quotes" for a phrase.</p>
     </div>
-    <div class="facet">
-      <h3>Year</h3>
+    <details class="facet fold" data-k="y" id="yearFold">
+      <summary><h3>Year</h3><span class="cnt" id="yearCnt"></span></summary>
       <div class="years">
         <select id="yFrom" aria-label="From year"></select>
         <span aria-hidden="true">–</span>
         <select id="yTo" aria-label="To year"></select>
       </div>
-    </div>
+    </details>
     <div id="facets" style="display:flex;flex-direction:column;gap:18px"></div>
     <button class="btn" id="reset" type="button">Clear all filters</button>
   </aside>
@@ -381,6 +390,17 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     return rows.sort(cmp);
   }
 
+  // ---------- Folding the filter sections (state kept in localStorage) ----------
+  const FOLD_KEY = 'osrr-open-filters';
+  const OPEN = new Set((() => { try { return JSON.parse(localStorage.getItem(FOLD_KEY)); } catch (e) { return null; } })() || ['y', 'v', 's', 'xr']);
+  const saveFolds = () => { try { localStorage.setItem(FOLD_KEY, JSON.stringify([...OPEN])); } catch (e) {} };
+  const onFold = e => {
+    const d = e.target;
+    if (!(d instanceof HTMLDetailsElement) || !d.dataset.k) return;
+    d.open ? OPEN.add(d.dataset.k) : OPEN.delete(d.dataset.k);
+    saveFolds();
+  };
+
   // ---------- Rendering: facets ----------
   function renderFacets() {
     const host = $('facets');
@@ -414,7 +434,8 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
         const id = `t-${f.toggle.key}`;
         tog = `<li class="toggle ${togCount || state.tog[f.toggle.key] ? '' : 'zero'}"><label for="${id}"><input type="checkbox" id="${id}" data-t="${f.toggle.key}" ${state.tog[f.toggle.key] ? 'checked' : ''}><span>${esc(f.toggle.label)}</span><span class="n">${fmt(togCount)}</span></label></li>`;
       }
-      parts.push(`<div class="facet"><h3>${esc(f.title)}</h3><ul>${items}${tog}</ul></div>`);
+      const active = state.sel[f.key].size + (f.toggle && state.tog[f.toggle.key] ? 1 : 0);
+      parts.push(`<details class="facet fold" data-k="${f.key}" ${OPEN.has(f.key) ? 'open' : ''}><summary><h3>${esc(f.title)}</h3><span class="cnt">${active ? active + ' selected' : ''}</span></summary><ul>${items}${tog}</ul></details>`);
     }
     const focused = document.activeElement && document.activeElement.id;
     host.innerHTML = parts.join('');
@@ -716,6 +737,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     if (!keepShown) state.page = 1;
     filtered = sortRows(DATA.filter(r => passes(r)));
     renderFacets();
+    $('yearCnt').textContent = YEARS.length && (state.yFrom !== YEARS[0] || state.yTo !== YEARS[YEARS.length - 1]) ? (state.yFrom === state.yTo ? `${state.yFrom}` : `${state.yFrom}–${state.yTo}`) : '';
     renderSummary();
     renderChart();
     renderChips();
@@ -744,6 +766,9 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
       if (a > b) [a, b] = [b, a];
       state.yFrom = a; state.yTo = b; syncYears(); update();
     };
+    $('yearFold').open = OPEN.has('y');
+    $('facets').addEventListener('toggle', onFold, true);   // 'toggle' does not bubble: listen in the capture phase
+    $('yearFold').addEventListener('toggle', onFold);
     $('yFrom').addEventListener('change', yrChange);
     $('yTo').addEventListener('change', yrChange);
     $('sort').addEventListener('change', e => { state.sort = e.target.value; update(); });
