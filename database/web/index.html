@@ -335,7 +335,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     { key: 'rv', title: 'ROS version', vals: [['ROS1', 'ROS 1'], ['ROS2', 'ROS 2'], ['ROS1+ROS2', 'ROS 1 + ROS 2'], ['unknown', 'Unknown'], ['', 'None']] },
     { key: 'rx', title: 'pixi', vals: [['yes', 'Mentioned in README'], ['no', 'No'], ['no_readme', 'No README'], ['', 'Not inspected']],
       toggle: { key: 'pf', label: 'Has a pixi manifest' } },
-    { key: 'xr', title: 'Replication', vals: [['success', 'Replicated'], ['partial', 'Partly replicated'], ['failed', 'Failed'], ['not_replicable', 'Not replicable'], ['skipped_nn', 'Skipped (neural-network training)'], ['', 'Not attempted']] },
+    { key: 'xr', title: 'Replication', vals: [['success', 'Replicated'], ['partial', 'Partly replicated'], ['not_replicable', 'Not replicable'], ['skipped_nn', 'Skipped (neural-network training)'], ['', 'Not attempted']] },
   ];
   const LABEL = Object.fromEntries(FACETS.map(f => [f.key, Object.fromEntries(f.vals)]));
   const TOGGLES = FACETS.filter(f => f.toggle).map(f => f.toggle);
