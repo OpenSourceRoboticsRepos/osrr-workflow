@@ -454,7 +454,6 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     const ros = filtered.filter(r => r.rr === 'yes').length;
     const repl = filtered.filter(r => r.xr === 'success').length;
     const part = filtered.filter(r => r.xr === 'partial').length;
-    const tried = filtered.filter(r => r.xr).length;
     const pct = (a, b) => b ? ` <span class="stat" title="Share of the ${fmt(b)} inspected repositories">(${Math.round(100 * a / b)}%)</span>` : '';
     $('summary').innerHTML =
       `<span class="big">${fmt(n)}<small>${n === 1 ? 'paper' : 'papers'}</small></span>` +
@@ -464,7 +463,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
       `<span class="stat"><b>${fmt(ros)}</b> need ROS${pct(ros, inspected)}</span>` +
       `<span class="stat"><b>${fmt(repl)}</b> replicated in Docker</span>` +
       `<span class="stat"><b>${fmt(part)}</b> partly replicated</span>` +
-      `<span class="stat" title="Papers whose code was tried in Docker, whatever the outcome"><b>${fmt(tried)}</b> replications in all</span>`;
+      `<span class="stat" title="Replicated plus partly replicated"><b>${fmt(repl + part)}</b> run in Docker in all</span>`;
   }
 
   function niceStep(raw) {
