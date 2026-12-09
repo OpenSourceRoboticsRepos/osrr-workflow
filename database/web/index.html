@@ -328,7 +328,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     { key: 's', title: 'Code status', vals: [['available', 'Available'], ['promised', 'Promised'], ['data_only', 'Data only'], ['page_code', 'Code on project page'], ['paper_code', 'Code from an earlier study']] },
     { key: 'us', title: 'Repository link', vals: [['abstract', 'In the abstract'], ['website', 'On the project website'], ['pdf', 'In the paper (PDF)'], ['github_search', 'Found by GitHub search'], ['project_page', 'Project page (no code mentioned)'], ['earlier_study', 'Earlier study (Try to Start It!)'], ['', 'No link found']] },
     // fs is derived in load(): forked if a fork exists, otherwise the clone status (cloned -> not_forked).
-    { key: 'fs', title: 'Fork', vals: [['forked', 'Forked'], ['not_forked', 'Not forked'], ['not_cloned', 'Not forked (not downloaded)'], ['not_found', 'Repository not found'], ['invalid_url', 'Invalid URL'], ['not_attempted', 'Not attempted'], ['', 'No URL']] },
+    { key: 'fs', title: 'Fork', vals: [['forked', 'Forked'], ['not_forked', 'Not forked'], ['not_found', 'Repository not found'], ['invalid_url', 'Invalid URL'], ['not_attempted', 'Not attempted'], ['', 'No URL']] },
     { key: 'rd', title: 'Docker in README', vals: [['yes', 'Yes'], ['dependency', 'Only for a dependency'], ['planned', 'Planned'], ['no', 'No'], ['no_readme', 'No README'], ['', 'Not inspected']],
       toggle: { key: 'od', label: 'Own Docker files in repo' } },
     { key: 'rr', title: 'ROS in README', vals: [['yes', 'Required'], ['optional', 'Optional'], ['data', 'Only for data'], ['no', 'No'], ['no_readme', 'No README'], ['', 'Not inspected']] },
@@ -870,7 +870,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     }
     DATA.forEach((r, i) => {
       r._i = i;
-      r.fs = r.fk ? 'forked' : r.cs === 'cloned' ? 'not_forked' : (r.cs || '');
+      r.fs = r.fk ? 'forked' : (r.cs === 'cloned' || r.cs === 'not_cloned') ? 'not_forked' : (r.cs || '');
       r._h = [r.t, r.a, r.af, r.ab, r.it, r.kw, r.u, r.doi, r.rf].filter(Boolean).join(' \u0001 ').toLowerCase();
     });
     YEARS = [...new Set(DATA.map(r => r.y))].sort((a, b) => a - b);
