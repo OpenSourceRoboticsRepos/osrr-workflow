@@ -68,7 +68,9 @@ software, and all website picks were reviewed by hand.
   holds the default branch.
 - **Repository URLs (`URL_FIX` in `curation.py`):** every URL was checked with
   `git ls-remote` before cloning. Two were corrected: `libPeRbase` → `libPeR_base` and
-  `merging-decision-transformer` → `merging-decision-transformers`. Two links point to an
+  `merging-decision-transformer` → `merging-decision-transformers`. One link was followed
+  (2026-12-09): `PengYu-team/Co-LRIO` (CoLRIO, `promised`) holds only a README pointing to
+  `zhongshp/Co-LRIO`, where the code is. Two links point to an
   organization, not a repository (`MSC-RCNN`, which doesn't exist, and
   `wearable-motion-capture`, which holds several repositories), and are recorded as
   `invalid_url`.
@@ -160,12 +162,12 @@ papers only, so that those stay comparable with the other folders.
 |---|---|
 | Repository URL in the abstract or on the website | 23 |
 | **Cloned** | **19** (599 MB) |
-| of which hold no code yet (only a README, licence or images) | 6 |
+| of which hold no code yet (only a README, licence or images) | 5 |
 | Repository not found | 4 (`YixFeng/blocklocalization`, `szturobotics/Stair-detection-and-modeling-project`, `gitlab.kuleuven.be/detry-lab/public`, `xjtu-csgao/SatforHDMap`) |
 
-- **No code yet:** `wangmohan17/FFLOGO`, `PJLab-ADG/VeloVox`, `PengYu-team/Co-LRIO`, `NeuCV-IRMI/VPE-SLAM`, `RunkaiZhao/LiLaDet`, `hexunjie/Ro-temd`.
+- **No code yet:** `wangmohan17/FFLOGO`, `PJLab-ADG/VeloVox`, `NeuCV-IRMI/VPE-SLAM`, `RunkaiZhao/LiLaDet`, `hexunjie/Ro-temd`. `PengYu-team/Co-LRIO` held none either, but points to `zhongshp/Co-LRIO`, which has the code and is linked instead (2026-12-09).
 - **Docker in the README (3):** `aron-lin/seqtrack3d` (ready-made image), `AronCao49/MoPA` (own Dockerfile), `arc-l/remp` (ready-made image).
-- **ROS in the README (2):** `Mr-Zqr/LIKO` (ROS 1), `HITSZ-NRSL/RIM` (ROS 1).
+- **ROS in the README (3):** `Mr-Zqr/LIKO` (ROS 1), `HITSZ-NRSL/RIM` (ROS 1), `zhongshp/Co-LRIO` (ROS 2).
 - No repository uses or mentions pixi.
 - `MoPA` is set to `no` for ROS by hand (`ROS_MANUAL`): its "ROs" are rare objects.
 

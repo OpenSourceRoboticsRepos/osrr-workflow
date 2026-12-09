@@ -26,6 +26,7 @@ WEBSITE_FIX = {}  # typo'd website URL (PDF extraction) -> corrected URL
 URL_FIX = {
     'https://github.com/PerceptionRobotique/libPeRbase': 'https://github.com/PerceptionRobotique/libPeR_base',  # underscore lost
     'https://github.com/daniellawson9999/merging-decision-transformer': 'https://github.com/daniellawson9999/merging-decision-transformers',  # final "s" lost
+    'https://github.com/PengYu-team/Co-LRIO': 'https://github.com/zhongshp/Co-LRIO',  # the linked repository holds only a README pointing here, where the code is (2026-12-09; cited in Reproducibility of Robotics Research Papers With ROS 2, ref [13])
 }
 
 # Repo folder -> readme_docker, from a manual review of every README line mentioning Docker.
