@@ -23,9 +23,8 @@ head, body = html[:cut].strip(), html[cut:].strip()
 for a, b in [
     ('placeholder="Title, author, abstract, repo…"', 'placeholder="Title, author, keyword, repo…"'),
     ('<meta name="claude:viewport-fit-sides" content="cover">\n', ''),
-    ('<p>RA-L abstracts rarely carry links',
-     '<p>Abstracts are not included here; follow the DOI or IEEE Xplore link of each paper. '
-     'RA-L abstracts rarely carry links'),
+    ('<p>Forks are copies in',
+     '<p>Abstracts are not included; follow each paper\'s DOI. Forks are copies in'),
 ]:
     assert a in head + body, a
     head, body = head.replace(a, b), body.replace(a, b)
