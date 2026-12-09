@@ -331,7 +331,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     // fs is derived in load(): forked if a fork exists; a cloned repository without one is promised (only released code is
     // forked), empty (fe: GitHub cannot fork an empty repository), on another host without an open licence, or not forked yet;
     // otherwise the clone status.
-    { key: 'fs', title: 'Fork', vals: [['forked', 'Forked'], ['promised', 'Promised code (not forked)'], ['empty', 'Empty repository'], ['no_licence', 'Other host, no open licence'], ['not_forked', 'Not forked yet'], ['not_found', 'Repository not found'], ['invalid_url', 'Invalid URL'], ['not_attempted', 'Not attempted'], ['', 'No URL']] },
+    { key: 'fs', title: 'Fork', vals: [['forked', 'Forked'], ['promised', 'Promised code (not forked)'], ['empty', 'Empty repository'], ['no_licence', 'Other host, no open licence'], ['not_forked', 'Not forked yet'], ['not_found', 'Repository not found'], ['invalid_url', 'Invalid URL'], ['not_attempted', 'Not attempted (data-only)'], ['', 'No URL']] },
     { key: 'rd', title: 'Docker in README', vals: [['yes', 'Yes'], ['dependency', 'Only for a dependency'], ['planned', 'Planned'], ['no', 'No'], ['no_readme', 'No README'], ['', 'No repository to inspect']],
       toggle: { key: 'od', label: 'Own Docker files in repo' } },
     { key: 'rr', title: 'ROS in README', vals: [['yes', 'Required'], ['optional', 'Optional'], ['data', 'Only for data'], ['no', 'No'], ['no_readme', 'No README'], ['', 'No repository to inspect']] },
