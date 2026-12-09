@@ -332,11 +332,11 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     // forked), empty (fe: GitHub cannot fork an empty repository), on another host without an open licence, or not forked yet;
     // otherwise the clone status.
     { key: 'fs', title: 'Fork', vals: [['forked', 'Forked'], ['promised', 'Promised code (not forked)'], ['empty', 'Empty repository'], ['no_licence', 'Other host, no open licence'], ['not_forked', 'Not forked yet'], ['not_found', 'Repository not found'], ['invalid_url', 'Invalid URL'], ['not_attempted', 'Not attempted'], ['', 'No URL']] },
-    { key: 'rd', title: 'Docker in README', vals: [['yes', 'Yes'], ['dependency', 'Only for a dependency'], ['planned', 'Planned'], ['no', 'No'], ['no_readme', 'No README'], ['', 'Not inspected']],
+    { key: 'rd', title: 'Docker in README', vals: [['yes', 'Yes'], ['dependency', 'Only for a dependency'], ['planned', 'Planned'], ['no', 'No'], ['no_readme', 'No README'], ['', 'No repository to inspect']],
       toggle: { key: 'od', label: 'Own Docker files in repo' } },
-    { key: 'rr', title: 'ROS in README', vals: [['yes', 'Required'], ['optional', 'Optional'], ['data', 'Only for data'], ['no', 'No'], ['no_readme', 'No README'], ['', 'Not inspected']] },
+    { key: 'rr', title: 'ROS in README', vals: [['yes', 'Required'], ['optional', 'Optional'], ['data', 'Only for data'], ['no', 'No'], ['no_readme', 'No README'], ['', 'No repository to inspect']] },
     { key: 'rv', title: 'ROS version', vals: [['ROS1', 'ROS 1'], ['ROS2', 'ROS 2'], ['ROS1+ROS2', 'ROS 1 + ROS 2'], ['unknown', 'Unknown'], ['', 'None']] },
-    { key: 'rx', title: 'pixi', vals: [['yes', 'Mentioned in README'], ['no', 'No'], ['no_readme', 'No README'], ['', 'Not inspected']],
+    { key: 'rx', title: 'pixi', vals: [['yes', 'Mentioned in README'], ['no', 'No'], ['no_readme', 'No README'], ['', 'No repository to inspect']],
       toggle: { key: 'pf', label: 'Has a pixi manifest' } },
     { key: 'xr', title: 'Replication', vals: [['success', 'Replicated'], ['partial', 'Partly replicated'], ['not_replicable', 'Not replicable'], ['skipped_nn', 'Skipped (neural-network training)'], ['', 'Not attempted']] },
   ];
@@ -662,7 +662,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
         <dt>Docker</dt><dd>${L('rd', r.rd)}${r.od ? ' · own files' : ''}${r.df ? `<div class="files">${r.df.map(esc).join('<br>')}</div>` : ''}</dd>
         <dt>ROS</dt><dd>${L('rr', r.rr)}${r.rv ? ' · ' + esc(LABEL.rv[r.rv] || r.rv) : ''}${r.rp ? ` · ${r.rp} package.xml` : ''}</dd>
         <dt>pixi</dt><dd>${L('rx', r.rx)}${r.pf ? `<div class="files">${r.pf.map(esc).join('<br>')}</div>` : ''}${r.pt ? `<div class="files">Mentioned in: ${r.pt.map(esc).join(', ')}</div>` : ''}</dd>
-      </dl>` : `<p class="hint" style="margin:0">Repository not inspected.</p>`;
+      </dl>` : `<p class="hint" style="margin:0">No repository to inspect.</p>`;
 
     const repl = r.xr ? `
       <dl class="kv">
