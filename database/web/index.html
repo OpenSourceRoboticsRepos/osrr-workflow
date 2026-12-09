@@ -123,6 +123,7 @@ main { min-width: 0; display: flex; flex-direction: column; gap: 18px; }
 .summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 22px; margin-bottom: 10px; }
 .summary .big { font-family: var(--f-display); font-weight: 600; font-size: 1.9rem; line-height: 1; font-variant-numeric: tabular-nums; }
 .summary .big small { font-family: var(--f-body); font-weight: 400; font-size: 14px; color: var(--ink-2); margin-left: 4px; }
+.summary .brk { flex-basis: 100%; height: 0; }
 .stat { color: var(--ink-2); font-variant-numeric: tabular-nums; }
 .stat b { color: var(--ink); font-weight: 600; }
 .legend { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; font-size: 12.5px; color: var(--ink-2); }
@@ -459,6 +460,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
       `<span class="big">${fmt(n)}<small>${n === 1 ? 'paper' : 'papers'}</small></span>` +
       `<span class="stat"><b>${fmt(linked)}</b> with a repository link</span>` +
       `<span class="stat"><b>${fmt(forked)}</b> forked</span>` +
+      `<span class="brk"></span>` +
       `<span class="stat"><b>${fmt(docker)}</b> Docker in README${pct(docker, inspected)}</span>` +
       `<span class="stat"><b>${fmt(ros)}</b> need ROS${pct(ros, inspected)}</span>` +
       `<span class="stat"><b>${fmt(repl)}</b> replicated</span>` +
