@@ -316,7 +316,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
 
   // Record keys (see build_data.py): v venue, y year, s code_status, t title, a authors, af affiliations,
   // ab abstract, doi, ar arnumber, pg pages, vol, iss, kw author keywords, it IEEE terms, fu funding,
-  // c citations, rc references, u code_url, ev evidence, us code_url_source, rf repo_folder, cs clone_status, fk fork_url,
+  // c citations, rc references, u code_url, ev evidence, us code_url_source, rf repo_folder, cs clone_status, fk fork_url, fe empty repository (GitHub refused to fork it),
   // rd readme_docker, df docker_files, od own_docker, rr readme_ros, rv ros_version, rp ros_packages,
   // rx readme_pixi, pf pixi_files, pt pixi_text,
   // xr replication result, xd result detail, xt replication date, xb fork branch with the Docker files, xl replication log, xc commit replicated.
@@ -328,8 +328,10 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     { key: 'v', title: 'Venue', vals: VENUES.map(v => [v[0], v[1]]) },
     { key: 's', title: 'Code status', vals: [['available', 'Available'], ['promised', 'Promised'], ['data_only', 'Data only'], ['page_code', 'Code on project page'], ['paper_code', 'Code from an earlier study']] },
     { key: 'us', title: 'Repository link', vals: [['abstract', 'In the abstract'], ['website', 'On the project website'], ['pdf', 'In the paper (PDF)'], ['github_search', 'Found by GitHub search'], ['project_page', 'Project page (no code mentioned)'], ['earlier_study', 'Earlier study (Try to Start It!)'], ['', 'No link found']] },
-    // fs is derived in load(): forked if a fork exists, otherwise the clone status (cloned -> not_forked).
-    { key: 'fs', title: 'Fork', vals: [['forked', 'Forked'], ['not_forked', 'Not forked'], ['not_found', 'Repository not found'], ['invalid_url', 'Invalid URL'], ['not_attempted', 'Not attempted'], ['', 'No URL']] },
+    // fs is derived in load(): forked if a fork exists; a cloned repository without one is promised (only released code is
+    // forked), empty (fe: GitHub cannot fork an empty repository), on another host without an open licence, or not forked yet;
+    // otherwise the clone status.
+    { key: 'fs', title: 'Fork', vals: [['forked', 'Forked'], ['promised', 'Promised code (not forked)'], ['empty', 'Empty repository'], ['no_licence', 'Other host, no open licence'], ['not_forked', 'Not forked yet'], ['not_found', 'Repository not found'], ['invalid_url', 'Invalid URL'], ['not_attempted', 'Not attempted'], ['', 'No URL']] },
     { key: 'rd', title: 'Docker in README', vals: [['yes', 'Yes'], ['dependency', 'Only for a dependency'], ['planned', 'Planned'], ['no', 'No'], ['no_readme', 'No README'], ['', 'Not inspected']],
       toggle: { key: 'od', label: 'Own Docker files in repo' } },
     { key: 'rr', title: 'ROS in README', vals: [['yes', 'Required'], ['optional', 'Optional'], ['data', 'Only for data'], ['no', 'No'], ['no_readme', 'No README'], ['', 'Not inspected']] },
@@ -876,7 +878,9 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     DATA.forEach((r, i) => {
       r._i = i;
       if (r.xr === 'failed') r.xr = 'not_replicable';   // shown together: the code could not be made to run
-      r.fs = r.fk ? 'forked' : (r.cs === 'cloned' || r.cs === 'not_cloned') ? 'not_forked' : (r.cs || '');
+      r.fs = r.fk ? 'forked' : (r.cs === 'cloned' || r.cs === 'not_cloned')
+        ? (r.s === 'promised' ? 'promised' : r.fe ? 'empty' : !/^https?:\/\/(www\.)?github\.com\//i.test(r.u || '') ? 'no_licence' : 'not_forked')
+        : (r.cs || '');
       r._h = [r.t, r.a, r.af, r.ab, r.it, r.kw, r.u, r.doi, r.rf].filter(Boolean).join(' \u0001 ').toLowerCase();
     });
     YEARS = [...new Set(DATA.map(r => r.y))].sort((a, b) => a - b);

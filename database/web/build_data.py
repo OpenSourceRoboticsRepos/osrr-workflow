@@ -20,6 +20,24 @@ REPL = HERE.parent.parent / 'inbox' / 'replications.csv'
 
 csv.field_size_limit(10**9)
 
+# Fork log of pipeline/fork_new.py (private, next to the workspace): GitHub repositories that could
+# not be forked because they are empty. Their papers get 'fe' (shown as "Empty repository").
+FORK_LOG = HERE.parent.parent.parent / 'OSRR_fork_work' / 'fork_log.tsv'
+
+
+def norm_url(u):
+    return re.sub(r'(\.git)?/*$', '', u.strip()).lower()
+
+
+def load_empty_repos():
+    if not FORK_LOG.exists():
+        return set()
+    with open(FORK_LOG, encoding='utf-8') as f:
+        return {norm_url(line.split('\t')[0]) for line in f if 'contains no Git content' in line}
+
+
+EMPTY_REPOS = load_empty_repos()
+
 
 def load_replications():
     """(venue, year, repo_folder) -> replication fields. The log is linked in the public fork, where
@@ -85,6 +103,7 @@ def record(r):
         'rf': r['repo_folder'],
         'cs': r['clone_status'],
         'fk': r.get('fork_url', ''),
+        'fe': not r.get('fork_url') and norm_url(r['code_url']) in EMPTY_REPOS,
         'rd': r['readme_docker'],
         'df': split(r['docker_files']),
         'od': r['own_docker'] == 'True',
