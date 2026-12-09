@@ -763,6 +763,9 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
       if (el.dataset.f !== undefined) {
         const s = state.sel[el.dataset.f];
         el.checked ? s.add(el.dataset.val) : s.delete(el.dataset.val);
+        // Visit counter of the public copy (GoatCounter, added by build_pages.py): count which filter values are chosen.
+        if (el.checked && window.goatcounter && goatcounter.count)
+          goatcounter.count({ path: `filter/${el.dataset.f}/${el.dataset.val || 'none'}`, title: 'Filter', event: true });
       } else if (el.dataset.t) {
         state.tog[el.dataset.t] = el.checked;
       }

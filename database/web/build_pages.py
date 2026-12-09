@@ -5,6 +5,8 @@ https://opensourceroboticsrepos.github.io/ (repository OpenSourceRoboticsRepos/O
 of which ../pages/ is a git clone). Differences from web/ (first written for the claude.ai artifact, retired 2026-12-06):
   - index.html becomes a complete document (doctype, <html>, <head>, <body>); the artifact host adds
     those itself, so web/index.html has none.
+  - a private visit counter: GoatCounter (https://osrr.goatcounter.com, dashboard visible only to its owner;
+    no cookies, no IP addresses stored), counting page views and, as events, the filter values chosen.
   - papers.json leaves out the abstracts (IEEE's copyrighted text); the page then shows the evidence
     sentence and links to the DOI and IEEE Xplore instead.
 
@@ -25,9 +27,12 @@ for a, b in [
     ('<meta name="claude:viewport-fit-sides" content="cover">\n', ''),
     ('<p>Forks are copies in',
      '<p>Abstracts are not included; follow each paper\'s DOI. Forks are copies in'),
+    ('following instructions from Enric Cervera · November 2026.</p>',
+     'following instructions from Enric Cervera · November 2026. Visits are counted with GoatCounter, without cookies or personal data.</p>'),
 ]:
     assert a in head + body, a
     head, body = head.replace(a, b), body.replace(a, b)
+head += '\n<script data-goatcounter="https://osrr.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
 page = f'<!doctype html>\n<html lang="en">\n<head>\n{head}\n</head>\n<body>\n{body}\n</body>\n</html>\n'
 
 rows = json.loads((HERE / 'papers.json').read_text(encoding='utf-8'))
