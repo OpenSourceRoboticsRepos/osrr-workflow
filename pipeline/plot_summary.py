@@ -114,9 +114,11 @@ def main():
                  '(papers found otherwise not counted), 2015 to 2026', color='#666')
         fig.text(0.035, 0.045, 'RA-L (dash-dot): IEEE Xplore strips URLs from its abstracts from 2023, so its shares '
                  'after 2022 are not comparable.', color='#666', fontsize=9)
+    fig.text(0.035, 0.078, 'ICRA and IROS 2026 are early snapshots (in IEEE Xplore since Sep. and Nov. 2026): '
+             'some code was not yet released when checked.', color='#666', fontsize=9)
     fig.text(0.035, 0.012, 'RAM (dotted, open dots) has 65 to 141 articles a year, so its shares jump; it counts '
              '4 R-articles found from their PDFs.', color='#666', fontsize=9)
-    fig.subplots_adjust(left=0.07, right=0.86, top=0.87, bottom=0.14)
+    fig.subplots_adjust(left=0.07, right=0.86, top=0.87, bottom=0.175)
     fig.savefig(OUT, facecolor='white')
     if OUT.endswith('.svg'):
         add_dark_mode(OUT)
