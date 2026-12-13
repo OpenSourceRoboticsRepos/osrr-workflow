@@ -247,7 +247,7 @@ They are counted apart from the papers whose abstract mentions code: the tables 
 | Papers added (`fulltext_code`) | 164 |
 | … cloned and inspected | 161 |
 | … repository not found | 3 |
-| … forked into OpenSourceRoboticsRepos | 0 |
+| … forked into OpenSourceRoboticsRepos | 160 |
 | Cloned repositories with Docker in the README | 17 of 161 |
 | … that need ROS (README) | 35 of 161 (optional ROS: 6) |
 | … with pixi in the README | 1 of 161 |
