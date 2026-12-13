@@ -15,6 +15,7 @@ cd ICRA/2025                                   # any conference folder
 python3 ../../pipeline/filter_code_available.py   # 1.  filter the abstracts
 python3 ../../pipeline/add_page_code.py           # 1b. papers whose abstract only links a project page that links the code (page_code.csv)
 python3 ../../pipeline/add_paper_code.py          # 1c. papers whose code link is known from an earlier study (paper_code.csv)
+python3 ../../pipeline/add_fulltext_code.py       # 1d. papers whose arXiv full text links the code (fulltext_code.csv; RA-L 2023-2026)
 python3 ../../pipeline/find_repos_on_websites.py  # 2.  look for repositories on the project websites
 python3 ../../pipeline/add_pdf_links.py           # 2b. links found in the papers' PDFs (pdf_links.csv, if any)
 python3 ../../pipeline/add_search_links.py        # 2c. repositories found by searching GitHub (search_links.csv, from find_github.py)
@@ -327,3 +328,20 @@ rerun. For the ICRA 2017 paper `10.1109/ICRA.2017.7989321`, whose PDF names thre
 link in `pdf_links.csv` was changed from `EmaroLab/HMPy` to `EmaroLab/smartwatches_apps`, the one
 the study used (the author's choice). The clone log lines written by the Replication project
 (`cloned`) were changed to the value `clone.sh` writes (`ok`).
+
+**Code links in the full text, RA-L 2023–2026 (2026-12-13).** Since 2023 IEEE removes the whole
+sentence about code, not only the link, from RA-L abstracts: of the 6,207 RA-L papers of 2023–2026,
+only a handful of IEEE abstracts still mention code. Instead of downloading the IEEE PDFs in bulk
+(not allowed by the IEEE licence), `find_arxiv.py` (new options `--input` and `--out`) found the
+arXiv versions of 2,260 of them (36%), kept outside this folder in `inbox/arxiv_ral/` (see
+`../inbox/README.md`). Their links were extracted with `scan_pdfs.py`'s functions and the same pick
+rule (score of 3 or more and a clear lead), truncated links completed from the PDF's hyperlinks or
+the owner's repository list, and every new pick checked by hand: 541 accepted, 28 rejected
+(datasets, videos, third-party tools, wrong links, a placeholder). The new step 1d
+(`add_fulltext_code.py`) reads each folder's `fulltext_code.csv` (DOI, link, note) and adds those
+papers with code status **`fulltext_code`** and link source **`arxiv_fulltext`**; papers already in
+the folder keep their row. Like `page_code` and `paper_code`, they are cloned, inspected and forked,
+left out of the venue tables and the chart, and have their own table in `summarize.py`. Step 2 keeps
+the `arxiv_fulltext` source when rerun. Steps 2–3a were rerun in the four folders; the rows already
+there did not change. The new Docker and ROS README matches were reviewed by hand as before
+(`DOCKER_MANUAL`, `ROS_MANUAL`, `ROS_VERSION` in each folder's `curation.py`).

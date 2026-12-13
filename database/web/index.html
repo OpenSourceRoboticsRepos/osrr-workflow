@@ -326,8 +326,8 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
 
   const FACETS = [
     { key: 'v', title: 'Venue', vals: VENUES.map(v => [v[0], v[1]]) },
-    { key: 's', title: 'Code status', vals: [['available', 'Available'], ['promised', 'Promised'], ['data_only', 'Data only'], ['page_code', 'Code on project page'], ['paper_code', 'Code from an earlier study']] },
-    { key: 'us', title: 'Repository link', vals: [['abstract', 'In the abstract'], ['website', 'On the project website'], ['pdf', 'In the paper (PDF)'], ['github_search', 'Found by GitHub search'], ['project_page', 'Project page (no code mentioned)'], ['earlier_study', 'Earlier study (Try to Start It!)'], ['', 'No link found']] },
+    { key: 's', title: 'Code status', vals: [['available', 'Available'], ['promised', 'Promised'], ['data_only', 'Data only'], ['page_code', 'Code on project page'], ['paper_code', 'Code from an earlier study'], ['fulltext_code', 'Code in the full text']] },
+    { key: 'us', title: 'Repository link', vals: [['abstract', 'In the abstract'], ['website', 'On the project website'], ['pdf', 'In the paper (PDF)'], ['github_search', 'Found by GitHub search'], ['project_page', 'Project page (no code mentioned)'], ['earlier_study', 'Earlier study (Try to Start It!)'], ['arxiv_fulltext', 'In the arXiv full text'], ['', 'No link found']] },
     // fs is derived in load(): forked if a fork exists; a cloned repository without one is promised (only released code is
     // forked), empty (fe: GitHub cannot fork an empty repository), on another host without an open licence, or not forked yet;
     // otherwise the clone status.
@@ -596,8 +596,8 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
   function badges(r) {
     const out = [];
     const s = r.s;
-    out.push(badge(s === 'available' ? 'good' : s === 'promised' ? 'warn' : '', s === 'available' ? 'Code available' : s === 'promised' ? 'Code promised' : s === 'page_code' ? 'Code on project page' : s === 'paper_code' ? 'Code from an earlier study' : 'Data only', s === 'page_code' ? 'The abstract does not mention code, but links a project page that links the repository' : s === 'paper_code' ? 'The abstract does not mention code; the repository was listed in Try to Start It! (Cervera, RA-L 2019), a study of ICRA 2017 code' : 'Code status from the abstract'));
-    if (r.u) out.push(badge('', `Link: ${r.us === 'website' ? 'project website' : r.us === 'pdf' ? 'paper PDF' : r.us === 'github_search' ? 'GitHub search' : r.us === 'project_page' ? 'project page' : r.us === 'earlier_study' ? 'earlier study' : 'abstract'}`, r.us === 'github_search' ? 'Not given by the paper: a repository with the paper\'s title and an author, found by searching GitHub and checked by hand' : 'Where the repository URL was found'));
+    out.push(badge(s === 'available' ? 'good' : s === 'promised' ? 'warn' : '', s === 'available' ? 'Code available' : s === 'promised' ? 'Code promised' : s === 'page_code' ? 'Code on project page' : s === 'paper_code' ? 'Code from an earlier study' : s === 'fulltext_code' ? 'Code in the full text' : 'Data only', s === 'page_code' ? 'The abstract does not mention code, but links a project page that links the repository' : s === 'paper_code' ? 'The abstract does not mention code; the repository was listed in Try to Start It! (Cervera, RA-L 2019), a study of ICRA 2017 code' : s === 'fulltext_code' ? 'The IEEE abstract does not mention code, but the full text of the paper (its arXiv version) links the authors\' repository' : 'Code status from the abstract'));
+    if (r.u) out.push(badge('', `Link: ${r.us === 'website' ? 'project website' : r.us === 'pdf' ? 'paper PDF' : r.us === 'github_search' ? 'GitHub search' : r.us === 'project_page' ? 'project page' : r.us === 'earlier_study' ? 'earlier study' : r.us === 'arxiv_fulltext' ? 'arXiv full text' : 'abstract'}`, r.us === 'github_search' ? 'Not given by the paper: a repository with the paper\'s title and an author, found by searching GitHub and checked by hand' : 'Where the repository URL was found'));
     else out.push(badge('', 'No link'));
     if (r.cs === 'not_found') out.push(badge('bad', 'Repo not found', 'Deleted, private, or a wrong URL'));
     else if (r.cs === 'invalid_url') out.push(badge('bad', 'Invalid URL'));
@@ -891,7 +891,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     const opts = YEARS.map(y => `<option value="${y}">${y}</option>`).join('');
     $('yFrom').innerHTML = opts; $('yTo').innerHTML = opts;
     syncYears();
-    $('lede').innerHTML = `<b>${fmt(DATA.length)}</b> robotics papers from ICRA, IROS, RA-L, T-RO and RAM (${YEARS[0]}–${YEARS[YEARS.length - 1]}) whose abstract says their source code is, or will be, available, or links a project page that links it, with what was found in each repository: Docker, ROS and pixi.`;
+    $('lede').innerHTML = `<b>${fmt(DATA.length)}</b> robotics papers from ICRA, IROS, RA-L, T-RO and RAM (${YEARS[0]}–${YEARS[YEARS.length - 1]}) whose abstract says their source code is, or will be, available, or links a project page that links it, plus RA-L papers of 2023–2026 whose full text links it, with what was found in each repository: Docker, ROS and pixi.`;
     computeQMatch();
     bind();
     update();

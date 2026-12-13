@@ -3,6 +3,8 @@
 
     python3 pipeline/find_arxiv.py [--limit N]      # resumable; ~6 s per paper (arXiv asks for 3 s between requests)
     python3 pipeline/scan_pdfs.py --inbox inbox/arxiv   # then scan the downloaded PDFs as usual
+    python3 pipeline/find_arxiv.py --input LIST.csv --out DIR   # another list of papers (columns doi, venue, year,
+                                                                # title, save_as, and optionally authors) into DIR
 
 For each paper (title and authors from the database CSV) it queries the arXiv API by title and
 accepts an entry only if its title matches (similarity >= 0.9 after normalizing) and one of the
@@ -20,8 +22,9 @@ import requests
 
 TOP = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(TOP)
-OUT = 'inbox/arxiv'
+OUT = sys.argv[sys.argv.index('--out') + 1] if '--out' in sys.argv else 'inbox/arxiv'
 MATCHES = f'{OUT}/arxiv_matches.csv'
+WANTED = sys.argv[sys.argv.index('--input') + 1] if '--input' in sys.argv else 'inbox/wanted.csv'
 API = 'https://export.arxiv.org/api/query'
 NS = {'a': 'http://www.w3.org/2005/Atom', 'x': 'http://arxiv.org/schemas/atom'}
 HEAD = {'User-Agent': 'osrr-paper-code-survey/1.0 (arXiv API client)'}
@@ -78,7 +81,7 @@ def best_entry(xml, title, authors):
 def main():
     limit = int(sys.argv[sys.argv.index('--limit') + 1]) if '--limit' in sys.argv else None
     os.makedirs(OUT, exist_ok=True)
-    w = pd.read_csv('inbox/wanted.csv', dtype=str, keep_default_na=False)
+    w = pd.read_csv(WANTED, dtype=str, keep_default_na=False)
     db = pd.read_csv('database/code_available_2015_2026.csv', dtype=str, keep_default_na=False).set_index('DOI')
     done = set(pd.read_csv(MATCHES, dtype=str).doi) if os.path.isfile(MATCHES) else set()
     new = not os.path.isfile(MATCHES)
@@ -88,7 +91,7 @@ def main():
     todo = [r for r in w.itertuples() if r.doi not in done][:limit]
     print(f'{len(todo)} papers to look up ({len(done)} done before)', flush=True)
     for i, r in enumerate(todo, 1):
-        authors = db.loc[r.doi, 'Authors'] if r.doi in db.index else ''
+        authors = getattr(r, 'authors', '') or (db.loc[r.doi, 'Authors'] if r.doi in db.index else '')
         arn = r.save_as.replace('.pdf', '')
         row = dict(doi=r.doi, arnumber=arn, venue=r.venue, year=r.year, title=r.title, status='not_found')
         xml = query(r.title); time.sleep(PAUSE)

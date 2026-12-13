@@ -6,7 +6,8 @@ This repository holds the workflow and the results of a survey of robotics paper
 says their source code is, or will be, available: ICRA, IROS, T-RO and the RA Magazine (RAM) 2015–2026 and RA-L 2016–2026,
 3,471 papers in 59 venue/year folders, plus 546 papers whose abstract only links a project page that
 links the code and 23 ICRA 2017 and RA-L 2017 papers whose code was listed in an earlier study,
-*Try to Start It!* (RA-L 2019) (both counted apart). For each paper the workflow finds the code repository (in
+*Try to Start It!* (RA-L 2019), and 541 RA-L 2023–2026 papers whose arXiv full text links the
+code, since IEEE removes the code sentence from RA-L abstracts (all three counted apart). For each paper the workflow finds the code repository (in
 the abstract, on the project website, in the paper's PDF or its arXiv version, or, counted apart,
 by searching GitHub), and inspects the repositories for Docker, ROS and pixi.
 
@@ -26,7 +27,7 @@ journals stay far lower. The full tables are in `summary_2015_2026.md`.
 |---|---|
 | `pipeline/` | The shared scripts and `pipeline/README.md`: every step, the rules, and how each source of links was added |
 | `summary_2015_2026.md` | Combined results of the 59 folders, with notes and the known problems of the rules |
-| `<CONF>/<YEAR>/` | One folder per venue and year: `README.md` (hand corrections and results), `curation.py` (the hand-reviewed corrections the scripts read), the folder CSV, and the link lists (`website_repos.csv`, `pdf_links.csv`, `search_links.csv`) |
+| `<CONF>/<YEAR>/` | One folder per venue and year: `README.md` (hand corrections and results), `curation.py` (the hand-reviewed corrections the scripts read), the folder CSV, and the link lists (`website_repos.csv`, `pdf_links.csv`, `search_links.csv`, `page_code.csv`, `paper_code.csv`, `fulltext_code.csv`) |
 | `database/` | All rows in one CSV (`code_available_2015_2026.csv`) and the static paper browser (`web/`) |
 | `forks.tsv` | Each repository and its copy in this organization |
 | `inbox/` | The lists of papers still without a link, the arXiv lookup and the GitHub search results |

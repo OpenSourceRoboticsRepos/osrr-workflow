@@ -32,7 +32,7 @@ def share(folder):
     conf, year = folder.split(os.sep)[-2:]
     papers = sum(len(pd.read_csv(f)) for f in glob.glob(f'{folder}/export*.csv'))
     k = pd.read_csv(f'{folder}/{conf}_{year}_code_available.csv', keep_default_na=False, dtype=str)
-    return int(year), papers, int((~k.code_status.isin(['page_code', 'paper_code'])).sum())
+    return int(year), papers, int((~k.code_status.isin(['page_code', 'paper_code', 'fulltext_code'])).sum())
 
 
 def add_dark_mode(path):

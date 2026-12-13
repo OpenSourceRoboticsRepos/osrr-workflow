@@ -264,14 +264,47 @@ from the papers whose abstract mentions code.
 | ST$^{2}$: Spatial-Temporal State Transformer for … | promised | `LanrenzzzZ/ST2` | IEEE PDF (by hand) | cloned |
 | Teachers in Concordance for Pseudo-Labeling of 3D … | promised | `ctu-vras/T-Concord3D` | arXiv (scan) | cloned |
 
+## Code links in the arXiv full text (2026-12-13)
+
+Since 2023 IEEE removes the whole sentence about code from RA-L abstracts, so the abstract filter
+misses most papers that release code. The arXiv versions of this year's papers (found by
+`pipeline/find_arxiv.py`, kept in `inbox/arxiv_ral/`) were scanned for links with the functions of
+`pipeline/scan_pdfs.py`, and every pick was checked by hand. The accepted ones are listed in
+`fulltext_code.csv` and added by step 1d (`pipeline/add_fulltext_code.py`) with code status
+**`fulltext_code`** and link source `arxiv_fulltext`; papers already in this folder kept their row.
+They are counted apart from the papers whose abstract mentions code: the tables above do not include them.
+
+| | Papers |
+|---|---|
+| Papers added (`fulltext_code`) | 90 |
+| … cloned and inspected | 85 |
+| … repository not found | 5 |
+| … forked into OpenSourceRoboticsRepos | 2 |
+| Cloned repositories with Docker in the README | 4 of 85 |
+| … that need ROS (README) | 16 of 85 (optional ROS: 2) |
+| … with pixi in the README | 0 of 85 |
+
+Every Docker and ROS README match of these repositories was reviewed by hand; the corrections
+(in `curation.py`):
+
+| Key | Repository | Value | Why |
+|---|---|---|---|
+| `DOCKER_MANUAL` | `THU-VCLab__Part-Guided-3D-RL-for-Sim2Real-Articulated-Object-Manipulation` | no | only a conda environment file kept in a folder named docker/ |
+| `DOCKER_MANUAL` | `XiaoHan-Git__RO-MAP` | no | 'Test system: ubuntu (docker)', no Docker instructions |
+| `ROS_MANUAL` | `THU-VCLab__Part-Guided-3D-RL-for-Sim2Real-Articulated-Object-Manipulation` | optional | ROS only for the real-robot experiments (xMate controller) |
+| `ROS_MANUAL` | `med-air__SurRoL` | optional | simulator; ROS Noetic only for the dVRK real-robot part |
+| `ROS_MANUAL` | `MISTLab__vpr-calibration-and-uncertainty` | data | ROS 2 only to extract training samples from recorded data |
+| `ROS_VERSION` | `iit-DLSLab__reactive_landing_controller` | ROS1 | ROS 2 named only to say Locosim does not run on Ubuntu 22 |
+
 ## Files
 
 | File | Content |
 |---|---|
 | `export*.csv` | IEEE Xplore exports (input; `../RAL_2023.csv` holds the same rows concatenated and is not used) |
-| `RAL_2023_code_available.csv` | The 39 papers, with all the columns described in the ICRA 2025 README |
+| `RAL_2023_code_available.csv` | The 132 papers, with all the columns described in the ICRA 2025 README |
 | `website_repos.csv` | Per website: final URL, HTTP status, every repository candidate, the chosen repository |
 | `curation.py` | Hand-reviewed corrections read by the shared scripts |
 | `repos/urls.txt`, `repos/clone_log.tsv` | Repositories to clone, and the result of each clone |
 | `pdf_links.csv`, `pdfs/` | Links found in the papers' PDFs (step 2b), and the PDFs (local only, IEEE's files) |
+| `fulltext_code.csv` | Code links found in the arXiv full text, checked by hand (step 1d, 2026-12-13) |
 | `repos/<owner>__<repo>/` | Cloned repositories (3.2 GB in all, 3 of them for `promised` papers; not meant to be committed) |

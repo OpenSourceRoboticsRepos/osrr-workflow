@@ -25,6 +25,24 @@ from RA-L abstracts from 2023 on, so their PDFs are the main way to find the rep
 made on 2026-12-01 and is not regenerated; the papers whose link has been found since are those
 with a `pdf_links.csv` row in their folder.
 
+`arxiv_ral/` (a symlink to `/data/ecervera/OSRR/arxiv_ral`, since 2026-12-12): the arXiv versions of **all** RA-L
+papers of 2023–2026, not only those whose abstract mentions code, for a full-text scan (the *Try to Start It!*
+comparison showed that abstract screening finds only about one in four papers that link code). The list is
+`arxiv_ral/ral_2023_2026_papers.csv` (6,207 papers from the IEEE exports, front matter left out); run with
+`python3 pipeline/find_arxiv.py --input inbox/arxiv_ral/ral_2023_2026_papers.csv --out inbox/arxiv_ral`
+(resumable; about 6 s per paper; log in `arxiv_ral/find_arxiv.log`). IEEE PDFs are not downloaded in bulk:
+UJI's licence forbids systematic downloading.
+
+Results (2026-12-13): arXiv versions were found for 2,260 of the 6,207 papers (36%; 2023: 363 of 1,084,
+2024: 546 of 1,499, 2025: 644 of 1,686, 2026: 707 of 1,938). They were scanned with `scan_pdfs.py`'s functions
+and its pick rule; truncated links were completed from the PDF's hyperlinks (59) or the owner's repository list
+(10). `arxiv_ral/scan_links.csv` holds every result (with `in_survey`, `survey_status`, `survey_url`,
+`url_check`); of the 623 picks, 54 were papers already in the survey (51 with the same repository) and 569 new
+ones, listed in `arxiv_ral/review_new_picks.csv` with the hand decision: 541 accepted, 28 rejected (datasets,
+videos, third-party tools, wrong links, a placeholder). The accepted ones are in each RA-L 2023–2026 folder's
+`fulltext_code.csv` (code status `fulltext_code`, step 1d). Not used yet: 319 PDFs with link candidates but no
+clear pick, and 27 papers whose only link is in their arXiv comments.
+
 `replications.csv` (since 2026-12-06) is a copy of `~/Desktop/Replication/replications.csv`, the
 results of the Docker replications made in the separate, private project `Replication`
 (GitHub `OpenSourceRoboticsRepos/Replication`; see its README): one row per replicated repository and

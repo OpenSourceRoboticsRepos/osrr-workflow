@@ -127,6 +127,7 @@ def main():
     before = k['code_url_source'] if 'code_url_source' in k else pd.Series('', index=k.index)
     k['code_url_source'] = k['code_url'].notna().map({True: 'abstract', False: ''})
     k.loc[before == 'earlier_study', 'code_url_source'] = 'earlier_study'  # step 1c's links
+    k.loc[before == 'arxiv_fulltext', 'code_url_source'] = 'arxiv_fulltext'  # step 1d's links
     if 'code_status' in k:  # steps 1b and 1c's rows keep their source (project page, earlier study)
         k.loc[k.code_status == 'page_code', 'code_url_source'] = 'project_page'
     a = k[(k.code_status == 'available') & k.code_url.isna()]

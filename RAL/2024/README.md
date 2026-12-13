@@ -264,14 +264,53 @@ from the papers whose abstract mentions code.
 | Robust Neural Visual Inertial Odometry With Deep Velocity … | promised | `oranfire/DV-VIO` | IEEE PDF (scan) | cloned |
 | Star-Searcher: A Complete and Efficient Aerial System for … | promised | `SYSU-STAR/STAR-Searcher` | IEEE PDF (scan) | cloned |
 
+## Code links in the arXiv full text (2026-12-13)
+
+Since 2023 IEEE removes the whole sentence about code from RA-L abstracts, so the abstract filter
+misses most papers that release code. The arXiv versions of this year's papers (found by
+`pipeline/find_arxiv.py`, kept in `inbox/arxiv_ral/`) were scanned for links with the functions of
+`pipeline/scan_pdfs.py`, and every pick was checked by hand. The accepted ones are listed in
+`fulltext_code.csv` and added by step 1d (`pipeline/add_fulltext_code.py`) with code status
+**`fulltext_code`** and link source `arxiv_fulltext`; papers already in this folder kept their row.
+They are counted apart from the papers whose abstract mentions code: the tables above do not include them.
+
+| | Papers |
+|---|---|
+| Papers added (`fulltext_code`) | 147 |
+| … cloned and inspected | 143 |
+| … repository not found | 4 |
+| … forked into OpenSourceRoboticsRepos | 1 |
+| Cloned repositories with Docker in the README | 15 of 143 |
+| … that need ROS (README) | 34 of 143 (optional ROS: 3) |
+| … with pixi in the README | 0 of 143 |
+
+Every Docker and ROS README match of these repositories was reviewed by hand; the corrections
+(in `curation.py`):
+
+| Key | Repository | Value | Why |
+|---|---|---|---|
+| `DOCKER_MANUAL` | `EPVelasco__VisualServoing_NMPC` | dependency | the NMPC runs inside another repository's Docker image (acados/casadi) |
+| `ROS_MANUAL` | `QVPR__aarapsiproject` | no | the ROS pipeline is in other repositories |
+| `ROS_MANUAL` | `rvp-group__mad-icp` | no | ROS listed under 'What is missing?' |
+| `ROS_MANUAL` | `tub-rip__visual_stabilization` | data | output dataset in rosbag format |
+| `ROS_MANUAL` | `MIT-SPARK__Clio` | optional | README gives instructions with and without ROS |
+| `ROS_MANUAL` | `uwgraphics__MotionComparator` | no | ROS 2 bags only a to-do item |
+| `ROS_MANUAL` | `sparolab__solid` | optional | C++/Python library (PyPI); ROS 1 and ROS 2 integration packages |
+| `ROS_MANUAL` | `marmotlab__large-scale-DRL-exploration` | no | the ROS planner is a separate repository |
+| `ROS_MANUAL` | `IMRCLab__col-trans` | optional | a ROS 2 package alongside the main code |
+| `ROS_MANUAL` | `tii-racing__drone-racing-dataset` | data | ROS 2 bags of the dataset |
+| `ROS_VERSION` | `ethz-asl__terrain-navigation` | ROS1 | ROS 2 support is in a separate repository |
+| `ROS_VERSION` | `fatemeh-rastgar__PRIEST` | ROS1 | ROS 2 only as a wished-for contribution |
+
 ## Files
 
 | File | Content |
 |---|---|
 | `export*.csv` | IEEE Xplore exports (input; `../RAL_2024.csv` holds the same rows concatenated and is not used) |
-| `RAL_2024_code_available.csv` | The 49 papers, with all the columns described in the ICRA 2025 README |
+| `RAL_2024_code_available.csv` | The 196 papers, with all the columns described in the ICRA 2025 README |
 | `website_repos.csv` | Per website: final URL, HTTP status, every repository candidate, the chosen repository |
 | `curation.py` | Hand-reviewed corrections read by the shared scripts |
 | `repos/urls.txt`, `repos/clone_log.tsv` | Repositories to clone, and the result of each clone |
 | `pdf_links.csv`, `pdfs/` | Links found in the papers' PDFs (step 2b), and the PDFs (local only, IEEE's files) |
+| `fulltext_code.csv` | Code links found in the arXiv full text, checked by hand (step 1d, 2026-12-13) |
 | `repos/<owner>__<repo>/` | Cloned repositories (14 GB in all, 5 of them for `promised` papers; not meant to be committed) |
