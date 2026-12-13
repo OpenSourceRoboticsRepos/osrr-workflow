@@ -37,7 +37,10 @@ def main():
             src = os.path.join(root, f); rel = os.path.relpath(src, TOP)
             if os.path.islink(src) or SKIP_FILE.search(rel) or SKIP_PATH.match(rel): continue
             dst = os.path.join(OUT, rel); os.makedirs(os.path.dirname(dst), exist_ok=True)
-            if STRIP_ABSTRACT.match(rel):
+            if rel == os.path.join('inbox', 'replications.csv'):  # the Replication project's agent usage columns stay private
+                k = pd.read_csv(src, dtype=str, keep_default_na=False)
+                k.drop(columns=[c for c in k.columns if c.startswith('agent_')]).to_csv(dst, index=False)
+            elif STRIP_ABSTRACT.match(rel):
                 k = pd.read_csv(src, dtype=str, keep_default_na=False)
                 k.drop(columns=[c for c in k.columns if c == 'Abstract']).to_csv(dst, index=False)
                 stripped += 1

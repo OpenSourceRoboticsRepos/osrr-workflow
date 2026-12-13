@@ -206,9 +206,12 @@ after 514 forks and 2 mirrors (`tum-cps/mpr`, GPL-3, and `robots/dijit-pub`, MIT
 and `joro3001/multidimensionalplots` (BSD, but a 121 MB file exceeds GitHub's limit; its empty
 repository in the organization says so); 3,699 after 5 forks and the mirror of `castacks/kite_optimizer`
 (BSD) for the ICRA 2017 `fulltext_code` papers, not `sanjiban/matlab_learning_info_gain` (Microsoft
-Research licence, non-commercial));
+Research licence, non-commercial); 3,728 after recording 29 forks that the Replication project had made
+for `promised` papers' repositories (checked: each is a fork of the paper's repository; step 8 fills
+their `fork_url`). Not recorded: its three mirrors of `jgrogers/subt_reference_datasets`,
+`gferrer/eigen-factors-iros2019` and `altairLab/unityflexml`, which have no open licence);
 it was made from the organization's repository list, matching each name to its source, and
-step 8 (`add_forks.py`) fills `fork_url` from it for 3,199 papers (2026-12-07; 3,751 on 2026-12-13). Repositories added later (for example from the
+step 8 (`add_forks.py`) fills `fork_url` from it for 3,199 papers (2026-12-07; 3,780 on 2026-12-13). Repositories added later (for example from the
 papers' PDFs) are forked the same way, one at a time, and added to `../forks.tsv`. The scripts and logs are
 in `../../OSRR_fork_work/` (`run_forks.py`, `fork_log.tsv`); GitHub's limit on new
 repositories (about one every 12 seconds, with long pauses after bursts) made the run take
