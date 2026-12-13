@@ -5,14 +5,21 @@
     python3 pipeline/plot_summary.py
 Writes summary_2015_2026_chart.svg (linked from summary_2015_2026.md, and embedded in its .odt copy
 by pandoc). Papers = entries in each folder's IEEE Xplore exports, as in summarize.py.
+
+    python3 pipeline/plot_summary.py --found
+writes summary_2015_2026_chart_found.svg instead (shown in the organization profile, since 2026-12-13): the
+share of each year's papers whose code repository was found by any route (abstract, project website or page,
+the paper's PDF or arXiv full text, the earlier study, the GitHub search; every code status), counting a paper
+when it has a repository link that was not found to be missing (clone_status not_found or invalid_url).
 """
-import glob, os
+import glob, os, re, sys
 import pandas as pd
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
-OUT = 'summary_2015_2026_chart.svg'
+FOUND = '--found' in sys.argv
+OUT = 'summary_2015_2026_chart_found.svg' if FOUND else 'summary_2015_2026_chart.svg'
 # venue folder, label, colour, line style, width, marker; colours are the paper browser's venue
 # colours (--icra, --iros, --ral, --tro, --ram in database/web/index.html, light theme)
 STYLE = [('ICRA', 'ICRA', '#257de0', '-', 2.4, 'o'),
@@ -32,6 +39,10 @@ def share(folder):
     conf, year = folder.split(os.sep)[-2:]
     papers = sum(len(pd.read_csv(f)) for f in glob.glob(f'{folder}/export*.csv'))
     k = pd.read_csv(f'{folder}/{conf}_{year}_code_available.csv', keep_default_na=False, dtype=str)
+    if FOUND:
+        f = k[(k.code_url != '') & ~k.clone_status.isin(['not_found', 'invalid_url'])]
+        repos = set(f.code_url.str.lower().map(lambda u: re.sub(r'^(https?://[^/]+/[^/]+/[^/#?]+).*', r'\1', u)).str.replace(r'\.git$', '', regex=True))
+        return int(year), papers, len(f), repos
     return int(year), papers, int((~k.code_status.isin(['page_code', 'paper_code', 'fulltext_code'])).sum())
 
 
@@ -55,10 +66,12 @@ def main():
     plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 10, 'svg.fonttype': 'path'})
     fig, ax = plt.subplots(figsize=(9, 5.2), dpi=100)
     fig.patch.set_facecolor('white')
-    ends = []
+    ends = []; total_p = 0; total_r = set()
     for conf, label, colour, ls, lw, mk in STYLE:
         rows = sorted(share(os.path.dirname(f)) for f in glob.glob(f'{conf}/[12][0-9][0-9][0-9]/{conf}_*_code_available.csv'))
         rows = [r for r in rows if r[1]]
+        if FOUND:
+            total_p += sum(r[2] for r in rows); total_r |= set().union(*(r[3] for r in rows))
         xs = [r[0] for r in rows]; ys = [100 * r[2] / r[1] for r in rows]
         hollow = conf == 'RAM'
         ax.plot(xs, ys, color=colour, linestyle=ls, linewidth=lw, marker=mk, markersize=4 if lw > 2 else 3.5,
@@ -75,22 +88,32 @@ def main():
     for y, ly, text, colour, bold in ends:
         ax.annotate(text, (2026, y), xytext=(2026.25, ly), va='center', color=colour,
                     fontweight='bold', annotation_clip=False)
+    top = 25 if not FOUND else 5 * (int(max(e[0] for e in ends) // 5) + 2)
+    top = max(top, 5 * (int(ax.get_ylim()[1] // 5) + 1))
     ax.axvline(RAL_BREAK, color='#888', linestyle=(0, (3, 3)), linewidth=1, zorder=1)
-    ax.text(RAL_BREAK - 0.1, 24.2, 'RA-L abstracts lose their URLs from 2023', ha='right', va='center', color='#555')
-    ax.set_xlim(2014.6, 2026.4); ax.set_ylim(0, 25)
-    ax.set_xticks(range(2015, 2027)); ax.set_yticks(range(0, 26, 5))
-    ax.set_yticklabels([f'{t}%' for t in range(0, 26, 5)])
+    ax.text(RAL_BREAK - 0.1, top - 0.8, 'RA-L abstracts lose their URLs from 2023' if not FOUND else
+            'RA-L from 2023: links from arXiv full texts', ha='right', va='center', color='#555')
+    ax.set_xlim(2014.6, 2026.4); ax.set_ylim(0, top)
+    ax.set_xticks(range(2015, 2027)); ax.set_yticks(range(0, top + 1, 5))
+    ax.set_yticklabels([f'{t}%' for t in range(0, top + 1, 5)])
     ax.grid(axis='y', color='#e6e6e6', linewidth=0.8); ax.set_axisbelow(True)
     for s in ('top', 'right', 'left'):
         ax.spines[s].set_visible(False)
     ax.spines['bottom'].set_color('#aaa')
     ax.tick_params(colors='#555', length=0)
-    fig.text(0.035, 0.955, 'Code mentions rose to about 20% at ICRA and IROS; the journals stay far lower',
-             fontsize=12.5, color='#222')
-    fig.text(0.035, 0.915, "Share of each year's papers whose abstract says code is available or will be "
-             '(papers found otherwise not counted), 2015 to 2026', color='#666')
-    fig.text(0.035, 0.045, 'RA-L (dash-dot): IEEE Xplore strips URLs from its abstracts from 2023, so its shares '
-             'after 2022 are not comparable.', color='#666', fontsize=9)
+    if FOUND:
+        fig.text(0.035, 0.955, f'Code repositories found for {total_p:,} papers ({len(total_r):,} distinct repositories)',
+                 fontsize=12.5, color='#222')
+        fig.text(0.035, 0.915, "Share of each year's papers with a repository found by any route, not only in the abstract", color='#666')
+        fig.text(0.035, 0.045, 'RA-L (dash-dot): from 2023 its links come from arXiv full texts, found for 36% of its '
+                 'papers: a lower bound.', color='#666', fontsize=9)
+    else:
+        fig.text(0.035, 0.955, 'Code mentions rose to about 20% at ICRA and IROS; the journals stay far lower',
+                 fontsize=12.5, color='#222')
+        fig.text(0.035, 0.915, "Share of each year's papers whose abstract says code is available or will be "
+                 '(papers found otherwise not counted), 2015 to 2026', color='#666')
+        fig.text(0.035, 0.045, 'RA-L (dash-dot): IEEE Xplore strips URLs from its abstracts from 2023, so its shares '
+                 'after 2022 are not comparable.', color='#666', fontsize=9)
     fig.text(0.035, 0.012, 'RAM (dotted, open dots) has 65 to 141 articles a year, so its shares jump; it counts '
              '4 R-articles found from their PDFs.', color='#666', fontsize=9)
     fig.subplots_adjust(left=0.07, right=0.86, top=0.87, bottom=0.14)
