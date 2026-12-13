@@ -350,3 +350,12 @@ left out of the venue tables and the chart, and have their own table in `summari
 the `arxiv_fulltext` source when rerun. Steps 2–3a were rerun in the four folders; the rows already
 there did not change. The new Docker and ROS README matches were reviewed by hand as before
 (`DOCKER_MANUAL`, `ROS_MANUAL`, `ROS_VERSION` in each folder's `curation.py`).
+
+**IEEE Xplore full-text search, ICRA 2017 (2026-12-13).** IEEE Xplore's advanced search can look in
+"Full Text & Metadata". A search for "github" limited to ICRA 2017, exported by hand
+(`../inbox/ieee_fulltext/`), returned 48 papers: 25 already in the folder and 23 new. Their links were
+read in the arXiv versions (8 found) and in the 15 IEEE PDFs downloaded by hand; 8 papers link their
+own code and were added to `ICRA/2017/fulltext_code.csv`, which now has an optional `source` column:
+step 1d writes it as the link source (`ieee_fulltext` for a link read in the IEEE PDF; empty means
+`arxiv_fulltext`), and step 2 keeps both sources when rerun. The list with every hit and the
+decision is `../inbox/ieee_fulltext/ICRA_2017_github_hits.csv`.

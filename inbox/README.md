@@ -74,3 +74,13 @@ every paper in `wanted.csv` on 2026-12-01: `match`, `title_only`, `weak` or `non
 the folders' `search_links.csv` (see `../pipeline/README.md`). Those papers then left
 `wanted.csv`, although the paper itself still gives no link.
 
+
+`ieee_fulltext/` (2026-12-13) holds an IEEE Xplore export of an advanced search for "github" in
+"Full Text & Metadata", limited to ICRA 2017 (`export_ICRA_2017_github_*.csv`, with abstracts, so not
+in the public copy), and `ICRA_2017_github_hits.csv`: each of its 48 papers, whether it was already in
+the survey, where the link was read (arXiv version or IEEE PDF) and the hand decision. 8 papers were
+added to `ICRA/2017/fulltext_code.csv`; their 15 IEEE PDFs, downloaded by hand into this folder, were
+moved to `ICRA/2017/pdfs/`.
+
+`arxiv_conf2026/` (in progress, 2026-12-13): the arXiv versions of the ICRA and IROS 2026 papers
+(`conf_2026_papers.csv`, from the IEEE exports), to be scanned for code links like `arxiv_ral/`.

@@ -162,15 +162,45 @@ link was changed from `EmaroLab/HMPy` to `EmaroLab/smartwatches_apps`, the one t
 | Transparent role assignment and task allocation in hum … | paper_code | `ScazLab/human_robot_collaboration` | [27] | yes | yes (ROS1) |
 | What does the person feel? Learning to infer applied f … | paper_code | `gt-rad/learning-forces` | [11] | no | no |
 
+## Code links in the full text (2026-12-13)
+
+An IEEE Xplore advanced search for "github" in "Full Text & Metadata", limited to ICRA 2017, returned
+48 papers (export and the hand-checked list in `../../inbox/ieee_fulltext/`). 25 were already in this
+folder (7 `available`, 18 `paper_code`); 7 papers of this folder were not returned, because their link
+is on a project page, came from the GitHub search or the earlier study, or they give none. Of the 23
+new papers, 8 have an arXiv version (`pipeline/find_arxiv.py`); the other 15 IEEE PDFs were downloaded
+by hand (`pdfs/`). Every link was read in context. The papers whose full text links their own code are
+listed in `fulltext_code.csv` and added by step 1d (`pipeline/add_fulltext_code.py`) with code status
+**`fulltext_code`** and link source `ieee_fulltext` (`arxiv_fulltext` for the one read in the arXiv
+version). Like the `page_code` and `paper_code` papers, they are not counted in the tables above.
+
+| | Papers |
+|---|---|
+| Returned by the full-text search | 48 |
+| … already in this folder | 25 |
+| … new | 23 |
+| … added (`fulltext_code`): own code linked in the full text | 8 |
+| … … cloned and inspected | 7 (Docker 0; ROS 1, `RobustFieldAutonomyLab/la3dm`, ROS 1; pixi 0) |
+| … … repository gone (`bitbucket.org/planc509/optical-distance`, HTTP 410) | 1 |
+| … … copied into OpenSourceRoboticsRepos | 6 (5 forks, mirror of `castacks/kite_optimizer`, BSD) |
+| … not added | 15 |
+
+Not copied: `sanjiban/matlab_learning_info_gain` (Bitbucket; Microsoft Research licence, non-commercial).
+Not added: others' code or libraries the paper uses (ORB-SLAM2 twice, libpointmatcher, OKVIS, OpenNI,
+OctoMap, GTSAM, ElasticFusion, the edge detector of P. Dollár, GPMP2 twice), a dataset
+(`kskin/UWbundle`), hardware design files only (`robotarium/GRITSBot_hardware_design`), an empty
+repository (`aspek1/JointCurvatureOptimisation`) and one arXiv version with no link.
+
 ## Files
 
 | File | Content |
 |---|---|
 | `export*.csv` | IEEE Xplore export (input) |
-| `ICRA_2017_code_available.csv` | The 13 papers whose abstract mentions code and the 19 `paper_code` papers, with all the columns described in the ICRA 2025 README |
+| `ICRA_2017_code_available.csv` | The 13 papers whose abstract mentions code, the 19 `paper_code` papers and the 8 `fulltext_code` papers, with all the columns described in the ICRA 2025 README |
 | `website_repos.csv` | Per website: final URL, HTTP status, every repository candidate, the chosen repository |
 | `paper_code.csv` | Papers whose code link is known from *Try to Start It!* (step 1c) |
+| `fulltext_code.csv` | Papers whose full text links their code (step 1d; source column: `ieee_fulltext` or `arxiv_fulltext`) |
 | `curation.py` | Hand-reviewed corrections read by the shared scripts |
 | `repos/urls.txt`, `repos/clone_log.tsv` | Repositories to clone, and the result of each clone |
 | `pdf_links.csv`, `pdfs/` | Links found in the papers' PDFs (step 2b): IEEE PDFs and arXiv versions (`*_arXiv.pdf`); the PDFs stay local |
-| `repos/<owner>__<repo>/` | Cloned repositories (2.9 GB; not meant to be committed) |
+| `repos/<owner>__<repo>/` | Cloned repositories (3.1 GB; not meant to be committed) |

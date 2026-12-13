@@ -1105,3 +1105,5 @@ doi,arnumber,venue,year,title,status,arxiv_id,arxiv_title,similarity,links,pdf
 10.1109/MRA.2025.3603931,11174039,RAM,2026,A Comparative Analysis A Benchmarking Study of Vision-Based Robotic Grasping Algorithms,not_found,,,,,
 10.1109/MRA.2026.3693135,11539973,RAM,2026,Unveiling the Potential of iMarkers: Invisible Fiducial Markers for Advanced Robotics,found,2501.15505v5,Unveiling the Potential of iMarkers: Invisible Fiducial Markers for Advanced Robotics,1.000,,11539973_arXiv_2501.15505v5.pdf
 10.1109/MRA.2026.3729668,11792574,RAM,2026,The Open Motion Planning Library 2.0: Introducing a Major Evolution,not_found,,,,,
+10.1109/MRA.2020.3004149,9152028,RAM,2021,Robot Dynamics Identification: A Reproducible Comparison With Experiments on the Kinova Jaco,not_found,,,,,
+10.1109/MRA.2020.3014279,9186201,RAM,2021,"A Simple Visual-Servoing Task on a Low-Accuracy, Low-Cost Arm: An Experimental Comparison Between Belief Space Planning and Proportional-Integral-Derivative Controllers",not_found,,,,,

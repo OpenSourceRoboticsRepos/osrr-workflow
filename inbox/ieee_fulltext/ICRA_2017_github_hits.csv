@@ -1,0 +1,49 @@
+doi,title,survey,read_in,link,verdict
+10.1109/ICRA.2017.7989297,Incremental contour-based topological segmentation for robot exploration,in survey (paper_code),,https://github.com/lfermin77/Incremental_DuDe_ROS,already in the survey
+10.1109/ICRA.2017.7989602,RRD-SLAM: Radial-distorted rolling-shutter direct SLAM,in survey (paper_code),,https://github.com/jaehak/rrd_slam,already in the survey
+10.1109/ICRA.2017.7989459,Fast odometry and scene flow from RGB-D cameras based on geometric clustering,in survey (available),,https://github.com/MarianoJT88/Joint-VO-SF,already in the survey
+10.1109/ICRA.2017.7989235,Reducing drift in visual odometry by inferring sun direction using a Bayesian Convolutional Neural Network,in survey (available),,https://github.com/utiasSTARS/sun-bcnn-vo,already in the survey
+10.1109/ICRA.2017.7989538,SemanticFusion: Dense 3D semantic mapping with convolutional neural networks,new,arXiv 1609.05130v2,https://github.com/mp3guy/ElasticFusion,not added: a system it builds on
+10.1109/ICRA.2017.7989092,Driving in the Matrix: Can virtual worlds replace human-generated annotations for real world tasks?,in survey (available),,https://github.com/umautobots/driving-in-the-matrix,already in the survey
+10.1109/ICRA.2017.7989376,Crazyswarm: A large nano-quadcopter swarm,in survey (paper_code),,https://github.com/USC-ACTLab/crazyswarm,already in the survey
+10.1109/ICRA.2017.7989618,SegMatch: Segment based place recognition in 3D point clouds,in survey (available),,https://github.com/ethz-asl/segmap,already in the survey
+10.1109/ICRA.2017.7989200,The Robotarium: A remotely accessible swarm robotics research testbed,new,arXiv 1609.04730v1,https://github.com/robotarium/GRITSBot_hardware_design,"not added: hardware design files only (CAD, PCB, bill of materials)"
+10.1109/ICRA.2017.7989445,Multi-UAV collaborative monocular SLAM,new,IEEE PDF,https://github.com/raulmur/ORB_SLAM2,not added: others' code
+10.1109/ICRA.2017.7989070,CoSTAR: Instructing collaborative robots with behavior trees and vision,in survey (paper_code),,https://github.com/cpaxton/costar_stack,already in the survey
+10.1109/ICRA.2017.7989732,UB-ANC planner: Energy efficient coverage path planning with multiple drones,new,IEEE PDF,https://github.com/jmodares/UB-ANC-Planner,added (fulltext_code)
+10.1109/ICRA.2017.7989122,Transparent role assignment and task allocation in human robot collaboration,in survey (paper_code),,https://github.com/ScazLab/human_robot_collaboration,already in the survey
+10.1109/ICRA.2017.7989447,4D crop monitoring: Spatio-temporal reconstruction for agriculture,new,arXiv 1610.02482v1,https://bitbucket.org/gtborg/gtsam,not added: a library it uses
+10.1109/ICRA.2017.7989230,Combined image- and world-space tracking in traffic scenes,new,arXiv 1809.07357v1,,not added: no link in the arXiv version
+10.1109/ICRA.2017.7989671,Fast-SeqSLAM: A fast appearance based place recognition algorithm,in survey (paper_code),,https://github.com/siam1251/Fast-SeqSLAM,already in the survey
+10.1109/ICRA.2017.7989545,The ACRV picking benchmark: A robotic shelf picking benchmark to foster reproducible research,in survey (paper_code),,https://github.com/warehouse-picking-automation-challenges/team_acrv_2016,already in the survey
+10.1109/ICRA.2017.7989672,Underwater cave mapping using stereo vision,new,IEEE PDF,https://github.com/raulmur/ORB_SLAM2,not added: others' code
+10.1109/ICRA.2017.7989187,A grasping approach based on superquadric models,in survey (paper_code),,https://github.com/jontromanab/superquadric-grasping,already in the survey
+10.1109/ICRA.2017.7989321,Gesture-based robot control: Design challenges and evaluation with humans,in survey (available),,https://github.com/EmaroLab/smartwatches_apps,already in the survey
+10.1109/ICRA.2017.7989356,Bayesian generalized kernel inference for occupancy map prediction,new,IEEE PDF,https://github.com/RobustFieldAutonomyLab/la3dm,added (fulltext_code)
+10.1109/ICRA.2017.7989594,Pre-touch sensing for sequential manipulation,new,IEEE PDF,https://bitbucket.org/planc509/optical-distance,added (fulltext_code); repository gone (HTTP 410)
+10.1109/ICRA.2017.7989027,Embedding structured contour and location prior in siamesed fully convolutional networks for road detection,new,arXiv 1905.01575v1,https://github.com/pdollar/edges,"not added: others' code (edges, Caffe)"
+10.1109/ICRA.2017.7989718,What does the person feel? Learning to infer applied forces during robot-assisted dressing,in survey (paper_code),,https://github.com/gt-rad/learning-forces,already in the survey
+10.1109/ICRA.2017.7989299,SkiMap: An efficient mapping framework for robot navigation,in survey (paper_code),,https://github.com/m4nh/skimap_ros,already in the survey
+10.1109/ICRA.2017.7989364,Incremental robot learning of new objects with fixed update time,new,arXiv 1605.05045v3,https://github.com/LCSL/incremental_multiclass_RLSC,added (fulltext_code)
+10.1109/ICRA.2017.7989176,"A portable, 3D-printing enabled multi-vehicle platform for robotics research and education",in survey (available),,,already in the survey
+10.1109/ICRA.2017.7989547,Overlap-based ICP tuning for robust localization of a humanoid robot,new,IEEE PDF,https://github.com/ethz-asl/libpointmatcher,not added: others' code
+10.1109/ICRA.2017.7989319,Short-term UAV path-planning with monocular-inertial SLAM in the loop,new,IEEE PDF,https://github.com/ethz-asl/okvis,"not added: others' code (OKVIS, nbvplanner)"
+10.1109/ICRA.2017.7989601,Automatic color correction for 3D reconstruction of underwater scenes,new,IEEE PDF,https://github.com/kskin/UWbundle,not added: dataset only
+10.1109/ICRA.2017.7989196,Towards real-time 3D sound sources mapping with linear microphone arrays,in survey (available),,https://github.com/daobilige-su/SSM_LinearArray,already in the survey
+10.1109/ICRA.2017.7989659,Motion planning with graph-based trajectories and Gaussian process inference,new,IEEE PDF,https://github.com/gtrll/gpmp2,not added: a library the paper builds on
+10.1109/ICRA.2017.7989383,Reset-free guided policy search: Efficient deep reinforcement learning with stochastic initial states,in survey (paper_code),,https://github.com/cbfinn/gps,already in the survey
+10.1109/ICRA.2017.7989633,Goal-predictive robotic teleoperation from noisy sensors,new,IEEE PDF,https://github.com/ros-drivers/openni_launch,not added: others' code
+10.1109/ICRA.2017.7989444,MSGD: Scalable back-end for indoor magnetic field-based GraphSLAM,in survey (paper_code),,https://github.com/chaogao-cam/MSGD,already in the survey
+10.1109/ICRA.2017.7989110,Self-supervised learning of tool affordances from 3D tool representation through parallel SOM mapping,new,IEEE PDF,https://github.com/robotology/affordances,added (fulltext_code)
+10.1109/ICRA.2017.7989419,Improving octree-based occupancy maps using environment sparsity with application to aerial robot navigation,new,IEEE PDF,https://github.com/OctoMap/octomap,not added: others' code
+10.1109/ICRA.2017.7989323,Semantic web-mining and deep vision for lifelong object discovery,in survey (paper_code),,https://github.com/jayyoung/lwAnn,already in the survey
+10.1109/ICRA.2017.7989112,Learning to gather information via imitation,new,IEEE PDF,https://bitbucket.org/sanjiban/matlab_learning_info_gain,added (fulltext_code)
+10.1109/ICRA.2017.7989373,Robust sensor fusion for finding HRI partners in a crowd,in survey (paper_code),,https://github.com/AutonomyLab/autonomy_hri,already in the survey
+10.1109/ICRA.2017.7989585,Real-time stochastic kinodynamic motion planning via multiobjective search on GPUs,in survey (paper_code),,https://github.com/StanfordASL/PUMP,already in the survey
+10.1109/ICRA.2017.7989355,AtomMap: A probabilistic amorphous 3D map representation for robotics and surface reconstruction,in survey (paper_code),,https://github.com/caomw/atom_mapping,already in the survey
+10.1109/ICRA.2017.7989017,A κITE in the wind: Smooth trajectory optimization in a moving reference frame,new,IEEE PDF,https://bitbucket.org/castacks/kite_optimizer,added (fulltext_code)
+10.1109/ICRA.2017.7989600,Initialization of 3D pose graph optimization using Lagrangian duality,in survey (paper_code),,https://github.com/jbriales/PGO-LagInit,already in the survey
+10.1109/ICRA.2017.7989082,Approximately optimal continuous-time motion planning and control via Probabilistic Inference,new,arXiv 1702.07335v2,https://github.com/gtrll/gpmp2,"not added: a library the paper uses (GPMP2), next to GTSAM"
+10.1109/ICRA.2017.7989244,Active target tracking with self-triggered communications,in survey (paper_code),,https://github.com/raaslab/Self-triggered-mechanism,already in the survey
+10.1109/ICRA.2017.7989749,SLAMinDB: Centralized graph databases for mobile robotics,new,IEEE PDF,https://github.com/dehann/Caesar.jl,added (fulltext_code); also names GearsAD/CloudGraphs.jl
+10.1109/ICRA.2017.7989456,Joint pose and principal curvature refinement using quadrics,new,arXiv 1707.00381v2,https://github.com/aspek1/JointCurvatureOptimisation,not added: the repository is empty

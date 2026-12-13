@@ -1,5 +1,6 @@
 source	fork_url	kind
 https://bitbucket.org/FangBai/cycleBasedPGO	https://github.com/OpenSourceRoboticsRepos/FangBai__cycleBasedPGO	mirror
+https://bitbucket.org/castacks/kite_optimizer	https://github.com/OpenSourceRoboticsRepos/castacks__kite_optimizer	mirror
 https://bitbucket.org/freelist/gm_handeye	https://github.com/OpenSourceRoboticsRepos/freelist__gm_handeye	mirror
 https://bitbucket.org/frostlab/actag	https://github.com/OpenSourceRoboticsRepos/frostlab__actag	mirror
 https://bitbucket.org/hbpneurorobotics/splishsplash	https://github.com/OpenSourceRoboticsRepos/hbpneurorobotics__splishsplash	mirror
@@ -681,6 +682,7 @@ https://github.com/L-J-Yuan/MODEST	https://github.com/OpenSourceRoboticsRepos/L-
 https://github.com/L-tj/7DGCG	https://github.com/OpenSourceRoboticsRepos/L-tj__7DGCG	fork
 https://github.com/LC-Robotics/FreeDOM	https://github.com/OpenSourceRoboticsRepos/LC-Robotics__FreeDOM	fork
 https://github.com/LCAS/nbs	https://github.com/OpenSourceRoboticsRepos/LCAS__nbs	fork
+https://github.com/LCSL/incremental_multiclass_RLSC	https://github.com/OpenSourceRoboticsRepos/LCSL__incremental_multiclass_RLSC	fork
 https://github.com/LHHHHHHY/CLGA-dataset	https://github.com/OpenSourceRoboticsRepos/LHHHHHHY__CLGA-dataset	fork
 https://github.com/LIAS-CUHKSZ/BESTAnP	https://github.com/OpenSourceRoboticsRepos/LIAS-CUHKSZ__BESTAnP	fork
 https://github.com/LIAS-CUHKSZ/CurrentFeature-Odometry	https://github.com/OpenSourceRoboticsRepos/LIAS-CUHKSZ__CurrentFeature-Odometry	fork
@@ -1015,6 +1017,7 @@ https://github.com/RoboticsPolyu/FactorMPC	https://github.com/OpenSourceRobotics
 https://github.com/RoboticsPolyu/LVS_ST_CALIB	https://github.com/OpenSourceRoboticsRepos/RoboticsPolyu__LVS_ST_CALIB	fork
 https://github.com/RobotnikAutomation/robotnik_sim_benchmark	https://github.com/OpenSourceRoboticsRepos/RobotnikAutomation__robotnik_sim_benchmark	fork
 https://github.com/RobustFieldAutonomyLab/Distributional_RL_Decision_and_Control	https://github.com/OpenSourceRoboticsRepos/RobustFieldAutonomyLab__Distributional_RL_Decision_and_Control	fork
+https://github.com/RobustFieldAutonomyLab/la3dm	https://github.com/OpenSourceRoboticsRepos/RobustFieldAutonomyLab__la3dm	fork
 https://github.com/Rocense/UASeg	https://github.com/OpenSourceRoboticsRepos/Rocense__UASeg	fork
 https://github.com/RockWenJJ/SyreaNet	https://github.com/OpenSourceRoboticsRepos/RockWenJJ__SyreaNet	fork
 https://github.com/RomaTeng/EKF-SLAM-on-Manifold	https://github.com/OpenSourceRoboticsRepos/RomaTeng__EKF-SLAM-on-Manifold	fork
@@ -1899,6 +1902,7 @@ https://github.com/decargroup/hessian_sum_mixtures	https://github.com/OpenSource
 https://github.com/decargroup/navlie	https://github.com/OpenSourceRoboticsRepos/decargroup__navlie	fork
 https://github.com/decargroup/uwb_calibration	https://github.com/OpenSourceRoboticsRepos/decargroup__uwb_calibration	fork
 https://github.com/deeptibhegde/UncertaintyAwareMeanTeacher	https://github.com/OpenSourceRoboticsRepos/deeptibhegde__UncertaintyAwareMeanTeacher	fork
+https://github.com/dehann/Caesar.jl	https://github.com/OpenSourceRoboticsRepos/dehann__Caesar.jl	fork
 https://github.com/demirarikan/virtual-layer-retinal-surgery	https://github.com/OpenSourceRoboticsRepos/demirarikan__virtual-layer-retinal-surgery	fork
 https://github.com/demodiffusion/demodiffusion	https://github.com/OpenSourceRoboticsRepos/demodiffusion__demodiffusion	fork
 https://github.com/dengyh16code/language_deformable	https://github.com/OpenSourceRoboticsRepos/dengyh16code__language_deformable	fork
@@ -2388,6 +2392,7 @@ https://github.com/jiurobots/JORD	https://github.com/OpenSourceRoboticsRepos/jiu
 https://github.com/jlbas/LPSNav	https://github.com/OpenSourceRoboticsRepos/jlbas__LPSNav	fork
 https://github.com/jlblancoc/nanoflann	https://github.com/OpenSourceRoboticsRepos/jlblancoc__nanoflann	fork
 https://github.com/jmcoholich/mango-release	https://github.com/OpenSourceRoboticsRepos/jmcoholich__mango-release	fork
+https://github.com/jmodares/UB-ANC-Planner	https://github.com/OpenSourceRoboticsRepos/jmodares__UB-ANC-Planner	fork
 https://github.com/jmorlana/ColonMapper	https://github.com/OpenSourceRoboticsRepos/jmorlana__ColonMapper	fork
 https://github.com/jmwang0117/AGRNav	https://github.com/OpenSourceRoboticsRepos/jmwang0117__AGRNav	fork
 https://github.com/jmwang0117/HE-Drive	https://github.com/OpenSourceRoboticsRepos/jmwang0117__HE-Drive	fork
@@ -3002,6 +3007,7 @@ https://github.com/robotics-upo/gaussian-rio-cpp	https://github.com/OpenSourceRo
 https://github.com/robotics-upo/hunav_sim	https://github.com/OpenSourceRoboticsRepos/robotics-upo__hunav_sim	fork
 https://github.com/robotics-upo/mr-radio-localization	https://github.com/OpenSourceRoboticsRepos/robotics-upo__mr-radio-localization	fork
 https://github.com/robotics-upo/siar_packages	https://github.com/OpenSourceRoboticsRepos/robotics-upo__siar_packages	fork
+https://github.com/robotology/affordances	https://github.com/OpenSourceRoboticsRepos/robotology__affordances	fork
 https://github.com/robotology/online-detection	https://github.com/OpenSourceRoboticsRepos/robotology__online-detection	fork
 https://github.com/robotperf/benchmarks	https://github.com/OpenSourceRoboticsRepos/robotperf__benchmarks	fork
 https://github.com/robustrobotics/multi_view_stereonet	https://github.com/OpenSourceRoboticsRepos/robustrobotics__multi_view_stereonet	fork
@@ -3681,7 +3687,9 @@ https://gitlab.ethz.ch/ics/crs	https://github.com/OpenSourceRoboticsRepos/ics__c
 https://gitlab.inria.fr/tangram/level-set-based-camera-pose-estimation	https://github.com/OpenSourceRoboticsRepos/tangram__level-set-based-camera-pose-estimation	mirror
 https://gitlab.kuleuven.be/meco-software/tasho	https://github.com/OpenSourceRoboticsRepos/meco-software__tasho	mirror
 https://gitlab.kuleuven.be/robotgenskill/public_code/invariants_mat	https://github.com/OpenSourceRoboticsRepos/robotgenskill__public_code__invariants_mat	mirror
+https://gitlab.lrz.de/tum-cps/mpr	https://github.com/OpenSourceRoboticsRepos/tum-cps__mpr	mirror
 https://gitlab.lrz.de/tum-cps/timor-python	https://github.com/OpenSourceRoboticsRepos/tum-cps__timor-python	mirror
+https://gitlab.nvision.eecs.yorku.ca/robots/dijit-pub	https://github.com/OpenSourceRoboticsRepos/robots__dijit-pub	mirror
 https://gitlab.surrey.ac.uk/rf00350/BeeTLe	https://github.com/OpenSourceRoboticsRepos/rf00350__BeeTLe	mirror
 https://gitlab.tubit.tu-berlin.de/rbo-lab/rbo-apc-object-segmentation	https://github.com/OpenSourceRoboticsRepos/rbo-lab__rbo-apc-object-segmentation	snapshot
 https://gricad-gitlab.univ-grenoble-alpes.fr/dnn-safety/m-hood	https://github.com/OpenSourceRoboticsRepos/dnn-safety__m-hood	mirror
@@ -3690,5 +3698,3 @@ https://www.github.com/HRI-EU/merge	https://github.com/OpenSourceRoboticsRepos/H
 https://www.github.com/forzaeth/rlpp	https://github.com/OpenSourceRoboticsRepos/forzaeth__rlpp	fork
 https://www.github.com/gestom/stroll_bearnav	https://github.com/OpenSourceRoboticsRepos/gestom__stroll_bearnav	fork
 https://www.github.com/kopp-j/clutter-ds	https://github.com/OpenSourceRoboticsRepos/kopp-j__clutter-ds	fork
-https://gitlab.lrz.de/tum-cps/mpr	https://github.com/OpenSourceRoboticsRepos/tum-cps__mpr	mirror
-https://gitlab.nvision.eecs.yorku.ca/robots/dijit-pub	https://github.com/OpenSourceRoboticsRepos/robots__dijit-pub	mirror
