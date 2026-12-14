@@ -209,9 +209,9 @@ repository in the organization says so); 3,699 after 5 forks and the mirror of `
 Research licence, non-commercial); 3,728 after recording 29 forks that the Replication project had made
 for `promised` papers' repositories (checked: each is a fork of the paper's repository; step 8 fills
 their `fork_url`). Not recorded: its three mirrors of `jgrogers/subt_reference_datasets`,
-`gferrer/eigen-factors-iros2019` and `altairLab/unityflexml`, which have no open licence); 3,874 on 2026-12-14 after 144 forks for the ICRA and IROS 2026 `fulltext_code` papers and 2 for `available` ones (`iamsalvatore/room`, published after the first clone, and `MLDXY/VLA-long-tail`, found on a project page), then 3,894 after 20 forks for the 22 ICRA 2026 papers whose IEEE PDF links the code;
+`gferrer/eigen-factors-iros2019` and `altairLab/unityflexml`, which have no open licence); 3,874 on 2026-12-14 after 144 forks for the ICRA and IROS 2026 `fulltext_code` papers and 2 for `available` ones (`iamsalvatore/room`, published after the first clone, and `MLDXY/VLA-long-tail`, found on a project page), then 3,894 after 20 forks for the 22 ICRA 2026 papers whose IEEE PDF links the code, and 3,897 after 3 more forks made by the Replication project for `promised` papers;
 it was made from the organization's repository list, matching each name to its source, and
-step 8 (`add_forks.py`) fills `fork_url` from it for 3,199 papers (2026-12-07; 3,780 on 2026-12-13; 3,946 on 2026-12-14). Repositories added later (for example from the
+step 8 (`add_forks.py`) fills `fork_url` from it for 3,199 papers (2026-12-07; 3,780 on 2026-12-13; 3,949 on 2026-12-14). Repositories added later (for example from the
 papers' PDFs) are forked the same way, one at a time, and added to `../forks.tsv`. The scripts and logs are
 in `../../OSRR_fork_work/` (`run_forks.py`, `fork_log.tsv`); GitHub's limit on new
 repositories (about one every 12 seconds, with long pauses after bursts) made the run take
