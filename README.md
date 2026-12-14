@@ -12,10 +12,11 @@ by an IEEE Xplore full-text search; 173 ICRA and IROS 2026 papers, from their ar
 the abstract, on the project website, in the paper's PDF or its arXiv version, or, counted apart,
 by searching GitHub), and inspects the repositories for Docker, ROS and pixi.
 
-![Share of each year's papers whose abstract mentions code, by venue, 2015–2026](summary_2015_2026_chart.svg)
+![Share of each year's papers whose code repository was found by any route, by venue, 2015–2026](summary_2015_2026_chart_found.svg)
 
-The share of papers whose abstract mentions code rose to about 20% at ICRA and IROS by 2026; the
-journals stay far lower. The full tables are in `summary_2015_2026.md`.
+The share of papers whose code repository was found (by any route: abstract, project page, PDF or
+full text, GitHub search) rose to about a quarter at ICRA and a fifth at IROS by 2025; the journals
+stay lower. The full tables are in `summary_2015_2026.md`.
 
 - **Browse the papers:** https://opensourceroboticsrepos.github.io/
 - **Copies of the repositories:** the forks and mirrors in this organization

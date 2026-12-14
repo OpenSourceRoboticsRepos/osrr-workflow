@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
-"""Chart for summary_2015_2026.md: the share of each year's papers whose abstract mentions code
-(code_status available, promised or data_only; page_code and paper_code papers left out, as in summarize.py's
-"Code mentioned" column), one line per venue. Run from the top-level folder:
+"""Chart for summary_2015_2026.md, the README of osrr-workflow and the organization profile: the share of
+each year's papers whose code repository was found by any route (abstract, project website or page, the
+paper's PDF or arXiv full text, the earlier study, the GitHub search; every code status), counting a paper
+when it has a repository link that was not found to be missing (clone_status not_found or invalid_url), one
+line per venue. Run from the top-level folder:
     python3 pipeline/plot_summary.py
-Writes summary_2015_2026_chart.svg (linked from summary_2015_2026.md, and embedded in its .odt copy
-by pandoc). Papers = entries in each folder's IEEE Xplore exports, as in summarize.py.
+Writes summary_2015_2026_chart_found.svg (embedded in the .odt copy of the summary by pandoc). Papers =
+entries in each folder's IEEE Xplore exports, as in summarize.py. (--found is accepted and does the same.)
 
-    python3 pipeline/plot_summary.py --found
-writes summary_2015_2026_chart_found.svg instead (shown in the organization profile, since 2026-12-13): the
-share of each year's papers whose code repository was found by any route (abstract, project website or page,
-the paper's PDF or arXiv full text, the earlier study, the GitHub search; every code status), counting a paper
-when it has a repository link that was not found to be missing (clone_status not_found or invalid_url).
+    python3 pipeline/plot_summary.py --abstract
+DEPRECATED since 2026-12-14: writes summary_2015_2026_chart.svg, the share of each year's papers whose
+abstract mentions code (code_status available, promised or data_only, as in summarize.py's "Code mentioned"
+column). It leaves out the papers whose code is linked only in the full text, so RA-L looks as if it fell
+from 2023; kept only to redraw the figure of arXiv v1.
 """
 import glob, os, re, sys
 import pandas as pd
@@ -18,7 +20,7 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
-FOUND = '--found' in sys.argv
+FOUND = '--abstract' not in sys.argv
 OUT = 'summary_2015_2026_chart_found.svg' if FOUND else 'summary_2015_2026_chart.svg'
 # venue folder, label, colour, line style, width, marker; colours are the paper browser's venue
 # colours (--icra, --iros, --ral, --tro, --ram in database/web/index.html, light theme)
@@ -79,8 +81,9 @@ def main():
         ends.append([ys[-1], ys[-1], f'{label} {ys[-1]:.1f}%', colour, conf == 'ICRA'])
         if conf == 'ICRA':
             i = max(range(len(ys)), key=ys.__getitem__)
-            ax.annotate(f'{ys[i]:.1f}%', (xs[i], ys[i]), textcoords='offset points', xytext=(0, 8),
-                        ha='center', color=colour, fontweight='bold')
+            if i < len(ys) - 1:   # the end label already gives the last year's share
+                ax.annotate(f'{ys[i]:.1f}%', (xs[i], ys[i]), textcoords='offset points', xytext=(0, 8),
+                            ha='center', color=colour, fontweight='bold')
     # end labels, nudged apart so none overlaps
     ends.sort(key=lambda e: e[0])
     for i in range(1, len(ends)):
