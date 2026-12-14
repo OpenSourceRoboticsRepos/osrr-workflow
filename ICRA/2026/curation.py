@@ -36,6 +36,7 @@ URL_FIX = {
 
 # Repo folder -> readme_docker, from a manual review of every README line mentioning Docker.
 DOCKER_MANUAL = {
+    'KIT-IRS__Roberto': 'yes',  # README runs the workspace in its own container (container/Dockerfile) with Podman (fulltext_code, IEEE PDF, reviewed 2026-12-14)
     'boschresearch__GRACE': 'dependency',  # two learned baseline planners run in Docker images (fulltext_code, reviewed 2026-12-14)
     'robotics-upo__mr-radio-localization': 'planned',  # "COMING SOON: ... docker images" (PDF link, 2026-12-07)
     'rirolab__DiSPo': 'no',                          # "tested ... with docker environment": no instructions
@@ -78,6 +79,8 @@ ROS_MANUAL = {
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.
 ROS_VERSION = {
+    'cviss-lab__3dgs-holoinspector': 'ROS1',  # Unity app talks to a ROS master through ROS-TCP-Connector (fulltext_code, IEEE PDF, reviewed 2026-12-14)
+    'aralab-unr__Autonomous-Balloon': 'ROS2',  # ROS 2 Humble, ament packages; ROS 1 inferred from ordinary words (fulltext_code, IEEE PDF, reviewed 2026-12-14)
     'LanWu076__disflow_ros2': 'ROS2',  # the ROS 2 port; ROS 1 named only as the original version (reviewed 2026-12-14)
     'robotics-upo__DB-TSDF': 'ROS2',                 # ROS 1 named only as the format of a downloaded dataset
     'ivanacollg__stereosonar_camera_mapping': 'ROS1',  # the ROS 1 version; ROS 2 "coming soon" (reviewed 2026-12-02)

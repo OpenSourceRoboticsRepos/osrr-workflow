@@ -88,8 +88,8 @@ like `arxiv_ral/` (`scan_links.csv`); `new_picks_reviewed.csv` has the 146 picks
 folders with the hand decision (135 added to `ICRA/2026/` and `IROS/2026/fulltext_code.csv`). In
 `ieee_fulltext/`, the IEEE Xplore full-text searches for "github" in ICRA and IROS 2026
 (`ICRA_2026_github_new.csv`, `IROS_2026_github_new.csv`: the papers not yet in the folders, with an
-`arxiv` column; `*_wanted.html`: the IEEE PDFs to download by hand) and `IROS_2026_ieee_scan.csv`, the
-41 IROS IEEE PDFs read and decided (16 added, now in `IROS/2026/pdfs/`). The 36 ICRA PDFs are still to
-be downloaded.
+`arxiv` column; `*_wanted.html`: the IEEE PDFs to download by hand) and `IROS_2026_ieee_scan.csv` and
+`ICRA_2026_ieee_scan.csv`, the 41 IROS and 36 ICRA IEEE PDFs read and decided (16 and 22 added, now in
+`IROS/2026/pdfs/` and `ICRA/2026/pdfs/`).
 
 `repo_issues.csv`: issues opened on 2026-12-14 (from the `ecervera` GitHub account) on the papers' repositories that were still empty (`no commits`, 10 issues) or held only a README and no code (`README only`, 99 issues), introducing OSRR and asking whether the code will be released. Columns: repo, kind, issue_url, opened, note. Rows without an issue say why none was opened: an open issue already asked for the code, the code is on another branch, or the repository is archived. Repositories whose README points to the code elsewhere, or that hold a dataset, a short script or a moved notice, were left out by hand and are not listed. Check the issues for replies: a new code link goes into that folder's `curation.py` (`URL_FIX`).

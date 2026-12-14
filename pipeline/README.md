@@ -209,9 +209,9 @@ repository in the organization says so); 3,699 after 5 forks and the mirror of `
 Research licence, non-commercial); 3,728 after recording 29 forks that the Replication project had made
 for `promised` papers' repositories (checked: each is a fork of the paper's repository; step 8 fills
 their `fork_url`). Not recorded: its three mirrors of `jgrogers/subt_reference_datasets`,
-`gferrer/eigen-factors-iros2019` and `altairLab/unityflexml`, which have no open licence); 3,874 on 2026-12-14 after 144 forks for the ICRA and IROS 2026 `fulltext_code` papers and 2 for `available` ones (`iamsalvatore/room`, published after the first clone, and `MLDXY/VLA-long-tail`, found on a project page);
+`gferrer/eigen-factors-iros2019` and `altairLab/unityflexml`, which have no open licence); 3,874 on 2026-12-14 after 144 forks for the ICRA and IROS 2026 `fulltext_code` papers and 2 for `available` ones (`iamsalvatore/room`, published after the first clone, and `MLDXY/VLA-long-tail`, found on a project page), then 3,894 after 20 forks for the 22 ICRA 2026 papers whose IEEE PDF links the code;
 it was made from the organization's repository list, matching each name to its source, and
-step 8 (`add_forks.py`) fills `fork_url` from it for 3,199 papers (2026-12-07; 3,780 on 2026-12-13; 3,926 on 2026-12-14). Repositories added later (for example from the
+step 8 (`add_forks.py`) fills `fork_url` from it for 3,199 papers (2026-12-07; 3,780 on 2026-12-13; 3,946 on 2026-12-14). Repositories added later (for example from the
 papers' PDFs) are forked the same way, one at a time, and added to `../forks.tsv`. The scripts and logs are
 in `../../OSRR_fork_work/` (`run_forks.py`, `fork_log.tsv`); GitHub's limit on new
 repositories (about one every 12 seconds, with long pauses after bursts) made the run take
@@ -370,7 +370,7 @@ ICRA and IROS 2026 papers were looked up (2,068 found) and scanned like RA-L's
 (`../inbox/arxiv_conf2026/`); of the 146 picks among papers not yet in the folders, 135 link their own
 code (11 rejected: datasets, a video-only repository, others' code). The same IEEE Xplore full-text
 search for "github", limited to each conference, returned 150 ICRA and 141 IROS 2026 papers not in the
-folders; the 41 IROS ones without an arXiv version were read in their IEEE PDFs (16 added, source
-`ieee_fulltext`), and the 36 ICRA ones are still to be downloaded. 74 ICRA and 77 IROS 2026 papers
-were added (`fulltext_code.csv`), 144 of their repositories cloned and forked, 7 not found (not yet
-published).
+folders; the 41 IROS and 36 ICRA ones without an arXiv version were read in their IEEE PDFs (16 and 22
+added, source `ieee_fulltext`). 96 ICRA and 77 IROS 2026 papers were added (`fulltext_code.csv`), 165 of
+their repositories cloned, 164 forked (not the empty `YangDL-BEIHANG/EventFrameFlow`), 8 not found (not
+yet published).
