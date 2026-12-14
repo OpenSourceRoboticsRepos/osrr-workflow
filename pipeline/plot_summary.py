@@ -91,7 +91,7 @@ def main():
     top = 25 if not FOUND else 5 * (int(max(e[0] for e in ends) // 5) + 2)
     top = max(top, 5 * (int(ax.get_ylim()[1] // 5) + 1))
     ax.axvline(RAL_BREAK, color='#888', linestyle=(0, (3, 3)), linewidth=1, zorder=1)
-    ax.text(RAL_BREAK - 0.1, top - 0.8, 'RA-L abstracts lose their URLs from 2023' if not FOUND else
+    ax.text(RAL_BREAK - 0.1, top - 0.8, 'RA-L abstracts lose their code sentence from 2023' if not FOUND else
             'RA-L from 2023: links from arXiv full texts', ha='right', va='center', color='#555')
     ax.set_xlim(2014.6, 2026.4); ax.set_ylim(0, top)
     ax.set_xticks(range(2015, 2027)); ax.set_yticks(range(0, top + 1, 5))
@@ -112,7 +112,7 @@ def main():
                  fontsize=12.5, color='#222')
         fig.text(0.035, 0.915, "Share of each year's papers whose abstract says code is available or will be "
                  '(papers found otherwise not counted), 2015 to 2026', color='#666')
-        fig.text(0.035, 0.045, 'RA-L (dash-dot): IEEE Xplore strips URLs from its abstracts from 2023, so its shares '
+        fig.text(0.035, 0.045, 'RA-L (dash-dot): IEEE removes the code sentence from its abstracts from 2023, so its shares '
                  'after 2022 are not comparable.', color='#666', fontsize=9)
     fig.text(0.035, 0.078, 'ICRA and IROS 2026 are early snapshots (in IEEE Xplore since Sep. and Nov. 2026): '
              'some code was not yet released when checked.', color='#666', fontsize=9)
