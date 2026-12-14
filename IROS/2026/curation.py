@@ -36,6 +36,8 @@ DOCKER_MANUAL = {
 
 # Repo folder -> readme_ros, from a manual review of every README matching ROS.
 ROS_MANUAL = {
+    'edfrag__command-behavior-consistency': 'data',  # dataset recorded on a ROS 2 robot; the code does not use ROS (fulltext_code, reviewed 2026-12-14)
+    'ExistentialRobotics__oren': 'optional',  # ROS 2 mapping node besides the standalone pipeline (fulltext_code, reviewed 2026-12-14)
     'kappel__qdtraj_public_source_code': 'optional',  # ROS 2 only for deployment; simulation runs without it
     'Jonathan-Twz__tensegrity-gelfoot': 'optional',   # "ROS dependencies (optional)" for the arm and F/T sensor
     'Zolkin1__robot_rl': 'optional',                  # "ROS2 is NOT a dependency"; only for hardware transfer
@@ -53,5 +55,6 @@ ROS_MANUAL = {
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.
 ROS_VERSION = {
+    'ExistentialRobotics__oren': 'ROS2',  # ROS 2 node; ROS 1 only as the format of the original dataset (reviewed 2026-12-14)
     'MIT-SPARK__Hydra': 'ROS2',  # ROS 2 by default; ROS 1 archived (page_code repository, reviewed 2026-12-02)
 }

@@ -301,14 +301,49 @@ from the papers whose abstract mentions code.
 | REAL: Robust Extreme Agility via Spatio-Temporal Policy … | promised | `JIAlonglong/REAL` | arXiv (by hand) | cloned |
 | SemanticFlow: A Self-Supervised Framework for Joint Scene … | promised | `YQChen8/SemanticFlow` | GitHub search (checked by hand) | cloned |
 
+## Code links in the full text (2026-12-14)
+
+The arXiv versions of all 1,578 IROS 2026 papers were looked up (`pipeline/find_arxiv.py`; 897 found,
+files in `../../inbox/arxiv_conf2026/`) and their full text scanned for repository links with the rules of
+`pipeline/scan_pdfs.py`. 666 of the 897 papers are not in this folder (their IEEE abstract does not
+mention code); the scan picked a link in 67 of them, and every pick was read in context: 61 link their own
+code. An IEEE Xplore full-text search for "github" (export and lists in `../../inbox/ieee_fulltext/`)
+returned 141 IROS 2026 papers not in this folder; 100 have an arXiv version, and the IEEE PDFs of the
+other 41 were downloaded by hand (`pdfs/`, local only) and read: 16 link their own code. These 77 papers
+are listed in `fulltext_code.csv` and added by step 1d (`pipeline/add_fulltext_code.py`) with code status
+**`fulltext_code`** and link source `arxiv_fulltext` (61) or `ieee_fulltext` (16). Like the `page_code`
+papers, they are not counted in the tables above. The 63 arXiv papers with candidate links but no clear
+pick were not used (as for RA-L).
+
+| | Papers |
+|---|---|
+| IROS 2026 papers / with an arXiv version | 1,578 / 897 |
+| … not in this folder, link picked in the arXiv version | 67 (61 added) |
+| … not in this folder, returned by the full-text search, IEEE PDF read | 41 (16 added) |
+| Added (`fulltext_code`) | 77 |
+| … cloned and inspected | 74 (Docker 10; ROS 9 + 1 `optional` + 1 `data`; pixi 1) |
+| … repository not found (not published yet) | 3 |
+| … forked into OpenSourceRoboticsRepos | 74 |
+
+Not added from the arXiv scan: a dataset (`RNP-lab/viking_hill_radar_lidar_camera_dataset`) and others'
+code (MuJoCo Menagerie, Isaac ROS Visual SLAM, `hdl_localization`, Stretch AI, a QP library cited by
+MR-MPCC). Not added from the IEEE PDFs: 22 papers that link only a project page (`github.io`), a dataset
+(`RoboTrainerAID/assessment_dataset`), one that says "available at GitHub link" with no link, and one that
+names a baseline's repository. Two links were rejoined by hand (`junilm24/IROS26_CuboidMACC` from an IEEE PDF, `chengoy30/RL-ET-DeePC-for-soft-robotic-arm-control` from an arXiv version);
+`EmanuelSamir/safe-nav-smoke` is linked at its `iros` branch, and `Vialander/TEHRL` ("code will be
+available") holds only a README. Not found: `robust-comm-marlIROS2026/Value-Aware-Prediction-Under-Communication-Loss`,
+`p-xiexin/MetaTune`, `Suhani92/GlassFormer`. Docker and ROS matches reviewed by hand: `curation.py`
+(`edfrag__command-behavior-consistency` ROS `data`, `ExistentialRobotics__oren` ROS `optional`, ROS 2).
+
 ## Files
 
 | File | Content |
 |---|---|
 | `export*.csv` | IEEE Xplore exports (input) |
-| `IROS_2026_code_available.csv` | The 240 papers, with all the columns described in the ICRA 2025 README |
+| `IROS_2026_code_available.csv` | The 375 rows (197 `available`, 40 `promised`, 3 `data_only`, 58 `page_code`, 77 `fulltext_code`), with all the columns described in the ICRA 2025 README |
 | `website_repos.csv` | Per website: final URL, HTTP status, every repository candidate, the chosen repository |
 | `curation.py` | Hand-reviewed corrections read by the shared scripts |
 | `repos/urls.txt`, `repos/clone_log.tsv` | Repositories to clone, and the result of each clone |
 | `pdf_links.csv`, `pdfs/` | Links found in the papers' PDFs (step 2b): IEEE PDFs and arXiv versions (`*_arXiv.pdf`); the PDFs stay local |
-| `repos/<owner>__<repo>/` | Cloned repositories (21 GB in all, 15 of them for `promised` papers; not meant to be committed) |
+| `fulltext_code.csv` | The 77 papers whose full text links their own code (step 1d; doi, code_url, note, source: 61 `arxiv_fulltext`, 16 `ieee_fulltext`) |
+| `repos/<owner>__<repo>/` | Cloned repositories (49 GB in all, 15 of them for `promised` papers; not meant to be committed) |

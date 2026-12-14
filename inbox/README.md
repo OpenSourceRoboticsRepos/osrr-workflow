@@ -82,5 +82,14 @@ the survey, where the link was read (arXiv version or IEEE PDF) and the hand dec
 added to `ICRA/2017/fulltext_code.csv`; their 15 IEEE PDFs, downloaded by hand into this folder, were
 moved to `ICRA/2017/pdfs/`.
 
-`arxiv_conf2026/` (in progress, 2026-12-13): the arXiv versions of the ICRA and IROS 2026 papers
-(`conf_2026_papers.csv`, from the IEEE exports), to be scanned for code links like `arxiv_ral/`.
+`arxiv_conf2026/` (2026-12-14): the arXiv versions of the 3,452 ICRA and IROS 2026 papers
+(`conf_2026_papers.csv`, from the IEEE exports; `arxiv_matches.csv`, 2,068 found), scanned for code links
+like `arxiv_ral/` (`scan_links.csv`); `new_picks_reviewed.csv` has the 146 picks among papers not in the
+folders with the hand decision (135 added to `ICRA/2026/` and `IROS/2026/fulltext_code.csv`). In
+`ieee_fulltext/`, the IEEE Xplore full-text searches for "github" in ICRA and IROS 2026
+(`ICRA_2026_github_new.csv`, `IROS_2026_github_new.csv`: the papers not yet in the folders, with an
+`arxiv` column; `*_wanted.html`: the IEEE PDFs to download by hand) and `IROS_2026_ieee_scan.csv`, the
+41 IROS IEEE PDFs read and decided (16 added, now in `IROS/2026/pdfs/`). The 36 ICRA PDFs are still to
+be downloaded.
+
+`repo_issues.csv`: issues opened on 2026-12-14 (from the `ecervera` GitHub account) on the papers' repositories that were still empty (`no commits`, 10 issues) or held only a README and no code (`README only`, 99 issues), introducing OSRR and asking whether the code will be released. Columns: repo, kind, issue_url, opened, note. Rows without an issue say why none was opened: an open issue already asked for the code, the code is on another branch, or the repository is archived. Repositories whose README points to the code elsewhere, or that hold a dataset, a short script or a moved notice, were left out by hand and are not listed. Check the issues for replies: a new code link goes into that folder's `curation.py` (`URL_FIX`).

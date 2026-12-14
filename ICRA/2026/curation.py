@@ -36,6 +36,7 @@ URL_FIX = {
 
 # Repo folder -> readme_docker, from a manual review of every README line mentioning Docker.
 DOCKER_MANUAL = {
+    'boschresearch__GRACE': 'dependency',  # two learned baseline planners run in Docker images (fulltext_code, reviewed 2026-12-14)
     'robotics-upo__mr-radio-localization': 'planned',  # "COMING SOON: ... docker images" (PDF link, 2026-12-07)
     'rirolab__DiSPo': 'no',                          # "tested ... with docker environment": no instructions
     'RobotControlStack__robot-control-stack': 'no',  # "installed on your system/conda/docker": passing mention
@@ -47,6 +48,7 @@ DOCKER_MANUAL = {
 
 # Repo folder -> readme_ros, from a manual review of every README matching ROS.
 ROS_MANUAL = {
+    'denglinc__legged_estimation': 'optional',  # standalone C++17 core; ROS 2 Jazzy plugin optional (fulltext_code, reviewed 2026-12-14)
     'robot-learning-freiburg__real2gen': 'no',       # catkin_pkg only as a setuptools workaround
     'RobotControlStack__robot-control-stack': 'no',  # describes itself as ROS-free
     'YanjieZe__GMR': 'no',                           # link to a robot vendor's ROS repo in the license list
@@ -76,6 +78,7 @@ ROS_MANUAL = {
 
 # Repo folder -> ros_version, where the version was wrongly inferred from ordinary words or to-do items.
 ROS_VERSION = {
+    'LanWu076__disflow_ros2': 'ROS2',  # the ROS 2 port; ROS 1 named only as the original version (reviewed 2026-12-14)
     'robotics-upo__DB-TSDF': 'ROS2',                 # ROS 1 named only as the format of a downloaded dataset
     'ivanacollg__stereosonar_camera_mapping': 'ROS1',  # the ROS 1 version; ROS 2 "coming soon" (reviewed 2026-12-02)
     'namwob44__Psychic': 'ROS1',  # a catkin package (reviewed 2026-12-02)

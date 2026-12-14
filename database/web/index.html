@@ -891,7 +891,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     const opts = YEARS.map(y => `<option value="${y}">${y}</option>`).join('');
     $('yFrom').innerHTML = opts; $('yTo').innerHTML = opts;
     syncYears();
-    $('lede').innerHTML = `<b>${fmt(DATA.length)}</b> robotics papers from ICRA, IROS, RA-L, T-RO and RAM (${YEARS[0]}–${YEARS[YEARS.length - 1]}) whose abstract says their source code is, or will be, available, or links a project page that links it, plus papers whose full text links it (RA-L 2023–2026, ICRA 2017), with what was found in each repository: Docker, ROS and pixi.`;
+    $('lede').innerHTML = `<b>${fmt(DATA.length)}</b> robotics papers from ICRA, IROS, RA-L, T-RO and RAM (${YEARS[0]}–${YEARS[YEARS.length - 1]}) whose abstract says their source code is, or will be, available, or links a project page that links it, plus papers whose full text links it (RA-L 2023–2026, ICRA 2017, ICRA and IROS 2026), with what was found in each repository: Docker, ROS and pixi.`;
     computeQMatch();
     bind();
     update();
