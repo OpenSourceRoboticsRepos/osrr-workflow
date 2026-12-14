@@ -7,23 +7,28 @@ abstract: >-
   available (ICRA, IROS, T-RO and the IEEE Robotics & Automation Magazine 2015–2026,
   RA-L 2016–2026): the workflow that finds each paper's code repository (in the abstract,
   on the project website, in the paper's PDF or by searching GitHub), inspects it for
-  Docker, ROS and pixi, and the hand-checked results.
+  Docker, ROS and pixi, and the hand-checked results; plus the papers whose project page,
+  an earlier study or the full text (arXiv version or IEEE PDF) links the code, and the
+  results of Docker replications of the repositories.
 authors:
   - family-names: Cervera
     given-names: Enric
     affiliation: Universitat Jaume I
-version: "1.0.0"
-doi: 10.5281/zenodo.24945691
+version: "1.1.0"
+doi: 10.5281/zenodo.25209781
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.24945691
-    description: "Version 1.0.0, archived on Zenodo"
+    value: 10.5281/zenodo.25209781
+    description: "Version 1.1.0, archived on Zenodo"
+  - type: doi
+    value: 10.5281/zenodo.24945690
+    description: "All versions (resolves to the latest)"
 repository-code: "https://github.com/OpenSourceRoboticsRepos/osrr-workflow"
 url: "https://opensourceroboticsrepos.github.io/"
 license:
   - MIT
   - CC-BY-4.0
-date-released: "2026-12-07"
+date-released: "2026-12-14"
 keywords:
   - robotics
   - reproducibility
