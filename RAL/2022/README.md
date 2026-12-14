@@ -59,11 +59,15 @@ reviewed by hand.
   previous Pinocchio implementation), "code" or "implementation" in the method description
   (procedural code, a layered controller implementation, a ROS-Gazebo implementation), and
   two sentences where software performance is the paper's topic.
-- **Added (`OPEN_SOURCE_OWN`, 13 sentences):** papers that call their own software
+- **Added (`OPEN_SOURCE_OWN`, 12 sentences):** papers that call their own software
   open-source: LOCUS 2.0, CapSense, a testbed and benchmark, SEAN 2.0, a method released
-  as part of Drake, the Soft Compiler, a long-horizon simulated benchmark, a flapping-wing
-  solver, an open-sourced framework, MotionBenchMaker, an "open-source release" as the
+  as part of Drake, the Soft Compiler, a long-horizon simulated benchmark, an open-sourced framework, MotionBenchMaker, an "open-source release" as the
   top-level contribution, TACTO, and a simulation made open-source.
+- **Removed from `OPEN_SOURCE_OWN` (2026-12-14):** "a novel flapping-oriented open-source solver"
+  (*High-Performance Morphing Wing for Large-Scale Bio-Inspired Unmanned Aerial Vehicles*). The
+  solver is Ptera Software (`camUrban/PteraSoftware`, linked from the IEEE PDF), whose maintainer
+  said on the Replication project's pull request (camUrban/PteraSoftware#384) that the paper is not
+  theirs: the paper uses the solver, it does not release its own code. The paper is no longer counted.
 - **Website picks (`WEBSITE_FIX`, `URL_FIX`):** 6 websites were checked.
   - The OSSID page is gone (404); the author's homepage links `r-pad/OSSID_code`, which is
     used instead.
@@ -84,18 +88,18 @@ reviewed by hand.
 | | Papers |
 |---|---|
 | Entries in the exports | 1,627 |
-| Abstract mentions code availability | **105** (6.5%) |
-| `available` | 95 |
+| Abstract mentions code availability | **104** (6.4%) |
+| `available` | 94 |
 | `promised` | 9 |
 | `data_only` | 1 |
 
-### Repositories for the 95 `available` papers
+### Repositories for the 94 `available` papers
 
 | | Papers |
 |---|---|
 | Repository URL in the abstract | 42 |
 | Repository found on the project website (4 of the 6 websites checked) | 4 |
-| No repository URL (no link at all, or the website has none) | 49 |
+| No repository URL (no link at all, or the website has none) | 48 |
 | **Cloned** | **45** (4.7 GB) |
 | Repository not found | 1 (`ai4ce/DeepGPS`) |
 | Invalid URL | 0 |
@@ -172,16 +176,16 @@ from the papers whose abstract mentions code.
 
 | | Papers |
 |---|---|
-| `available` papers with a link from a PDF | 31 (arXiv 19, IEEE PDF 12) |
+| `available` papers with a link from a PDF | 30 (arXiv 19, IEEE PDF 11) |
 | `available` papers with a link from the GitHub search | 10 |
 | `promised` papers with a link from a PDF / the GitHub search | 4 / 2 |
 | `page_code` papers (code only on the project page) | 6 (6 cloned) |
-| `available` papers with a repository link now (all sources) | 87 of 95 |
-| … cloned and inspected | 86 |
+| `available` papers with a repository link now (all sources) | 86 of 94 |
+| … cloned and inspected | 85 |
 | … linked, not cloned | 0 |
 | … repository not found | 1 |
-| Cloned `available` repositories with Docker in the README | 4 of 86 |
-| … that need ROS (README) | 9 of 86 |
+| Cloned `available` repositories with Docker in the README | 4 of 85 |
+| … that need ROS (README) | 9 of 85 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
@@ -208,7 +212,6 @@ from the papers whose abstract mentions code.
 | GAMMA: A General Agent Motion Model for Autonomous Driving | available | `AdaCompNUS/GAMMA` | arXiv (scan) | cloned |
 | Geometric Calibration of Single-Pixel Distance Sensors | available | `uwgraphics/SPD-Geometric-Calibration` | IEEE PDF (scan) | cloned |
 | Global-Reasoned Multi-Task Learning Model for Surgical … | available | `lalithjets/Global-reasoned-multi-task-model` | arXiv (by hand) | cloned |
-| High-Performance Morphing Wing for Large-Scale … | available | `camUrban/PteraSoftware` | IEEE PDF (scan) | cloned |
 | Indirect Point Cloud Registration: Aligning Distance … | available | `Jarrome/IFR` | arXiv (by hand) | cloned |
 | LOCUS 2.0: Robust and Computationally Efficient Lidar … | available | `NeBula-Autonomy/LOCUS` | GitHub search (checked by hand) | cloned |
 | Lidar With Velocity: Correcting Moving Objects Point Cloud … | available | `ISEE-Technology/lidar-with-velocity` | arXiv (scan) | cloned |
@@ -244,7 +247,7 @@ from the papers whose abstract mentions code.
 | File | Content |
 |---|---|
 | `export*.csv` | IEEE Xplore exports (input) |
-| `RAL_2022_code_available.csv` | The 105 papers, with all the columns described in the ICRA 2025 README |
+| `RAL_2022_code_available.csv` | The 104 papers, with all the columns described in the ICRA 2025 README |
 | `website_repos.csv` | Per website: final URL, HTTP status, every repository candidate, the chosen repository |
 | `curation.py` | Hand-reviewed corrections read by the shared scripts |
 | `repos/urls.txt`, `repos/clone_log.tsv` | Repositories to clone, and the result of each clone |

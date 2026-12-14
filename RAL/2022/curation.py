@@ -9,7 +9,8 @@ OPEN_SOURCE_OWN = [
     r'The method is available in open source as part of Drake',
     r'The Soft Compiler is a web-based design tool',
     r'an open-source simulated benchmark to learn long-horizon',
-    r'a novel flapping-oriented open-source solver',
+    # removed 2026-12-14: 'a novel flapping-oriented open-source solver' is Ptera Software, not the
+    # authors' own code (its maintainer, on PR camUrban/PteraSoftware#384, 2026-12-12)
     r'The complete framework is open-sourced to accelerate',
     r'We present MotionBenchMaker, an open-source tool',
     r'The top-level contribution is the open-source release',

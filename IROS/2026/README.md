@@ -167,6 +167,40 @@ papers only, so that those stay comparable with the other folders.
 - **ROS in the README (3):** `Robotics-STAR-Lab/C2-Explorer` (ROS 1), `lisushang87/HaptiLink` (ROS 2), `FastNav1/FastNav` (ROS 1 and 2).
 - No repository uses or mentions pixi.
 
+## Code links in the full text (2026-12-14)
+
+The arXiv versions of all 1,578 IROS 2026 papers were looked up (`pipeline/find_arxiv.py`; 897 found,
+files in `../../inbox/arxiv_conf2026/`) and their full text scanned for repository links with the rules of
+`pipeline/scan_pdfs.py`. 666 of the 897 papers are not in this folder (their IEEE abstract does not
+mention code); the scan picked a link in 67 of them, and every pick was read in context: 61 link their own
+code. An IEEE Xplore full-text search for "github" (export and lists in `../../inbox/ieee_fulltext/`)
+returned 141 IROS 2026 papers not in this folder; 100 have an arXiv version, and the IEEE PDFs of the
+other 41 were downloaded by hand (`pdfs/`, local only) and read: 16 link their own code. These 77 papers
+are listed in `fulltext_code.csv` and added by step 1d (`pipeline/add_fulltext_code.py`) with code status
+**`fulltext_code`** and link source `arxiv_fulltext` (61) or `ieee_fulltext` (16). Like the `page_code`
+papers, they are not counted in the tables above. The 63 arXiv papers with candidate links but no clear
+pick were not used (as for RA-L).
+
+| | Papers |
+|---|---|
+| IROS 2026 papers / with an arXiv version | 1,578 / 897 |
+| … not in this folder, link picked in the arXiv version | 67 (61 added) |
+| … not in this folder, returned by the full-text search, IEEE PDF read | 41 (16 added) |
+| Added (`fulltext_code`) | 77 |
+| … cloned and inspected | 74 (Docker 10; ROS 9 + 1 `optional` + 1 `data`; pixi 1) |
+| … repository not found (not published yet) | 3 |
+| … forked into OpenSourceRoboticsRepos | 74 |
+
+Not added from the arXiv scan: a dataset (`RNP-lab/viking_hill_radar_lidar_camera_dataset`) and others'
+code (MuJoCo Menagerie, Isaac ROS Visual SLAM, `hdl_localization`, Stretch AI, a QP library cited by
+MR-MPCC). Not added from the IEEE PDFs: 22 papers that link only a project page (`github.io`), a dataset
+(`RoboTrainerAID/assessment_dataset`), one that says "available at GitHub link" with no link, and one that
+names a baseline's repository. Two links were rejoined by hand (`junilm24/IROS26_CuboidMACC` from an IEEE PDF, `chengoy30/RL-ET-DeePC-for-soft-robotic-arm-control` from an arXiv version);
+`EmanuelSamir/safe-nav-smoke` is linked at its `iros` branch, and `Vialander/TEHRL` ("code will be
+available") holds only a README. Not found: `robust-comm-marlIROS2026/Value-Aware-Prediction-Under-Communication-Loss`,
+`p-xiexin/MetaTune`, `Suhani92/GlassFormer`. Docker and ROS matches reviewed by hand: `curation.py`
+(`edfrag__command-behavior-consistency` ROS `data`, `ExistentialRobotics__oren` ROS `optional`, ROS 2).
+
 ## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
 
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
@@ -300,40 +334,6 @@ from the papers whose abstract mentions code.
 | RCG: Safety-Critical Scenario Generation for Robust … | promised | `cmubig/RCG` | GitHub search (checked by hand) | cloned |
 | REAL: Robust Extreme Agility via Spatio-Temporal Policy … | promised | `JIAlonglong/REAL` | arXiv (by hand) | cloned |
 | SemanticFlow: A Self-Supervised Framework for Joint Scene … | promised | `YQChen8/SemanticFlow` | GitHub search (checked by hand) | cloned |
-
-## Code links in the full text (2026-12-14)
-
-The arXiv versions of all 1,578 IROS 2026 papers were looked up (`pipeline/find_arxiv.py`; 897 found,
-files in `../../inbox/arxiv_conf2026/`) and their full text scanned for repository links with the rules of
-`pipeline/scan_pdfs.py`. 666 of the 897 papers are not in this folder (their IEEE abstract does not
-mention code); the scan picked a link in 67 of them, and every pick was read in context: 61 link their own
-code. An IEEE Xplore full-text search for "github" (export and lists in `../../inbox/ieee_fulltext/`)
-returned 141 IROS 2026 papers not in this folder; 100 have an arXiv version, and the IEEE PDFs of the
-other 41 were downloaded by hand (`pdfs/`, local only) and read: 16 link their own code. These 77 papers
-are listed in `fulltext_code.csv` and added by step 1d (`pipeline/add_fulltext_code.py`) with code status
-**`fulltext_code`** and link source `arxiv_fulltext` (61) or `ieee_fulltext` (16). Like the `page_code`
-papers, they are not counted in the tables above. The 63 arXiv papers with candidate links but no clear
-pick were not used (as for RA-L).
-
-| | Papers |
-|---|---|
-| IROS 2026 papers / with an arXiv version | 1,578 / 897 |
-| … not in this folder, link picked in the arXiv version | 67 (61 added) |
-| … not in this folder, returned by the full-text search, IEEE PDF read | 41 (16 added) |
-| Added (`fulltext_code`) | 77 |
-| … cloned and inspected | 74 (Docker 10; ROS 9 + 1 `optional` + 1 `data`; pixi 1) |
-| … repository not found (not published yet) | 3 |
-| … forked into OpenSourceRoboticsRepos | 74 |
-
-Not added from the arXiv scan: a dataset (`RNP-lab/viking_hill_radar_lidar_camera_dataset`) and others'
-code (MuJoCo Menagerie, Isaac ROS Visual SLAM, `hdl_localization`, Stretch AI, a QP library cited by
-MR-MPCC). Not added from the IEEE PDFs: 22 papers that link only a project page (`github.io`), a dataset
-(`RoboTrainerAID/assessment_dataset`), one that says "available at GitHub link" with no link, and one that
-names a baseline's repository. Two links were rejoined by hand (`junilm24/IROS26_CuboidMACC` from an IEEE PDF, `chengoy30/RL-ET-DeePC-for-soft-robotic-arm-control` from an arXiv version);
-`EmanuelSamir/safe-nav-smoke` is linked at its `iros` branch, and `Vialander/TEHRL` ("code will be
-available") holds only a README. Not found: `robust-comm-marlIROS2026/Value-Aware-Prediction-Under-Communication-Loss`,
-`p-xiexin/MetaTune`, `Suhani92/GlassFormer`. Docker and ROS matches reviewed by hand: `curation.py`
-(`edfrag__command-behavior-consistency` ROS `data`, `ExistentialRobotics__oren` ROS `optional`, ROS 2).
 
 ## Files
 

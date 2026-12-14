@@ -85,44 +85,6 @@ released.
   `roscore`), which has 3 `package.xml` files.
 - **pixi:** none.
 
-## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
-
-IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
-(`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
-`pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
-`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
-inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
-`curation.py`); the tables above were written before these links were added, and the totals below
-include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
-are **not given by the paper**: the repository has the paper's title in its README or description
-and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
-links. Papers with code status `page_code` (since 2026-12-02) say nothing about code in their
-abstract but link a project page that links the paper's own repository
-(`pipeline/find_page_code.py`, checked by hand, list in `page_code.csv`); they are counted apart
-from the papers whose abstract mentions code.
-
-| | Papers |
-|---|---|
-| `available` papers with a link from a PDF | 3 (arXiv 1, IEEE PDF 2) |
-| `available` papers with a link from the GitHub search | 3 |
-| `promised` papers with a link from a PDF / the GitHub search | 0 / 0 |
-| `page_code` papers (code only on the project page) | 0 (0 cloned) |
-| `available` papers with a repository link now (all sources) | 9 of 12 |
-| … cloned and inspected | 9 |
-| … linked, not cloned | 0 |
-| … repository not found | 0 |
-| Cloned `available` repositories with Docker in the README | 1 of 9 |
-| … that need ROS (README) | 4 of 9 |
-
-| Paper | Code | Repository | Found in | Status |
-|---|---|---|---|---|
-| Driving in the Matrix: Can virtual worlds replace … | available | `umautobots/driving-in-the-matrix` | arXiv (scan) | cloned |
-| Fast odometry and scene flow from RGB-D cameras based on … | available | `MarianoJT88/Joint-VO-SF` | GitHub search (checked by hand) | cloned |
-| Gesture-based robot control: Design challenges and … | available | `EmaroLab/smartwatches_apps` | IEEE PDF (scan) | cloned |
-| Real-time monocular dense mapping on aerial robots using … | available | `dvorak0/VI-MEAN` | GitHub search (checked by hand) | cloned |
-| SegMatch: Segment based place recognition in 3D point clouds | available | `ethz-asl/segmap` | GitHub search (checked by hand) | cloned |
-| Towards real-time 3D sound sources mapping with linear … | available | `daobilige-su/SSM_LinearArray` | IEEE PDF (scan) | cloned |
-
 ## Code known from an earlier study (2026-12-08)
 
 *Try to Start It! The Challenge of Reusing Code in Robotics Research* (E. Cervera, IEEE RA-L 4(1),
@@ -190,6 +152,44 @@ Not added: others' code or libraries the paper uses (ORB-SLAM2 twice, libpointma
 OctoMap, GTSAM, ElasticFusion, the edge detector of P. Dollár, GPMP2 twice), a dataset
 (`kskin/UWbundle`), hardware design files only (`robotarium/GRITSBot_hardware_design`), an empty
 repository (`aspek1/JointCurvatureOptimisation`) and one arXiv version with no link.
+
+## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
+
+IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
+(`pipeline/scan_pdfs.py`): IEEE PDFs downloaded by hand and the arXiv versions downloaded by
+`pipeline/find_arxiv.py`. Every pick was checked by hand (the reason for each is in
+`pdf_links.csv`). These repositories were first only linked and forked (2026-12-01), then cloned and
+inspected on 2026-12-02, with every Docker and ROS match reviewed by hand (overrides in
+`curation.py`); the tables above were written before these links were added, and the totals below
+include them. Links from the GitHub search (`pipeline/find_github.py`, list in `search_links.csv`)
+are **not given by the paper**: the repository has the paper's title in its README or description
+and is tied to an author, and each was checked by hand; they are counted apart from the authors' own
+links. Papers with code status `page_code` (since 2026-12-02) say nothing about code in their
+abstract but link a project page that links the paper's own repository
+(`pipeline/find_page_code.py`, checked by hand, list in `page_code.csv`); they are counted apart
+from the papers whose abstract mentions code.
+
+| | Papers |
+|---|---|
+| `available` papers with a link from a PDF | 3 (arXiv 1, IEEE PDF 2) |
+| `available` papers with a link from the GitHub search | 3 |
+| `promised` papers with a link from a PDF / the GitHub search | 0 / 0 |
+| `page_code` papers (code only on the project page) | 0 (0 cloned) |
+| `available` papers with a repository link now (all sources) | 9 of 12 |
+| … cloned and inspected | 9 |
+| … linked, not cloned | 0 |
+| … repository not found | 0 |
+| Cloned `available` repositories with Docker in the README | 1 of 9 |
+| … that need ROS (README) | 4 of 9 |
+
+| Paper | Code | Repository | Found in | Status |
+|---|---|---|---|---|
+| Driving in the Matrix: Can virtual worlds replace … | available | `umautobots/driving-in-the-matrix` | arXiv (scan) | cloned |
+| Fast odometry and scene flow from RGB-D cameras based on … | available | `MarianoJT88/Joint-VO-SF` | GitHub search (checked by hand) | cloned |
+| Gesture-based robot control: Design challenges and … | available | `EmaroLab/smartwatches_apps` | IEEE PDF (scan) | cloned |
+| Real-time monocular dense mapping on aerial robots using … | available | `dvorak0/VI-MEAN` | GitHub search (checked by hand) | cloned |
+| SegMatch: Segment based place recognition in 3D point clouds | available | `ethz-asl/segmap` | GitHub search (checked by hand) | cloned |
+| Towards real-time 3D sound sources mapping with linear … | available | `daobilige-su/SSM_LinearArray` | IEEE PDF (scan) | cloned |
 
 ## Files
 

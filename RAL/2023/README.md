@@ -199,6 +199,38 @@ papers only, so that those stay comparable with the other folders.
 - No repository uses or mentions pixi.
 - `IMUDB` is set to `optional` for ROS by hand (`ROS_MANUAL`): ROS is only needed to run the Open-VINS baseline and record its rosbags.
 
+## Code links in the arXiv full text (2026-12-13)
+
+Since 2023 IEEE removes the whole sentence about code from RA-L abstracts, so the abstract filter
+misses most papers that release code. The arXiv versions of this year's papers (found by
+`pipeline/find_arxiv.py`, kept in `inbox/arxiv_ral/`) were scanned for links with the functions of
+`pipeline/scan_pdfs.py`, and every pick was checked by hand. The accepted ones are listed in
+`fulltext_code.csv` and added by step 1d (`pipeline/add_fulltext_code.py`) with code status
+**`fulltext_code`** and link source `arxiv_fulltext`; papers already in this folder kept their row.
+They are counted apart from the papers whose abstract mentions code: the tables above do not include them.
+
+| | Papers |
+|---|---|
+| Papers added (`fulltext_code`) | 90 |
+| … cloned and inspected | 85 |
+| … repository not found | 5 |
+| … forked into OpenSourceRoboticsRepos | 84 |
+| Cloned repositories with Docker in the README | 4 of 85 |
+| … that need ROS (README) | 16 of 85 (optional ROS: 2) |
+| … with pixi in the README | 0 of 85 |
+
+Every Docker and ROS README match of these repositories was reviewed by hand; the corrections
+(in `curation.py`):
+
+| Key | Repository | Value | Why |
+|---|---|---|---|
+| `DOCKER_MANUAL` | `THU-VCLab__Part-Guided-3D-RL-for-Sim2Real-Articulated-Object-Manipulation` | no | only a conda environment file kept in a folder named docker/ |
+| `DOCKER_MANUAL` | `XiaoHan-Git__RO-MAP` | no | 'Test system: ubuntu (docker)', no Docker instructions |
+| `ROS_MANUAL` | `THU-VCLab__Part-Guided-3D-RL-for-Sim2Real-Articulated-Object-Manipulation` | optional | ROS only for the real-robot experiments (xMate controller) |
+| `ROS_MANUAL` | `med-air__SurRoL` | optional | simulator; ROS Noetic only for the dVRK real-robot part |
+| `ROS_MANUAL` | `MISTLab__vpr-calibration-and-uncertainty` | data | ROS 2 only to extract training samples from recorded data |
+| `ROS_VERSION` | `iit-DLSLab__reactive_landing_controller` | ROS1 | ROS 2 named only to say Locosim does not run on Ubuntu 22 |
+
 ## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
 
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
@@ -263,38 +295,6 @@ from the papers whose abstract mentions code.
 | DRO: Deep Recurrent Optimizer for Video to Depth | promised | `aliyun/dro-sfm` | arXiv (by hand) | cloned |
 | ST$^{2}$: Spatial-Temporal State Transformer for … | promised | `LanrenzzzZ/ST2` | IEEE PDF (by hand) | cloned |
 | Teachers in Concordance for Pseudo-Labeling of 3D … | promised | `ctu-vras/T-Concord3D` | arXiv (scan) | cloned |
-
-## Code links in the arXiv full text (2026-12-13)
-
-Since 2023 IEEE removes the whole sentence about code from RA-L abstracts, so the abstract filter
-misses most papers that release code. The arXiv versions of this year's papers (found by
-`pipeline/find_arxiv.py`, kept in `inbox/arxiv_ral/`) were scanned for links with the functions of
-`pipeline/scan_pdfs.py`, and every pick was checked by hand. The accepted ones are listed in
-`fulltext_code.csv` and added by step 1d (`pipeline/add_fulltext_code.py`) with code status
-**`fulltext_code`** and link source `arxiv_fulltext`; papers already in this folder kept their row.
-They are counted apart from the papers whose abstract mentions code: the tables above do not include them.
-
-| | Papers |
-|---|---|
-| Papers added (`fulltext_code`) | 90 |
-| … cloned and inspected | 85 |
-| … repository not found | 5 |
-| … forked into OpenSourceRoboticsRepos | 84 |
-| Cloned repositories with Docker in the README | 4 of 85 |
-| … that need ROS (README) | 16 of 85 (optional ROS: 2) |
-| … with pixi in the README | 0 of 85 |
-
-Every Docker and ROS README match of these repositories was reviewed by hand; the corrections
-(in `curation.py`):
-
-| Key | Repository | Value | Why |
-|---|---|---|---|
-| `DOCKER_MANUAL` | `THU-VCLab__Part-Guided-3D-RL-for-Sim2Real-Articulated-Object-Manipulation` | no | only a conda environment file kept in a folder named docker/ |
-| `DOCKER_MANUAL` | `XiaoHan-Git__RO-MAP` | no | 'Test system: ubuntu (docker)', no Docker instructions |
-| `ROS_MANUAL` | `THU-VCLab__Part-Guided-3D-RL-for-Sim2Real-Articulated-Object-Manipulation` | optional | ROS only for the real-robot experiments (xMate controller) |
-| `ROS_MANUAL` | `med-air__SurRoL` | optional | simulator; ROS Noetic only for the dVRK real-robot part |
-| `ROS_MANUAL` | `MISTLab__vpr-calibration-and-uncertainty` | data | ROS 2 only to extract training samples from recorded data |
-| `ROS_VERSION` | `iit-DLSLab__reactive_landing_controller` | ROS1 | ROS 2 named only to say Locosim does not run on Ubuntu 22 |
 
 ## Files
 

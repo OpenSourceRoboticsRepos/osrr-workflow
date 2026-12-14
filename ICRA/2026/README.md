@@ -187,6 +187,62 @@ papers only, so that those stay comparable with the other folders.
 - `NightwatchFox11/DMTrack` → `Nightwatch-Fox11/DMTrack` (`URL_FIX`: hyphen lost; same owner as `CGTrack`).
 - `RaCo-SLAM` counts as ROS (its README has catkin and roslaunch instructions) although the repository holds no code yet.
 
+## Code links in the full text (2026-12-14)
+
+The arXiv versions of all 1,874 ICRA 2026 papers were looked up (`pipeline/find_arxiv.py`; 1,171 found,
+files in `../../inbox/arxiv_conf2026/`) and their full text scanned for repository links with the rules of
+`pipeline/scan_pdfs.py` (before the References section, scored by the sentence that leads to the link).
+780 of the 1,171 papers are not in this folder (their IEEE abstract does not mention code); the scan
+picked a link in 79 of them, and every pick was read in context. The 74 papers whose full text links
+their own code are listed in `fulltext_code.csv`. The 99 papers with candidate links but no clear pick
+were not used (as for RA-L).
+
+An IEEE Xplore full-text search for "github" (export and lists in `../../inbox/ieee_fulltext/`) returned
+150 ICRA 2026 papers not in this folder: 114 have an arXiv version (25 of them are among the 74), and the
+IEEE PDFs of the other 36 were downloaded by hand (`pdfs/`, local only) and read: 22 link their own code
+(`../../inbox/ieee_fulltext/ICRA_2026_ieee_scan.csv` has the decision for each). These 96 papers are added
+by step 1d (`pipeline/add_fulltext_code.py`) with code status **`fulltext_code`** and link source
+`arxiv_fulltext` (74) or `ieee_fulltext` (22). Like the `page_code` and `paper_code` papers, they are not
+counted in the tables above.
+
+| | Papers |
+|---|---|
+| ICRA 2026 papers / with an arXiv version | 1,874 / 1,171 |
+| … not in this folder | 780 |
+| … … link picked by the scan | 79 |
+| … … added: own code linked in the arXiv version | 74 |
+| … … not added | 5 |
+| … not in this folder, returned by the full-text search, IEEE PDF read | 36 (22 added) |
+| Added (`fulltext_code`) | 96 |
+| … cloned and inspected | 91 (Docker 5 + 1 `dependency`; ROS 16 + 1 `optional`; pixi 2) |
+| … repository not found (not published yet) | 5 |
+| … forked into OpenSourceRoboticsRepos | 90 (not the empty `YangDL-BEIHANG/EventFrameFlow`) |
+
+Five links were rejoined by hand where the PDF breaks them across lines (for example
+`TSummersLab/gcspy-precedence-specifications`, `acfr/emerging_barrier_mbd`, `LanWu076/disflow_ros2`); for
+`IntelligentControlSystems/l4acados` the code footnote was taken, not the GitLab link next to it, which
+holds the experiment data and video. Not added: a dataset (`UMich-BipedLab/Digit_Fall_Prediction_Dataset`),
+a video-only repository (`TUM-AVS/ICRA2026_Drifting_in_the_future`), the BOP datasets on Hugging Face, and
+others' code (nuPlan's devkit; Scan Context and evalio, used by COSMO-Bench). Not found:
+`mgoarin7363/GATP`, `StephenYing/Action`, `Tiwari-Pranav/ghost-In-the-Arm`,
+`AutonomousFieldRoboticsLab/Mapping_Pamir_Software`. Docker and ROS matches reviewed by hand: `curation.py`
+(`boschresearch__GRACE` Docker `dependency`, `denglinc__legged_estimation` ROS `optional`,
+`LanWu076__disflow_ros2` ROS 2). Step 2 also found a repository on the project page of one `available`
+paper whose page had not been fetched before (`MLDXY/VLA-long-tail`, 11696842).
+
+From the 36 IEEE PDFs (2026-12-14), not added: 11 papers that link only a project page (`github.io`), a
+dataset (`JEDominguezVidal/human_force_prediction_extended_dataset`), "additional data" with results
+(`less-lab-uva/m4pc`) and a library the method uses (ProxSuite). Added with a note: the authors'
+laboratory ROS 2 platform (`JunchenWang/ros2_robot_control`), robot workspace (`KIT-IRS/Roberto`) and
+ergodic search implementation (`PlanetaryRobotics/ergodic-search`), each named as what the method was
+built on. Two links were rejoined by hand (`MerlinLaboratory/DynDLO_Learning_Based_Trajectory_Planning_for_Dynamic_Robotic_Manipulation_of_DLOs`;
+`ecmpurlsg/Enhancing-Classical-Motion-Planners-Using-RL-with-Safety-Guarantees`, whose hyphen the line
+break drops). `qiyuan53/NCL` and `hhhaaaa/FR-CDNet` hold only a README and `YangDL-BEIHANG/EventFrameFlow`
+is empty ("will be released"); `alextarvo/cosarad` does not exist (the authors' `alextarvo/cossad` is
+the code of a later ICPR 2026 paper, so it was not used). Docker and ROS matches reviewed by hand:
+`curation.py` (`KIT-IRS__Roberto` Docker `yes`, its own container run with Podman;
+`cviss-lab__3dgs-holoinspector` ROS 1; `aralab-unr__Autonomous-Balloon` ROS 2).
+
 ## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
 
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
@@ -209,12 +265,12 @@ from the papers whose abstract mentions code.
 | `available` papers with a link from the GitHub search | 13 |
 | `promised` papers with a link from a PDF / the GitHub search | 8 / 2 |
 | `page_code` papers (code only on the project page) | 129 (124 cloned) |
-| `available` papers with a repository link now (all sources) | 292 of 315 |
-| … cloned and inspected | 283 |
+| `available` papers with a repository link now (all sources) | 293 of 315 |
+| … cloned and inspected | 285 |
 | … linked, not cloned | 0 |
-| … repository not found | 8 |
-| Cloned `available` repositories with Docker in the README | 30 of 283 |
-| … that need ROS (README) | 30 of 283 |
+| … repository not found | 7 |
+| Cloned `available` repositories with Docker in the README | 30 of 285 |
+| … that need ROS (README) | 30 of 285 |
 
 | Paper | Code | Repository | Found in | Status |
 |---|---|---|---|---|
@@ -242,7 +298,7 @@ from the papers whose abstract mentions code.
 | PersONAL: Towards a Comprehensive Benchmark for … | available | `ZiliottoFilippoDev/PersONAL` | arXiv (scan) | cloned |
 | PinPoint3D: Fine-Grained 3D Part Segmentation from a Few … | available | `Quit123/PinPoint3D` | GitHub search (checked by hand) | cloned |
 | PokeNet: Learning Kinematic Models of Articulated Objects … | available | `gupta-anmol99/Object-Kinematic-Modeling` | arXiv (by hand) | cloned |
-| ROOM: A Physics-Based Continuum Robot Simulator for … | available | `iamsalvatore/room` | arXiv (by hand) | **not found** |
+| ROOM: A Physics-Based Continuum Robot Simulator for … | available | `iamsalvatore/room` | arXiv (by hand) | cloned |
 | Radio-based Multi-Robot Odometry and Relative Localization | available | `robotics-upo/mr-radio-localization` | IEEE PDF (scan) | cloned |
 | SE(3)-LIO: Smooth IMU Propagation With Jointly Distributed … | available | `url-kaist/se3-lio` | GitHub search (checked by hand) | cloned |
 | Safe Model Predictive Diffusion with Shielding | available | `cps-atlas/safe-mpd` | arXiv (scan) | cloned |
@@ -399,62 +455,6 @@ from the papers whose abstract mentions code.
 | Relative Position Matters: Trajectory Prediction and … | promised | `LogosIntelligenceLab/Polaris` | GitHub search (checked by hand) | cloned |
 | Rethinking the Practicality of Vision-language-action … | promised | `OpenHelix-Team/LLaVA-VLA` | arXiv (scan) | cloned |
 | SRCF-UAV: Sparse Radar-Camera Fusion for 3D UAV Detection | promised | `zhaoyiming/SRCF-UAV` | GitHub search (checked by hand) | cloned |
-
-## Code links in the full text (2026-12-14)
-
-The arXiv versions of all 1,874 ICRA 2026 papers were looked up (`pipeline/find_arxiv.py`; 1,171 found,
-files in `../../inbox/arxiv_conf2026/`) and their full text scanned for repository links with the rules of
-`pipeline/scan_pdfs.py` (before the References section, scored by the sentence that leads to the link).
-780 of the 1,171 papers are not in this folder (their IEEE abstract does not mention code); the scan
-picked a link in 79 of them, and every pick was read in context. The 74 papers whose full text links
-their own code are listed in `fulltext_code.csv`. The 99 papers with candidate links but no clear pick
-were not used (as for RA-L).
-
-An IEEE Xplore full-text search for "github" (export and lists in `../../inbox/ieee_fulltext/`) returned
-150 ICRA 2026 papers not in this folder: 114 have an arXiv version (25 of them are among the 74), and the
-IEEE PDFs of the other 36 were downloaded by hand (`pdfs/`, local only) and read: 22 link their own code
-(`../../inbox/ieee_fulltext/ICRA_2026_ieee_scan.csv` has the decision for each). These 96 papers are added
-by step 1d (`pipeline/add_fulltext_code.py`) with code status **`fulltext_code`** and link source
-`arxiv_fulltext` (74) or `ieee_fulltext` (22). Like the `page_code` and `paper_code` papers, they are not
-counted in the tables above.
-
-| | Papers |
-|---|---|
-| ICRA 2026 papers / with an arXiv version | 1,874 / 1,171 |
-| … not in this folder | 780 |
-| … … link picked by the scan | 79 |
-| … … added: own code linked in the arXiv version | 74 |
-| … … not added | 5 |
-| … not in this folder, returned by the full-text search, IEEE PDF read | 36 (22 added) |
-| Added (`fulltext_code`) | 96 |
-| … cloned and inspected | 91 (Docker 5 + 1 `dependency`; ROS 16 + 1 `optional`; pixi 2) |
-| … repository not found (not published yet) | 5 |
-| … forked into OpenSourceRoboticsRepos | 90 (not the empty `YangDL-BEIHANG/EventFrameFlow`) |
-
-Five links were rejoined by hand where the PDF breaks them across lines (for example
-`TSummersLab/gcspy-precedence-specifications`, `acfr/emerging_barrier_mbd`, `LanWu076/disflow_ros2`); for
-`IntelligentControlSystems/l4acados` the code footnote was taken, not the GitLab link next to it, which
-holds the experiment data and video. Not added: a dataset (`UMich-BipedLab/Digit_Fall_Prediction_Dataset`),
-a video-only repository (`TUM-AVS/ICRA2026_Drifting_in_the_future`), the BOP datasets on Hugging Face, and
-others' code (nuPlan's devkit; Scan Context and evalio, used by COSMO-Bench). Not found:
-`mgoarin7363/GATP`, `StephenYing/Action`, `Tiwari-Pranav/ghost-In-the-Arm`,
-`AutonomousFieldRoboticsLab/Mapping_Pamir_Software`. Docker and ROS matches reviewed by hand: `curation.py`
-(`boschresearch__GRACE` Docker `dependency`, `denglinc__legged_estimation` ROS `optional`,
-`LanWu076__disflow_ros2` ROS 2). Step 2 also found a repository on the project page of one `available`
-paper whose page had not been fetched before (`MLDXY/VLA-long-tail`, 11696842).
-
-From the 36 IEEE PDFs (2026-12-14), not added: 11 papers that link only a project page (`github.io`), a
-dataset (`JEDominguezVidal/human_force_prediction_extended_dataset`), "additional data" with results
-(`less-lab-uva/m4pc`) and a library the method uses (ProxSuite). Added with a note: the authors'
-laboratory ROS 2 platform (`JunchenWang/ros2_robot_control`), robot workspace (`KIT-IRS/Roberto`) and
-ergodic search implementation (`PlanetaryRobotics/ergodic-search`), each named as what the method was
-built on. Two links were rejoined by hand (`MerlinLaboratory/DynDLO_Learning_Based_Trajectory_Planning_for_Dynamic_Robotic_Manipulation_of_DLOs`;
-`ecmpurlsg/Enhancing-Classical-Motion-Planners-Using-RL-with-Safety-Guarantees`, whose hyphen the line
-break drops). `qiyuan53/NCL` and `hhhaaaa/FR-CDNet` hold only a README and `YangDL-BEIHANG/EventFrameFlow`
-is empty ("will be released"); `alextarvo/cosarad` does not exist (the authors' `alextarvo/cossad` is
-the code of a later ICPR 2026 paper, so it was not used). Docker and ROS matches reviewed by hand:
-`curation.py` (`KIT-IRS__Roberto` Docker `yes`, its own container run with Podman;
-`cviss-lab__3dgs-holoinspector` ROS 1; `aralab-unr__Autonomous-Balloon` ROS 2).
 
 ## Files
 

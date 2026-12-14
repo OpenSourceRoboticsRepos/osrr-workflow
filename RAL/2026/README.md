@@ -183,6 +183,48 @@ Since 2026-11-30 the repositories of `promised` papers are cloned and checked to
 - **ROS:** `neuromesh` needs ROS 2 (Humble, colcon); the others use neither ROS nor Docker.
 - No repository uses pixi.
 
+## Code links in the arXiv full text (2026-12-13)
+
+Since 2023 IEEE removes the whole sentence about code from RA-L abstracts, so the abstract filter
+misses most papers that release code. The arXiv versions of this year's papers (found by
+`pipeline/find_arxiv.py`, kept in `inbox/arxiv_ral/`) were scanned for links with the functions of
+`pipeline/scan_pdfs.py`, and every pick was checked by hand. The accepted ones are listed in
+`fulltext_code.csv` and added by step 1d (`pipeline/add_fulltext_code.py`) with code status
+**`fulltext_code`** and link source `arxiv_fulltext`; papers already in this folder kept their row.
+They are counted apart from the papers whose abstract mentions code: the tables above do not include them.
+
+| | Papers |
+|---|---|
+| Papers added (`fulltext_code`) | 140 |
+| … cloned and inspected | 138 |
+| … repository not found | 2 |
+| … forked into OpenSourceRoboticsRepos | 136 |
+| Cloned repositories with Docker in the README | 20 of 138 |
+| … that need ROS (README) | 27 of 138 (optional ROS: 11) |
+| … with pixi in the README | 3 of 138 |
+
+Every Docker and ROS README match of these repositories was reviewed by hand; the corrections
+(in `curation.py`):
+
+| Key | Repository | Value | Why |
+|---|---|---|---|
+| `DOCKER_MANUAL` | `ut-dragon-lab__aerial_lab` | no | only a .dockerignore in the file tree |
+| `ROS_MANUAL` | `utiasSTARS__geodex` | optional | Python library; ROS 2 Nav2 planner and MoveIt 2 plugin as separate packages |
+| `ROS_MANUAL` | `jlblancoc__nanoflann` | no | header-only library; ROS only as a distribution channel (vendor package builds) |
+| `ROS_MANUAL` | `ut-dragon-lab__aerial_lab` | optional | ROS only to generate the URDF with xacro |
+| `ROS_MANUAL` | `LTU-RAI__InLiER` | optional | ROS 2 nodes as one of several front-ends |
+| `ROS_MANUAL` | `Kuntz-Lab__bendier` | no | ROS only named as a possible integration |
+| `ROS_MANUAL` | `marmotlab__ORION` | optional | ROS 2 deployment in a separate repository |
+| `ROS_MANUAL` | `chart-research__g-mapp` | optional | ROS 2 one of several setups in docs/setup.md |
+| `ROS_MANUAL` | `aalto-intelligent-robotics__EGG` | data | ROS bags as input data |
+| `ROS_MANUAL` | `DominikUrbaniak__obst-avoid-dmp-pi2` | optional | ROS 2 only for the pick-and-drop simulation part |
+| `ROS_MANUAL` | `robotics-upo__gaussian-rio-cpp` | optional | README: 'ROS (optional)' |
+| `ROS_MANUAL` | `Zolkin1__robot_rl` | optional | README: 'ROS2 is NOT a dependency of this project' (hardware transfer only) |
+| `ROS_MANUAL` | `uzh-rpg__learning_on_the_fly` | optional | ROS Noetic in the conda environment only for hardware integration |
+| `ROS_MANUAL` | `LTU-RAI__opt-key` | optional | a ROS 2 wrapper |
+| `ROS_MANUAL` | `ZhichengSong6__FLORES` | optional | ROS 2 control only for Sim2Real deployment on the robot |
+| `ROS_VERSION` | `utiasSTARS__geodex` | ROS2 | 'kinetic' only in 'kinetic-energy metric' |
+
 ## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
 
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
@@ -243,48 +285,6 @@ from the papers whose abstract mentions code.
 | Mimir: Hierarchical Goal-Driven Diffusion With Uncertainty … | promised | `ZebinX/Mimir-Uncertainty-Driving` | IEEE PDF (by hand) | cloned |
 | NeuroMesh: A Unified Neural Inference Framework for … | promised | `arplaboratory/neuromesh` | IEEE PDF (by hand) | cloned |
 | SAOG: Spatial-Attribute-Aware 3D Object Grounding via … | promised | `TongxingJin/SAOG` | IEEE PDF (scan) | cloned |
-
-## Code links in the arXiv full text (2026-12-13)
-
-Since 2023 IEEE removes the whole sentence about code from RA-L abstracts, so the abstract filter
-misses most papers that release code. The arXiv versions of this year's papers (found by
-`pipeline/find_arxiv.py`, kept in `inbox/arxiv_ral/`) were scanned for links with the functions of
-`pipeline/scan_pdfs.py`, and every pick was checked by hand. The accepted ones are listed in
-`fulltext_code.csv` and added by step 1d (`pipeline/add_fulltext_code.py`) with code status
-**`fulltext_code`** and link source `arxiv_fulltext`; papers already in this folder kept their row.
-They are counted apart from the papers whose abstract mentions code: the tables above do not include them.
-
-| | Papers |
-|---|---|
-| Papers added (`fulltext_code`) | 140 |
-| … cloned and inspected | 138 |
-| … repository not found | 2 |
-| … forked into OpenSourceRoboticsRepos | 136 |
-| Cloned repositories with Docker in the README | 20 of 138 |
-| … that need ROS (README) | 27 of 138 (optional ROS: 11) |
-| … with pixi in the README | 3 of 138 |
-
-Every Docker and ROS README match of these repositories was reviewed by hand; the corrections
-(in `curation.py`):
-
-| Key | Repository | Value | Why |
-|---|---|---|---|
-| `DOCKER_MANUAL` | `ut-dragon-lab__aerial_lab` | no | only a .dockerignore in the file tree |
-| `ROS_MANUAL` | `utiasSTARS__geodex` | optional | Python library; ROS 2 Nav2 planner and MoveIt 2 plugin as separate packages |
-| `ROS_MANUAL` | `jlblancoc__nanoflann` | no | header-only library; ROS only as a distribution channel (vendor package builds) |
-| `ROS_MANUAL` | `ut-dragon-lab__aerial_lab` | optional | ROS only to generate the URDF with xacro |
-| `ROS_MANUAL` | `LTU-RAI__InLiER` | optional | ROS 2 nodes as one of several front-ends |
-| `ROS_MANUAL` | `Kuntz-Lab__bendier` | no | ROS only named as a possible integration |
-| `ROS_MANUAL` | `marmotlab__ORION` | optional | ROS 2 deployment in a separate repository |
-| `ROS_MANUAL` | `chart-research__g-mapp` | optional | ROS 2 one of several setups in docs/setup.md |
-| `ROS_MANUAL` | `aalto-intelligent-robotics__EGG` | data | ROS bags as input data |
-| `ROS_MANUAL` | `DominikUrbaniak__obst-avoid-dmp-pi2` | optional | ROS 2 only for the pick-and-drop simulation part |
-| `ROS_MANUAL` | `robotics-upo__gaussian-rio-cpp` | optional | README: 'ROS (optional)' |
-| `ROS_MANUAL` | `Zolkin1__robot_rl` | optional | README: 'ROS2 is NOT a dependency of this project' (hardware transfer only) |
-| `ROS_MANUAL` | `uzh-rpg__learning_on_the_fly` | optional | ROS Noetic in the conda environment only for hardware integration |
-| `ROS_MANUAL` | `LTU-RAI__opt-key` | optional | a ROS 2 wrapper |
-| `ROS_MANUAL` | `ZhichengSong6__FLORES` | optional | ROS 2 control only for Sim2Real deployment on the robot |
-| `ROS_VERSION` | `utiasSTARS__geodex` | ROS2 | 'kinetic' only in 'kinetic-energy metric' |
 
 ## Files
 

@@ -173,6 +173,50 @@ website of a `promised` paper gives a repository.
   `DynaMoN` uses neither.
 - No repository uses Docker or pixi.
 
+## Code links in the arXiv full text (2026-12-13)
+
+Since 2023 IEEE removes the whole sentence about code from RA-L abstracts, so the abstract filter
+misses most papers that release code. The arXiv versions of this year's papers (found by
+`pipeline/find_arxiv.py`, kept in `inbox/arxiv_ral/`) were scanned for links with the functions of
+`pipeline/scan_pdfs.py`, and every pick was checked by hand. The accepted ones are listed in
+`fulltext_code.csv` and added by step 1d (`pipeline/add_fulltext_code.py`) with code status
+**`fulltext_code`** and link source `arxiv_fulltext`; papers already in this folder kept their row.
+They are counted apart from the papers whose abstract mentions code: the tables above do not include them.
+
+| | Papers |
+|---|---|
+| Papers added (`fulltext_code`) | 164 |
+| … cloned and inspected | 161 |
+| … repository not found | 3 |
+| … forked into OpenSourceRoboticsRepos | 160 |
+| Cloned repositories with Docker in the README | 17 of 161 |
+| … that need ROS (README) | 35 of 161 (optional ROS: 6) |
+| … with pixi in the README | 1 of 161 |
+
+Every Docker and ROS README match of these repositories was reviewed by hand; the corrections
+(in `curation.py`):
+
+| Key | Repository | Value | Why |
+|---|---|---|---|
+| `DOCKER_MANUAL` | `MichaelWangGo__StereoMamba` | no | only names the CUDA base image used; no Docker instructions |
+| `DOCKER_MANUAL` | `Equinoxxxxx__SPN` | no | 'docker' only in a link anchor to Grounded SAM's install-without-docker section |
+| `DOCKER_MANUAL` | `Zhefan-Xu__NavRL` | dependency | Docker only for the Isaac Sim container |
+| `DOCKER_MANUAL` | `520xyxyzq__3DGS-CD` | dependency | Docker only as nerfstudio's image |
+| `DOCKER_MANUAL` | `hubernikus__obstacle_aware_damping` | no | only names a docker_scripts folder for the robot experiments; no Docker instructions |
+| `DOCKER_MANUAL` | `TongxingJin__TXTLCD` | dependency | Docker only for the third-party OCR module (AttentionOCR) |
+| `ROS_MANUAL` | `fly-pigTH__EquiMus` | no | 'kinetic' only in 'kinetic energy'-like wording; MuJoCo framework |
+| `ROS_MANUAL` | `santoshrajkumar__kq-lmpc-quadrotor` | optional | 'PX4/ROS2 ready': deployment option, not required |
+| `ROS_MANUAL` | `Woodenonez__DyObAv_MPCnEBM_Warehouse` | optional | ROS 2/Gazebo on a separate branch and repository |
+| `ROS_MANUAL` | `resuldagdanov__robot-learning-human-trust` | no | ROS only in a video caption |
+| `ROS_MANUAL` | `cvg__FrontierNet` | no | says a separate (e.g. ROS) implementation would be needed |
+| `ROS_MANUAL` | `efc-robot__MR-COGraphs` | data | ROS only for rosbag data; the ROS wrapper is a separate repository |
+| `ROS_MANUAL` | `andreschreiber__CHUNGUS` | optional | the ROS/Gazebo code can be skipped |
+| `ROS_MANUAL` | `edvinmandrejev__Pi-MPPI` | optional | ROS only for a plotting/visualization launch file |
+| `ROS_MANUAL` | `UMich-CURLY__LatentBKI` | optional | ROS optional, only to visualize the map in RViz |
+| `ROS_MANUAL` | `priban42__temporal_pose` | optional | a ROS package only for qualitative evaluation |
+| `ROS_VERSION` | `KirillMouraviev__PRISM-TopoMap` | ROS1 | ROS 2 version only announced |
+| `ROS_VERSION` | `Unsigned-Long__iKalibr` | ROS1 | docs build on ROS Noetic |
+
 ## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
 
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
@@ -231,50 +275,6 @@ from the papers whose abstract mentions code.
 | DynaMoN: Motion-Aware Fast and Robust Camera Localization … | promised | `HannahHaensen/DynaMoN` | IEEE PDF (by hand) | cloned |
 | PB-NBV: Efficient Projection-Based Next-Best-View Planning … | promised | `dspangpang/pb_nbv` | IEEE PDF (scan) | cloned |
 | SLOT-MPC: A Hierarchical Whole-Body Model Predictive … | promised | `HITSZ-NRSL/SLOT-MPC` | IEEE PDF (scan) | cloned |
-
-## Code links in the arXiv full text (2026-12-13)
-
-Since 2023 IEEE removes the whole sentence about code from RA-L abstracts, so the abstract filter
-misses most papers that release code. The arXiv versions of this year's papers (found by
-`pipeline/find_arxiv.py`, kept in `inbox/arxiv_ral/`) were scanned for links with the functions of
-`pipeline/scan_pdfs.py`, and every pick was checked by hand. The accepted ones are listed in
-`fulltext_code.csv` and added by step 1d (`pipeline/add_fulltext_code.py`) with code status
-**`fulltext_code`** and link source `arxiv_fulltext`; papers already in this folder kept their row.
-They are counted apart from the papers whose abstract mentions code: the tables above do not include them.
-
-| | Papers |
-|---|---|
-| Papers added (`fulltext_code`) | 164 |
-| … cloned and inspected | 161 |
-| … repository not found | 3 |
-| … forked into OpenSourceRoboticsRepos | 160 |
-| Cloned repositories with Docker in the README | 17 of 161 |
-| … that need ROS (README) | 35 of 161 (optional ROS: 6) |
-| … with pixi in the README | 1 of 161 |
-
-Every Docker and ROS README match of these repositories was reviewed by hand; the corrections
-(in `curation.py`):
-
-| Key | Repository | Value | Why |
-|---|---|---|---|
-| `DOCKER_MANUAL` | `MichaelWangGo__StereoMamba` | no | only names the CUDA base image used; no Docker instructions |
-| `DOCKER_MANUAL` | `Equinoxxxxx__SPN` | no | 'docker' only in a link anchor to Grounded SAM's install-without-docker section |
-| `DOCKER_MANUAL` | `Zhefan-Xu__NavRL` | dependency | Docker only for the Isaac Sim container |
-| `DOCKER_MANUAL` | `520xyxyzq__3DGS-CD` | dependency | Docker only as nerfstudio's image |
-| `DOCKER_MANUAL` | `hubernikus__obstacle_aware_damping` | no | only names a docker_scripts folder for the robot experiments; no Docker instructions |
-| `DOCKER_MANUAL` | `TongxingJin__TXTLCD` | dependency | Docker only for the third-party OCR module (AttentionOCR) |
-| `ROS_MANUAL` | `fly-pigTH__EquiMus` | no | 'kinetic' only in 'kinetic energy'-like wording; MuJoCo framework |
-| `ROS_MANUAL` | `santoshrajkumar__kq-lmpc-quadrotor` | optional | 'PX4/ROS2 ready': deployment option, not required |
-| `ROS_MANUAL` | `Woodenonez__DyObAv_MPCnEBM_Warehouse` | optional | ROS 2/Gazebo on a separate branch and repository |
-| `ROS_MANUAL` | `resuldagdanov__robot-learning-human-trust` | no | ROS only in a video caption |
-| `ROS_MANUAL` | `cvg__FrontierNet` | no | says a separate (e.g. ROS) implementation would be needed |
-| `ROS_MANUAL` | `efc-robot__MR-COGraphs` | data | ROS only for rosbag data; the ROS wrapper is a separate repository |
-| `ROS_MANUAL` | `andreschreiber__CHUNGUS` | optional | the ROS/Gazebo code can be skipped |
-| `ROS_MANUAL` | `edvinmandrejev__Pi-MPPI` | optional | ROS only for a plotting/visualization launch file |
-| `ROS_MANUAL` | `UMich-CURLY__LatentBKI` | optional | ROS optional, only to visualize the map in RViz |
-| `ROS_MANUAL` | `priban42__temporal_pose` | optional | a ROS package only for qualitative evaluation |
-| `ROS_VERSION` | `KirillMouraviev__PRISM-TopoMap` | ROS1 | ROS 2 version only announced |
-| `ROS_VERSION` | `Unsigned-Long__iKalibr` | ROS1 | docs build on ROS Noetic |
 
 ## Files
 

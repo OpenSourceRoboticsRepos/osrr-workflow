@@ -96,6 +96,25 @@ No cloned repository uses or mentions ROS, and none contains a `package.xml`.
 
 No repository uses or mentions pixi.
 
+## Code known from an earlier study (2026-12-08)
+
+*Try to Start It! The Challenge of Reusing Code in Robotics Research* (E. Cervera, IEEE RA-L 4(1),
+2019) studied the code of ICRA 2017 papers, including five RA-L 2017 papers presented there. Four
+say nothing about code in their abstract and are now added by step 1c (`pipeline/add_paper_code.py`,
+list in `paper_code.csv`) with code status `paper_code` and link source `earlier_study`, counted apart
+from the papers whose abstract mentions code. The fifth, *Probabilistic Articulated Real-Time
+Tracking*, was already `available` without a link and now has the study's link. The repositories
+were cloned by the private Replication project and are forked in the organization. Hand correction:
+`KumarRobotics/jps3d` builds with plain CMake and uses catkin only as an alternative (ROS optional).
+
+| Paper | Code | Repository | Ref. | README Docker | README ROS |
+|---|---|---|---|---|---|
+| Convergence and Consistency Analysis for a 3-D Invaria … | paper_code | `RomaTeng/EKF-SLAM-on-Manifold` | [4] | no | no |
+| Direct Visual Odometry in Low Light Using Binary Descr … | paper_code | `halismai/bpvo` | [9] | no | no |
+| Planning Dynamically Feasible Trajectories for Quadrot … | paper_code | `KumarRobotics/jps3d` | [17] | no | optional (ROS1) |
+| Probabilistic Air Flow Modelling Using Turbulent and L … | paper_code | `OrebroUniversity/LT-Algorithm` | [5] | no | no |
+| Probabilistic Articulated Real-Time Tracking for Robot … | available | `bayesian-object-tracking/getting_started` | [29] | no | yes (ROS1) |
+
 ## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
 
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
@@ -131,25 +150,6 @@ from the papers whose abstract mentions code.
 | ARK: Augmented Reality for Kilobots | available | `DiODeProject/KilobotArena` | GitHub search (checked by hand) | cloned |
 | An Analytic Approach to Converting POE Parameters Into D–H … | available | `star2dust/Robotics-Toolbox` | GitHub search (checked by hand) | cloned |
 | Design and Adaptive Depth Control of a Micro Diving Agent | available | `JohannLange/ADA_AFFL` | IEEE PDF (scan) | cloned |
-
-## Code known from an earlier study (2026-12-08)
-
-*Try to Start It! The Challenge of Reusing Code in Robotics Research* (E. Cervera, IEEE RA-L 4(1),
-2019) studied the code of ICRA 2017 papers, including five RA-L 2017 papers presented there. Four
-say nothing about code in their abstract and are now added by step 1c (`pipeline/add_paper_code.py`,
-list in `paper_code.csv`) with code status `paper_code` and link source `earlier_study`, counted apart
-from the papers whose abstract mentions code. The fifth, *Probabilistic Articulated Real-Time
-Tracking*, was already `available` without a link and now has the study's link. The repositories
-were cloned by the private Replication project and are forked in the organization. Hand correction:
-`KumarRobotics/jps3d` builds with plain CMake and uses catkin only as an alternative (ROS optional).
-
-| Paper | Code | Repository | Ref. | README Docker | README ROS |
-|---|---|---|---|---|---|
-| Convergence and Consistency Analysis for a 3-D Invaria … | paper_code | `RomaTeng/EKF-SLAM-on-Manifold` | [4] | no | no |
-| Direct Visual Odometry in Low Light Using Binary Descr … | paper_code | `halismai/bpvo` | [9] | no | no |
-| Planning Dynamically Feasible Trajectories for Quadrot … | paper_code | `KumarRobotics/jps3d` | [17] | no | optional (ROS1) |
-| Probabilistic Air Flow Modelling Using Turbulent and L … | paper_code | `OrebroUniversity/LT-Algorithm` | [5] | no | no |
-| Probabilistic Articulated Real-Time Tracking for Robot … | available | `bayesian-object-tracking/getting_started` | [29] | no | yes (ROS1) |
 
 ## Files
 

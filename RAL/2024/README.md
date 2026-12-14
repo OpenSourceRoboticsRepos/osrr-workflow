@@ -196,6 +196,44 @@ papers only, so that those stay comparable with the other folders.
   the code (35 C++ files, 6 ROS packages), so the promise was kept.
 - No repository uses or mentions pixi.
 
+## Code links in the arXiv full text (2026-12-13)
+
+Since 2023 IEEE removes the whole sentence about code from RA-L abstracts, so the abstract filter
+misses most papers that release code. The arXiv versions of this year's papers (found by
+`pipeline/find_arxiv.py`, kept in `inbox/arxiv_ral/`) were scanned for links with the functions of
+`pipeline/scan_pdfs.py`, and every pick was checked by hand. The accepted ones are listed in
+`fulltext_code.csv` and added by step 1d (`pipeline/add_fulltext_code.py`) with code status
+**`fulltext_code`** and link source `arxiv_fulltext`; papers already in this folder kept their row.
+They are counted apart from the papers whose abstract mentions code: the tables above do not include them.
+
+| | Papers |
+|---|---|
+| Papers added (`fulltext_code`) | 147 |
+| … cloned and inspected | 143 |
+| … repository not found | 4 |
+| … forked into OpenSourceRoboticsRepos | 142 |
+| Cloned repositories with Docker in the README | 15 of 143 |
+| … that need ROS (README) | 34 of 143 (optional ROS: 3) |
+| … with pixi in the README | 0 of 143 |
+
+Every Docker and ROS README match of these repositories was reviewed by hand; the corrections
+(in `curation.py`):
+
+| Key | Repository | Value | Why |
+|---|---|---|---|
+| `DOCKER_MANUAL` | `EPVelasco__VisualServoing_NMPC` | dependency | the NMPC runs inside another repository's Docker image (acados/casadi) |
+| `ROS_MANUAL` | `QVPR__aarapsiproject` | no | the ROS pipeline is in other repositories |
+| `ROS_MANUAL` | `rvp-group__mad-icp` | no | ROS listed under 'What is missing?' |
+| `ROS_MANUAL` | `tub-rip__visual_stabilization` | data | output dataset in rosbag format |
+| `ROS_MANUAL` | `MIT-SPARK__Clio` | optional | README gives instructions with and without ROS |
+| `ROS_MANUAL` | `uwgraphics__MotionComparator` | no | ROS 2 bags only a to-do item |
+| `ROS_MANUAL` | `sparolab__solid` | optional | C++/Python library (PyPI); ROS 1 and ROS 2 integration packages |
+| `ROS_MANUAL` | `marmotlab__large-scale-DRL-exploration` | no | the ROS planner is a separate repository |
+| `ROS_MANUAL` | `IMRCLab__col-trans` | optional | a ROS 2 package alongside the main code |
+| `ROS_MANUAL` | `tii-racing__drone-racing-dataset` | data | ROS 2 bags of the dataset |
+| `ROS_VERSION` | `ethz-asl__terrain-navigation` | ROS1 | ROS 2 support is in a separate repository |
+| `ROS_VERSION` | `fatemeh-rastgar__PRIEST` | ROS1 | ROS 2 only as a wished-for contribution |
+
 ## Repositories found in PDFs, by GitHub search and on project pages (2026-12-01)
 
 IEEE Xplore abstracts often give no link, so the PDFs of the papers without one were scanned
@@ -263,44 +301,6 @@ from the papers whose abstract mentions code.
 | RoDyn-SLAM: Robust Dynamic Dense RGB-D SLAM With Neural … | promised | `fudan-zvg/Rodyn-SLAM` | IEEE PDF (scan) | cloned |
 | Robust Neural Visual Inertial Odometry With Deep Velocity … | promised | `oranfire/DV-VIO` | IEEE PDF (scan) | cloned |
 | Star-Searcher: A Complete and Efficient Aerial System for … | promised | `SYSU-STAR/STAR-Searcher` | IEEE PDF (scan) | cloned |
-
-## Code links in the arXiv full text (2026-12-13)
-
-Since 2023 IEEE removes the whole sentence about code from RA-L abstracts, so the abstract filter
-misses most papers that release code. The arXiv versions of this year's papers (found by
-`pipeline/find_arxiv.py`, kept in `inbox/arxiv_ral/`) were scanned for links with the functions of
-`pipeline/scan_pdfs.py`, and every pick was checked by hand. The accepted ones are listed in
-`fulltext_code.csv` and added by step 1d (`pipeline/add_fulltext_code.py`) with code status
-**`fulltext_code`** and link source `arxiv_fulltext`; papers already in this folder kept their row.
-They are counted apart from the papers whose abstract mentions code: the tables above do not include them.
-
-| | Papers |
-|---|---|
-| Papers added (`fulltext_code`) | 147 |
-| … cloned and inspected | 143 |
-| … repository not found | 4 |
-| … forked into OpenSourceRoboticsRepos | 142 |
-| Cloned repositories with Docker in the README | 15 of 143 |
-| … that need ROS (README) | 34 of 143 (optional ROS: 3) |
-| … with pixi in the README | 0 of 143 |
-
-Every Docker and ROS README match of these repositories was reviewed by hand; the corrections
-(in `curation.py`):
-
-| Key | Repository | Value | Why |
-|---|---|---|---|
-| `DOCKER_MANUAL` | `EPVelasco__VisualServoing_NMPC` | dependency | the NMPC runs inside another repository's Docker image (acados/casadi) |
-| `ROS_MANUAL` | `QVPR__aarapsiproject` | no | the ROS pipeline is in other repositories |
-| `ROS_MANUAL` | `rvp-group__mad-icp` | no | ROS listed under 'What is missing?' |
-| `ROS_MANUAL` | `tub-rip__visual_stabilization` | data | output dataset in rosbag format |
-| `ROS_MANUAL` | `MIT-SPARK__Clio` | optional | README gives instructions with and without ROS |
-| `ROS_MANUAL` | `uwgraphics__MotionComparator` | no | ROS 2 bags only a to-do item |
-| `ROS_MANUAL` | `sparolab__solid` | optional | C++/Python library (PyPI); ROS 1 and ROS 2 integration packages |
-| `ROS_MANUAL` | `marmotlab__large-scale-DRL-exploration` | no | the ROS planner is a separate repository |
-| `ROS_MANUAL` | `IMRCLab__col-trans` | optional | a ROS 2 package alongside the main code |
-| `ROS_MANUAL` | `tii-racing__drone-racing-dataset` | data | ROS 2 bags of the dataset |
-| `ROS_VERSION` | `ethz-asl__terrain-navigation` | ROS1 | ROS 2 support is in a separate repository |
-| `ROS_VERSION` | `fatemeh-rastgar__PRIEST` | ROS1 | ROS 2 only as a wished-for contribution |
 
 ## Files
 
