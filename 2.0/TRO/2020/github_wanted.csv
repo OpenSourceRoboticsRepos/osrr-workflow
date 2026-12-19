@@ -1,0 +1,9 @@
+doi,venue,year,code_status,title,authors
+10.1109/TRO.2020.2992987,TRO,2020,no_link,Online Hybrid Motion Planning for Dyadic Collaborative Manipulation via Bilevel Optimization,T. Stouraitis; I. Chatzinikolaidis; M. Gienger; S. Vijayakumar
+10.1109/TRO.2020.3001674,TRO,2020,no_link,Uncertainty Estimation for Data-Driven Visual Odometry,G. Costante; M. Mancini
+10.1109/TRO.2020.2992981,TRO,2020,no_link,A General Framework to Increase Safety of Learning Algorithms for Dynamical Systems Based on Region of Attraction Estimation,Z. Zhou; O. S. Oguz; M. Leibold; M. Buss
+10.1109/TRO.2020.2994002,TRO,2020,no_link,Towards Generalization in Target-Driven Visual Navigation by Using Deep Reinforcement Learning,A. Devo; G. Mezzetti; G. Costante; M. L. Fravolini; P. Valigi
+10.1109/TRO.2020.2991614,TRO,2020,no_link,Direct Sparse Mapping,J. Zubizarreta; I. Aguinaga; J. M. M. Montiel
+10.1109/TRO.2020.2980161,TRO,2020,no_link,Automatic Pose Generation for Robotic 3-D Scanning of Mechanical Parts,I. D. Lee; J. H. Seo; Y. M. Kim; J. Choi; S. Han; B. Yoo
+10.1109/TRO.2020.2974108,TRO,2020,no_link,Accurate Energetic Constraints for Passive Grasp Stability Analysis,M. Haas-Heger; M. Ciocarlie
+10.1109/TRO.2020.2974094,TRO,2020,no_link,Learning-Based Proxy Collision Detection for Robot Motion Planning Applications,N. Das; M. Yip

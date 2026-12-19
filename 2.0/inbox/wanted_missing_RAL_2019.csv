@@ -1,0 +1,33 @@
+venue,year,xplore,doi,title,save_as
+RAL,2019,https://ieeexplore.ieee.org/document/8752420,10.1109/LRA.2019.2926221,Planning for Flexible Surgical Robots via Bézier Spline Translation,8752420.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8754788,10.1109/LRA.2019.2926669,Guiding Autonomous Exploration With Signal Temporal Logic,8754788.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8755393,10.1109/LRA.2019.2926961,Toward Controllable Morphogenesis in Large Robot Swarms,8755393.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8758182,10.1109/LRA.2019.2926680,Design and Control of Aerial Modules for Inflight Self-Disassembly,8758182.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8758944,10.1109/LRA.2019.2927940,Position-Based Control of Under-Constrained Haptics: A System for the Dexmo Glove,8758944.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8763979,10.1109/LRA.2019.2928782,Intuitive Task-Level Programming by Demonstration Through Semantic Skill Recognition,8763979.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8764004,10.1109/LRA.2019.2928780,Black Block Recorder: Immutable Black Box Logging for Robots via Blockchain,8764004.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8770058,10.1109/LRA.2019.2930431,Learning Generalizable Coupling Terms for Obstacle Avoidance via Low-Dimensional Geometric Descriptors,8770058.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8760436,10.1109/LRA.2019.2928212,Planning Approximate Exploration Trajectories for Model-Free Reinforcement Learning in Contact-Rich Manipulation,8760436.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8772185,10.1109/LRA.2019.2931249,Stiffness Bounds for Resilient and Stable Physical Interaction of Articulated Soft Robots,8772185.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8770083,10.1109/LRA.2019.2930425,Variational Object-Aware 3-D Hand Pose From a Single RGB Image,8770083.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8767997,10.1109/LRA.2019.2929984,Computational Design of Statically Balanced Planar Spring Mechanisms,8767997.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8770082,10.1109/LRA.2019.2930424,Restricted Orientation Dubins Path With Application to Sailboats,8770082.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8786165,10.1109/LRA.2019.2932865,Boosting Shape Registration Algorithms via Reproducing Kernel Hilbert Space Regularizers,8786165.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8794582,10.1109/LRA.2019.2934710,Towards an Autonomous Unwrapping System for Intralogistics,8794582.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8645672,10.1109/LRA.2019.2900523,Fast and Reliable Motion Model for Articulated Wheeled Mobile Robots on Extremely Rough and Rocky Terrains,8645672.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8653968,10.1109/LRA.2019.2901905,Practical Resolution Methods for MDPs in Robotics Exemplified With Disassembly Planning,8653968.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8641310,10.1109/LRA.2019.2899224,Time-Dependent Cloud Workload Forecasting via Multi-Task Learning,8641310.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8715379,10.1109/LRA.2019.2917163,Deep Learning Based Robotic Tool Detection and Articulation Estimation With Spatio-Temporal Layers,8715379.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8741059,10.1109/LRA.2019.2923949,Physical Orienteering Problem for Unmanned Aerial Vehicle Data Collection Planning in Environments With Obstacles,8741059.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8744622,10.1109/LRA.2019.2924846,Learning to Navigate Endoscopic Capsule Robots,8744622.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8603801,10.1109/LRA.2019.2891085,On the Similarities and Differences Among Contact Models in Robot Simulation,8603801.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8605351,10.1109/LRA.2019.2891432,Geometric Relation Distribution for Place Recognition,8605351.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8613897,10.1109/LRA.2019.2893419,Context-Aware Depth and Pose Estimation for Bronchoscopic Navigation,8613897.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8616862,10.1109/LRA.2019.2893612,General Hand–Eye Calibration Based on Reprojection Error Minimization,8616862.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8620549,10.1109/LRA.2019.2894389,Activity Recognition for Ergonomics Assessment of Industrial Tasks With Automatic Feature Selection,8620549.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8630605,10.1109/LRA.2019.2896758,CENTAURO: A Hybrid Locomotion and High Power Resilient Manipulation Platform,8630605.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8633925,10.1109/LRA.2019.2897343,Efficient Autonomous Exploration Planning of Large-Scale 3-D Environments,8633925.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8641376,10.1109/LRA.2019.2899153,Fully Automated Annotation With Noise-Masked Visual Markers for Deep-Learning-Based Object Detection,8641376.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8586902,10.1109/LRA.2018.2889348,Variable Resolution Occupancy Mapping Using Gaussian Mixture Models,8586902.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8643438,10.1109/LRA.2019.2899924,Mid-Air Conflict Avoidance and Recovery: An Acceleration-Based Approach for Unmanned Aircraft,8643438.pdf
+RAL,2019,https://ieeexplore.ieee.org/document/8514000,10.1109/LRA.2018.2878604,Try to Start It! The Challenge of Reusing Code in Robotics Research,8514000.pdf

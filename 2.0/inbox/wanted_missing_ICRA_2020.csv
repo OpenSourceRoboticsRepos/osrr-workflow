@@ -1,0 +1,32 @@
+venue,year,xplore,doi,title,save_as
+ICRA,2020,https://ieeexplore.ieee.org/document/9197205,10.1109/ICRA40945.2020.9197205,Keypoint Description by Descriptor Fusion Using Autoencoders,9197205.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9196576,10.1109/ICRA40945.2020.9196576,Aerial Regrasping: Pivoting with Transformable Multilink Aerial Robot,9196576.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9197564,10.1109/ICRA40945.2020.9197564,Privacy-Aware UAV Flights through Self-Configuring Motion Planning,9197564.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9197144,10.1109/ICRA40945.2020.9197144,The OmniScape Dataset,9197144.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9196530,10.1109/ICRA40945.2020.9196530,BiCF: Learning Bidirectional Incongruity-Aware Correlation Filter for Efficient UAV Object Tracking,9196530.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9197508,10.1109/ICRA40945.2020.9197508,Grasp for Stacking via Deep Reinforcement Learning,9197508.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9197437,10.1109/ICRA40945.2020.9197437,Heart Rate Sensing with a Robot Mounted mmWave Radar,9197437.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9196747,10.1109/ICRA40945.2020.9196747,Prediction of Gait Cycle Percentage Using Instrumented Shoes with Artificial Neural Networks,9196747.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9197348,10.1109/ICRA40945.2020.9197348,Learning Face Recognition Unsupervisedly by Disentanglement and Self-Augmentation,9197348.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9197440,10.1109/ICRA40945.2020.9197440,"Loam livox: A fast, robust, high-precision LiDAR odometry and mapping package for LiDARs of small FoV",9197440.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9197292,10.1109/ICRA40945.2020.9197292,Line Coverage with Multiple Robots,9197292.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9196967,10.1109/ICRA40945.2020.9196967,Highly Robust Visual Place Recognition Through Spatial Matching of CNN Features,9196967.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9197550,10.1109/ICRA40945.2020.9197550,Real-Time Robot Reach-To-Grasp Movements Control Via EOG and EMG Signals Decoding,9197550.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9196802,10.1109/ICRA40945.2020.9196802,R3T: Rapidly-exploring Random Reachable Set Tree for Optimal Kinodynamic Planning of Nonlinear Hybrid Systems,9196802.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9196942,10.1109/ICRA40945.2020.9196942,Preliminary Study of an Aerial Manipulator with Elastic Suspension,9196942.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9196524,10.1109/ICRA40945.2020.9196524,OpenVINS: A Research Platform for Visual-Inertial Estimation,9196524.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9196868,10.1109/ICRA40945.2020.9196868,Cross-context Visual Imitation Learning from Demonstrations,9196868.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9197029,10.1109/ICRA40945.2020.9197029,Intermittent GPS-aided VIO: Online Initialization and Calibration,9197029.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9197165,10.1109/ICRA40945.2020.9197165,Slip-Based Nonlinear Recursive Backstepping Path Following Controller for Autonomous Ground Vehicles,9197165.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9196621,10.1109/ICRA40945.2020.9196621,Automatic tool for Gazebo world construction: from a grayscale image to a 3D solid model,9196621.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9196914,10.1109/ICRA40945.2020.9196914,A ROS Gazebo plugin to simulate ARVA sensors,9196914.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9197384,10.1109/ICRA40945.2020.9197384,Is That a Chair? Imagining Affordances Using Simulations of an Articulated Human Body,9197384.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9196913,10.1109/ICRA40945.2020.9196913,Practical Persistence Reasoning in Visual SLAM,9196913.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9197038,10.1109/ICRA40945.2020.9197038,"A Dynamical System Approach for Adaptive Grasping, Navigation and Co-Manipulation with Humanoid Robots",9197038.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9196564,10.1109/ICRA40945.2020.9196564,Motion Planning with Competency-Aware Transition Models for Underactuated Adaptive Hands,9196564.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9196928,10.1109/ICRA40945.2020.9196928,T: A Heuristic Search Based Path Planning Algorithm for Temporal Logic Specifications,9196928.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9196592,10.1109/ICRA40945.2020.9196592,An Efficient and Continuous Approach to Information-Theoretic Exploration,9196592.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9196680,10.1109/ICRA40945.2020.9196680,A Feature-Based Underwater Path Planning Approach using Multiple Perspective Prior Maps,9196680.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9197482,10.1109/ICRA40945.2020.9197482,Generation of Object Candidates Through Simply Looking Around,9197482.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9197474,10.1109/ICRA40945.2020.9197474,Predicting Obstacle Footprints from 2D Occupancy Maps by Learning from Physical Interactions,9197474.pdf
+ICRA,2020,https://ieeexplore.ieee.org/document/9197052,10.1109/ICRA40945.2020.9197052,Evaluating Adaptation Performance of Hierarchical Deep Reinforcement Learning,9197052.pdf

@@ -1,0 +1,42 @@
+doi,code_url,source,candidates,websites,context,pdf
+10.1109/IROS55552.2023.10341791,,,https://github.com/deepmind/mujoco,,"hat dθ dt = T . Since ry and rz are independent in the oval trajectory, it is hard to identify the constraint between y and z. In order to calculate 1 Mujoco: https://github.com/deepmind/mujoco 335 Authorized licensed use limited to: Univ jaume I. Down",pdfs/10341791.pdf
+10.1109/IROS55552.2023.10342402,,,https://github.com/zhiwuz/sfers,,"driving the left actuator, IV. SFERS: S IMULATION F RAMEWORK FOR E LECTROACTIVE ROBOTIC S HEET We introduce SFERS [15] as an open-source software platform (at https://github.com/zhiwuz/sfers) based on PyBullet, 606 Authorized licensed use limited to",pdfs/10342402.pdf
+10.1109/IROS55552.2023.10341841,,,,,,pdfs/10341841.pdf
+10.1109/IROS55552.2023.10341840,,,https://github.com/rhett-chen/graspness_implementation,,"anch improves +2.38/+2.57 AP on seen test set with two cameras, as shown in Table II. It shows that providing unique features containing rich details through 1 https://github.com/rhett-chen/graspness_implementation 972 Authorized licensed use limited to: Univ jaume I. Down",pdfs/10341840.pdf
+10.1109/IROS55552.2023.10342471,,,,,,pdfs/10342471.pdf
+10.1109/IROS55552.2023.10341909,https://github.com/dami23/WREG,ieee_pdf,https://github.com/dami23/WREG,,"al splits of the benchmark datasets, showcasing the advantage of the proposed framework for WREG. The implementation codes and trained models are available at: https://github.com/dami23/WREG Self KD. I. INTRODUCTION Referring expression grounding (R",pdfs/10341909.pdf
+10.1109/IROS55552.2023.10342331,,,,https://sunqiang85.github.io/FLarG,,pdfs/10342331.pdf
+10.1109/IROS55552.2023.10342400,,,,,,pdfs/10342400.pdf
+10.1109/IROS55552.2023.10341506,,,,,,pdfs/10341506.pdf
+10.1109/IROS55552.2023.10341692,,,,,,pdfs/10341692.pdf
+10.1109/IROS55552.2023.10342316,,,https://github.com/aras-labs/arascam_dataset,,"measurements, the SemiDirect Visual Odometry (SVO) [23] algorithm has been Fig. 2. The factor-graph representation of the localization/calibration problem. 1 https://github.com/aras-labs/arascam_dataset 1836 Authorized licensed use limited to: Univ jaume I. Dow",pdfs/10342316.pdf
+10.1109/IROS55552.2023.10342379,,,,,,pdfs/10342379.pdf
+10.1109/IROS55552.2023.10341970,,,,https://dlr-alr.github.io/grasping,,pdfs/10341970.pdf
+10.1109/IROS55552.2023.10341684,,,https://github.com/MasterBin-IIAU/Unicorn,,"box presentation probability and video as the independent variables suggested a significant effect for the probability (p < 1e-40, F(4, 1354) = 53.1, η p2 = 1 https://github.com/MasterBin-IIAU/Unicorn/blob/master/ assets/model zoo.md (unicorn track large) 2 ht",pdfs/10341684.pdf
+10.1109/IROS55552.2023.10341860,,,,,,pdfs/10341860.pdf
+10.1109/IROS55552.2023.10342282,,,https://github.com/ros-planning/moveit,,"quires the knowledge of the shape and position of a target structure. This includes, for example, computed tomography (CT) scan or magnetic resonance imaging 1 https://github.com/ros-planning/moveit calibration 4623 Authorized licensed use limited to: Univ",pdfs/10342282.pdf
+10.1109/IROS55552.2023.10341794,,,,,,pdfs/10341794.pdf
+10.1109/IROS55552.2023.10341718,https://github.com/DaRL-LibSignal/PromptGAT,ieee_pdf_website,,https://traffic-signal-control.github.io,,pdfs/10341718.pdf
+10.1109/IROS55552.2023.10341831,https://github.com/JanghyeonKimKR/IROS2023,ieee_pdf,https://github.com/JanghyeonKimKR/IROS2023,,"t, trajectory length. All performance criteria were averaged out of 20 trials according to the initial positions. Our source code and data set can be found at https://github.com/JanghyeonKimKR/IROS2023 Public. I V. R E S U LT S A. Muscle Synergies, Activation C",pdfs/10341831.pdf
+10.1109/IROS55552.2023.10342368,,,,,,pdfs/10342368.pdf
+10.1109/IROS55552.2023.10342399,,,,,,pdfs/10342399.pdf
+10.1109/IROS55552.2023.10341621,,,,https://hippocampusrobotics.github.io,,pdfs/10341621.pdf
+10.1109/IROS55552.2023.10342295,,,https://github.com/jhu-asco/aerial_autonomy,,"he vehicle’s position and yaw at initialization and terminates at a final position and yaw determined by the task, such as relative to an object of interest. 2 https://github.com/jhu-asco/aerial_autonomy 6291 Authorized licensed use limited to: Univ jaume I. Dow",pdfs/10342295.pdf
+10.1109/IROS55552.2023.10341763,,,https://github.com/stepjam/PyRep,,e employed a random environment generation strategy to assess both the computational time 1 https://www.coppeliarobotics.com/ 2 https://github.com/dqrobotics 3 https://github.com/stepjam/PyRep 6374 Authorized licensed use limited to: Univ jaume I. Dow,pdfs/10341763.pdf
+10.1109/IROS55552.2023.10342401,,,,,,pdfs/10342401.pdf
+10.1109/IROS55552.2023.10341737,,,,,,pdfs/10341737.pdf
+10.1109/IROS55552.2023.10342323,,,,https://smart-rain-dataset.github.io,,pdfs/10342323.pdf
+10.1109/IROS55552.2023.10342355,,,,,,pdfs/10342355.pdf
+10.1109/IROS55552.2023.10341649,,,https://github.com/ritchie46/fastpelt,,"he swarm does not exceed a median swarm belief of 0.01. Considering the restriction by plim , DBB correctly classifies the environment in both halves. DBBCPD 1 https://github.com/ritchie46/fastpelt 8817 Authorized licensed use limited to: Univ jaume I. Dow",pdfs/10341649.pdf
+10.1109/IROS55552.2023.10341585,,,https://github.com/rayguan97/GANav-offroad,,"ntitative Results Apart from the classical coarse-level training, another basic way to achieve coarse-level segmentation is to train C. Qualitative Results 2 https://github.com/rayguan97/GANav-offroad/blob/ main/tools/convert_datasets/rellis_relabel4.py Fig.",pdfs/10341585.pdf
+10.1109/IROS55552.2023.10341567,https://github.com/ZJU-FAST-Lab/LBFGS-Lite,ieee_pdf,https://github.com/ZJU-FAST-Lab/LBFGS-Lite,,"summarized in Tab.I. As seen from the table, the proposed method outperforms other works in terms of ϑavg , ϑwst and γvis on all three maps with satisfactory 1 https://github.com/ZJU-FAST-Lab/LBFGS-Lite Scenario Blocks Walls Forest Metric Method Zhou [1] Ho",pdfs/10341567.pdf
+10.1109/IROS55552.2023.10342245,,,,,,pdfs/10342245.pdf
+10.1109/IROS55552.2023.10342015,,,,https://smart-rain-dataset.github.io,,pdfs/10342015.pdf
+10.1109/IROS55552.2023.10341885,,,https://bitbucket.org/frostlab/actag,,"d to: Univ jaume I. Downloaded on December 07,2026 at 08:35:34 UTC from IEEE Xplore. Restrictions apply. generation and tag detection functionality, found at https://bitbucket.org/frostlab/actag. The rest of the paper proceeds as follows: Section II cover",pdfs/10341885.pdf
+10.1109/IROS55552.2023.10342128,,,,,,pdfs/10342128.pdf
+10.1109/IROS55552.2023.10341626,,,,,,pdfs/10341626.pdf
+10.1109/IROS55552.2023.10341511,,,,,,pdfs/10341511.pdf
+10.1109/IROS55552.2023.10342163,,,,,,pdfs/10342163.pdf
+10.1109/IROS55552.2023.10342040,,,https://github.com/TemugeB/bodypose3d,,"ities and accelerations on a whole window. bω P R6ˆ1 and ba P R6ˆ1 are the bias associated to each axis of gyroscope and accelerometer sensors, respectively. 2 https://github.com/TemugeB/bodypose3d 10928 Authorized licensed use limited to: Univ jaume I. Do",pdfs/10342040.pdf
+10.1109/IROS55552.2023.10341569,https://github.com/hku-mars/FAST,ieee_pdf,https://github.com/hku-mars/FAST https://github.com/HKUST-Aerial-Robotics/A-LOAM,,"ect. III-B is not performed when using TWO. This can help demonstrate the effects of the consistency check. 1 https://github.com/HKUST-Aerial-Robotics/A-LOAM 2 https://github.com/hku-mars/FAST LIO From the results listed in Table II, it can be clearly",pdfs/10341569.pdf
+10.1109/IROS55552.2023.10342495,https://github.com/hsiehScalAR/Schuylkill_River_Dataset,ieee_pdf,https://github.com/hsiehScalAR/Schuylkill_River_Dataset,,"s Regression (GP) [30], a non-parametric modeling approach to approximate the underlying function that describes the data. We invite others to use our dataset: https://github.com/hsiehScalAR/Schuylkill_River_Dataset. 11150 Authorized licensed use limited to: Univ jaume I. Do",pdfs/10342495.pdf

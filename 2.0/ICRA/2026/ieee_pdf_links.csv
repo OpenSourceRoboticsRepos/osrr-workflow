@@ -1,0 +1,49 @@
+doi,code_url,source,candidates,websites,context,pdf
+10.1109/ICRA57385.2026.11697395,,,,https://pred-mppi.github.io,,pdfs/11697395.pdf
+10.1109/ICRA57385.2026.11697215,,,,,,pdfs/11697215.pdf
+10.1109/ICRA57385.2026.11697537,,,,,,pdfs/11697537.pdf
+10.1109/ICRA57385.2026.11696521,https://github.com/3dv-casia/NeuralPlane,ieee_pdf_website,,https://pips325.github.io,,pdfs/11696521.pdf
+10.1109/ICRA57385.2026.11695850,,,,https://tactile-farm.github.io,,pdfs/11695850.pdf
+10.1109/ICRA57385.2026.11696367,,,,,,pdfs/11696367.pdf
+10.1109/ICRA57385.2026.11696314,,,,,,pdfs/11696314.pdf
+10.1109/ICRA57385.2026.11696926,,,,,,pdfs/11696926.pdf
+10.1109/ICRA57385.2026.11695987,,,,https://sites.google.com/view/mo-segman,,pdfs/11695987.pdf
+10.1109/ICRA57385.2026.11697150,,,,https://swift520.github.io/Dynamic-Planner,,pdfs/11697150.pdf
+10.1109/ICRA57385.2026.11695955,,,,,,pdfs/11695955.pdf
+10.1109/ICRA57385.2026.11697311,,,,https://lhp-ian.github.io,,pdfs/11697311.pdf
+10.1109/ICRA57385.2026.11697218,,,,https://mouadabrini.github.io/clue,,pdfs/11697218.pdf
+10.1109/ICRA57385.2026.11696937,,,,https://close-representation.github.io,,pdfs/11696937.pdf
+10.1109/ICRA57385.2026.11696448,,,,,,pdfs/11696448.pdf
+10.1109/ICRA57385.2026.11696672,,,,,,pdfs/11696672.pdf
+10.1109/ICRA57385.2026.11696820,,,,https://followeverything.github.io,,pdfs/11696820.pdf
+10.1109/ICRA57385.2026.11696964,,,,,,pdfs/11696964.pdf
+10.1109/ICRA57385.2026.11696302,https://github.com/Simple-Robotics/proxsuite,ieee_pdf,https://github.com/Simple-Robotics/proxsuite,,"o reach a static target. In contrast, within our framework, the target exhibits an unknown dynamic motion in an unbounded workspace, which precludes a priori 1 https://github.com/Simple-Robotics/proxsuite/tree/main trajectory planning. Consequently, all Cartesian",pdfs/11696302.pdf
+10.1109/ICRA57385.2026.11696736,,,,https://swift520.github.io/Formation-Tracking,,pdfs/11696736.pdf
+10.1109/ICRA57385.2026.11696998,,,,https://bradgers.github.io/Uniuncer,,pdfs/11696998.pdf
+10.1109/ICRA57385.2026.11697481,,,,,,pdfs/11697481.pdf
+10.1109/ICRA57385.2026.11696482,,,,,,pdfs/11696482.pdf
+10.1109/ICRA57385.2026.11696883,,,,https://timeli-icra.github.io,,pdfs/11696883.pdf
+10.1109/ICRA57385.2026.11696089,,,,https://sites.google.com/view/dex-fbi,,pdfs/11696089.pdf
+10.1109/ICRA57385.2026.11696567,,,,,,pdfs/11696567.pdf
+10.1109/ICRA57385.2026.11696306,,,,https://gadm2026.github.io,,pdfs/11696306.pdf
+10.1109/ICRA57385.2026.11696488,,,,https://berkeleyautomation.github.io/robosq,,pdfs/11696488.pdf
+10.1109/ICRA57385.2026.11697544,,,,https://apollo-lab-yale.github.io/26-ICRA-subsecond-mesh-gen-website,,pdfs/11697544.pdf
+10.1109/ICRA57385.2026.11696641,,,,,,pdfs/11696641.pdf
+10.1109/ICRA57385.2026.11695911,,,https://github.com/less-lab-uva/m4pc,,"th the ground-truth (GT) variant consistently achieving the highest driving scores and the lowest rate of critical infractions. Additional data is available at https://github.com/less-lab-uva/m4pc For TCP, M4PC (GT) achieves an average driving score of 87.",pdfs/11695911.pdf
+10.1109/ICRA57385.2026.11697249,,,,,,pdfs/11697249.pdf
+10.1109/ICRA57385.2026.11697598,https://github.com/DHKing7/stream-to-act,ieee_pdf,https://github.com/DHKing7/stream-to-act,,"stability, and control reliability—even without reducing the total plan generation time [14]. To facilitate reproducibility, the implementation is available at https://github.com/DHKing7/stream-to-act, which will be made publicly accessible upon publication. I",pdfs/11697598.pdf
+10.1109/ICRA57385.2026.11696791,,,,https://shifted-flow-policy.github.io,,pdfs/11696791.pdf
+10.1109/ICRA57385.2026.11695932,,,,https://sites.google.com/view/vitac-tracing,,pdfs/11695932.pdf
+10.1109/ICRA57385.2026.11697346,,,,https://tvtn.github.io https://SHAF.github.io,,pdfs/11697346.pdf
+10.1109/ICRA57385.2026.11696039,,,,,,pdfs/11696039.pdf
+10.1109/ICRA57385.2026.11696048,https://github.com/JEDominguezVidal/human_force_prediction_extended_dataset,ieee_pdf,https://github.com/JEDominguezVidal/human_force_prediction_extended_dataset,,"iments conducted across 6 scenarios of varying complexity, each including at least two routes to reach the goal (see Fig. 1) except for the most 2 Dataset URL: https://github.com/JEDominguezVidal/human_force_prediction_extended_dataset complex scenario, which offers at least eight possible rou",pdfs/11696048.pdf
+10.1109/ICRA57385.2026.11696535,,,,,,pdfs/11696535.pdf
+10.1109/ICRA57385.2026.11696176,,,,,,pdfs/11696176.pdf
+10.1109/ICRA57385.2026.11696700,,,,,,pdfs/11696700.pdf
+10.1109/ICRA57385.2026.11695867,,,,https://rotri-diff.github.io,,pdfs/11695867.pdf
+10.1109/ICRA57385.2026.11696290,,,,,,pdfs/11696290.pdf
+10.1109/ICRA57385.2026.11696921,,,,,,pdfs/11696921.pdf
+10.1109/ICRA57385.2026.11696265,,,,https://scoopthemall.github.io,,pdfs/11696265.pdf
+10.1109/ICRA57385.2026.11697217,,,,https://tacdiffrend.github.io,,pdfs/11697217.pdf
+10.1109/ICRA57385.2026.11697382,,,,https://sites.google.com/view/neural-maglev,,pdfs/11697382.pdf
+10.1109/ICRA57385.2026.11696909,,,,https://robot-destruction.github.io,,pdfs/11696909.pdf

@@ -1,0 +1,6 @@
+doi,venue,year,code_status,title,result,repo,similarity,author_match,stars,pushed,candidates
+10.1109/MRA.2020.3012492,RAM,2021,no_link,Building an Aerial–Ground Robotics System for Precision Farming: An Adaptable Solution,none,,,,,,
+10.1109/MRA.2021.3075560,RAM,2021,no_link,Underwater Vision-Based Gesture Recognition: A Robustness Validation for Safe Human–Robot Interaction,none,,,,,,
+10.1109/MRA.2021.3114105,RAM,2021,no_link,"Reinforcement Learning Based, Staircase Negotiation Learning: Simulation and Transfer to Reality for Articulated Tracked Robots",none,,,,,,
+10.1109/MRA.2021.3061951,RAM,2021,no_link,Mobile Manipulation Hackathon: Moving into Real World Applications,weak,https://github.com/open-embodied/open-embodied,0.51,False,1103,2026-11-29,open-embodied/open-embodied(0.51)
+10.1109/MRA.2021.3105639,RAM,2021,no_link,Making an Opportunity Out of a Crisis: The Inclusive Approach of the Italian Robotics Community,weak,https://github.com/soroushchehresa/450-free-courses,0.45,False,195,2020-03-17,soroushchehresa/450-free-courses(0.45) manjunath5496/Open-Access-Books(0.43) jnv/lists(0.39)

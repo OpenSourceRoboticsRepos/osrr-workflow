@@ -1,0 +1,29 @@
+doi,code_url,source,candidates,websites,context,pdf
+10.1109/ICRA46639.2022.9812353,,,,,,pdfs/9812353.pdf
+10.1109/ICRA46639.2022.9811651,,,,,,pdfs/9811651.pdf
+10.1109/ICRA46639.2022.9811814,,,,,,pdfs/9811814.pdf
+10.1109/ICRA46639.2022.9811362,,,https://github.com/HKUST-Aerial-Robotics/GVINS-Dataset,,"stable position estimates for the sensor. We ran the proposed GAINS on the dataset along with GVINS [17], and GPS-VIO [16]. OpenVINS [14] and VINS-Mono [47] 2 https://github.com/HKUST-Aerial-Robotics/GVINS-Dataset TABLE IV: RMSE on the sports field dataset (meters) Propos",pdfs/9811362.pdf
+10.1109/ICRA46639.2022.9811796,,,https://github.com/mit-biomimetics/Cheetah-Software,,pared with the solve times from coldstarts and a two-stage optimization process. The two-stage optimization involved solving the NLP outlined in Section III 1 https://github.com/mit-biomimetics/Cheetah-Software 182 Authorized licensed use limited to: Univ jaume I. Down,pdfs/9811796.pdf
+10.1109/ICRA46639.2022.9811800,,,,,,pdfs/9811800.pdf
+10.1109/ICRA46639.2022.9811839,,,,,,pdfs/9811839.pdf
+10.1109/ICRA46639.2022.9811810,,,https://github.com/prisma-lab/legged-nonprehensile-manip,,"action between the factors µ and d, F = 11.11, p = 0.0024. The main effects shown earlier can be difficult to interpret when the model includes interactions. 1 https://github.com/prisma-lab/legged-nonprehensile-manip 6632 Authorized licensed use limited to: Univ jaume I. Dow",pdfs/9811810.pdf
+10.1109/ICRA46639.2022.9811770,,,,,,pdfs/9811770.pdf
+10.1109/ICRA46639.2022.9811633,,,https://github.com/ctu-mrs/mrs_uav_system,,used for the computation of the neighbors proximal in Eq. (2) and the ground proximal in Eq. (4) is the Lennard-Jones with no (12) 1 https://fly4future.com 2 https://github.com/ctu-mrs/mrs_uav_system 6908 Authorized licensed use limited to: Univ jaume I. Dow,pdfs/9811633.pdf
+10.1109/ICRA46639.2022.9812165,,,,,,pdfs/9812165.pdf
+10.1109/ICRA46639.2022.9811701,,,,,,pdfs/9811701.pdf
+10.1109/ICRA46639.2022.9811736,,,https://github.com/matterport/Mask_RCNN,https://hkust-rml.github.io,"n neural information processing systems, vol. 9199, 2015. [19] W. Abdulla, “Mask r-cnn for object detection and instance segmentation on keras and tensorflow.” https://github.com/matterport/Mask_RCNN, 2017. [20] J. Mahler, J. Liang, S. Niyaz, M. Laskey, R. Do",pdfs/9811736.pdf
+10.1109/ICRA46639.2022.9811685,,,,,,pdfs/9811685.pdf
+10.1109/ICRA46639.2022.9812002,,,https://github.com/KawaharaLab/OrigamiJumper,,body of the jumper is based on the Waterbomb (WB) or Split Fold Waterbomb (SFWB). Fig. 2a shows the crease pattern and the folded 3D model of the body of the 1 https://github.com/KawaharaLab/OrigamiJumper Fig. 2: Crease pattern and 3D model of a split fold waterb,pdfs/9812002.pdf
+10.1109/ICRA46639.2022.9812366,,,https://github.com/dorian3d/DLoopDetector,,"to the camera coordinates of KFi , which can eliminate the influence of cumulative error on projection and can be used to find more 1 DLoopDetector comes from https://github.com/dorian3d/DLoopDetector 2784 Authorized licensed use limited to: Univ jaume I. Dow",pdfs/9812366.pdf
+10.1109/ICRA46639.2022.9811855,,,,,,pdfs/9811855.pdf
+10.1109/ICRA46639.2022.9811852,,,https://github.com/ros2/rosbag2,,e raw messages). The python module ’experiment measurement’ distributed with our code can perform this data conversion. The module computes a single 2 Rosbag2: https://github.com/ros2/rosbag2 Jupyter: https://jupyter.org/ Pandas: https://pandas.pydata,pdfs/9811852.pdf
+10.1109/ICRA46639.2022.9812339,,,,https://lakshadeep.github.io/research,,pdfs/9812339.pdf
+10.1109/ICRA46639.2022.9811617,https://github.com/ZhixianHu/pointing,ieee_pdf,https://github.com/ZhixianHu/pointing,,llected. The gesture images in the dataset are gathered in the same pipeline as the above pipeline of pointing gesture recognition. The dataset is available on https://github.com/ZhixianHu/pointing gesture dataset.git. AlexNet [15] is employed to recognize,pdfs/9811617.pdf
+10.1109/ICRA46639.2022.9812340,,,,,,pdfs/9812340.pdf
+10.1109/ICRA46639.2022.9812248,,,,,,pdfs/9812248.pdf
+10.1109/ICRA46639.2022.9811725,,,,,,pdfs/9811725.pdf
+10.1109/ICRA46639.2022.9812202,,,,,,pdfs/9812202.pdf
+10.1109/ICRA46639.2022.9812358,,,,,,pdfs/9812358.pdf
+10.1109/ICRA46639.2022.9812439,,,,,,pdfs/9812439.pdf
+10.1109/ICRA46639.2022.9811951,,,https://github.com/vikashplus/mj_envs,,simulator based on observations collected from a real robot [7]. We generated 6 distinct trajectories of observations by applying 1 Environments obtained from https://github.com/vikashplus/mj_envs [59] different sequences of controls; we use the first one,pdfs/9811951.pdf
+10.1109/ICRA46639.2022.9811758,https://github.com/florianwirth/two-wheeler-trajectory-dataset,ieee_pdf,https://github.com/florianwirth/two-wheeler-trajectory-dataset,,corded the sequences with a Velodyne HDL64S2 mounted on our experimental vehicle parked in the middle of the square.3 They are labeled with 2 Hz with our point github.com/florianwirth/two-wheeler-trajectory-dataset l lm lt h ξ in m in m in m in m in ◦ FIXIE Inc. Floater,pdfs/9811758.pdf

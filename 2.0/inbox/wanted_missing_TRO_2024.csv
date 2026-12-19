@@ -1,0 +1,28 @@
+venue,year,xplore,doi,title,save_as
+TRO,2024,https://ieeexplore.ieee.org/document/10726724,10.1109/TRO.2024.3484608,Augmented Maximum Correntropy Criterion for Robust Geometric Perception,10726724.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10682561,10.1109/TRO.2024.3462931,M$^{3}$Tac: A Multispectral Multimodal Visuotactile Sensor With Beyond-Human Sensory Capabilities,10682561.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10665938,10.1109/TRO.2024.3454572,An Exploration-Enhanced Search Algorithm for Robot Indoor Source Searching,10665938.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10637750,10.1109/TRO.2024.3444069,"Soft Robot Employing a Series of Pneumatic Actuators and Distributed Balloons: Modeling, Evaluation, and Applications",10637750.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10637732,10.1109/TRO.2024.3443699,GNSS/Multisensor Fusion Using Continuous-Time Factor Graph Optimization for Robust Localization,10637732.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10614849,10.1109/TRO.2024.3435423,Consensus Complementarity Control for Multicontact MPC,10614849.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10609562,10.1109/TRO.2024.3433868,A Consistent Parallel Estimation Framework for Visual-Inertial SLAM,10609562.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10582527,10.1109/TRO.2024.3422050,Determination of All Stable and Unstable Equilibria for Image-Point-Based Visual Servoing,10582527.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10582502,10.1109/TRO.2024.3422004,NR-SLAM: Nonrigid Monocular SLAM,10582502.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10530428,10.1109/TRO.2024.3400932,Dynamic Adaptive Dynamic Window Approach,10530428.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10530350,10.1109/TRO.2024.3400938,Keypoint-Guided Efficient Pose Estimation and Domain Adaptation for Micro Aerial Vehicles,10530350.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10530463,10.1109/TRO.2024.3400941,MS-VRO: A Multistage Visual-Millimeter Wave Radar Fusion Odometry,10530463.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10506654,10.1109/TRO.2024.3392149,Autonomous Vehicle Localization Without Prior High-Definition Map,10506654.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10494919,10.1109/TRO.2024.3386370,GJK++: Leveraging Acceleration Methods for Faster Collision Detection,10494919.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10478625,10.1109/TRO.2024.3381555,Impact-Aware Planning and Control for Aerial Robots With Suspended Payloads,10478625.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10453967,10.1109/TRO.2024.3371885,Design of an Adaptive Lightweight LiDAR to Decouple Robot–Camera Geometry,10453967.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10449470,10.1109/TRO.2024.3370048,Enabling Versatility and Dexterity of the Dual-Arm Manipulators: A General Framework Toward Universal Cooperative Manipulation,10449470.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10432782,10.1109/TRO.2024.3365008,A Sliding Window Filter With GNSS-State Constraint for RTK-Visual-Inertial Navigation,10432782.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10401990,10.1109/TRO.2024.3355370,Cross-Modal Semidense 6-DOF Tracking of an Event Camera in Challenging Conditions,10401990.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10388459,10.1109/TRO.2024.3352969,General-Purpose Sim2Real Protocol for Learning Contact-Rich Manipulation With Marker-Based Visuotactile Sensors,10388459.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10388464,10.1109/TRO.2024.3353076,BTC: A Binary and Triangle Combined Descriptor for 3-D Place Recognition,10388464.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10374278,10.1109/TRO.2023.3347130,Online Camera–LiDAR Calibration Monitoring and Rotational Drift Tracking,10374278.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10374259,10.1109/TRO.2023.3347136,Singularity-Free Lagrange-Poincaré Equations on Lie Groups for Vehicle-Manipulator Systems,10374259.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10363689,10.1109/TRO.2023.3344033,Autogeneration of Mission-Oriented Robot Controllers Using Bayesian-Based Koopman Operator,10363689.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10339873,10.1109/TRO.2023.3338975,A Multihypotheses Importance Density for SLAM in Cluttered Scenarios,10339873.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10323230,10.1109/TRO.2023.3334647,Implicit Time-Integration Simulation of Robots With Rigid Bodies and Cosserat Rods Based on a Newton–Euler Recursive Algorithm,10323230.pdf
+TRO,2024,https://ieeexplore.ieee.org/document/10286080,10.1109/TRO.2023.3323938,Present and Future of SLAM in Extreme Environments: The DARPA SubT Challenge,10286080.pdf

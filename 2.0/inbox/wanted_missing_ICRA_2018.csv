@@ -1,0 +1,41 @@
+venue,year,xplore,doi,title,save_as
+ICRA,2018,https://ieeexplore.ieee.org/document/8462878,10.1109/ICRA.2018.8462878,Online Safe Trajectory Generation for Quadrotors Using Fast Marching Method and Bernstein Basis Polynomial,8462878.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8460947,10.1109/ICRA.2018.8460947,Ctrl-MORE: A Framework to Integrate Controllers of Multi-DoF Robot for Developers and Users,8460947.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8462875,10.1109/ICRA.2018.8462875,A Whole Body Attitude Stabilizer for Hybrid Wheeled-Legged Quadruped Robots,8462875.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8462902,10.1109/ICRA.2018.8462902,Monocular Visual Odometry Scale Recovery Using Geometrical Constraint,8462902.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8460742,10.1109/ICRA.2018.8460742,Cooperative Object Transport in 3D with Multiple Quadrotors Using No Peer Communication,8460742.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8460818,10.1109/ICRA.2018.8460818,Gradient-Informed Path Smoothing for Wheeled Mobile Robots,8460818.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8462837,10.1109/ICRA.2018.8462837,Interactive Robot Knowledge Patching Using Augmented Reality,8462837.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8461257,10.1109/ICRA.2018.8461257,Robust Real-Time 3D Person Detection for Indoor and Outdoor Applications,8461257.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8460179,10.1109/ICRA.2018.8460179,3D Lidar-IMU Calibration Based on Upsampled Preintegrated Measurements for Motion Distortion Correction,8460179.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8460840,10.1109/ICRA.2018.8460840,Deep Learning a Quadrotor Dynamic Model for Multi-Step Prediction,8460840.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8460664,10.1109/ICRA.2018.8460664,A Benchmark Comparison of Monocular Visual-Inertial Odometry Algorithms for Flying Robots,8460664.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8463165,10.1109/ICRA.2018.8463165,A Monocular SLAM System Leveraging Structural Regularity in Manhattan World,8463165.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8460786,10.1109/ICRA.2018.8460786,Viewpoint-Tolerant Place Recognition Combining 2D and 3D Information for UAV Navigation,8460786.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8460817,10.1109/ICRA.2018.8460817,Robust Collision Avoidance via Sliding Control,8460817.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8460799,10.1109/ICRA.2018.8460799,Cost Functions to Specify Full-Body Motion and Multi-Goal Manipulation Tasks,8460799.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8461235,10.1109/ICRA.2018.8461235,Teach-and-Replay of Mobile Robot with Particle Filter on Episode,8461235.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8460975,10.1109/ICRA.2018.8460975,"Track, Then Decide: Category-Agnostic Vision-Based Multi-Object Tracking",8460975.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8461213,10.1109/ICRA.2018.8461213,Towards Globally Consistent Visual-Inertial Collaborative SLAM,8461213.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8460802,10.1109/ICRA.2018.8460802,Distributed Learning for the Decentralized Control of Articulated Mobile Robots,8460802.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8461172,10.1109/ICRA.2018.8461172,A Model-Based Hierarchical Controller for Legged Systems Subject to External Disturbances,8461172.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8460499,10.1109/ICRA.2018.8460499,DeepVP: Deep Learning for Vanishing Point Detection on 1 Million Street View Images,8460499.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8461181,10.1109/ICRA.2018.8461181,The Hands-Free Push-Cart: Autonomous Following in Front by Predicting User Trajectory Around Obstacles,8461181.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8460561,10.1109/ICRA.2018.8460561,Footstep Planning in Rough Terrain for Bipedal Robots Using Curved Contact Patches,8460561.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8461053,10.1109/ICRA.2018.8461053,VisualBackProp: Efficient Visualization of CNNs for Autonomous Driving,8461053.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8460187,10.1109/ICRA.2018.8460187,The Exchange of Knowledge Using Cloud Robotics,8460187.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8461182,10.1109/ICRA.2018.8461182,Data-driven Construction of Symbolic Process Models for Reinforcement Learning,8461182.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8460559,10.1109/ICRA.2018.8460559,Enhanced Tele-interaction in Unknown Environments Using Semi-Autonomous Motion and Impedance Regulation Principles,8460559.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8461071,10.1109/ICRA.2018.8461071,Dijkstra Model for Stereo-Vision Based Road Detection: A Non-Parametric Method,8461071.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8461019,10.1109/ICRA.2018.8461019,Fast Image-Based Geometric Change Detection Given a 3D Model,8461019.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8461077,10.1109/ICRA.2018.8461077,Sparse Gaussian Processes on Matrix Lie Groups: A Unified Framework for Optimizing Continuous-Time Trajectories,8461077.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8460585,10.1109/ICRA.2018.8460585,Online Aerodynamic Model Identification on Small Fixed-Wing UAVs with Uncertain Flight Data,8460585.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8463168,10.1109/ICRA.2018.8463168,Robotic Assistance-as-Needed for Enhanced Visuomotor Learning in Surgical Robotics Training: An Experimental Study,8463168.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8460866,10.1109/ICRA.2018.8460866,Distributed Real Time Control of Multiple UAVs in Adversarial Environment: Algorithm and Flight Testing Results,8460866.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8463161,10.1109/ICRA.2018.8463161,Improving Superquadric Modeling and Grasping with Prior on Object Shapes,8463161.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8462973,10.1109/ICRA.2018.8462973,Object-Centric Approach to Prediction and Labeling of Manipulation Tasks,8462973.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8462969,10.1109/ICRA.2018.8462969,Robust Human Following by Deep Bayesian Trajectory Prediction for Home Service Robots,8462969.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8460721,10.1109/ICRA.2018.8460721,Feature-constrained Active Visual SLAM for Mobile Robot Navigation,8460721.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8460988,10.1109/ICRA.2018.8460988,LOGOS: Local Geometric Support for High-Outlier Spatial Verification,8460988.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8462967,10.1109/ICRA.2018.8462967,Auctioning over Probabilistic Options for Temporal Logic-Based Multi-Robot Cooperation Under Uncertainty,8462967.pdf
+ICRA,2018,https://ieeexplore.ieee.org/document/8463193,10.1109/ICRA.2018.8463193,From Swarms to Stars: Task Coverage in Robot Swarms with Connectivity Constraints,8463193.pdf

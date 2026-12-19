@@ -1,0 +1,61 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/TRO.2023.3323936,new only,Occupancy Grid Mapping Without Ray-Casting for High-Resolution LiDAR Sensors,,,,arxiv_metadata_website,https://github.com/hku-mars/D-Map,exists
+10.1109/TRO.2023.3326922,new only,Fast Kinodynamic Planning on the Constraint Manifold With Deep Neural Networks,,,,arxiv_pdf,https://github.com/pkicki/cnp-b,exists
+10.1109/TRO.2023.3331064,new only,Neural Moving Horizon Estimation for Robust Flight Control,,,,arxiv_pdf,https://github.com/RCL-NUS/NeuroMHE,exists
+10.1109/TRO.2023.3331679,new only,Sim-Suction: Learning a Suction Grasp Policy for Cluttered Environments Using a Synthetic Benchmark,,,,arxiv_fulltext_auto,https://github.com/junchengli1/Sim-Suction-API,exists
+10.1109/TRO.2023.3334642,neither (old lists it without a link),Enabling Kubernetes Orchestration of Mixed-Criticality Software for Autonomous Mobile Robots,available,,,,,
+10.1109/TRO.2023.3334647,new only,Implicit Time-Integration Simulation of Robots With Rigid Bodies and Cosserat Rods Based on a Newton–Euler Recursive Algorithm,,,,ieee_pdf,https://gitlab.univ-nantes.fr/cosseroots/library/matlab,exists
+10.1109/TRO.2023.3335652,new only,Efficient Constrained Dynamics Algorithms Based on an Equivalent LQR Formulation Using Gauss' Principle of Least Constraint,,,,arxiv_pdf,https://github.com/AjSat/spatial_V2,exists
+10.1109/TRO.2023.3336320,new only,RotorTM: A Flexible Simulator for Aerial Transportation and Manipulation,,,,arxiv_fulltext_auto,https://github.com/arplaboratory/RotorTM,exists
+10.1109/TRO.2023.3338975,new only,A Multihypotheses Importance Density for SLAM in Cluttered Scenarios,,,,ieee_pdf,https://github.com/okaltiok/PHD-SLAM-3.0,exists
+10.1109/TRO.2023.3343994,new only,Persistent Homology Meets Object Unity: Object Recognition in Clutter,,,,pdf,https://github.com/smartslab/THOR,exists
+10.1109/TRO.2023.3344033,new only,Autogeneration of Mission-Oriented Robot Controllers Using Bayesian-Based Koopman Operator,,,,pdf,https://github.com/JPanThiago/Mission-Oriented-Controller-AutoGen,exists
+10.1109/TRO.2023.3344034,new only,Avoidance of Concave Obstacles Through Rotation of Nonlinear Dynamics,,,,arxiv_pdf,https://github.com/hubernikus/nonlinear_obstacle_avoidance,exists
+10.1109/TRO.2023.3347130,new only,Online Camera–LiDAR Calibration Monitoring and Rotational Drift Tracking,,,,ieee_pdf,https://github.com/moravecj/OCaMo,exists
+10.1109/TRO.2023.3347136,new only,Singularity-Free Lagrange-Poincaré Equations on Lie Groups for Vehicle-Manipulator Systems,,,,ieee_pdf,https://github.com/HavijB/TRO-paper,exists
+10.1109/TRO.2023.3348305,new only,GMMap: Memory-Efficient Continuous Occupancy Map Using Gaussian Mixture Model,,,,arxiv_pdf,https://github.com/mit-lean/GMMap,exists
+10.1109/TRO.2024.3352969,"old only: hit, no link found",General-Purpose Sim2Real Protocol for Learning Contact-Rich Manipulation With Marker-Based Visuotactile Sensors,promised,github_search,https://github.com/callmeray/ManiSkill-ViTac2024,,,
+10.1109/TRO.2024.3353076,new only,BTC: A Binary and Triangle Combined Descriptor for 3-D Place Recognition,,,,ieee_pdf,https://github.com/hku-mars/btc_descriptor,exists
+10.1109/TRO.2024.3353081,new only,Continuous-Time Control Synthesis Under Nested Signal Temporal Logic Specifications,,,,arxiv_metadata,https://github.com/xiaotan-git/sTLT,exists
+10.1109/TRO.2024.3353550,"both, same repository","CineMPC: A Fully Autonomous Drone Cinematography System Incorporating Zoom, Focus, Pose, and Scene Composition",available,pdf,https://github.com/ppueyor/CineMPC_ros,arxiv_pdf,https://github.com/ppueyor/CineMPC_ros,exists
+10.1109/TRO.2024.3354176,new only,Safe Reinforcement Learning in Uncertain Contexts,,,,pdf,https://github.com/baumanndominik/cme_based_classification_bounds,exists
+10.1109/TRO.2024.3355370,new only,Cross-Modal Semidense 6-DOF Tracking of an Event Camera in Challenging Conditions,,,,ieee_pdf,https://github.com/zyfff/Canny-EVT,exists
+10.1109/TRO.2024.3355802,new only,Line Coverage With Multiple Robots: Algorithms and Experiments,,,,pdf,https://github.com/UNCCharlotte-CS-Robotics/LineCoverage-library,exists
+10.1109/TRO.2024.3359531,new only,Task-Driven Hybrid Model Reduction for Dexterous Manipulation,,,,arxiv_metadata,https://github.com/wanxinjin/Task-Driven-Hybrid-Reduction,exists
+10.1109/TRO.2024.3365008,"both, same repository",A Sliding Window Filter With GNSS-State Constraint for RTK-Visual-Inertial Navigation,available,github_search,https://github.com/xiaohong-huang/RTK-Visual-Inertial-Navigation,ieee_pdf,https://github.com/xiaohong-huang/RTK-Visual-Inertial-Navigation,exists
+10.1109/TRO.2024.3366819,new only,REFINE: Reachability-Based Trajectory Design Using Robust Feedback Linearization and Zonotopes,,,,arxiv_pdf,https://github.com/roahmlab/REFINE,exists
+10.1109/TRO.2024.3371885,new only,Design of an Adaptive Lightweight LiDAR to Decouple Robot–Camera Geometry,,,,ieee_pdf,https://github.com/yuyangch/Motion_Compensated_LIO-SAM,exists
+10.1109/TRO.2024.3378443,"both, same repository",CMax-SLAM: Event-Based Rotational-Motion Bundle Adjustment and SLAM System Using Contrast Maximization,available,pdf,https://github.com/tub-rip/cmax_slam,arxiv_metadata,https://github.com/tub-rip/cmax_slam,exists
+10.1109/TRO.2024.3381555,new only,Impact-Aware Planning and Control for Aerial Robots With Suspended Payloads,,,,ieee_pdf,https://github.com/HKUST-Aerial-Robotics/IMPACTOR,exists
+10.1109/TRO.2024.3386390,new only,Beyond Inverted Pendulums: Task-Optimal Simple Models of Legged Locomotion,,,,arxiv_metadata_website,https://github.com/DAIRLab/dairlib,exists
+10.1109/TRO.2024.3386394,new only,CATNIPS: Collision Avoidance Through Neural Implicit Probabilistic Scenes,,,,arxiv_metadata,https://github.com/chengine/catnips,exists
+10.1109/TRO.2024.3392077,new only,Complete and Near-Optimal Robotic Crack Coverage and Filling in Civil Infrastructure,,,,arxiv_pdf,https://github.com/Binghamton-ACSR-Lab/Crack-Filling-Robot,exists
+10.1109/TRO.2024.3392079,new only,Neurosymbolic Motion and Task Planning for Linear Temporal Logic Tasks,,,,arxiv_pdf,https://github.com/rcpsl/Neurosymbolic_planning,exists
+10.1109/TRO.2024.3400938,new only,Keypoint-Guided Efficient Pose Estimation and Domain Adaptation for Micro Aerial Vehicles,,,,pdf,https://github.com/WestlakeAerialRobotics/MAV6D,exists
+10.1109/TRO.2024.3400941,new only,MS-VRO: A Multistage Visual-Millimeter Wave Radar Fusion Odometry,,,,ieee_pdf,https://github.com/thucyw/MS-VRO,exists
+10.1109/TRO.2024.3410455,new only,Planar Friction Modeling With LuGre Dynamics and Limit Surfaces,,,,arxiv_pdf,https://github.com/Gabrieleenx/FrictionModelling,exists
+10.1109/TRO.2024.3410456,new only,SLAM-Based Joint Calibration of Multiple Asynchronous Microphone Arrays and Sound Source Localization,,,,arxiv_pdf,https://github.com/AISLAB-sustech/Calibration_of_Multi_Mic_Arrays,exists
+10.1109/TRO.2024.3411850,new only,Value Approximation for Two-Player General-Sum Differential Games With State Constraints,,,,arxiv_pdf,https://github.com/dayanbatuofu/Value_Appro_Game,exists
+10.1109/TRO.2024.3422003,new only,$D^{2}$SLAM: Decentralized and Distributed Collaborative Visual-Inertial SLAM System for Aerial Swarm,,,,arxiv_pdf,https://github.com/HKUST-Aerial-Robotics/D2SLAM,exists
+10.1109/TRO.2024.3422004,"both, same repository",NR-SLAM: Nonrigid Monocular SLAM,available,github_search,https://github.com/endomapper/NR-SLAM,ieee_pdf,https://github.com/endomapper/NR-SLAM,exists
+10.1109/TRO.2024.3422050,new only,Determination of All Stable and Unstable Equilibria for Image-Point-Based Visual Servoing,,,,ieee_pdf,https://github.com/acolotti/equilibria-computation-in-ibvs,exists
+10.1109/TRO.2024.3422052,new only,A Tree-Based Next-Best-Trajectory Method for 3-D UAV Exploration,,,,arxiv_metadata,https://github.com/LTU-RAI/ExplorationRRT,exists
+10.1109/TRO.2024.3422055,new only,PIN-SLAM: LiDAR SLAM Using a Point-Based Implicit Neural Representation for Achieving Global Map Consistency,,,,arxiv_fulltext_auto,https://github.com/PRBonn/PIN_SLAM,exists
+10.1109/TRO.2024.3426368,new only,Robotic Gas Source Localization With Probabilistic Mapping and Online Dispersion Simulation,,,,pdf,https://github.com/MAPIRlab/Gas-Source-Localization,exists
+10.1109/TRO.2024.3429193,new only,High-Speed Motion Planning for Aerial Swarms in Unknown and Cluttered Environments,,,,arxiv_fulltext_auto,https://github.com/lis-epfl/multi_agent_pkgs,exists
+10.1109/TRO.2024.3431829,new only,Heterogeneous Policy Networks for Composite Robot Team Communication and Coordination,,,,arxiv_pdf,https://github.com/CORE-Robotics-Lab/HetNet,exists
+10.1109/TRO.2024.3434168,"both, same repository",Fast Path Planning Through Large Collections of Safe Boxes,available,pdf,https://github.com/cvxgrp/fastpathplanning,arxiv_pdf,https://github.com/cvxgrp/fastpathplanning,exists
+10.1109/TRO.2024.3434169,new only,An Adaptive Graduated Nonconvexity Loss Function for Robust Nonlinear Least-Squares Solutions,,,,arxiv_fulltext_auto,https://github.com/decargroup/gnc-adapt,exists
+10.1109/TRO.2024.3434208,"both, same repository",Contact Models in Robotics: A Comparative Analysis,available,pdf,https://github.com/Simple-Robotics/contactbench,arxiv_pdf,https://github.com/Simple-Robotics/contactbench,exists
+10.1109/TRO.2024.3435387,new only,DALI: Domain Adaptive LiDAR Object Detection via Distribution-Level and Instance-Level Pseudolabel Denoising,,,,arxiv_fulltext_auto,https://github.com/xiaohulugo/T-RO2024-DALI,exists
+10.1109/TRO.2024.3435423,new only,Consensus Complementarity Control for Multicontact MPC,,,,ieee_pdf,https://github.com/AlpAydinoglu/coptimal,exists
+10.1109/TRO.2024.3443699,new only,GNSS/Multisensor Fusion Using Continuous-Time Factor Graph Optimization for Robust Localization,,,,ieee_pdf,https://github.com/rwth-irt/gnssFGO,exists
+10.1109/TRO.2024.3444069,new only,"Soft Robot Employing a Series of Pneumatic Actuators and Distributed Balloons: Modeling, Evaluation, and Applications",,,,ieee_pdf,https://github.com/Ho-lab-jaist/inspection-robot,exists
+10.1109/TRO.2024.3444070,new only,Guarantees on Robot System Performance Using Stochastic Simulation Rollouts,,,,arxiv_fulltext_auto,https://github.com/StanfordMSL/performance_guarantees,exists
+10.1109/TRO.2024.3454410,new only,Asynchronous Blob Tracker for Event Cameras,,,,arxiv_pdf,https://github.com/ziweiwwang/AEB-Tracker,exists
+10.1109/TRO.2024.3454415,new only,gatekeeper: Online Safety Verification and Control for Nonlinear Systems in Dynamic Environments,,,,arxiv_fulltext_auto,https://github.com/dev10110/gatekeeper,exists
+10.1109/TRO.2024.3454430,new only,Certifiably Correct Range-Aided SLAM,,,,arxiv_pdf,https://github.com/MarineRoboticsGroup/cora,exists
+10.1109/TRO.2024.3462931,new only,M$^{3}$Tac: A Multispectral Multimodal Visuotactile Sensor With Beyond-Human Sensory Capabilities,,,,ieee_pdf,https://github.com/T-Da-Vinci/M3Tac,exists
+10.1109/TRO.2024.3463470,new only,LeTac-MPC: Learning Model Predictive Control for Tactile-Reactive Grasping,,,,arxiv_metadata,https://github.com/ZhengtongXu/LeTac-MPC,exists
+10.1109/TRO.2024.3474851,"old only: hit, no link found",A Black-Box Physics-Informed Estimator Based on Gaussian Process Regression for Robot Inverse Dynamics Identification,available,pdf,https://github.com/merlresearch/LIP4RobotInverseDynamics,,,
+10.1109/TRO.2024.3484608,new only,Augmented Maximum Correntropy Criterion for Robust Geometric Perception,,,,ieee_pdf,https://github.com/LJY-WHU/AMCC,exists

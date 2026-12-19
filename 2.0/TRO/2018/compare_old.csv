@@ -1,0 +1,9 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/TRO.2017.2786683,new only,3-D Robust Stability Polyhedron in Multicontact,,,,pdf,https://github.com/haudren/stabilipy,exists
+10.1109/TRO.2018.2819195,new only,A New Approach to Time-Optimal Path Parameterization Based on Reachability Analysis,,,,arxiv_pdf,https://github.com/hungpham2511/toppra,exists
+10.1109/TRO.2018.2819658,"old only: hit, no link found",An Efficient Acyclic Contact Planner for Multiped Robots,available,github_search,https://github.com/humanoid-path-planner/hpp-rbprm,,,
+10.1109/TRO.2018.2830390,new only,Multicontact Postures Computation on Manifolds,,,,ieee_pdf,https://github.com/stanislas-brossette/manifolds,exists
+10.1109/TRO.2018.2853729,"both, same repository",VINS-Mono: A Robust and Versatile Monocular Visual-Inertial State Estimator,available,abstract,https://github.com/HKUST-Aerial-Robotics/VINS-Mono,abstract,https://github.com/HKUST-Aerial-Robotics/VINS-Mono,exists
+10.1109/TRO.2018.2853742,new only,Robust Intrinsic and Extrinsic Calibration of RGB-D Cameras,,,,arxiv_pdf_website,https://github.com/iaslab-unipd/rgbd_calibration,exists
+10.1109/TRO.2018.2861905,new only,On the Covariance of $\boldsymbol X$  in $\boldsymbol A\boldsymbol X = \boldsymbol X\boldsymbol B$,,,,ieee_pdf,https://github.com/dinhhuy2109/python-cope,exists
+10.1109/TRO.2018.2861911,"old only: hit, no link found",Robust Planar Odometry Based on Symmetric Range Flow and Multiscan Alignment,available,github_search,https://github.com/MAPIRlab/srf_laser_odometry,,,

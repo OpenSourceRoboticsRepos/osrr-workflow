@@ -1,0 +1,43 @@
+doi,venue,year,code_status,title,authors
+10.1109/TRO.2023.3315710,TRO,2023,no_link,Robust and Efficient Depth-Based Obstacle Avoidance for Autonomous Miniaturized UAVs,H. Müller; V. Niculescu; T. Polonelli; M. Magno; L. Benini
+10.1109/TRO.2023.3309230,TRO,2023,no_link,Invariant Descriptors of Motion and Force Trajectories for Interpreting Object Manipulation Tasks in Contact,M. Vochten; A. M. Mohammadi; A. Verduyn; T. De Laet; E. Aertbeliën; J. De Schutter
+10.1109/TRO.2023.3311671,TRO,2023,no_link,Efficient and Consistent Bundle Adjustment on Lidar Point Clouds,Z. Liu; X. Liu; F. Zhang
+10.1109/TRO.2023.3311680,TRO,2023,no_link,Spatiotemporal Calibration of 3-D Millimetre-Wavelength Radar-Camera Pairs,E. Wise; Q. Cheng; J. Kelly
+10.1109/TRO.2023.3304239,TRO,2023,no_link,The Foreseeable Future: Self-Supervised Learning to Predict Dynamic Scenes for Indoor Navigation,H. Thomas; J. Zhang; T. D. Barfoot
+10.1109/TRO.2023.3308780,TRO,2023,no_link,Circular Accessible Depth: A Robust Traversability Representation for UGV Navigation,S. Xie; R. Song; Y. Zhao; X. Huang; Y. Li; W. Zhang
+10.1109/TRO.2023.3302239,TRO,2023,no_link,LSTP: Long Short-Term Motion Planning for Legged and Legged-Wheeled Systems,E. Jelavic; K. Qu; F. Farshidian; M. Hutter
+10.1109/TRO.2023.3294918,TRO,2023,no_link,Counterexample-Guided Repair for Symbolic-Geometric Action Abstractions,W. Thomason; H. Kress-Gazit
+10.1109/TRO.2023.3288837,TRO,2023,no_link,Optimal Control for Articulated Soft Robots,S. P. Chhatoi; M. Pierallini; F. Angelini; C. Mastalli; M. Garabini
+10.1109/TRO.2023.3290449,TRO,2023,no_link,KT-BT: A Framework for Knowledge Transfer Through Behavior Trees in Multirobot Systems,S. S. O. Venkata; R. Parasuraman; R. Pidaparti
+10.1109/TRO.2023.3286115,TRO,2023,no_link,Grasp It Like a Pro 2.0: A Data-Driven Approach Exploiting Basic Shape Decomposition and Human Data for Grasping Unknown Objects,A. Palleschi; F. Angelini; C. Gabellieri; D. W. Park; L. Pallottino; A. Bicchi; M. Garabini
+10.1109/TRO.2023.3284362,TRO,2023,no_link,Learning Modular Robot Control Policies,J. Whitman; M. Travers; H. Choset
+10.1109/TRO.2023.3275878,TRO,2023,no_link,"Online Self-Calibration for Visual-Inertial Navigation: Models, Analysis, and Degeneracy",Y. Yang; P. Geneva; X. Zuo; G. Huang
+10.1109/TRO.2023.3277282,TRO,2023,no_link,Geometric Algebra for Optimal Control With Applications in Manipulation Tasks,T. Löw; S. Calinon
+10.1109/TRO.2023.3275384,TRO,2023,no_link,Perceptive Locomotion Through Nonlinear Model-Predictive Control,R. Grandia; F. Jenelten; S. Yang; F. Farshidian; M. Hutter
+10.1109/TRO.2023.3268585,TRO,2023,no_link,"SSK: Robotic Pen-Art System for Large, Nonplanar Canvas",D. Song; J. Park; Y. J. Kim
+10.1109/TRO.2023.3264946,TRO,2023,no_link,Relative Transformation Estimation Based on Fusion of Odometry and UWB Ranging Data,T. H. Nguyen; L. Xie
+10.1109/TRO.2023.3263459,TRO,2023,no_link,Cross-Entropy Regularized Policy Gradient for Multirobot Nonadversarial Moving Target Search,H. Guo; Z. Liu; R. Shi; W. -Y. Yau; D. Rus
+10.1109/TRO.2023.3262186,TRO,2023,no_link,Inverse-Dynamics MPC via Nullspace Resolution,C. Mastalli; S. P. Chhatoi; T. Corbéres; S. Tonneau; S. Vijayakumar
+10.1109/TRO.2023.3262106,TRO,2023,no_link,CoPR: Toward Accurate Visual Localization With Continuous Place-Descriptor Regression,M. Zaffar; L. Nan; J. F. P. Kooij
+10.1109/TRO.2023.3258690,TRO,2023,no_link,Offline Time-Independent Multiagent Path Planning,K. Okumura; F. Bonnet; Y. Tamura; X. Défago
+10.1109/TRO.2023.3255512,TRO,2023,no_link,Design and Fabrication of Concentric Tube Robots: A Survey,C. J. Nwafor; C. Girerd; G. J. Laurent; T. K. Morimoto; K. Rabenorosoa
+10.1109/TRO.2023.3240622,TRO,2023,no_link,Quadruped Capturability and Push Recovery via a Switched-Systems Characterization of Dynamic Balance,H. Chen; Z. Hong; S. Yang; P. M. Wensing; W. Zhang
+10.1109/TRO.2023.3247951,TRO,2023,no_link,Rules of the Road: Formal Guarantees for Autonomous Vehicles With Behavioral Contract Design,K. X. Cai; T. Phan-Minh; S. -J. Chung; R. M. Murray
+10.1109/TRO.2023.3238201,TRO,2023,no_link,iSimLoc: Visual Global Localization for Previously Unseen Environments With Simulated Images,P. Yin; I. Cisneros; S. Zhao; J. Zhang; H. Choset; S. Scherer
+10.1109/TRO.2023.3235591,TRO,2023,no_link,Close the Optical Sensing Domain Gap by Physics-Grounded Active Stereo Sensor Simulation,X. Zhang; R. Chen; A. Li; F. Xiang; Y. Qin; J. Gu; Z. Ling; M. Liu; P. Zeng; S. Han; Z. Huang; T. Mu; J. Xu; H. Su
+10.1109/TRO.2022.3233343,TRO,2023,no_link,Robust Sampling-Based Control of Mobile Manipulators for Interaction With Articulated Objects,G. Rizzi; J. J. Chung; A. Gawel; L. Ott; M. Tognon; R. Siegwart
+10.1109/TRO.2022.3228390,TRO,2023,no_link,BiConMP: A Nonlinear Model Predictive Control Framework for Whole Body Motion Planning,A. Meduri; P. Shah; J. Viereck; M. Khadiv; I. Havoutis; L. Righetti
+10.1109/TRO.2022.3228128,TRO,2023,no_link,Gaussian Belief Space Path Planning for Minimum Sensing Navigation,A. R. Pedram; R. Funada; T. Tanaka
+10.1109/TRO.2022.3224257,TRO,2023,no_link,Guiding Vector Fields for the Distributed Motion Coordination of Mobile Robots,W. Yao; H. G. de Marina; Z. Sun; M. Cao
+10.1109/TRO.2022.3221302,TRO,2023,no_link,"Lidar-Level Localization With Radar? The CFEAR Approach to Accurate, Fast, and Robust Large-Scale Radar Odometry in Diverse Environments",D. Adolfsson; M. Magnusson; A. Alhashimi; A. J. Lilienthal; H. Andreasson
+10.1109/TRO.2022.3224774,TRO,2023,no_link,Anthropomorphic Twisted String-Actuated Soft Robotic Gripper With Tendon-Based Stiffening,R. Konda; D. Bombara; S. Swanbeck; J. Zhang
+10.1109/TRO.2022.3218992,TRO,2023,no_link,Auto-Optimizing Connection Planning Method for Chain-Type Modular Self-Reconfiguration Robots,H. Luo; T. L. Lam
+10.1109/TRO.2022.3209077,TRO,2023,no_link,An Unconstrained Convex Formulation of Compliant Contact,A. M. Castro; F. N. Permenter; X. Han
+10.1109/TRO.2022.3216498,TRO,2023,no_link,Incremental Non-Gaussian Inference for SLAM Using Normalizing Flows,Q. Huang; C. Pu; K. Khosoussi; D. M. Rosen; D. Fourie; J. P. How; J. J. Leonard
+10.1109/TRO.2022.3216068,TRO,2023,no_link,Robust Task Scheduling for Heterogeneous Robot Teams Under Capability Uncertainty,B. Fu; W. Smith; D. M. Rizzo; M. Castanier; M. Ghaffari; K. Barton
+10.1109/TRO.2022.3211131,TRO,2023,no_link,Online Search-Based Collision-Inclusive Motion Planning and Control for Impact-Resilient Mobile Robots,Z. Lu; Z. Liu; M. Campbell; K. Karydis
+10.1109/TRO.2022.3207095,TRO,2023,no_link,MIRRAX: A Reconfigurable Robot for Limited Access Environments,W. Cheah; K. Groves; H. Martin; H. Peel; S. Watson; O. Marjanovic; B. Lennox
+10.1109/TRO.2022.3200156,TRO,2023,no_link,Distributionally Robust Risk Map for Learning-Based Motion Planning and Control: A Semidefinite Programming Approach,A. Hakobyan; I. Yang
+10.1109/TRO.2022.3197106,TRO,2023,no_link,Multitask Learning for Scalable and Dense Multilayer Bayesian Map Inference,L. Gan; Y. Kim; J. W. Grizzle; J. M. Walls; A. Kim; R. M. Eustice; M. Ghaffari
+10.1109/TRO.2022.3198020,TRO,2023,no_link,Long-Horizon Multi-Robot Rearrangement Planning for Construction Assembly,V. N. Hartmann; A. Orthey; D. Driess; O. S. Oguz; M. Toussaint
+10.1109/TRO.2022.3199087,TRO,2023,no_link,"Dynam-SLAM: An Accurate, Robust Stereo Visual-Inertial SLAM Method in Dynamic Environments",H. Yin; S. Li; Y. Tao; J. Guo; B. Huang

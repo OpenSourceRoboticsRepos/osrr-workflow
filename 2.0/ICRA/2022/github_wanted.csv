@@ -1,0 +1,73 @@
+doi,venue,year,code_status,title,authors
+10.1109/ICRA46639.2022.9812032,ICRA,2022,no_link,Visual Navigation Using Sparse Optical Flow and Time-to-Transit,C. Boretti; P. Bich; Y. Zhang; J. Baillieul
+10.1109/ICRA46639.2022.9812353,ICRA,2022,no_link,HoloOcean: An Underwater Robotics Simulator,E. Potokar; S. Ashford; M. Kaess; J. G. Mangelson
+10.1109/ICRA46639.2022.9811922,ICRA,2022,no_link,"The Design of Stretch: A Compact, Lightweight Mobile Manipulator for Indoor Human Environments",C. C. Kemp; A. Edsinger; H. M. Clever; B. Matulevich
+10.1109/ICRA46639.2022.9811966,ICRA,2022,no_link,DenseTact: Optical Tactile Sensor for Dense Shape Reconstruction,W. K. Do; M. Kennedy
+10.1109/ICRA46639.2022.9811670,ICRA,2022,no_link,Online Non-linear Centroidal MPC for Humanoid Robot Locomotion with Step Adjustment,G. Romualdi; S. Dafarra; G. L'Erario; I. Sorrentino; S. Traversaro; D. Pucci
+10.1109/ICRA46639.2022.9812386,ICRA,2022,no_link,Graph-based Multi-sensor Fusion for Consistent Localization of Autonomous Construction Robots,J. Nubert; S. Khattak; M. Hutter
+10.1109/ICRA46639.2022.9811651,ICRA,2022,no_link,Real2Sim2Real: Self-Supervised Learning of Physical Single-Step Dynamic Actions for Planar Robot Casting,V. Lim; H. Huang; L. Y. Chen; J. Wang; J. Ichnowski; D. Seita; M. Laskey; K. Goldberg
+10.1109/ICRA46639.2022.9811814,ICRA,2022,no_link,ST-RRT*: Asymptotically-Optimal Bidirectional Motion Planning through Space-Time,F. Grothe; V. N. Hartmann; A. Orthey; M. Toussaint
+10.1109/ICRA46639.2022.9811957,ICRA,2022,no_link,Real-Time Multi-Contact Model Predictive Control via ADMM,A. Aydinoglu; M. Posa
+10.1109/ICRA46639.2022.9811362,ICRA,2022,no_link,Tightly-coupled GNSS-aided Visual-Inertial Localization,W. Lee; P. Geneva; Y. Yang; G. Huang
+10.1109/ICRA46639.2022.9811896,ICRA,2022,no_link,KoopNet: Joint Learning of Koopman Bilinear Models and Function Dictionaries with Application to Quadrotor Trajectory Tracking,C. Folkestad; S. X. Wei; J. W. Burdick
+10.1109/ICRA46639.2022.9811796,ICRA,2022,no_link,Online Optimal Landing Control of the MIT Mini Cheetah,S. H. Jeon; S. Kim; D. Kim
+10.1109/ICRA46639.2022.9812015,ICRA,2022,no_link,Sim-to-Real Learning of Footstep-Constrained Bipedal Dynamic Walking,H. Duan; A. Malik; J. Dao; A. Saxena; K. Green; J. Siekmann; A. Fern; J. Hurst
+10.1109/ICRA46639.2022.9811800,ICRA,2022,no_link,Deep Reinforcement Learning for Next-Best-View Planning in Agricultural Applications,X. Zeng; T. Zaenker; M. Bennewitz
+10.1109/ICRA46639.2022.9812387,ICRA,2022,no_link,GOMP-FIT: Grasp-Optimized Motion Planning for Fast Inertial Transport,J. Ichnowski; Y. Avigal; Y. Liu; K. Goldberg
+10.1109/ICRA46639.2022.9812111,ICRA,2022,no_link,Human-Following and -guiding in Crowded Environments using Semantic Deep-Reinforcement-Learning for Mobile Service Robots,L. Kästner; B. Fatloun; Z. Shen; D. Gawrisch; J. Lambrecht
+10.1109/ICRA46639.2022.9811797,ICRA,2022,no_link,All-in-One: A DRL-based Control Switch Combining State-of-the-art Navigation Planners,L. KU+000E4stner; J. Cox; T. Buiyan; J. Lambrecht
+10.1109/ICRA46639.2022.9811776,ICRA,2022,no_link,Propagating State Uncertainty Through Trajectory Forecasting,B. Ivanovic; Y. Lin; S. Shrivastava; P. Chakravarty; M. Pavone
+10.1109/ICRA46639.2022.9811695,ICRA,2022,no_link,"High Definition, Inexpensive, Underwater Mapping",B. Joshi; M. Xanthidis; S. Rahman; I. Rekleitis
+10.1109/ICRA46639.2022.9811839,ICRA,2022,no_link,QuadRunner: A Transformable Quasi-Wheel Quadruped,A. Yeldan; A. Arora; G. S. Soh
+10.1109/ICRA46639.2022.9812417,ICRA,2022,no_link,ROS2SWARM - A ROS 2 Package for Swarm Robot Behaviors,T. K. Kaiser; M. J. Begemann; T. Plattenteich; L. Schilling; G. Schildbach; H. Hamann
+10.1109/ICRA46639.2022.9811810,ICRA,2022,no_link,Nonprehensile Object Transportation with a Legged Manipulator,V. Morlando; M. Selvaggio; F. Ruggiero
+10.1109/ICRA46639.2022.9812212,ICRA,2022,no_link,On the Feasibility of Learning Finger-gaiting In-hand Manipulation with Intrinsic Sensing,G. Khandate; M. Haas-Heger; M. Ciocarlie
+10.1109/ICRA46639.2022.9812065,ICRA,2022,no_link,An Adaptive PID Autotuner for Multicopters with Experimental Results,J. Spencer; J. Lee; J. A. Paredes; A. Goel; D. Bernstein
+10.1109/ICRA46639.2022.9812247,ICRA,2022,no_link,Bipedal Walking on Constrained Footholds: Momentum Regulation via Vertical COM Control,M. Dai; X. Xiong; A. Ames
+10.1109/ICRA46639.2022.9811662,ICRA,2022,no_link,Learning to Socially Navigate in Pedestrian-rich Environments with Interaction Capacity,Q. Qiu; S. Yao; J. Wang; J. Ma; G. Chen; J. Ji
+10.1109/ICRA46639.2022.9812254,ICRA,2022,no_link,HYPER: Learned Hybrid Trajectory Prediction via Factored Inference and Adaptive Sampling,X. Huang; G. Rosman; I. Gilitschenski; A. Jasour; S. G. McGill; J. J. Leonard; B. C. Williams
+10.1109/ICRA46639.2022.9812297,ICRA,2022,no_link,Learning Spatiotemporal Occupancy Grid Maps for Lifelong Navigation in Dynamic Scenes,H. Thomas; M. G. de Saint Aurin; J. Zhang; T. D. Barfoot
+10.1109/ICRA46639.2022.9811770,ICRA,2022,no_link,Robot Skill Adaptation via Soft Actor-Critic Gaussian Mixture Models,I. Nematollahi; E. Rosete-Beas; A. Röfer; T. Welschehold; A. Valada; W. Burgard
+10.1109/ICRA46639.2022.9811820,ICRA,2022,no_link,Deliberation in autonomous robotic surgery: a framework for handling anatomical uncertainty,E. Tagliabue; D. Meli; D. Dall'Alba; P. Fiorini
+10.1109/ICRA46639.2022.9811892,ICRA,2022,no_link,Exploration with Global Consistency Using Real-Time Re-integration and Active Loop Closure,Y. Zhang; B. Zhou; L. Wang; S. Shen
+10.1109/ICRA46639.2022.9812309,ICRA,2022,no_link,Autonomous Vehicle Parking in Dynamic Environments: An Integrated System with Prediction and Motion Planning,J. Leu; Y. Wang; M. Tomizuka; S. Di Cairano
+10.1109/ICRA46639.2022.9811919,ICRA,2022,no_link,AstroLoc: An Efficient and Robust Localizer for a Free-flying Robot,R. Soussan; V. Kumar; B. Coltin; T. Smith
+10.1109/ICRA46639.2022.9811633,ICRA,2022,no_link,Distributed Three Dimensional Flocking of Autonomous Drones,D. Albani; T. Manoni; M. Saska; E. Ferrante
+10.1109/ICRA46639.2022.9812165,ICRA,2022,no_link,Implicit Kinematic Policies: Unifying Joint and Cartesian Action Spaces in End-to-End Robot Learning,A. Ganapathi; P. Florence; J. Varley; K. Burns; K. Goldberg; A. Zeng
+10.1109/ICRA46639.2022.9811701,ICRA,2022,no_link,ROZZ: Property-based Fuzzing for Robotic Programs in ROS,K. -T. Xie; J. -J. Bai; Y. -H. Zou; Y. -P. Wang
+10.1109/ICRA46639.2022.9811736,ICRA,2022,no_link,Learning to Pick by Digging: Data-Driven Dig-Grasping for Bin Picking from Clutter,C. Zhao; Z. Tong; J. Rojas; J. Seo
+10.1109/ICRA46639.2022.9811833,ICRA,2022,no_link,An in-depth experimental study of sensor usage and visual reasoning of robots navigating in real environments,A. Sadek; G. Bono; B. Chidlovskii; C. Wolf
+10.1109/ICRA46639.2022.9811981,ICRA,2022,no_link,RMS-FlowNet: Efficient and Robust Multi-Scale Scene Flow Estimation for Large-Scale Point Clouds,R. Battrawy; R. Schuster; M. N. Mahani; D. Stricker
+10.1109/ICRA46639.2022.9811685,ICRA,2022,no_link,Learn to Grasp with Less Supervision: A Data-Efficient Maximum Likelihood Grasp Sampling Loss,X. Zhu; Y. Zhou; Y. Fan; L. Sun; J. Chen; M. Tomizuka
+10.1109/ICRA46639.2022.9812440,ICRA,2022,no_link,Online Object Model Reconstruction and Reuse for Lifelong Improvement of Robot Manipulation,S. Lu; R. Wang; Y. Miao; C. Mitash; K. Bekris
+10.1109/ICRA46639.2022.9812298,ICRA,2022,no_link,Let's Collaborate: Regret-based Reactive Synthesis for Robotic Manipulation,K. Muvvala; P. Amorese; M. Lahijanian
+10.1109/ICRA46639.2022.9812170,ICRA,2022,no_link,Discovering Synergies for Robot Manipulation with Multi-Task Reinforcement Learning,Z. He; M. Ciocarlie
+10.1109/ICRA46639.2022.9812002,ICRA,2022,no_link,Printable Origami Bistable Structures for Foldable Jumpers,T. D. Ta; Z. Chang; K. Narumi; T. Umedachi; Y. Kawahara
+10.1109/ICRA46639.2022.9811941,ICRA,2022,no_link,Coverage Path Planning in Large-scale Multi-floor Urban Environments with Applications to Autonomous Road Sweeping,D. Engelsons; M. Tiger; F. Heintz
+10.1109/ICRA46639.2022.9812278,ICRA,2022,no_link,A Force-Sensitive Grasping Controller Using Tactile Gripper Fingers and an Industrial Position-Controlled Robot,V. Gabler; G. Huber; D. Wollherr
+10.1109/ICRA46639.2022.9811932,ICRA,2022,no_link,Adaptive Semi-Supervised Intent Inferral to Control a Powered Hand Orthosis for Stroke,J. Xu; C. Meeker; A. Chen; L. Winterbottom; M. Fraser; S. Park; L. M. Weber; M. Miya; D. Nilsen; J. Stein; M. Ciocarlie
+10.1109/ICRA46639.2022.9812366,ICRA,2022,no_link,Robust and Accurate Multi-Agent SLAM with Efficient Communication for Smart Mobiles,J. Liu; K. Chen; R. Liu; Y. Yang; Z. Wang; J. Zhang
+10.1109/ICRA46639.2022.9811914,ICRA,2022,no_link,Fast Point Clouds Upsampling with Uncertainty Quantification for Autonomous Vehicles,Y. Jung; S. -W. Seo; S. -W. Kim
+10.1109/ICRA46639.2022.9811855,ICRA,2022,no_link,LTSR: Long-term Semantic Relocalization based on HD Map for Autonomous Vehicles,H. Wang; C. Xue; Y. Tang; W. Li; F. Wen; H. Zhang
+10.1109/ICRA46639.2022.9811852,ICRA,2022,no_link,Driving Swarm: A Swarm Robotics Framework for Intelligent Navigation in a Self-organized World,S. Mai; N. Traichel; S. Mostaghim
+10.1109/ICRA46639.2022.9812339,ICRA,2022,no_link,Multi-view object pose distribution tracking for pre-grasp planning on mobile robots,L. Naik; T. M. Iversen; A. Kramberger; J. Wilm; N. Krüger
+10.1109/ICRA46639.2022.9811944,ICRA,2022,no_link,Learning Stable Dynamical Systems for Visual Servoing,A. Paolillo; M. Saveriano
+10.1109/ICRA46639.2022.9811775,ICRA,2022,no_link,Optimal Design and Control of an Aerial Manipulator with Elastic Suspension Using Unidirectional Thrusters,M. A. Perozo; J. Dussine; A. Yiğit; L. Cuvillon; S. Durand; J. Gangloff
+10.1109/ICRA46639.2022.9811639,ICRA,2022,no_link,SelfTune: Metrically Scaled Monocular Depth Estimation through Self-Supervised Learning,J. Choi; D. Jung; Y. Lee; D. Kim; D. Manocha; D. Lee
+10.1109/ICRA46639.2022.9812106,ICRA,2022,no_link,Abnormal Occupancy Grid Map Recognition using Attention Network,F. Deng; H. Feng; M. Liang; Q. Feng; N. Yi; Y. Yang; Y. Gao; J. Chen; T. L. Lam
+10.1109/ICRA46639.2022.9812149,ICRA,2022,no_link,Evolved neuromorphic radar-based altitude controller for an autonomous open-source blimp,M. González-Álvarez; J. Dupeyroux; F. Corradi; G. C. H. E. De Croon
+10.1109/ICRA46639.2022.9812340,ICRA,2022,no_link,Single User WiFi Structure from Motion in the Wild,Y. Qian; H. Yan; S. Herath; P. Kim; Y. Furukawa
+10.1109/ICRA46639.2022.9812213,ICRA,2022,no_link,Intrinsically Motivated Self-supervised Learning in Reinforcement Learning,Y. Zhao; C. Du; H. Zhao; T. Li
+10.1109/ICRA46639.2022.9812248,ICRA,2022,no_link,"OpenSceneVLAD: Appearance Invariant, Open Set Scene Classification",W. H. B. Smith; M. Milford; K. D. McDonald-Maier; S. Ehsan; R. B. Fisher
+10.1109/ICRA46639.2022.9812089,ICRA,2022,no_link,Dynamic Mirror Descent based Model Predictive Control for Accelerating Robot Learning,U. A. Mishra; S. R. Samineni; P. Goel; C. Kunjeti; H. Lodha; A. Singh; A. Sagi; S. Bhatnagar; S. Kolathaya
+10.1109/ICRA46639.2022.9811725,ICRA,2022,no_link,Robot Learning Physical Object Properties from Human Visual Cues: A novel approach to infer the fullness level in containers,N. F. Duarte; M. Raković; J. Santos-Victor
+10.1109/ICRA46639.2022.9812355,ICRA,2022,no_link,Using Language to Generate State Abstractions for Long-Range Planning in Outdoor Environments,M. Berg; G. Konidaris; S. Tellex
+10.1109/ICRA46639.2022.9812265,ICRA,2022,no_link,Roboethics as a Design Challenge: Lessons Learned from the Roboethics to Design and Development Competition,J. Rhim; C. Lin; A. Werner; B. DeHart; V. Qiang; S. Rismani; A. Moon
+10.1109/ICRA46639.2022.9811663,ICRA,2022,no_link,Seeking Visual Discomfort: Curiosity-driven Representations for Reinforcement Learning,E. Aljalbout; M. Ulmer; R. Triebel
+10.1109/ICRA46639.2022.9812202,ICRA,2022,no_link,Sequential Joint Shape and Pose Estimation of Vehicles with Application to Automatic Amodal Segmentation Labeling,J. Monica; W. -L. Chao; M. Campbell
+10.1109/ICRA46639.2022.9812206,ICRA,2022,no_link,Improved Soft Duplicate Detection in Search-Based Motion Planning,N. Maray; A. Vemula; M. Likhachev
+10.1109/ICRA46639.2022.9812358,ICRA,2022,no_link,Prediction of Depth Camera Missing Measurements Using Deep Learning for Next Best View Planning,R. Monica; J. Aleotti
+10.1109/ICRA46639.2022.9812439,ICRA,2022,no_link,Message Passing Framework for Vision Prediction Stability in Human Robot Interaction,Y. Jang; Y. Demiris
+10.1109/ICRA46639.2022.9812104,ICRA,2022,no_link,RTGNN: A Novel Approach to Model Stochastic Traffic Dynamics,K. Sun; S. Chaves; P. Martin; V. Kumar
+10.1109/ICRA46639.2022.9811951,ICRA,2022,no_link,Sampling Over Riemannian Manifolds Using Kernel Herding,S. Adhikary; B. Boots
+10.1109/ICRA46639.2022.9812064,ICRA,2022,no_link,Dilated Continuous Random Field for Semantic Segmentation,X. Mo; X. Chen; C. Zhong; R. Li; K. Li; U. Sajid

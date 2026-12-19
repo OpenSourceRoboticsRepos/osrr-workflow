@@ -1,0 +1,66 @@
+venue,year,xplore,doi,title,save_as
+ICRA,2025,https://ieeexplore.ieee.org/document/11128164,10.1109/ICRA55743.2025.11128164,A New Stereo Fisheye Event Camera for Fast Drone Detection and Tracking,11128164.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11127741,10.1109/ICRA55743.2025.11127741,A Robust Deep Reinforcement Learning Framework for Image-Based Autonomous Guidewire Navigation,11127741.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11127301,10.1109/ICRA55743.2025.11127301,CapBot: Enabling Battery-Free Swarm Robotics,11127301.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128494,10.1109/ICRA55743.2025.11128494,Design and Implementation of a Snake Robot for Cranial Surgery,11128494.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128572,10.1109/ICRA55743.2025.11128572,AERAS: Adaptive Experience Replay with Attention-Based Sequence Embedding for Improved Multi-Agent Reinforcement Learning,11128572.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128104,10.1109/ICRA55743.2025.11128104,3D Dense Captioning via Prototypical Momentum Distillation,11128104.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128697,10.1109/ICRA55743.2025.11128697,Digiforests: a Longitudinal Lidar Dataset for Forestry Robotics,11128697.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128481,10.1109/ICRA55743.2025.11128481,Designing Experimental Setup Emulating Log-Loader Manipulator and Implementing Anti-Sway Trajectory Planner,11128481.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11127558,10.1109/ICRA55743.2025.11127558,Comparison of Three Interface Approaches for Gaze Control of Assistive Robots for Individuals with Tetraplegia,11127558.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11127986,10.1109/ICRA55743.2025.11127986,Towards Safe and Energy-Efficient Real-Time Motion Planning in Windy Urban Environments,11127986.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128357,10.1109/ICRA55743.2025.11128357,A Quantum Annealing Approach to Target Tracking,11128357.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128695,10.1109/ICRA55743.2025.11128695,Realizing Emergent Collective Behaviors Through Robotic Swarmalators,11128695.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128482,10.1109/ICRA55743.2025.11128482,MAC-VO: Metrics-Aware Covariance for Learning-Based Stereo Visual Odometry mac-vo.github.io,11128482.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128134,10.1109/ICRA55743.2025.11128134,Deep Learning Based Topography Aware Gas Source Localization with Mobile Robot,11128134.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11127832,10.1109/ICRA55743.2025.11127832,Here's your PDDL Problem File! On Using VLMs for Generating Symbolic PDDL Problem Files,11127832.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128039,10.1109/ICRA55743.2025.11128039,Enhancing AR-to-Robot Registration Accuracy: A Comparative Study of Marker Detection Algorithms and Registration Parameters,11128039.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128137,10.1109/ICRA55743.2025.11128137,MJPR: Multi-Modal Joint Predictive Representation in Deep Reinforcement Learning,11128137.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128680,10.1109/ICRA55743.2025.11128680,Optimal Torque Distribution via Dynamic Adaptation for Quadrupedal Locomotion on Slippery Terrains,11128680.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128348,10.1109/ICRA55743.2025.11128348,RelAIBotiX: Reliability Assessment for AI-Controlled Robotic Systems,11128348.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11127367,10.1109/ICRA55743.2025.11127367,“Oh! It's Fun Chatting with You!” a Humor-Aware Social Robot Chat Framework,11127367.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128606,10.1109/ICRA55743.2025.11128606,Dynamic Compact Consensus Tracking for Aerial Robots,11128606.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128431,10.1109/ICRA55743.2025.11128431,Learning Direct Solution in Moving Horizon Estimation with Deep Learning Methods,11128431.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11127753,10.1109/ICRA55743.2025.11127753,Capacitated Agriculture Fleet Vehicle Routing with Implements and Limited Autonomy: A Model and a Two-Phase Solution Approach,11127753.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11127451,10.1109/ICRA55743.2025.11127451,Routing Manipulation of Deformable Linear Object Using Reinforcement Learning and Diffusion Policy,11127451.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128313,10.1109/ICRA55743.2025.11128313,Multi-Nonholonomic Robot Object Transportation with Obstacle Crossing Using a Deformable Sheet,11128313.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128522,10.1109/ICRA55743.2025.11128522,Multi-Task Invariant Representation Imitation Learning for Autonomous Driving,11128522.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11127447,10.1109/ICRA55743.2025.11127447,Real-World Automated Vehicle Longitudinal Stability Analysis: Controller Design and Field Test,11127447.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128060,10.1109/ICRA55743.2025.11128060,An Omnidirectional Non-Tethered Aerial Prototype with Fixed Uni-Directional Thrusters,11128060.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128203,10.1109/ICRA55743.2025.11128203,Physical Simulation with Force Feedback Aids Robot Factors Design,11128203.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11127374,10.1109/ICRA55743.2025.11127374,Unified Adaptive and Cooperative Planning Using Multi-Task Coregionalized Gaussian Processes,11127374.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128287,10.1109/ICRA55743.2025.11128287,OMASTAR Optimal Magnetic Actuation System Arrangement,11128287.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11127746,10.1109/ICRA55743.2025.11127746,Optimizing Complex Control Systems with Differentiable Simulators: A Hybrid Approach to Reinforcement Learning and Trajectory Planning,11127746.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128244,10.1109/ICRA55743.2025.11128244,Tri-AutoAug: Single Domain Generalization for Bird's-Eye-View 3D Object Detection Through Pixel-2D-3D Features,11128244.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11127742,10.1109/ICRA55743.2025.11127742,Uncertainty-Aware Deep Reinforcement Learning with Calibrated Quantile Regression and Evidential Learning,11127742.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11127392,10.1109/ICRA55743.2025.11127392,Self-Reflective Perceptual Adaptation for Robust Ground Navigation in Unstructured Off-Road Environments,11127392.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128219,10.1109/ICRA55743.2025.11128219,Distributed Loitering Synchronization with Fixed-Wing UAVs,11128219.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128822,10.1109/ICRA55743.2025.11128822,Drive with the Flow,11128822.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11127441,10.1109/ICRA55743.2025.11127441,Deliberative Control-Aware Motion Planning for Kinematic-Constrained UAVs in a Dynamic Environment,11127441.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128421,10.1109/ICRA55743.2025.11128421,Multi-Heuristic Robotic Bin Packing of Regular and Irregular Objects,11128421.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11127406,10.1109/ICRA55743.2025.11127406,Trustworthy Robot Behavior Tree Generation Based on Multi-Source Heterogeneous Knowledge Graph,11127406.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128343,10.1109/ICRA55743.2025.11128343,Large Language Model Based Autonomous Task Planning for Abstract Commands,11128343.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11127698,10.1109/ICRA55743.2025.11127698,Would You Trust Me Now? A Study on Trust Repair Strategies in Human-Robot Collaboration,11127698.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11127674,10.1109/ICRA55743.2025.11127674,A Novel Computational Framework of Robot Trust for Human-Robot Teams,11127674.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128506,10.1109/ICRA55743.2025.11128506,Multi-View Stereo with Geometric Encoding for Dense Scene Reconstruction,11128506.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128799,10.1109/ICRA55743.2025.11128799,Online Waypoint Recognition of Controlled Agents in Uncertain Environments,11128799.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128653,10.1109/ICRA55743.2025.11128653,How About Them Apples: 3D Pose and Cluster Estimation of Apple Fruitlets in a Commercial Orchard,11128653.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128780,10.1109/ICRA55743.2025.11128780,This&That: Language-Gesture Controlled Video Generation for Robot Planning,11128780.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11127623,10.1109/ICRA55743.2025.11127623,Efficient Second-Order Cone Programming for the Close Enough Traveling Salesman Problem,11127623.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128415,10.1109/ICRA55743.2025.11128415,Decoupled Training Neural Solver for Dynamic Traveling Salesman Problem,11128415.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128479,10.1109/ICRA55743.2025.11128479,Multi-Drone-Truck Collaborative Delivery with En Route Operations: A Hierarchical MARL-Based Approach,11128479.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11127515,10.1109/ICRA55743.2025.11127515,Whole-Body Model Predictive Control for Mobile Manipulation With Task Priority Transition,11127515.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128432,10.1109/ICRA55743.2025.11128432,Enhancing 3D Scene Graphs with Real-Time Room Classification,11128432.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128010,10.1109/ICRA55743.2025.11128010,Affordance-Based Explanations of Robot Navigation,11128010.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11127782,10.1109/ICRA55743.2025.11127782,Explainable Reinforcement Learning via Dynamic Mixture Policies,11127782.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11127372,10.1109/ICRA55743.2025.11127372,Task-Aware Semantic Map: Autonomous Robot Task Assignment Beyond Commands,11127372.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128631,10.1109/ICRA55743.2025.11128631,"M3DSS: A Multi-Platform, Multi-Sensor, and Multi-Scenario Dataset for SLAM System",11128631.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128649,10.1109/ICRA55743.2025.11128649,High-Precision Object Pose Estimation Using Visual-Tactile Information for Dynamic Interactions in Robotic Grasping,11128649.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128081,10.1109/ICRA55743.2025.11128081,Gradient-Based Adversarial Attacks on Deep LiDAR Odometry,11128081.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11127462,10.1109/ICRA55743.2025.11127462,Bio-Inspired Soft Magnetic Swimming Robot for Flexible Motions,11127462.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128163,10.1109/ICRA55743.2025.11128163,Effective Heterogeneous Point Cloud-Based Place Recognition and Relative Localization for Ground and Aerial Vehicles,11128163.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128567,10.1109/ICRA55743.2025.11128567,"The qPCRBot: Combining Automated Data Handling, Standardization, and Robotic Labware Transport for Better qPCR Measurements",11128567.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128578,10.1109/ICRA55743.2025.11128578,The Experiment Orchestration System (EOS): Comprehensive Foundation for Laboratory Automation,11128578.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128634,10.1109/ICRA55743.2025.11128634,RINA: Rapid Introspective Neural Adaptation for Out-of-Distribution Payload Configurations on Quadruped Robots,11128634.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11128280,10.1109/ICRA55743.2025.11128280,Self-Supervised Learning of Reconstructing Deformable Linear Objects Under Single-Frame Occluded View,11128280.pdf
+ICRA,2025,https://ieeexplore.ieee.org/document/11127490,10.1109/ICRA55743.2025.11127490,Investigating Security Threats in Multi-Tenant ROS 2 Systems,11127490.pdf

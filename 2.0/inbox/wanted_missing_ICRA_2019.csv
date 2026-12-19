@@ -1,0 +1,57 @@
+venue,year,xplore,doi,title,save_as
+ICRA,2019,https://ieeexplore.ieee.org/document/8794207,10.1109/ICRA.2019.8794207,Trajectory-based Probabilistic Policy Gradient for Learning Locomotion Behaviors,8794207.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794462,10.1109/ICRA.2019.8794462,RESLAM: A real-time robust edge-based SLAM system,8794462.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794071,10.1109/ICRA.2019.8794071,optimization-Based Human-in-the-Loop Manipulation Using Joint Space Polytopes,8794071.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794237,10.1109/ICRA.2019.8794237,Learning Wheel Odometry and IMU Errors for Localization,8794237.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794061,10.1109/ICRA.2019.8794061,Active Damping of Parallel Robots Driven by Flexible Cables Using Cold-Gas Thrusters,8794061.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793764,10.1109/ICRA.2019.8793764,Rorg: Service Robot Software Management with Linux Containers,8793764.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793875,10.1109/ICRA.2019.8793875,Julia for robotics: simulation and real-time control in a high-level programming language,8793875.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793569,10.1109/ICRA.2019.8793569,Real-Time Minimum Snap Trajectory Generation for Quadcopters: Algorithm Speed-up Through Machine Learning,8793569.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793647,10.1109/ICRA.2019.8793647,Efficient Kinodynamic Multi-Robot Replanning in Known Workspaces,8793647.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793854,10.1109/ICRA.2019.8793854,MH-iSAM2: Multi-hypothesis iSAM using Bayes Tree and Hypo-tree,8793854.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794006,10.1109/ICRA.2019.8794006,Closed-loop MPC with Dense Visual SLAM - Stability through Reactive Stepping,8794006.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794283,10.1109/ICRA.2019.8794283,A cane-based low cost sensor to implement attention mechanisms in telecare robots,8794283.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793635,10.1109/ICRA.2019.8793635,A Generic Optimization Based Cartesian Controller for Robotic Mobile Manipulation,8793635.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793555,10.1109/ICRA.2019.8793555,Robust Area Coverage with Connectivity Maintenance,8793555.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794244,10.1109/ICRA.2019.8794244,Multimodal Semantic SLAM with Probabilistic Data Association,8794244.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793737,10.1109/ICRA.2019.8793737,ATLAS FaST: Fast and Simple Scheduled TDOA for Reliable Ultra-Wideband Localization,8793737.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793558,10.1109/ICRA.2019.8793558,GPS-Denied UAV Localization using Pre-existing Satellite Imagery,8793558.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794161,10.1109/ICRA.2019.8794161,Depth Completion with Deep Geometry and Context Guidance,8794161.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793522,10.1109/ICRA.2019.8793522,Online Plan Repair in Multi-robot Coordination with Disturbances,8793522.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793617,10.1109/ICRA.2019.8793617,STAMPEDE: A Discrete-Optimization Method for Solving Pathwise-Inverse Kinematics,8793617.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793836,10.1109/ICRA.2019.8793836,A Linear-Complexity EKF for Visual-Inertial Navigation with Loop Closures,8793836.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793928,10.1109/ICRA.2019.8793928,Visual-Odometric Localization and Mapping for Ground Vehicles Using SE(2)-XYZ Constraints,8793928.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793883,10.1109/ICRA.2019.8793883,Generative Deformation: Procedural Perforation for Elastic Structures,8793883.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793976,10.1109/ICRA.2019.8793976,Robotics Education and Research at Scale: A Remotely Accessible Robotics Development Platform,8793976.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793641,10.1109/ICRA.2019.8793641,Semantic mapping extension for OpenStreetMap applied to indoor robot navigation,8793641.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793967,10.1109/ICRA.2019.8793967,Towards Effective Tactile Identification of Textures using a Hybrid Touch Approach,8793967.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794087,10.1109/ICRA.2019.8794087,"Soft tactile sensing: retrieving force, torque and contact point information from deformable surfaces",8794087.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793770,10.1109/ICRA.2019.8793770,Designing a Personality-Driven Robot for a Human-Robot Interaction Scenario,8793770.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793474,10.1109/ICRA.2019.8793474,A Framework for Self-Training Perceptual Agents in Simulated Photorealistic Environments,8793474.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793800,10.1109/ICRA.2019.8793800,"Analysis of 3D Position Control for a Multi-Agent System of Self-Propelled Agents Steered by a Shared, Global Control Input",8793800.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793722,10.1109/ICRA.2019.8793722,Salty-A Domain Specific Language for GR(1) Specifications and Designs,8793722.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793923,10.1109/ICRA.2019.8793923,Enhancing V-SLAM Keyframe Selection with an Efficient ConvNet for Semantic Analysis,8793923.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794133,10.1109/ICRA.2019.8794133,Real-time Model Based Path Planning for Wheeled Vehicles,8794133.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793557,10.1109/ICRA.2019.8793557,What lies in the shadows? Safe and computation-aware motion planning for autonomous vehicles using intent-aware dynamic shadow regions,8793557.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794148,10.1109/ICRA.2019.8794148,Open-Loop Collective Assembly Using a Light Field to Power and Control a Phototaxic Mini-Robot Swarm,8794148.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794404,10.1109/ICRA.2019.8794404,Plug-and-Play: Improve Depth Prediction via Sparse Data Propagation,8794404.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793933,10.1109/ICRA.2019.8793933,Non-Parametric Informed Exploration for Sampling-Based Motion Planning,8793933.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793680,10.1109/ICRA.2019.8793680,Beyond Point Clouds: Fisher Information Field for Active Visual Localization,8793680.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794429,10.1109/ICRA.2019.8794429,IN2LAMA: INertial Lidar Localisation And MApping,8794429.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794234,10.1109/ICRA.2019.8794234,A Simple Adaptive Tracker with Reminiscences,8794234.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794413,10.1109/ICRA.2019.8794413,Visual Localization at Intersections with Digital Maps,8794413.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794088,10.1109/ICRA.2019.8794088,An Integrated Approach to Navigation and Control in Micro Underwater Robotics using Radio-Frequency Localization,8794088.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793857,10.1109/ICRA.2019.8793857,Robust low-overlap 3-D point cloud registration for outlier rejection,8793857.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794315,10.1109/ICRA.2019.8794315,Depth Generation Network: Estimating Real World Depth from Stereo and Depth Images,8794315.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794448,10.1109/ICRA.2019.8794448,"Multi-Task Template Matching for Object Detection, Segmentation and Pose Estimation Using Depth Images",8794448.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793714,10.1109/ICRA.2019.8793714,Robust attitude estimation using an adaptive unscented Kalman filter,8793714.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794095,10.1109/ICRA.2019.8794095,Deep Multi-Sensory Object Category Recognition Using Interactive Behavioral Exploration,8794095.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794336,10.1109/ICRA.2019.8794336,Wormhole Learning,8794336.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794272,10.1109/ICRA.2019.8794272,UWStereoNet: Unsupervised Learning for Depth Estimation and Color Correction of Underwater Stereo Imagery,8794272.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794166,10.1109/ICRA.2019.8794166,Sound-Indicated Visual Object Detection for Robotic Exploration,8794166.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794235,10.1109/ICRA.2019.8794235,Pavilion: Bridging Photo-Realism and Robotics,8794235.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793793,10.1109/ICRA.2019.8793793,Benchmarking Resilience of Artificial Hands,8793793.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8793955,10.1109/ICRA.2019.8793955,Trajectory Planning for a Tractor with Multiple Trailers in Extremely Narrow Environments: A Unified Approach,8793955.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794410,10.1109/ICRA.2019.8794410,Multimodal Spatio-Temporal Information in End-to-End Networks for Automotive Steering Prediction,8794410.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794240,10.1109/ICRA.2019.8794240,Comparing Physical and Simulated Performance of a Deterministic and a Bio-inspired Stochastic Foraging Strategy for Robot Swarms,8794240.pdf
+ICRA,2019,https://ieeexplore.ieee.org/document/8794341,10.1109/ICRA.2019.8794341,IceVisionSet: lossless video dataset collected on Russian winter roads with traffic sign annotations,8794341.pdf

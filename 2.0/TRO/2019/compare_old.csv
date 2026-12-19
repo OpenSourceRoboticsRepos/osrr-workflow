@@ -1,0 +1,12 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/TRO.2018.2871395,new only,Generalized Ray-Based Lattice Generation and Graph Representation of Wrench-Closure Workspace for Arbitrary Cable-Driven Robots,,,,ieee_pdf,https://github.com/darwinlau/CASPR,exists
+10.1109/TRO.2018.2876111,new only,Detection and Tracking of General Movable Objects in Large Three-Dimensional Maps,,,,ieee_pdf,https://github.com/nilsbore/rbpf_mtt,exists
+10.1109/TRO.2018.2876782,new only,Quadratic Programming for Multirobot and Task-Space Force Control,,,,ieee_pdf,https://github.com/jrl-umi3218/Tasks,exists
+10.1109/TRO.2019.2896401,new only,An SMT-Based Approach to Motion Planning for Multiple Robots With Complex Constraints,,,,pdf,https://github.com/fcimeson/cbTSP,exists
+10.1109/TRO.2019.2899783,"both, same repository",PL-SLAM: A Stereo SLAM System Through the Combination of Points and Line Segments,available,pdf,https://github.com/rubengooj/pl-slam,arxiv_pdf,https://github.com/rubengooj/pl-slam,exists
+10.1109/TRO.2019.2906558,new only,Optimizing the Execution of Dynamic Robot Movements With Learning Control,,,,ieee_pdf,https://gitlab.tuebingen.mpg.de/okoc/learning-control,exists
+10.1109/TRO.2019.2909168,new only,CubeSLAM: Monocular 3-D Object SLAM,,,,arxiv_pdf,https://github.com/shichaoy/cube_slam,exists
+10.1109/TRO.2019.2914350,new only,Human-Humanoid Collaborative Carrying,,,,pdf,https://github.com/bip-team/humoto-module-wpg03-collaboration,exists
+10.1109/TRO.2019.2915140,new only,StructVIO: Visual-Inertial Odometry With Structural Regularity of Man-Made Environments,,,,arxiv_pdf,https://github.com/danping/structvio,exists
+10.1109/TRO.2019.2922493,new only,Distributed Learning of Decentralized Control Policies for Articulated Mobile Robots,,,,arxiv_pdf,https://github.com/gsartoretti/Deep-SEA-Snake,exists
+10.1109/TRO.2019.2926390,new only,An Efficient B-Spline-Based Kinodynamic Replanning Framework for Quadrotors,,,,arxiv_pdf,https://github.com/WenchaoDing/kinodynamic_replanning,exists

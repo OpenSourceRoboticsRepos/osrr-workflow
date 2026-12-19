@@ -1,0 +1,42 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/TRO.2021.3078287,"both, same repository",Robust Odometry and Mapping for Multi-LiDAR Systems With Online Extrinsic Calibration,available,website,https://github.com/gogojjh/M-LOAM,abstract,https://github.com/gogojjh/M-LOAM,exists
+10.1109/TRO.2021.3080235,new only,MADER: Trajectory Planner in Multiagent and Dynamic Environments,,,,ieee_pdf,https://github.com/mit-acl/mader,exists
+10.1109/TRO.2021.3087314,new only,Flow: A Modular Learning Framework for Mixed Autonomy Traffic,,,,arxiv_pdf,https://github.com/flow-project/flow,exists
+10.1109/TRO.2021.3087317,new only,Ergodic Exploration Using Tensor Train: Applications in Insertion Tasks,,,,arxiv_pdf_website,https://github.com/SuhanNShetty/Ergodic_Exploration_using_Tensor_Train,exists
+10.1109/TRO.2021.3091275,new only,An Agile Samara-Inspired Single-Actuator Aerial Robot Capable of Autorotation and Diving,,,,ieee_pdf,https://github.com/shanekhw/dSAW,exists
+10.1109/TRO.2021.3094159,new only,A Topological Approach to Gait Generation for Biped Robots,,,,arxiv_fulltext_auto,https://github.com/nr-codes/BipedalGaitGeneration,exists
+10.1109/TRO.2021.3100142,new only,FASTER: Fast and Safe Trajectory Planner for Navigation in Unknown Environments,,,,arxiv_pdf,https://github.com/mit-acl/faster,exists
+10.1109/TRO.2021.3100156,new only,Associating Uncertainty to Extended Poses for on Lie Group IMU Preintegration With Rotating Earth,,,,arxiv_pdf,https://github.com/mbrossar/SE2-3-,exists
+10.1109/TRO.2021.3104238,new only,Physics-Based Modeling of Twisted-and-Coiled Actuators Using Cosserat Rod Theory,,,,ieee_pdf,https://github.com/jiefengsun/TCA-TRO,exists
+10.1109/TRO.2021.3104965,new only,Resilient and Consistent Multirobot Cooperative Localization With Covariance Intersection,,,,arxiv_pdf,https://github.com/tsangkai/multirobot_localization,exists
+10.1109/TRO.2021.3106832,new only,From Adaptive Locomotion to Predictive Action Selection – Cognitive Control for a Six-Legged Walker,,,,pdf,https://github.com/malteschilling/cognitiveWalker,exists
+10.1109/TRO.2021.3116424,"both, same repository",Scan Context++: Structural Place Recognition Robust to Rotation and Lateral Variations in Urban Environments,available,pdf,https://github.com/gisbi-kim/scancontext,arxiv_pdf,https://github.com/gisbi-kim/scancontext,exists
+10.1109/TRO.2021.3118284,"both, same repository",Active Exploitation of Redundancies in Reconfigurable Multirobot Systems,available,abstract,https://github.com/rock-knowledge-reasoning/knowledge-reasoning-moreorg,abstract,https://github.com/rock-knowledge-reasoning/knowledge-reasoning-moreorg,exists
+10.1109/TRO.2021.3120036,new only,Graph-Based Thermal–Inertial SLAM With Probabilistic Neural Networks,,,,ieee_pdf,https://github.com/risqiutama/ti-slam,exists
+10.1109/TRO.2021.3120931,new only,Stabilization of Complementarity Systems via Contact-Aware Controllers,,,,arxiv_pdf,https://github.com/AlpAydinoglu/cdesign,exists
+10.1109/TRO.2021.3123841,new only,Riemannian Optimization for Distance-Geometric Inverse Kinematics,,,,arxiv_pdf,https://github.com/utiasSTARS/GraphIK,exists
+10.1109/TRO.2021.3125863,"both, same repository",Handling Concurrency in Behavior Trees,available,pdf,https://github.com/miccol/TRO2021-code,pdf,https://github.com/miccol/TRO2021-code,exists
+10.1109/TRO.2021.3129972,new only,Unsupervised Online Learning for Robotic Interestingness With Visual Memory,,,,arxiv_pdf,https://github.com/wang-chen/interestingness,exists
+10.1109/TRO.2021.3133730,new only,GVINS: Tightly Coupled GNSS–Visual–Inertial Fusion for Smooth and Consistent State Estimation,,,,ieee_pdf,https://github.com/HKUST-Aerial-Robotics/GVINS,exists
+10.1109/TRO.2021.3139964,new only,Photometric Visual-Inertial Navigation With Uncertainty-Aware Ensembles,,,,ieee_pdf,https://github.com/lastflowers/envio,exists
+10.1109/TRO.2021.3140147,new only,Rock-and-Walk Manipulation: Object Locomotion by Passive Rolling Dynamics and Periodic Active Control,,,,pdf,https://github.com/HKUST-RML/rockwalk,exists
+10.1109/TRO.2022.3141602,new only,Policy Search for Model Predictive Control With Application to Agile Drone Flight,,,,arxiv_pdf_website,https://github.com/uzh-rpg/high_mpc,exists
+10.1109/TRO.2022.3141876,"both, same repository",FAST-LIO2: Fast Direct LiDAR-Inertial Odometry,available,pdf,https://github.com/hku-mars/FAST_LIO,arxiv_pdf,https://github.com/hku-mars/FAST_LIO,exists
+10.1109/TRO.2022.3148908,new only,Binary Neural Networks for Memory-Efficient and Effective Visual Place Recognition in Changing Environments,,,,arxiv_pdf,https://github.com/bferrarini/FloppyNet_TRO,exists
+10.1109/TRO.2022.3153789,new only,DiffCo: Autodifferentiable Proxy Collision Detection With Multiclass Labels for Safety-Aware Trajectory Optimization,,,,ieee_pdf,https://github.com/ucsdarclab/diffco,exists
+10.1109/TRO.2022.3155880,new only,"Quadratic Pose Estimation Problems: Globally Optimal Solutions, Solvability/Observability Analysis, and Uncertainty Description",,,,ieee_pdf,https://github.com/zarathustr/LibQPEP,exists
+10.1109/TRO.2022.3158227,new only,Risk-Aware Submodular Optimization for Multirobot Coordination,,,,ieee_pdf,https://github.com/raaslab/risk_averse_submodular_selection,exists
+10.1109/TRO.2022.3158548,new only,On Free Velocity Cones of Narrow Passages of High-DoF Kinematic Chains,,,,pdf,https://github.com/guanfengliu/closechain,exists
+10.1109/TRO.2022.3160022,new only,Geometrically Constrained Trajectory Optimization for Multicopters,,,,arxiv_fulltext_auto,https://github.com/ZJU-FAST-Lab/GCOPTER,exists
+10.1109/TRO.2022.3161765,new only,Distributed Attack-Robust Submodular Maximization for Multirobot Planning,,,,ieee_pdf,https://github.com/raaslab/distributed_resilient_target_tracking,exists
+10.1109/TRO.2022.3164331,"both, same repository","Learn Fast, Segment Well: Fast Object Segmentation Learning on the iCub Robot",available,abstract,https://github.com/hsp-iit/online-detection,abstract,https://github.com/hsp-iit/online-detection,exists
+10.1109/TRO.2022.3164789,new only,Avoiding Dense and Dynamic Obstacles in Enclosed Spaces: Application to Moving in Crowds,,,,arxiv_pdf,https://github.com/epfl-lasa/dynamic_obstacle_avoidance,exists
+10.1109/TRO.2022.3167455,"both, same repository",LiCaS3: A Simple LiDAR–Camera Self-Supervised Synchronization Method,promised,abstract,https://github.com/KleinYuan/LiCaS3,abstract,https://github.com/KleinYuan/LiCaS3,exists
+10.1109/TRO.2022.3170281,new only,Modeling and Control of Morphing Covers for the Adaptive Morphology of Humanoid Robots,,,,pdf,https://github.com/ami-iit/mystica,exists
+10.1109/TRO.2022.3174476,new only,Observability-Aware Intrinsic and Extrinsic Calibration of LiDAR-IMU Systems,,,,arxiv_fulltext_auto,https://github.com/APRIL-ZJU/OA-LICalib,exists
+10.1109/TRO.2022.3177950,new only,Autonomous Navigation in Unknown Environments With Sparse Bayesian Kernel-Based Occupancy Mapping,,,,arxiv_pdf_website,https://github.com/thaipduong/sbkm,exists
+10.1109/TRO.2022.3178296,new only,Byzantine Resilient Distributed Learning in Multirobot Systems,,,,ieee_pdf,https://github.com/JianiLi/resilient_distributed_learning_centerpoint,exists
+10.1109/TRO.2022.3180627,new only,A Generalized Framework for Concentric Tube Robot Design Using Gradient-Based Optimization,,,,ieee_pdf_website,https://github.com/UCSDMorimotoLab/CTRoptimization,exists
+10.1109/TRO.2022.3182503,new only,Omni-Swarm: A Decentralized Omnidirectional Visual–Inertial–UWB State Estimation System for Aerial Swarms,,,,ieee_pdf,https://github.com/HKUST-Aerial-Robotics/Omni-swarm,exists
+10.1109/TRO.2022.3184837,new only,Model-Based Policy Search Using Monte Carlo Gradient Estimation With Real Systems Application,,,,arxiv_metadata_website,https://github.com/merlresearch/MC-PILCO,exists
+10.1109/TRO.2022.3185831,new only,A Novel Radar Point Cloud Generation Method for Robot Environment Perception,,,,pdf,https://github.com/thucyw/RPDNet,exists

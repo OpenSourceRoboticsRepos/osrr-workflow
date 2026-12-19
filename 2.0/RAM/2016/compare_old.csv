@@ -1,0 +1,4 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/MRA.2016.2546700,new only,Learning by Teaching a Robot: The Case of Handwriting,,,,ieee_pdf,https://github.com/chili-epfl/cowriter_letter_learning,exists
+10.1109/MRA.2016.2546703,new only,"STORMLab for STEM Education: An Affordable Modular Robotic Kit for Integrated Science, Technology, Engineering, and Math Education",,,,pdf,https://github.com/SMACproject/SMAC-IRP,exists
+10.1109/MRA.2016.2548800,new only,Skinning a Robot: Design Methodologies for Large-Scale Robot Skin,,,,ieee_pdf,https://github.com/maclab/skin-toolbox,exists

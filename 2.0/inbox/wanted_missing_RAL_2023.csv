@@ -1,0 +1,67 @@
+venue,year,xplore,doi,title,save_as
+RAL,2023,https://ieeexplore.ieee.org/document/10274835,10.1109/LRA.2023.3323196,DORF: A Dynamic Object Removal Framework for Robust Static LiDAR Mapping in Urban Environments,10274835.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10286119,10.1109/LRA.2023.3324811,Dynamic Object Classification of Low-Resolution Point Clouds: An LSTM-Based Ensemble Learning Approach,10286119.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10290934,10.1109/LRA.2023.3326690,GRACE: Online Gesture Recognition for Autonomous Camera-Motion Enhancement in Robot-Assisted Surgery,10290934.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10305261,10.1109/LRA.2023.3329622,HybGrasp: A Hybrid Learning-to-Adapt Architecture for Efficient Robot Grasping,10305261.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10306272,10.1109/LRA.2023.3330054,Edge Devices Friendly Self-Supervised Monocular Depth Estimation via Knowledge Distillation,10306272.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10310093,10.1109/LRA.2023.3330664,VERGNet: Visual Enhancement Guided Robotic Grasp Detection Under Low-Light Condition,10310093.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10242359,10.1109/LRA.2023.3313027,Modeling of Muscle Wrapping Phenomenon: A Geometric Method Based on Tangency Constraints,10242359.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10246371,10.1109/LRA.2023.3313925,Implicit Point Function for LiDAR Super-Resolution in Autonomous Driving,10246371.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10239318,10.1109/LRA.2023.3312035,Robots That Can See: Leveraging Human Pose for Trajectory Prediction,10239318.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10252000,10.1109/LRA.2023.3316079,Enhanced Affine Formation Maneuver Control Using Historical Velocity Command (HVC),10252000.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10225273,10.1109/LRA.2023.3307005,MSC-RAD4R: ROS-Based Automotive Dataset With 4D Radar,10225273.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10258333,10.1109/LRA.2023.3318191,Workstation Suitability Maps: Generating Ergonomic Behaviors on a Population of Virtual Humans With Multi-Task Optimization,10258333.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10250905,10.1109/LRA.2023.3315205,Linear Four-Point LiDAR SLAM for Manhattan World Environments,10250905.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10225625,10.1109/LRA.2023.3307294,Concentric Tube-Inspired Magnetic Reconfiguration of Variable Stiffness Catheters for Needle Guidance,10225625.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10233103,10.1109/LRA.2023.3309575,Real-Time Multi-Modal Active Vision for Object Detection on UAVs Equipped With Limited Field of View LiDAR and Camera,10233103.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10234587,10.1109/LRA.2023.3310396,Toward AI-Enabled Commercial Telepresence Robots to Combine Home Care Needs and Affordability,10234587.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10238808,10.1109/LRA.2023.3311360,Snow Removal for LiDAR Point Clouds With Spatio-Temporal Conditional Random Fields,10238808.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10243138,10.1109/LRA.2023.3313052,Autonomous Navigation With Online Replanning and Recovery Behaviors for Wheeled-Legged Robots Using Behavior Trees,10243138.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10187696,10.1109/LRA.2023.3297061,Adaptive Tactile Force Control in a Parallel Gripper With Low Positioning Resolution,10187696.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10197452,10.1109/LRA.2023.3300251,A Safety-Performance Metric Enabling Computational Awareness in Autonomous Robots,10197452.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10207713,10.1109/LRA.2023.3301290,DRIO: Robust Radar-Inertial Odometry in Dynamic Environments,10207713.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10197569,10.1109/LRA.2023.3300277,Forward Neuromusculoskeletal Dynamics With Continuous Muscle Wrapping,10197569.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10207724,10.1109/LRA.2023.3301778,On the Study of Data Augmentation for Visual Place Recognition,10207724.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10149493,10.1109/LRA.2023.3285471,Measuring Object Rotation via Visuo-Tactile Segmentation of Grasping Region,10149493.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10146500,10.1109/LRA.2023.3284371,Aim-Aware Collision Monitoring: Discriminating Between Expected and Unexpected Post-Impact Behaviors,10146500.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10164266,10.1109/LRA.2023.3289770,Inverse Reinforcement Learning of Pedestrian–Robot Coordination,10164266.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10168166,10.1109/LRA.2023.3290526,Geo-Localization With Transformer-Based 2D-3D Match Network,10168166.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10172277,10.1109/LRA.2023.3291916,Development of a Four-Wheel Steering Scale Vehicle for Research and Education on Autonomous Vehicle Motion Control,10172277.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10168974,10.1109/LRA.2023.3291273,Seamless Reaction Strategy for Bipedal Locomotion Exploiting Real-Time Nonlinear Model Predictive Control,10168974.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10173571,10.1109/LRA.2023.3292623,Heterogeneous Deep Metric Learning for Ground and Aerial Point Cloud-Based Place Recognition,10173571.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10159421,10.1109/LRA.2023.3288761,Controllable Clothoid Path Generation for Autonomous Vehicles,10159421.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10172350,10.1109/LRA.2023.3291921,Moving Horizon Estimation of Human Kinematics and Muscle Forces,10172350.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10175386,10.1109/LRA.2023.3293309,Segmentation and Coverage Planning of Freeform Geometries for Robotic Surface Finishing,10175386.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10048538,10.1109/LRA.2023.3246384,A Backward Algorithm to Determine the Existence of Legal Firing Sequences in Ordinary Petri Nets,10048538.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10103621,10.1109/LRA.2023.3268016,A Framework for Simulation of Magnetic Soft Robots Using the Material Point Method,10103621.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10105979,10.1109/LRA.2023.3268598,Learning Behavior Trees From Planning Experts Using Decision Tree and Logic Factorization,10105979.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10106432,10.1109/LRA.2023.3269320,Road User Detection on Polarimetric Pre-CFAR Radar Data Level,10106432.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10109093,10.1109/LRA.2023.3270739,Map-Adaptive Multimodal Trajectory Prediction Using Hierarchical Graph Neural Networks,10109093.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10120930,10.1109/LRA.2023.3273514,Autonomous Navigation System in Pedestrian Scenarios Using a Dreamer-Based Motion Planner,10120930.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10120758,10.1109/LRA.2023.3273518,Deformable Linear Objects 3D Shape Estimation and Tracking From Multiple 2D Views,10120758.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10073617,10.1109/LRA.2023.3257708,Modified Bilateral Active Estimation Model: A Learning-Based Solution to the Time Delay Problem in Robotic Tele-Control,10073617.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10070885,10.1109/LRA.2023.3257680,Interaction Control for Tool Manipulation on Deformable Objects Using Tactile Feedback,10070885.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10080986,10.1109/LRA.2023.3261708,Synergistic Task and Motion Planning With Reinforcement Learning-Based Non-Prehensile Actions,10080986.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10087331,10.1109/LRA.2023.3263368,Learning Linear Temporal Properties for Autonomous Robotic Systems,10087331.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10042995,10.1109/LRA.2023.3244418,Multidimensional Particle Filter for Long-Term Visual Teach and Repeat in Changing Environments,10042995.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10038537,10.1109/LRA.2023.3242872,Towards Long-Term Retrieval-Based Visual Localization in Indoor Environments With Changes,10038537.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10049497,10.1109/LRA.2023.3247221,Multimodal Grasp Planner for Hybrid Grippers in Cluttered Scenes,10049497.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10015883,10.1109/LRA.2023.3236570,Scan Denoising and Normal Distribution Transform for Accurate Radar Odometry and Positioning,10015883.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10018406,10.1109/LRA.2023.3237499,Autonomous Robotic System for Breast Biopsy With Deformation Compensation,10018406.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10024869,10.1109/LRA.2023.3239306,Imitation-Based Motion Planning and Control of a Multi-Section Continuum Robot Interacting With the Environment,10024869.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/9992043,10.1109/LRA.2022.3230594,Gyro-Net: IMU Gyroscopes Random Errors Compensation Method Based on Deep Learning,9992043.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/9976191,10.1109/LRA.2022.3227860,Neural Joint Space Implicit Signed Distance Functions for Reactive Robot Manipulator Control,9976191.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/9996571,10.1109/LRA.2022.3231531,Dynamic Attention-Based CVAE-GAN for Pedestrian Trajectory Prediction,9996571.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/9998010,10.1109/LRA.2022.3231827,CPA-Planner: Motion Planner With Complete Perception Awareness for Sensing- Limited Quadrotors,9998010.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/9998074,10.1109/LRA.2022.3231832,RAST: Risk-Aware Spatio-Temporal Safety Corridors for MAV Navigation in Dynamic Uncertain Environments,9998074.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10003641,10.1109/LRA.2022.3233235,Indoor Visual Re-Localization for Long-Term Autonomous Robots Based on Object-Level Features and Semantic Relationships,10003641.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/9998013,10.1109/LRA.2022.3231833,Continual Pedestrian Trajectory Learning With Social Generative Replay,9998013.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/9996548,10.1109/LRA.2022.3231490,Data-Driven Steering of Concentric Tube Robots in Unknown Environments via Dynamic Mode Decomposition,9996548.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10008021,10.1109/LRA.2023.3234773,Proactive Body Joint Adaptation for Energy-Efficient Locomotion of Bio-Inspired Multi-Segmented Robots,10008021.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10008030,10.1109/LRA.2023.3234819,A Simulation Tool for Physics-Informed Control of Biomimetic Soft Robotic Arms,10008030.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10008022,10.1109/LRA.2023.3234823,Towards a Physics-Based Model for Steerable Eversion Growing Robots,10008022.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10008018,10.1109/LRA.2023.3234799,A Weakly Supervised Semi-Automatic Image Labeling Approach for Deformable Linear Objects,10008018.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/10015868,10.1109/LRA.2023.3236579,Uncertainty-Aware Model-Based Offline Reinforcement Learning for Automated Driving,10015868.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/9954135,10.1109/LRA.2022.3222957,Scale-Aware Squeeze-and-Excitation for Lightweight Object Detection,9954135.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/9954141,10.1109/LRA.2022.3223021,Hybrid Safety Certificate for Fast Collision Checking in Sampling-Based Motion Planning,9954141.pdf
+RAL,2023,https://ieeexplore.ieee.org/document/9954145,10.1109/LRA.2022.3222994,A CoppeliaSim Dynamic Simulator for the Da Vinci Research Kit,9954145.pdf

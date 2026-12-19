@@ -1,0 +1,31 @@
+doi,code_url,source,candidates,websites,context,pdf
+10.1109/IROS58592.2024.10801824,,,,,,pdfs/10801824.pdf
+10.1109/IROS58592.2024.10801409,,,,,,pdfs/10801409.pdf
+10.1109/IROS58592.2024.10801598,,,,,,pdfs/10801598.pdf
+10.1109/IROS58592.2024.10802317,,,,,,pdfs/10802317.pdf
+10.1109/IROS58592.2024.10802274,,,,https://frankaemika.github.io/docs/control,,pdfs/10802274.pdf
+10.1109/IROS58592.2024.10801311,,,,https://r-kongkiat.github.io/DMP,,pdfs/10801311.pdf
+10.1109/IROS58592.2024.10802744,,,,,,pdfs/10802744.pdf
+10.1109/IROS58592.2024.10801986,,,,,,pdfs/10801986.pdf
+10.1109/IROS58592.2024.10801673,,,,https://rosielab.github.io,,pdfs/10801673.pdf
+10.1109/IROS58592.2024.10802625,,,,https://diffusion-pbd.github.io,,pdfs/10802625.pdf
+10.1109/IROS58592.2024.10802531,,,,,,pdfs/10802531.pdf
+10.1109/IROS58592.2024.10801699,,,https://github.com/WPI-AIM/dvrk,,orientation where joints q1 to q3 control the position of the center of the wrist p⃗W RC and q4 to q6 control tool orientation. The PSM model is obtained from https://github.com/WPI-AIM/dvrk env [18]. unpredictable movement which can be clinically da,pdfs/10801699.pdf
+10.1109/IROS58592.2024.10801830,,,,,,pdfs/10801830.pdf
+10.1109/IROS58592.2024.10801542,,,,,,pdfs/10801542.pdf
+10.1109/IROS58592.2024.10802155,,,,https://bityia.github.io/FDfusion,,pdfs/10802155.pdf
+10.1109/IROS58592.2024.10801792,,,,,,pdfs/10801792.pdf
+10.1109/IROS58592.2024.10802461,,,,https://bshirose.github.io/projects/GESCE,,pdfs/10802461.pdf
+10.1109/IROS58592.2024.10802314,,,https://github.com/ZikangYuan/sr,,"framework [4], [12], [13], [17], [21], [22], [24], [28] uses IMU measurements to provide motion constraints together with ICP, so as to achieve accurate and 1 https://github.com/ZikangYuan/sr lio robust state estimation. According to the type of LiDA",pdfs/10802314.pdf
+10.1109/IROS58592.2024.10802337,https://github.com/RONGSHENG0404/dominant3062,ieee_pdf,https://github.com/RONGSHENG0404/dominant3062,,"follows: We have collected the fisheye Dominant dataset during vehicle drives, containing fisheye images, ego-pose and point clouds, which will be released at https://github.com/RONGSHENG0404/dominant3062. • We build a ray-based camera model to broaden the compatib",pdfs/10802337.pdf
+10.1109/IROS58592.2024.10801631,,,,,,pdfs/10801631.pdf
+10.1109/IROS58592.2024.10802426,,,,https://ngcs-trajopt.github.io,,pdfs/10802426.pdf
+10.1109/IROS58592.2024.10802809,,,,,,pdfs/10802809.pdf
+10.1109/IROS58592.2024.10801701,,,,,,pdfs/10801701.pdf
+10.1109/IROS58592.2024.10801489,,,https://github.com/aimclub/rostok,,"ormalized optimization tasks allow to efficiently find suitable solutions, however model-based design optimization approaches strongly depend on user inputs. 1 https://github.com/aimclub/rostok 10576 Authorized licensed use limited to: Univ jaume I. D",pdfs/10801489.pdf
+10.1109/IROS58592.2024.10801762,,,,,,pdfs/10801762.pdf
+10.1109/IROS58592.2024.10802367,,,,,,pdfs/10802367.pdf
+10.1109/IROS58592.2024.10802463,,,,https://cuhk-usr-group.github.io/large-scale-inspect-framework,,pdfs/10802463.pdf
+10.1109/IROS58592.2024.10801803,https://github.com/Henry1iu/SparseGCN,ieee_pdf,https://github.com/Henry1iu/SparseGCN,,g and was a Professor in the Department of Electrical and Computer Engineering at the University of Alberta in Canada. (max.meng@ieee.org.) ⋆ Code available at https://github.com/Henry1iu/SparseGCN. 979-8-3503-7770-5/24/$31.00 ©2024 IEEE context usually ha,pdfs/10801803.pdf
+10.1109/IROS58592.2024.10801544,,,,https://kl-research.github.io/genrob,,pdfs/10801544.pdf
+10.1109/IROS58592.2024.10802683,https://github.com/elvinhajizada/CLP,ieee_pdf,https://github.com/elvinhajizada/CLP https://github.com/tyler-hayes/Embedded-CL,,".edu 4 Institute of Computational Life Sciences (ICLS), Zurich University of Applied Sciences (ZHAW), Schloss 1, 8820 Wädenswil, Switzerland †Code available at:https://github.com/elvinhajizada/CLP. 979-8-3503-7770-5/24/$31.00 ©2024 IEEE Fig. 1: (Top) Onli",pdfs/10802683.pdf

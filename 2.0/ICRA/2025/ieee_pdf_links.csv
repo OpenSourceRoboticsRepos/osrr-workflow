@@ -1,0 +1,59 @@
+doi,code_url,source,candidates,websites,context,pdf
+10.1109/ICRA55743.2025.11128492,,,,,,pdfs/11128492.pdf
+10.1109/ICRA55743.2025.11127741,,,https://github.com/medipixel/Deep_reinforcement_learning_for_guidewire_navigation_in_coronary_artery_phantom,,"ction space is defined discretely as at ∈ {−1, 0, 1} × {−1, 0, 1}. The parameters, such as the learning rate (0.0001), buffer size (10000), batch size (64), 1 https://github.com/medipixel/Deep_reinforcement_learning_for_guidewire_navigation_in_coronary_artery_phantom.git 471 Authorized licensed use limited to: Univ jaume I. Down",pdfs/11127741.pdf
+10.1109/ICRA55743.2025.11128494,,,,https://frankaemika.github.io/docs/libfranka.html,,pdfs/11128494.pdf
+10.1109/ICRA55743.2025.11128104,,,https://github.com/ch3cook-fdu/Vote2CapDETR,,"77, 1.57, 0.74, and 0.61 on the four settings, respectively. In 1 The other researchers also cannot reproduce the results reported in their papers, as shown at https://github.com/ch3cook-fdu/Vote2CapDETR/issues/14 We also implement experiments under the setting",pdfs/11128104.pdf
+10.1109/ICRA55743.2025.11127407,,,,,,pdfs/11127407.pdf
+10.1109/ICRA55743.2025.11128481,,,https://github.com/Kinovarobotics/kinova-ros,,"0 -20 -40 0 1 t (s) 2 3 Fig. 6: Acceleration profiles of the second arm joint in maneuver A for 5OP, DP, 3OP, and Trapezoidal planners. 6 (18) 5 5 4 2 https://github.com/Kinovarobotics/kinova-ros (deg) 0 5 , DP , 3OP , Trap -2 -4 0 1 2 3 t (s) 4",pdfs/11128481.pdf
+10.1109/ICRA55743.2025.11127648,,,,,,pdfs/11127648.pdf
+10.1109/ICRA55743.2025.11127986,,,https://github.com/spencerfolk/rotorpy,,"s (success); 2) the UAV stops making progress towards the goal, ||v|| ≤ 1 m/s for at least 5 s (hover); or 3) the UAV collides with an obstacle (collision). 1 github.com/spencerfolk/rotorpy/blob/main/ rotorpy/vehicles/hummingbird_params.py 2790 Aut",pdfs/11127986.pdf
+10.1109/ICRA55743.2025.11128357,,,,,,pdfs/11128357.pdf
+10.1109/ICRA55743.2025.11128695,,,https://github.com/artificial-intelligence-class/spherov2.py,,"bots, send commands to the Spheros, and to communicate over UART with the main computer. The Sphero commands were determined by porting to C++ the work done in https://github.com/artificial-intelligence-class/spherov2.py. A Python program was written to combine all these systems.",pdfs/11128695.pdf
+10.1109/ICRA55743.2025.11127732,https://github.com/eclipse-sumo/sumo,ieee_pdf,https://github.com/eclipse-sumo/sumo,,"S A. Experiment Setup In conducting the experiments, we trained our SAC algorithm utilizing NVIDIA A6000 GPUs (8 GPUs) and 64 1 https://www.openstreetmap.org 2 https://github.com/eclipse-sumo/sumo/blob/main/tools/randomTrips.py Parameters α β γ amax amin",pdfs/11127732.pdf
+10.1109/ICRA55743.2025.11127790,,,,,,pdfs/11127790.pdf
+10.1109/ICRA55743.2025.11128512,,,,https://memory-student-teacher.github.io,,pdfs/11128512.pdf
+10.1109/ICRA55743.2025.11128039,,,https://github.com/doughtmw/display-calibration-hololens https://github.com/qian256/HoloLensARToolKit https://github.com/andreaskeller96/HoloLens2-IRTracking,,"ens or generally UWP, available at: https://github.com/qian256/HoloLensARToolKit 2) ArUco [26]: Integration of AruCo Marker Detection from OpenCV available at: https://github.com/doughtmw/display-calibration-hololens 3) Vuforia: A widely used AR platform supporting image and",pdfs/11128039.pdf
+10.1109/ICRA55743.2025.11127801,,,https://github.com/itskalvik/SGP-Tools,,"n be computed without the ground truth labels. Moreover, we also consider constraints C such as distance budget limits and boundary constraints on the paths: 1 https://github.com/itskalvik/SGP-Tools 5431 Authorized licensed use limited to: Univ jaume I. Do",pdfs/11127801.pdf
+10.1109/ICRA55743.2025.11127449,,,,https://soft-spin.github.io,,pdfs/11127449.pdf
+10.1109/ICRA55743.2025.11128564,,,,https://lqiutong.github.io/HelmetPoser,,pdfs/11128564.pdf
+10.1109/ICRA55743.2025.11127800,,,,,,pdfs/11127800.pdf
+10.1109/ICRA55743.2025.11128270,,,,https://chain-of-modality.github.io,,pdfs/11128270.pdf
+10.1109/ICRA55743.2025.11128431,https://github.com/N9TT9G0A-B7FQ-RANC/ICRA,ieee_pdf,https://github.com/N9TT9G0A-B7FQ-RANC/ICRA,,have been hand-tuned to ensure the best possible performance. The implementation and experimentation details of the proposed method are available on GitHub at https://github.com/N9TT9G0A-B7FQ-RANC/ICRA 2025 V. R ESULTS Table I presents the RMSE computed for eac,pdfs/11128431.pdf
+10.1109/ICRA55743.2025.11127753,,,https://github.com/aitorls/CAFVRPILA-instances,,l conditions in the field. 1 https://www.intel.es/content/www/es/es/products/sku/199347/intel-xeongold-6226r-processor-22m-cache-2-90-ghz/specifications.html 2 https://github.com/aitorls/CAFVRPILA-instances.git Implement Routing Dist 6991 3801 4524 3167 3319 3018 3035,pdfs/11127753.pdf
+10.1109/ICRA55743.2025.11128064,,,,,,pdfs/11128064.pdf
+10.1109/ICRA55743.2025.11127451,,,,https://lmeee.github.io/DLOPull,,pdfs/11127451.pdf
+10.1109/ICRA55743.2025.11128731,,,,,,pdfs/11128731.pdf
+10.1109/ICRA55743.2025.11127571,,,,,,pdfs/11127571.pdf
+10.1109/ICRA55743.2025.11128313,,,https://github.com/HyPAIR/CPDOT,,able sheet. We demonstrate the efficacy of our proposed framework in simulation and on hardware. All corresponding software is released open source online1 . 1 https://github.com/HyPAIR/CPDOT 7349 Authorized licensed use limited to: Univ jaume I. Do,pdfs/11128313.pdf
+10.1109/ICRA55743.2025.11127447,,,,,,pdfs/11127447.pdf
+10.1109/ICRA55743.2025.11128060,,,https://github.com/iNavFlight/inav,,"sired roll d θB = 60◦ and move laterally in the positive direction of xW and yW . Finally, the platform rotates back to the horizontal orientation and lands. 1 https://github.com/iNavFlight/inav.git 8653 Authorized licensed use limited to: Univ jaume I. Dow",pdfs/11128060.pdf
+10.1109/ICRA55743.2025.11127374,,,https://github.com/ucmercedrobotics/ipp-RRT-family,,"may be equipped with different sensors that may have different noise characteristics, and observations that are unlikely to be coincident in space and time. 1 https://github.com/ucmercedrobotics/ipp-RRT-family We can consider three scenarios: 1) Where observations fro",pdfs/11127374.pdf
+10.1109/ICRA55743.2025.11127457,,,,https://sites.google.com/view/task-oriented-pre-training,,pdfs/11127457.pdf
+10.1109/ICRA55743.2025.11127392,,,,,,pdfs/11127392.pdf
+10.1109/ICRA55743.2025.11128575,,,,,,pdfs/11128575.pdf
+10.1109/ICRA55743.2025.11128822,,,,,,pdfs/11128822.pdf
+10.1109/ICRA55743.2025.11128551,,,,,,pdfs/11128551.pdf
+10.1109/ICRA55743.2025.11128421,,,https://github.com/ipa-tin/So-Pack,,"ods like branch and bound [11]–[14], the strongly NP-Hard 1 The protocol of packing sequences will be made publicly available after acceptance of the paper at: https://github.com/ipa-tin/So-Pack nature of the 3D-BPP [15] can lead to unreasonable time to",pdfs/11128421.pdf
+10.1109/ICRA55743.2025.11127406,https://github.com/ease-crc/soma,ieee_pdf_website,https://github.com/BehaviorTree/BehaviorTree.CPP,https://ease-crc.github.io/soma,"and consistency, respectively. Figure c shows the comparison of our method with GPT 4 and component-based methods in terms of behavior tree generation time 3 https://github.com/BehaviorTree/BehaviorTree.CPP In this paper, we proposed a novel approach for generating",pdfs/11127406.pdf
+10.1109/ICRA55743.2025.11127717,,,,https://model-based-plugging.github.io,,pdfs/11127717.pdf
+10.1109/ICRA55743.2025.11128804,,,,,,pdfs/11128804.pdf
+10.1109/ICRA55743.2025.11128019,https://gitlab.com/apl-ocean-engineering/raven,ieee_pdf_website,,https://onurbagoren.github.io/PUGS,,pdfs/11128019.pdf
+10.1109/ICRA55743.2025.11128506,,,,https://cuhk-usr-group.github.io/GE-MVS,,pdfs/11128506.pdf
+10.1109/ICRA55743.2025.11128653,,,https://github.com/facebookresearch/detectron2,,") 49.4 Stem (mAP) 12.5 B. Stereo Inference Using the tabulation of various stereo-matching benchmarks collated on the Middlebury Stereo Evaluation v32 , we 1 https://github.com/facebookresearch/detectron2 2 https://vision.middlebury.edu/stereo/eval3/ 12711 Author",pdfs/11128653.pdf
+10.1109/ICRA55743.2025.11128780,,,,https://this-and-that-vid.github.io/this-and-that,,pdfs/11128780.pdf
+10.1109/ICRA55743.2025.11127515,,,,https://wbmpc.github.io,,pdfs/11127515.pdf
+10.1109/ICRA55743.2025.11127782,,,,,,pdfs/11127782.pdf
+10.1109/ICRA55743.2025.11127372,,,,,,pdfs/11127372.pdf
+10.1109/ICRA55743.2025.11128140,,,,https://sites.google.com/view/rtagrasp/home,,pdfs/11128140.pdf
+10.1109/ICRA55743.2025.11127720,,,,,,pdfs/11127720.pdf
+10.1109/ICRA55743.2025.11127479,,,,https://sites.google.com/view/vf-ihm-il/home,,pdfs/11127479.pdf
+10.1109/ICRA55743.2025.11128631,,,https://github.com/ethz-asl/kalibr https://github.com/gaowenliang/imu,https://neufs-ma.github.io https://neufs-ma.github.io/M3DSS,"t images of each scene under different lighting conditions, wherein indoor and outdoor sequences were collected on 2 https://github.com/gaowenliang/imu utils 3 https://github.com/ethz-asl/kalibr campus of Foshan graduate school of Northeastern universit",pdfs/11128631.pdf
+10.1109/ICRA55743.2025.11128649,https://github.com/rail-berkeley/fmb,ieee_pdf_website,,https://functional-manipulation-benchmark.github.io,,pdfs/11128649.pdf
+10.1109/ICRA55743.2025.11128081,,,https://github.com/HKUST-Aerial-Robotics/A-LOAM,,comes in relation to the scale of the object. The results indicate that the adversarial attack achieves optimal effectiveness at a scaling ratio of 1.2. When 1 https://github.com/HKUST-Aerial-Robotics/A-LOAM 15191 Authorized licensed use limited to: Univ jaume I. Do,pdfs/11128081.pdf
+10.1109/ICRA55743.2025.11128567,,,https://github.com/ttk592/spline,https://sites.google.com/view/robotic-accelerated-discovery/icra24,"xperiment data and metadata. IV. EXPERIMENTS A. Experimental Setup interopservices.unmanagedcallersonlyattribute?view=net-8.0, last opened February 17, 2025 8 https://github.com/ttk592/spline, last opened February 17, 2025 To start the workﬂow, we as",pdfs/11128567.pdf
+10.1109/ICRA55743.2025.11128578,,,,,,pdfs/11128578.pdf
+10.1109/ICRA55743.2025.11128634,,,,,,pdfs/11128634.pdf
+10.1109/ICRA55743.2025.11128208,,,,,,pdfs/11128208.pdf
+10.1109/ICRA55743.2025.11127490,,,,,,pdfs/11127490.pdf
+10.1109/ICRA55743.2025.11127439,,,,https://plan-with-climb.github.io,,pdfs/11127439.pdf
+10.1109/ICRA55743.2025.11128725,,,,https://haojhuang.github.io/match,,pdfs/11128725.pdf

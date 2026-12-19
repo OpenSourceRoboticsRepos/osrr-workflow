@@ -304,7 +304,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
 
 <footer>
   <div class="wrap">
-    <p>Data: IEEE Xplore records of ICRA, IROS, T-RO and RAM (2015–2026) and RA-L (2016–2026), with citation counts as exported. Workflow, data and reports: <a href="https://github.com/OpenSourceRoboticsRepos/osrr-workflow" target="_blank" rel="noopener">osrr-workflow</a>, DOI <a href="https://doi.org/10.5281/zenodo.24945690" target="_blank" rel="noopener">10.5281/zenodo.24945690</a> (code MIT, data CC BY 4.0), described in <a href="https://arxiv.org/abs/2612.13548" target="_blank" rel="noopener">arXiv:2612.13548</a>.</p>
+    <p>Data: IEEE Xplore records of ICRA, IROS, T-RO and RAM (2015–2026) and RA-L (2016–2026), with citation counts as exported. Papers are those found by an IEEE Xplore full-text search for code hosts and code-release phrases, by the code statements of their abstracts, by abstracts that link a project page with code, and, for the journals, by their arXiv full texts (workflow 2.0, December 2026). Links are taken only from the paper itself: its abstract, project page, arXiv record or full text, or IEEE full text; every automatic pick was checked by hand. Workflow, data and reports: <a href="https://github.com/OpenSourceRoboticsRepos/osrr-workflow" target="_blank" rel="noopener">osrr-workflow</a>, DOI <a href="https://doi.org/10.5281/zenodo.24945690" target="_blank" rel="noopener">10.5281/zenodo.24945690</a> (code MIT, data CC BY 4.0), described in <a href="https://arxiv.org/abs/2612.13548" target="_blank" rel="noopener">arXiv:2612.13548</a>.</p>
     <p>Forks are copies in <a href="https://github.com/OpenSourceRoboticsRepos" target="_blank" rel="noopener">OpenSourceRoboticsRepos</a>, made from 2026-11-30 and not kept in sync. Replications (since 2026-12-04, so far without neural-network training) build a Docker image and run a headless demo; the log, Dockerfile and demo are on the fork's <span class="repo">osrr-replication</span> branch.</p>
     <p>Page by Claude Opus 5.5 (Anthropic), following instructions from Enric Cervera · November 2026.</p>
   </div>
@@ -316,7 +316,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
 
   // Record keys (see build_data.py): v venue, y year, s code_status, t title, a authors, af affiliations,
   // ab abstract, doi, ar arnumber, pg pages, vol, iss, kw author keywords, it IEEE terms, fu funding,
-  // c citations, rc references, u code_url, ev evidence, us code_url_source, rf repo_folder, cs clone_status, fk fork_url, fe empty repository (GitHub refused to fork it),
+  // c citations, rc references, u code_url, ev evidence, us code_url_source, ud its detailed label, hb hit_by (the searches that found the paper), rf repo_folder, cs clone_status, fk fork_url, fe empty repository (GitHub refused to fork it),
   // rd readme_docker, df docker_files, od own_docker, rr readme_ros, rv ros_version, rp ros_packages,
   // rx readme_pixi, pf pixi_files, pt pixi_text,
   // xr replication result, xd result detail, xt replication date, xb fork branch with the Docker files, xl replication log, xc commit replicated.
@@ -326,12 +326,13 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
 
   const FACETS = [
     { key: 'v', title: 'Venue', vals: VENUES.map(v => [v[0], v[1]]) },
-    { key: 's', title: 'Code status', vals: [['available', 'Available'], ['promised', 'Promised'], ['data_only', 'Data only'], ['page_code', 'Code on project page'], ['paper_code', 'Code from an earlier study'], ['fulltext_code', 'Code in the full text']] },
-    { key: 'us', title: 'Repository link', vals: [['abstract', 'In the abstract'], ['website', 'On the project website'], ['pdf', 'In the paper (PDF)'], ['github_search', 'Found by GitHub search'], ['project_page', 'Project page (no code mentioned)'], ['earlier_study', 'Earlier study (Try to Start It!)'], ['arxiv_fulltext', 'In the arXiv full text'], ['ieee_fulltext', 'In the IEEE full text'], ['', 'No link found']] },
-    // fs is derived in load(): forked if a fork exists; a cloned repository without one is promised (only released code is
-    // forked), empty (fe: GitHub cannot fork an empty repository), on another host without an open licence, or not forked yet;
+    { key: 's', title: 'Code link', vals: [['available', 'Link found'], ['no_link', 'No link found']] },
+    { key: 'us', title: 'Link found in', vals: [['abstract', 'The abstract'], ['website', 'The project page'], ['pdf', 'The paper (IEEE or arXiv full text)'], ['arxiv', 'The arXiv record'], ['', 'No link found']] },
+    { key: 'hb', title: 'Paper found by', vals: [['xplore', 'IEEE Xplore full-text search'], ['abstract', 'Code statement in the abstract'], ['page', 'Project page linking code'], ['fulltext', 'arXiv full text (journals)']] },
+    // fs is derived in load(): forked if a fork exists; a cloned repository without one is empty (fe: GitHub cannot fork an
+    // empty repository), on another host without an open licence, or not forked (left for review);
     // otherwise the clone status.
-    { key: 'fs', title: 'Fork', vals: [['forked', 'Forked'], ['promised', 'Promised code (not forked)'], ['empty', 'Empty repository'], ['no_licence', 'Other host, no open licence'], ['not_forked', 'Not forked yet'], ['not_found', 'Repository not found'], ['invalid_url', 'Invalid URL'], ['not_attempted', 'Not attempted (data-only)'], ['', 'No URL']] },
+    { key: 'fs', title: 'Fork', vals: [['forked', 'Forked'], ['empty', 'Empty repository'], ['no_licence', 'Other host, no open licence'], ['not_forked', 'Not forked (left for review)'], ['not_found', 'Repository not found'], ['invalid_url', 'Invalid URL'], ['', 'No URL']] },
     { key: 'rd', title: 'Docker in README', vals: [['yes', 'Yes'], ['dependency', 'Only for a dependency'], ['planned', 'Planned'], ['no', 'No'], ['no_readme', 'No README'], ['', 'No repository to inspect']],
       toggle: { key: 'od', label: 'Own Docker files in repo' } },
     { key: 'rr', title: 'ROS in README', vals: [['yes', 'Required'], ['optional', 'Optional'], ['data', 'Only for data'], ['no', 'No'], ['no_readme', 'No README'], ['', 'No repository to inspect']] },
@@ -596,9 +597,8 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
   function badges(r) {
     const out = [];
     const s = r.s;
-    out.push(badge(s === 'available' ? 'good' : s === 'promised' ? 'warn' : '', s === 'available' ? 'Code available' : s === 'promised' ? 'Code promised' : s === 'page_code' ? 'Code on project page' : s === 'paper_code' ? 'Code from an earlier study' : s === 'fulltext_code' ? 'Code in the full text' : 'Data only', s === 'page_code' ? 'The abstract does not mention code, but links a project page that links the repository' : s === 'paper_code' ? 'The abstract does not mention code; the repository was listed in Try to Start It! (Cervera, RA-L 2019), a study of ICRA 2017 code' : s === 'fulltext_code' ? 'The IEEE abstract does not mention code, but the full text of the paper (its arXiv version) links the authors\' repository' : 'Code status from the abstract'));
-    if (r.u) out.push(badge('', `Link: ${r.us === 'website' ? 'project website' : r.us === 'pdf' ? 'paper PDF' : r.us === 'github_search' ? 'GitHub search' : r.us === 'project_page' ? 'project page' : r.us === 'earlier_study' ? 'earlier study' : r.us === 'arxiv_fulltext' ? 'arXiv full text' : r.us === 'ieee_fulltext' ? 'IEEE full text' : 'abstract'}`, r.us === 'github_search' ? 'Not given by the paper: a repository with the paper\'s title and an author, found by searching GitHub and checked by hand' : 'Where the repository URL was found'));
-    else out.push(badge('', 'No link'));
+    if (r.u) out.push(badge('good', `Code: ${r.us === 'website' ? 'project page' : r.us === 'pdf' ? 'paper full text' : r.us === 'arxiv' ? 'arXiv record' : 'abstract'}`, 'Where the link to the authors\' code was found'));
+    else out.push(badge('', 'No link found', 'A search hit (the paper mentions code or a code host), but no link to its own code was found'));
     if (r.cs === 'not_found') out.push(badge('bad', 'Repo not found', 'Deleted, private, or a wrong URL'));
     else if (r.cs === 'invalid_url') out.push(badge('bad', 'Invalid URL'));
     else if (r.fk && safeUrl(r.fk)) out.push(`<a class="b" href="${esc(r.fk)}" target="_blank" rel="noopener" title="Copy in the OpenSourceRoboticsRepos organization">Forked</a>`);
@@ -653,8 +653,8 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     const L = (k, v) => v ? esc(LABEL[k][v] || v) : dash;
     const repo = `
       <dl class="kv">
-        <dt>Code status</dt><dd>${L('s', r.s)}</dd>
-        <dt>Found in</dt><dd>${r.us ? L('us', r.us) : dash}</dd>
+        <dt>Paper found by</dt><dd>${L('hb', r.hb)}</dd>
+        <dt>Link found in</dt><dd>${r.us ? L('us', r.us) : dash}${r.ud ? ` <span class="repo">(${esc(r.ud)})</span>` : ''}</dd>
       </dl>`;
     const inspected = r.rd !== undefined || r.rr !== undefined || r.rx !== undefined;
     const insp = inspected ? `
@@ -882,7 +882,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
       r._i = i;
       if (r.xr === 'failed') r.xr = 'not_replicable';   // shown together: the code could not be made to run
       r.fs = r.fk ? 'forked' : (r.cs === 'cloned' || r.cs === 'not_cloned')
-        ? (r.s === 'promised' ? 'promised' : r.fe ? 'empty' : !/^https?:\/\/(www\.)?github\.com\//i.test(r.u || '') ? 'no_licence' : 'not_forked')
+        ? (r.fe ? 'empty' : !/^https?:\/\/(www\.)?github\.com\//i.test(r.u || '') ? 'no_licence' : 'not_forked')
         : (r.cs || '');
       r._h = [r.t, r.a, r.af, r.ab, r.it, r.kw, r.u, r.doi, r.rf].filter(Boolean).join(' \u0001 ').toLowerCase();
     });
@@ -891,7 +891,8 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     const opts = YEARS.map(y => `<option value="${y}">${y}</option>`).join('');
     $('yFrom').innerHTML = opts; $('yTo').innerHTML = opts;
     syncYears();
-    $('lede').innerHTML = `<b>${fmt(DATA.length)}</b> robotics papers from ICRA, IROS, RA-L, T-RO and RAM (${YEARS[0]}–${YEARS[YEARS.length - 1]}) whose abstract says their source code is, or will be, available, or links a project page that links it, plus papers whose full text links it (RA-L 2023–2026, ICRA 2017, ICRA and IROS 2026), with what was found in each repository: Docker, ROS and pixi.`;
+    const nl = DATA.filter(r => r.u).length;
+    $('lede').innerHTML = `<b>${fmt(DATA.length)}</b> robotics papers from ICRA, IROS, RA-L, T-RO and RAM (${YEARS[0]}–${YEARS[YEARS.length - 1]}) that mention code or a code host in their full text or metadata, <b>${fmt(nl)}</b> of them with a link to their own code (found in the abstract, on the project page or in the paper's IEEE or arXiv full text and checked by hand), with what was found in each repository: Docker, ROS and pixi.`;
     computeQMatch();
     bind();
     update();

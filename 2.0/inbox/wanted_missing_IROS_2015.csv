@@ -1,0 +1,22 @@
+venue,year,xplore,doi,title,save_as
+IROS,2015,https://ieeexplore.ieee.org/document/7353387,10.1109/IROS.2015.7353387,Generic sensor fusion package for ROS,7353387.pdf
+IROS,2015,https://ieeexplore.ieee.org/document/7353407,10.1109/IROS.2015.7353407,Stochastic swarm control with global inputs,7353407.pdf
+IROS,2015,https://ieeexplore.ieee.org/document/7353612,10.1109/IROS.2015.7353612,An approach for a distributed world model with QoS-based perception algorithm adaptation,7353612.pdf
+IROS,2015,https://ieeexplore.ieee.org/document/7353613,10.1109/IROS.2015.7353613,Analysis and semantic modeling of modality preferences in industrial human-robot interaction,7353613.pdf
+IROS,2015,https://ieeexplore.ieee.org/document/7353615,10.1109/IROS.2015.7353615,"Robot programming from demonstration, feedback and transfer",7353615.pdf
+IROS,2015,https://ieeexplore.ieee.org/document/7353633,10.1109/IROS.2015.7353633,2D-SDF-SLAM: A signed distance function based SLAM frontend for laser scanners,7353633.pdf
+IROS,2015,https://ieeexplore.ieee.org/document/7353703,10.1109/IROS.2015.7353703,Multimodal joint visual attention model for natural human-robot interaction in domestic environments,7353703.pdf
+IROS,2015,https://ieeexplore.ieee.org/document/7353731,10.1109/IROS.2015.7353731,Real-time software module design framework for building self-adaptive robotic systems,7353731.pdf
+IROS,2015,https://ieeexplore.ieee.org/document/7353740,10.1109/IROS.2015.7353740,Heuristic search in belief space for motion planning under uncertainties,7353740.pdf
+IROS,2015,https://ieeexplore.ieee.org/document/7353746,10.1109/IROS.2015.7353746,Multimodal sensor fusion for foot state estimation in bipedal robots using the Extended Kalman Filter,7353746.pdf
+IROS,2015,https://ieeexplore.ieee.org/document/7353777,10.1109/IROS.2015.7353777,Semi-supervised online learning for efficient classification of objects in 3D data streams,7353777.pdf
+IROS,2015,https://ieeexplore.ieee.org/document/7353930,10.1109/IROS.2015.7353930,Fast and accurate normal estimation by efficient 3d edge detection,7353930.pdf
+IROS,2015,https://ieeexplore.ieee.org/document/7353997,10.1109/IROS.2015.7353997,A flexible architecture to enhance wearable robots: Integration of EMG-informed models,7353997.pdf
+IROS,2015,https://ieeexplore.ieee.org/document/7354009,10.1109/IROS.2015.7354009,A generative spectral model for semantic mapping of buildings,7354009.pdf
+IROS,2015,https://ieeexplore.ieee.org/document/7354017,10.1109/IROS.2015.7354017,Experience-based adaptation of locomotion behaviors for kinematically complex robots in unstructured terrain,7354017.pdf
+IROS,2015,https://ieeexplore.ieee.org/document/7354067,10.1109/IROS.2015.7354067,HOOD: A real environment Human Odometry Dataset for wearable sensor placement analysis,7354067.pdf
+IROS,2015,https://ieeexplore.ieee.org/document/7354106,10.1109/IROS.2015.7354106,Robot action plans that form and maintain expectations,7354106.pdf
+IROS,2015,https://ieeexplore.ieee.org/document/7354138,10.1109/IROS.2015.7354138,Mixed reality for robotics,7354138.pdf
+IROS,2015,https://ieeexplore.ieee.org/document/7354195,10.1109/IROS.2015.7354195,Communicating robotic navigational intentions,7354195.pdf
+IROS,2015,https://ieeexplore.ieee.org/document/7354300,10.1109/IROS.2015.7354300,Online task merging with a hierarchical hybrid task planner for mobile service robots,7354300.pdf
+IROS,2015,https://ieeexplore.ieee.org/document/7354301,10.1109/IROS.2015.7354301,The HATP hierarchical planner: Formalisation and an initial study of its usability and practicality,7354301.pdf

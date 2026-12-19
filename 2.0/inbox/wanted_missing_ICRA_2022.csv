@@ -1,0 +1,47 @@
+venue,year,xplore,doi,title,save_as
+ICRA,2022,https://ieeexplore.ieee.org/document/9812405,10.1109/ICRA46639.2022.9812405,Real-Time Trajectory Planning for Autonomous Driving with Gaussian Process and Incremental Refinement,9812405.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811589,10.1109/ICRA46639.2022.9811589,Detection of Slip from Vision and Touch,9811589.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811362,10.1109/ICRA46639.2022.9811362,Tightly-coupled GNSS-aided Visual-Inertial Localization,9811362.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811896,10.1109/ICRA46639.2022.9811896,KoopNet: Joint Learning of Koopman Bilinear Models and Function Dictionaries with Application to Quadrotor Trajectory Tracking,9811896.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811796,10.1109/ICRA46639.2022.9811796,Online Optimal Landing Control of the MIT Mini Cheetah,9811796.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811946,10.1109/ICRA46639.2022.9811946,L1Adaptive Augmentation for Geometric Tracking Control of Quadrotors,9811946.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811800,10.1109/ICRA46639.2022.9811800,Deep Reinforcement Learning for Next-Best-View Planning in Agricultural Applications,9811800.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811785,10.1109/ICRA46639.2022.9811785,Retriever: Point Cloud Retrieval in Compressed 3D Maps,9811785.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811839,10.1109/ICRA46639.2022.9811839,QuadRunner: A Transformable Quasi-Wheel Quadruped,9811839.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811952,10.1109/ICRA46639.2022.9811952,SaRA: A Tool for Safe Human-Robot Coexistence and Collaboration through Reachability Analysis,9811952.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811920,10.1109/ICRA46639.2022.9811920,Non-destructive Fruit Firmness Evaluation Using Vision-Based Tactile Information,9811920.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811645,10.1109/ICRA46639.2022.9811645,Push-to-See: Learning Non-Prehensile Manipulation to Enhance Instance Segmentation via Deep Q-Learning,9811645.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811810,10.1109/ICRA46639.2022.9811810,Nonprehensile Object Transportation with a Legged Manipulator,9811810.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9812180,10.1109/ICRA46639.2022.9812180,A Novel Multimodal Human-Exoskeleton Interface Based on EEG and sEMG Activity for Rehabilitation Training,9812180.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9812046,10.1109/ICRA46639.2022.9812046,RE:BT-Espresso: Improving Interpretability and Expressivity of Behavior Trees Learned from Robot Demonstrations,9812046.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811633,10.1109/ICRA46639.2022.9811633,Distributed Three Dimensional Flocking of Autonomous Drones,9811633.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811701,10.1109/ICRA46639.2022.9811701,ROZZ: Property-based Fuzzing for Robotic Programs in ROS,9811701.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811736,10.1109/ICRA46639.2022.9811736,Learning to Pick by Digging: Data-Driven Dig-Grasping for Bin Picking from Clutter,9811736.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9812322,10.1109/ICRA46639.2022.9812322,"Enhanced Spatial Attention Graph for Motion Planning in Crowded, Partially Observable Environments",9812322.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811604,10.1109/ICRA46639.2022.9811604,Barrier Function-based Safe Reinforcement Learning for Formation Control of Mobile Robots,9811604.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9812002,10.1109/ICRA46639.2022.9812002,Printable Origami Bistable Structures for Foldable Jumpers,9812002.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811941,10.1109/ICRA46639.2022.9811941,Coverage Path Planning in Large-scale Multi-floor Urban Environments with Applications to Autonomous Road Sweeping,9811941.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9812278,10.1109/ICRA46639.2022.9812278,A Force-Sensitive Grasping Controller Using Tactile Gripper Fingers and an Industrial Position-Controlled Robot,9812278.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9812366,10.1109/ICRA46639.2022.9812366,Robust and Accurate Multi-Agent SLAM with Efficient Communication for Smart Mobiles,9812366.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811914,10.1109/ICRA46639.2022.9811914,Fast Point Clouds Upsampling with Uncertainty Quantification for Autonomous Vehicles,9811914.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811855,10.1109/ICRA46639.2022.9811855,LTSR: Long-term Semantic Relocalization based on HD Map for Autonomous Vehicles,9811855.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811682,10.1109/ICRA46639.2022.9811682,Memory-Efficient Gaussian Fitting for Depth Images in Real Time,9811682.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811852,10.1109/ICRA46639.2022.9811852,Driving Swarm: A Swarm Robotics Framework for Intelligent Navigation in a Self-organized World,9811852.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9812339,10.1109/ICRA46639.2022.9812339,Multi-view object pose distribution tracking for pre-grasp planning on mobile robots,9812339.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811938,10.1109/ICRA46639.2022.9811938,Optimal Thrust Vector Control of an Electric Small-Scale Rocket Prototype,9811938.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811775,10.1109/ICRA46639.2022.9811775,Optimal Design and Control of an Aerial Manipulator with Elastic Suspension Using Unidirectional Thrusters,9811775.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811975,10.1109/ICRA46639.2022.9811975,JST: Joint Self-training for Unsupervised Domain Adaptation on 2D&3D Object Detection,9811975.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811617,10.1109/ICRA46639.2022.9811617,Augmented Pointing Gesture Estimation for Human-Robot Interaction,9811617.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811711,10.1109/ICRA46639.2022.9811711,A Universal Footstep Planning Methodology for Continuous Walking in Challenging Terrain Applicable to Different Types of Legged Robots,9811711.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9812340,10.1109/ICRA46639.2022.9812340,Single User WiFi Structure from Motion in the Wild,9812340.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9812248,10.1109/ICRA46639.2022.9812248,"OpenSceneVLAD: Appearance Invariant, Open Set Scene Classification",9812248.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9812054,10.1109/ICRA46639.2022.9812054,Watch and Learn: Learning to control feedback linearizable systems from expert demonstrations,9812054.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9812460,10.1109/ICRA46639.2022.9812460,NeuroErgo: A Deep Neural Network Method to Improve Postural Optimization for Ergonomic Human-Robot Collaboration,9812460.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811725,10.1109/ICRA46639.2022.9811725,Robot Learning Physical Object Properties from Human Visual Cues: A novel approach to infer the fullness level in containers,9811725.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9812355,10.1109/ICRA46639.2022.9812355,Using Language to Generate State Abstractions for Long-Range Planning in Outdoor Environments,9812355.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9812222,10.1109/ICRA46639.2022.9812222,Uncertainty from Motion for DNN Monocular Depth Estimation,9812222.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9812265,10.1109/ICRA46639.2022.9812265,Roboethics as a Design Challenge: Lessons Learned from the Roboethics to Design and Development Competition,9812265.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9812358,10.1109/ICRA46639.2022.9812358,Prediction of Depth Camera Missing Measurements Using Deep Learning for Next Best View Planning,9812358.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9812439,10.1109/ICRA46639.2022.9812439,Message Passing Framework for Vision Prediction Stability in Human Robot Interaction,9812439.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811951,10.1109/ICRA46639.2022.9811951,Sampling Over Riemannian Manifolds Using Kernel Herding,9811951.pdf
+ICRA,2022,https://ieeexplore.ieee.org/document/9811758,10.1109/ICRA46639.2022.9811758,Model-based State Estimation of Two-Wheelers,9811758.pdf

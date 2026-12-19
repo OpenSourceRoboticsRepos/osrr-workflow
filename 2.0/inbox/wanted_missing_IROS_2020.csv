@@ -1,0 +1,20 @@
+venue,year,xplore,doi,title,save_as
+IROS,2020,https://ieeexplore.ieee.org/document/9341761,10.1109/IROS45743.2020.9341761,DR2Track: Towards Real-Time Visual Tracking for UAV via Distractor Repressed Dynamic Regression,9341761.pdf
+IROS,2020,https://ieeexplore.ieee.org/document/9341051,10.1109/IROS45743.2020.9341051,"Towards Micro Robot Hydrobatics: Vision-based Guidance, Navigation, and Control for Agile Underwater Vehicles in Confined Environments",9341051.pdf
+IROS,2020,https://ieeexplore.ieee.org/document/9341094,10.1109/IROS45743.2020.9341094,Joints-Space Metrics for Automatic Robotic Surgical Gestures Classification,9341094.pdf
+IROS,2020,https://ieeexplore.ieee.org/document/9340642,10.1109/IROS45743.2020.9340642,Global Localization Over 2D Floor Plans with Free-Space Density Based on Depth Information,9340642.pdf
+IROS,2020,https://ieeexplore.ieee.org/document/9341000,10.1109/IROS45743.2020.9341000,Detecting Usable Planar Regions for Legged Robot Locomotion,9341000.pdf
+IROS,2020,https://ieeexplore.ieee.org/document/9341798,10.1109/IROS45743.2020.9341798,π-Map: A Decision-Based Sensor Fusion with Global Optimization for Indoor Mapping,9341798.pdf
+IROS,2020,https://ieeexplore.ieee.org/document/9341304,10.1109/IROS45743.2020.9341304,Autonomous Robot Navigation Based on Multi-Camera Perception,9341304.pdf
+IROS,2020,https://ieeexplore.ieee.org/document/9341783,10.1109/IROS45743.2020.9341783,Learning Local Planners for Human-aware Navigation in Indoor Environments,9341783.pdf
+IROS,2020,https://ieeexplore.ieee.org/document/9341286,10.1109/IROS45743.2020.9341286,A Framework for Human-Robot Interaction User Studies,9341286.pdf
+IROS,2020,https://ieeexplore.ieee.org/document/9341033,10.1109/IROS45743.2020.9341033,Improving Disturbance Rejection and Dynamics of Cable Driven Parallel Robots with On-board Propellers,9341033.pdf
+IROS,2020,https://ieeexplore.ieee.org/document/9341440,10.1109/IROS45743.2020.9341440,Intent-driven Strategic Tactical Planning for Autonomous Site Inspection using Cooperative Drones,9341440.pdf
+IROS,2020,https://ieeexplore.ieee.org/document/9340912,10.1109/IROS45743.2020.9340912,Improving Autonomous Rover Guidance in Round-Trip Missions Using a Dynamic Cost Map,9340912.pdf
+IROS,2020,https://ieeexplore.ieee.org/document/9340698,10.1109/IROS45743.2020.9340698,Formalization of Robot Skills with Descriptive and Operational Models,9340698.pdf
+IROS,2020,https://ieeexplore.ieee.org/document/9341085,10.1109/IROS45743.2020.9341085,Verification of system-wide safety properties of ROS applications,9341085.pdf
+IROS,2020,https://ieeexplore.ieee.org/document/9340883,10.1109/IROS45743.2020.9340883,Squash-Box Feasibility Driven Differential Dynamic Programming,9340883.pdf
+IROS,2020,https://ieeexplore.ieee.org/document/9341268,10.1109/IROS45743.2020.9341268,A Bio-Inspired Framework for Joint Angle Estimation from Non-Collocated Sensors in Tendon-driven Systems,9341268.pdf
+IROS,2020,https://ieeexplore.ieee.org/document/9341698,10.1109/IROS45743.2020.9341698,Shape reconstruction of CCD camera-based soft tactile sensors,9341698.pdf
+IROS,2020,https://ieeexplore.ieee.org/document/9340693,10.1109/IROS45743.2020.9340693,Fast Texture Classification Using Tactile Neural Coding and Spiking Neural Network,9340693.pdf
+IROS,2020,https://ieeexplore.ieee.org/document/9340865,10.1109/IROS45743.2020.9340865,Learning Human-Aware Robot Navigation from Physical Interaction via Inverse Reinforcement Learning,9340865.pdf

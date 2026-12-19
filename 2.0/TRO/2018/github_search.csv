@@ -1,0 +1,9 @@
+doi,venue,year,code_status,title,result,repo,similarity,author_match,stars,pushed,candidates
+10.1109/TRO.2018.2865891,TRO,2018,no_link,Information-Theoretic Model Predictive Control: Theory and Applications to Autonomous Driving,match,https://github.com/MizuhoAOKI/python_simple_mppi,1.00,True,822,2026-05-04,MizuhoAOKI/python_simple_mppi(1.00+a) vvrs/MPPIController(1.00) Developer-Y/cs-video-courses(0.46)
+10.1109/TRO.2018.2861911,TRO,2018,no_link,Robust Planar Odometry Based on Symmetric Range Flow and Multiscan Alignment,none,,,,,,
+10.1109/TRO.2018.2861905,TRO,2018,no_link,On the Covariance of $\boldsymbol X$  in $\boldsymbol A\boldsymbol X = \boldsymbol X\boldsymbol B$,weak,https://github.com/skfolio/skfolio,0.72,False,2774,2026-12-15,skfolio/skfolio(0.72) bashtage/arch(0.67) PyPortfolio/PyPortfolioOpt(0.60) pyRiemann/pyRiemann(0.59) JunshengFu/tracking-with-Extended-Kalman-Filter(0.53)
+10.1109/TRO.2018.2830390,TRO,2018,no_link,Multicontact Postures Computation on Manifolds,none,,,,,,
+10.1109/TRO.2018.2819658,TRO,2018,no_link,An Efficient Acyclic Contact Planner for Multiped Robots,match,https://github.com/humanoid-path-planner/hpp-rbprm,1.00,True,5,2024-06-10,humanoid-path-planner/hpp-rbprm(1.00+a) stonneau/hpp-rbprm(1.00+a) asilorgen/hpp-rbprm(1.00+a) MeMory-of-MOtion/hpp-rbprm(1.00) samsamema/Snakes-and-Ladderss(0.46+a)
+10.1109/TRO.2017.2786683,TRO,2018,no_link,3-D Robust Stability Polyhedron in Multicontact,none,,,,,,
+10.1109/TRO.2017.2769094,TRO,2018,no_link,Steering a Swarm of Particles Using Global Inputs and Swarm Statistics,none,,,,,,
+10.1109/TRO.2017.2766265,TRO,2018,no_link,Real-Time Area Coverage and Target Localization Using Receding-Horizon Ergodic Exploration,match,https://github.com/i-abr/rt_ergodic_control,1.00,True,24,2020-09-10,i-abr/rt_ergodic_control(1.00+a)

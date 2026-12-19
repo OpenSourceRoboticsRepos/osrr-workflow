@@ -1,0 +1,57 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/LRA.2018.2878920,"old only: hit, no link found",Collaborative Visual SLAM Using Compressed Feature Exchange,available,github_search,https://github.com/d-vo/collab_orb_slam2,,,
+10.1109/LRA.2018.2881296,new only,Resilient Active Target Tracking With Multiple Robots,,,,pdf,https://github.com/raaslab/resilient_target_tracking,exists
+10.1109/LRA.2018.2889156,new only,Loosely-Coupled Semi-Direct Monocular SLAM,,,,arxiv_pdf,https://github.com/sunghoon031/LCSD_SLAM,exists
+10.1109/LRA.2018.2890444,new only,Certifiably Globally Optimal Extrinsic Calibration From Per-Sensor Egomotion,,,,arxiv_pdf,https://github.com/utiasSTARS/certifiable-calibration,exists
+10.1109/LRA.2019.2891085,new only,On the Similarities and Differences Among Contact Models in Robot Simulation,,,,ieee_pdf,https://bitbucket.org/pchorak/contact_models,not_found
+10.1109/LRA.2019.2891432,new only,Geometric Relation Distribution for Place Recognition,,,,pdf,https://github.com/dlr1516/grd,exists
+10.1109/LRA.2019.2891989,neither (old lists it without a link),Unified representation and registration of heterogeneous sets of geometric primitives,available,,,,,
+10.1109/LRA.2019.2892992,neither (old lists it without a link),Unified Motion-Based Calibration of Mobile Multi-Sensor Platforms With Time Delay Estimation,available,,,,,
+10.1109/LRA.2019.2893612,new only,General Hand–Eye Calibration Based on Reprojection Error Minimization,,,,ieee_pdf,https://github.com/koide3/st_handeye_graph,exists
+10.1109/LRA.2019.2894168,"both, same repository",ConFusion: Sensor Fusion for Complex Robotic Systems Using Nonlinear Optimization,available,pdf,https://bitbucket.org/tsandy/confusion,arxiv_pdf,https://bitbucket.org/tsandy/confusion,not_found
+10.1109/LRA.2019.2894389,new only,Activity Recognition for Ergonomics Assessment of Industrial Tasks With Automatic Feature Selection,,,,ieee_pdf,https://github.com/inria-larsen/activity-recognition-prediction-wearable,exists
+10.1109/LRA.2019.2894463,"both, same repository",Autonomous Parallelization of Resource-Aware Robotic Task Nodes,available,pdf,https://github.com/DLR-RM/RAFCON,ieee_pdf,https://github.com/DLR-RM/RAFCON,exists
+10.1109/LRA.2019.2894468,"old only: hit, no link found",AgriColMap: Aerial-Ground Collaborative 3D Mapping for Precision Farming,available,github_search,https://github.com/cirpote/AgriColMap,,,
+10.1109/LRA.2019.2894849,new only,Learning Long-Range Perception Using Self-Supervision From Short-Range Sensors and Odometry,,,,arxiv_pdf,https://github.com/idsia-robotics/learning-long-range-perception,exists
+10.1109/LRA.2019.2895878,"both, different repository",On-Policy Dataset Synthesis for Learning Robot Grasping Policies Using Fully Convolutional Deep Networks,available,website,https://github.com/BerkeleyAutomation/fcgqcnn,website,https://github.com/BerkeleyAutomation/gqcnn,exists
+10.1109/LRA.2019.2896518,neither (old lists it without a link),Normalization in Training U-Net for 2-D Biomedical Semantic Segmentation,available,,,,,
+10.1109/LRA.2019.2896758,new only,CENTAURO: A Hybrid Locomotion and High Power Resilient Manipulation Platform,,,,ieee_pdf,https://github.com/ADVRHumanoids/centauro-simulator,exists
+10.1109/LRA.2019.2896963,new only,Geo-Supervised Visual Depth Prediction,,,,arxiv_pdf,https://github.com/feixh/GeoSup,exists
+10.1109/LRA.2019.2897343,new only,Efficient Autonomous Exploration Planning of Large-Scale 3-D Environments,,,,ieee_pdf,https://github.com/mseln/aeplanner,exists
+10.1109/LRA.2019.2898427,"both, same repository",Multi-Process Fusion: Visual Place Recognition Using Multiple Image Processing Methods,available,pdf,https://github.com/StephenHausler/Multi-Process-Fusion,arxiv_pdf,https://github.com/StephenHausler/Multi-Process-Fusion,exists
+10.1109/LRA.2019.2898715,new only,Enabling Robots to Infer How End-Users Teach and Learn Through Human-Robot Interaction,,,,arxiv_pdf,https://github.com/dylanplosey/iact_strategy_learning,exists
+10.1109/LRA.2019.2899430,neither (old lists it without a link),Position Estimation of Moving Objects: Practical Provable Approximation,available,,,,,
+10.1109/LRA.2019.2900840,new only,Contact-Implicit Trajectory Optimization Using Orthogonal Collocation,,,,pdf,https://github.com/UCTMechatronics/orthogonal-collocation-with-contacts,exists
+10.1109/LRA.2019.2901898,new only,Robot Motion Planning in Learned Latent Spaces,,,,arxiv_pdf,https://github.com/StanfordASL/LSBMP,exists
+10.1109/LRA.2019.2901905,new only,Practical Resolution Methods for MDPs in Robotics Exemplified With Disassembly Planning,,,,ieee_pdf,https://github.com/sprkrd/planning_tools,exists
+10.1109/LRA.2019.2918054,neither (old lists it without a link),Systematic Handling of Heterogeneous Geometric Primitives in Graph-SLAM Optimization,available,,,,,
+10.1109/LRA.2019.2918689,"old only: hit, no link found",VIMO: Simultaneous Visual Inertial Model-Based Odometry and Force Estimation,promised,github_search,https://github.com/uzh-rpg/vimo,,,
+10.1109/LRA.2019.2920285,new only,Learning to Plan Hierarchically From Curriculum,,,,arxiv_pdf,https://github.com/PhilippeMorere/learning-to-plan-hierarchically,exists
+10.1109/LRA.2019.2921506,"both, same repository",Recurrent Convolutional Fusion for RGB-D Object Recognition,available,abstract,https://github.com/MRLoghmani/rcfusion,abstract,https://github.com/MRLoghmani/rcfusion,exists
+10.1109/LRA.2019.2922582,new only,LDLS: 3-D Object Segmentation Through Label Diffusion From 2-D Images,,,,arxiv_pdf,https://github.com/brian-h-wang/LDLS,exists
+10.1109/LRA.2019.2922618,"both, same repository",Automatic Multi-Sensor Extrinsic Calibration For Mobile Robots,available,pdf,https://github.com/dzunigan/robot_autocalibration,arxiv_metadata,http://github.com/dzunigan/robot_autocalibration,exists
+10.1109/LRA.2019.2923949,new only,Physical Orienteering Problem for Unmanned Aerial Vehicle Data Collection Planning in Environments With Obstacles,,,,pdf,https://github.com/ctu-mrs/vns-prm-pop,exists
+10.1109/LRA.2019.2923954,"both, same repository",Safe Trajectory Generation for Complex Urban Environments Using Spatio-Temporal Semantic Corridor,available,pdf,https://github.com/HKUST-Aerial-Robotics/spatiotemporal_semantic_corridor,arxiv_pdf,https://github.com/HKUST-Aerial-Robotics/spatiotemporal_semantic_corridor,exists
+10.1109/LRA.2019.2923960,"both, same repository",Volumetric Instance-Aware Semantic Mapping and 3D Object Discovery,available,abstract,https://github.com/ethz-asl/voxblox-plusplus,website,https://github.com/ethz-asl/voxblox-plusplus,exists
+10.1109/LRA.2019.2924846,new only,Learning to Navigate Endoscopic Capsule Robots,,,,pdf,https://github.com/yasinalm/DRL-CapsuleEndoscopeControl,exists
+10.1109/LRA.2019.2925305,new only,Toward Ergonomic Risk Prediction via Segmentation of Indoor Object Manipulation Actions Using Spatiotemporal Convolutional Networks,,,,arxiv_pdf,https://github.com/BehnooshParsa/HumanActionRecognition_with_ErgonomicRisk,exists
+10.1109/LRA.2019.2926669,new only,Guiding Autonomous Exploration With Signal Temporal Logic,,,,ieee_pdf,https://github.com/danielduberg/STL-AEP,exists
+10.1109/LRA.2019.2926680,new only,Design and Control of Aerial Modules for Inflight Self-Disassembly,,,,pdf,https://github.com/dsaldana/modquad-firmware,exists
+10.1109/LRA.2019.2926961,new only,Toward Controllable Morphogenesis in Large Robot Swarms,,,,ieee_pdf,https://github.com/Danixk/Functional_morphogenesis,exists
+10.1109/LRA.2019.2927938,"both, same repository",Robust and Efficient Quadrotor Trajectory Generation for Fast Autonomous Flight,available,abstract,https://github.com/HKUST-Aerial-Robotics/Fast-Planner,abstract,https://github.com/HKUST-Aerial-Robotics/Fast-Planner,exists
+10.1109/LRA.2019.2927947,"old only: hit, no link found",A Convex Optimization-Based Dynamic Model Identification Package for the da Vinci Research Kit,available,github_search,https://github.com/WPI-AIM/dvrk_dynamics_identification,,,
+10.1109/LRA.2019.2927953,"both, same repository",A Reliable Gravity Compensation Control Strategy for dVRK Robotic Arms With Nonlinear Disturbance Forces,available,pdf,https://github.com/CUHK-BRME/dvrk_gravity_comp_icra_ws,pdf,https://github.com/CUHK-BRME/dvrk_gravity_comp_icra_ws,exists
+10.1109/LRA.2019.2927954,"both, same repository",GCNv2: Efficient Correspondence Prediction for Real-Time SLAM,available,abstract,https://github.com/jiexiong2016/GCNv2_SLAM,abstract,https://github.com/jiexiong2016/GCNv2_SLAM,exists
+10.1109/LRA.2019.2928203,new only,Efficient Dense Frontier Detection for 2-D Graph SLAM Based on Occupancy Grid Submaps,,,,arxiv_pdf,https://github.com/larics/cartographer,exists
+10.1109/LRA.2019.2928734,"both, same repository",MAVNet: An Effective Semantic Segmentation Micro-Network for MAV-Based Tasks,available,pdf,https://github.com/tynguyen/MAVNet,arxiv_pdf,https://github.com/tynguyen/MAVNet,exists
+10.1109/LRA.2019.2928780,new only,Black Block Recorder: Immutable Black Box Logging for Robots via Blockchain,,,,pdf,https://github.com/dledr/edr_daml,exists
+10.1109/LRA.2019.2929986,"old only: hit, no link found",WSRender: A Workspace Analysis and Visualization Toolbox for Robotic Manipulator Design and Verification,available,github_search,https://github.com/HamlynRobotics/WSRender_V0.0,,,
+10.1109/LRA.2019.2930425,new only,Variational Object-Aware 3-D Hand Pose From a Single RGB Image,,,,pdf,https://github.com/wangyida/VO-handpose,exists
+10.1109/LRA.2019.2930431,new only,Learning Generalizable Coupling Terms for Obstacle Avoidance via Low-Dimensional Geometric Descriptors,,,,ieee_pdf,https://github.com/ericpairet/ral_2019,exists
+10.1109/LRA.2019.2930489,new only,Low-Level Control of a Quadrotor With Deep Model-Based Reinforcement Learning,,,,arxiv_metadata_website,https://github.com/natolambert/crazyflie-ros-mbrl,exists
+10.1109/LRA.2019.2930496,new only,Multi-Task Regression-Based Learning for Autonomous Unmanned Aerial Vehicle Flight Control Within Unstructured Outdoor Environments,,,,arxiv_pdf,https://github.com/brunapearson/mtrl-auto-uav,exists
+10.1109/LRA.2019.2932570,new only,Active Perception Based Formation Control for Multiple Aerial Vehicles,,,,pdf,https://github.com/AIRCAP/AIRCAP,exists
+10.1109/LRA.2019.2932575,"both, same repository",Deep Active Localization,available,abstract,https://github.com/montrealrobotics/dal,abstract,https://github.com/montrealrobotics/dal,exists
+10.1109/LRA.2019.2932610,new only,Bayesian Gaussian Mixture Model for Robotic Policy Imitation,,,,pdf,https://gitlab.idiap.ch/rli/pbdlib-python,not_found
+10.1109/LRA.2019.2932865,new only,Boosting Shape Registration Algorithms via Reproducing Kernel Hilbert Space Regularizers,,,,ieee_pdf,https://bitbucket.org/saparkison/rkhs_gicp,exists
+10.1109/LRA.2019.2933815,new only,Learning Grasp Affordance Reasoning Through Semantic Relations,,,,arxiv_pdf_website,https://github.com/PaolaArdon/grasp_affordance_reasoning_demo,exists

@@ -1,0 +1,35 @@
+doi,code_url,source,candidates,websites,context,pdf
+10.1109/ICRA48891.2023.10161329,,,,,,pdfs/10161329.pdf
+10.1109/ICRA48891.2023.10160583,,,,,,pdfs/10160583.pdf
+10.1109/ICRA48891.2023.10160992,,,,,,pdfs/10160992.pdf
+10.1109/ICRA48891.2023.10161269,,,https://github.com/StephLin/LIO-SEGMOT,,"ucted on a desktop computer with an Intel i7-11700 CPU, 32GB RAM, and a GeForce RTX 3070 8GB graphical card. 1 Code and hyperparameter setting are available at https://github.com/StephLin/LIO-SEGMOT. LIO-SEGMOT (synchronous) LIO-SAM Sequence Fig. 4: A gra",pdfs/10161269.pdf
+10.1109/ICRA48891.2023.10160388,,,https://github.com/Xharlie/pointnerf https://github.com/yenchenlin/nerf-pytorch,,e M2DGR provides both infrared images in addition to the point clouds from LiDAR scans for geometry supervision. 1 https://github.com/yenchenlin/nerf-pytorch 2 https://github.com/Xharlie/pointnerf 9397 Authorized licensed use limited to: Univ jaume I. Dow,pdfs/10160388.pdf
+10.1109/ICRA48891.2023.10161214,,,,,,pdfs/10161214.pdf
+10.1109/ICRA48891.2023.10160357,,,,https://ori-drs.github.io/lfmc,,pdfs/10160357.pdf
+10.1109/ICRA48891.2023.10160833,,,https://github.com/ShuoYangRobotics/A1-QP-MPC-Controller,,"hat uses the same MPC code to control either a hardware robot or a simulated robot. On hardware, the control torque command is sent to the robot joint motors 2 https://github.com/ShuoYangRobotics/A1-QP-MPC-Controller (a) (b) (c) Fig. 4: Hardware impulse test where we prov",pdfs/10160833.pdf
+10.1109/ICRA48891.2023.10160645,,,https://github.com/hailanyi/3D-Multi-Object-Tracker,,"not work effectively. Thus, eliminating the outliers affects the subsequent post-processing modules. 2 http://www.cvlibs.net/datasets/kitti/evaltracking.php 1 https://github.com/hailanyi/3D-Multi-Object-Tracker 8323 Authorized licensed use limited to: Univ jaume I. Dow",pdfs/10160645.pdf
+10.1109/ICRA48891.2023.10160271,,,,,,pdfs/10160271.pdf
+10.1109/ICRA48891.2023.10161398,,,https://github.com/DysonRobotics/HouseholdClothingBenchmark,,"(10) nightdress, (11) jeans, (12) hoodie, and (13) fleece. The full object details, such as dimensions, elasticity, and material type, are available online at https://github.com/DysonRobotics/HouseholdClothingBenchmark. performed. The proposed edge classification can be viewed",pdfs/10161398.pdf
+10.1109/ICRA48891.2023.10161339,,,,,,pdfs/10161339.pdf
+10.1109/ICRA48891.2023.10160302,,,,,,pdfs/10160302.pdf
+10.1109/ICRA48891.2023.10161183,,,https://github.com/tiiuae/UAV-Fault-Dataset,,new publicly available dataset with over 2 hours of flight data collected from a real autonomous Holybro x500 UAV. The dataset depicts a defective quadcopter 3 https://github.com/tiiuae/UAV-Fault-Dataset 1284 Authorized licensed use limited to: Univ jaume I. Do,pdfs/10161183.pdf
+10.1109/ICRA48891.2023.10160561,,,https://github.com/heitzmann/gdspy https://github.com/wsilva32/poly_decomp.py https://github.com/biran0079/crdp https://github.com/jsk-ros-pkg/jsk_visualization,,ntains the goal Pf ) and return the one which allows to travel from Ps to Pf with minimal distance. 3 https://opencv.org/ 4 https://github.com/biran0079/crdp 5 https://github.com/heitzmann/gdspy 6 https://github.com/wsilva32/poly_decomp.py C. B-spline p,pdfs/10160561.pdf
+10.1109/ICRA48891.2023.10160434,,,https://gitlab.com/onerarobot-skills/skinet-release https://gitlab.com/onera-robotskills/skinet-release,,roller code of both components. Figure 1 shows the assembled system as used for experimental validation. Skillset files are available in the GitLab repository: https://gitlab.com/onerarobot-skills/skinet-release. A tool called ”robot language” generates C++ code based on,pdfs/10160434.pdf
+10.1109/ICRA48891.2023.10160619,,,,https://florise.github.io/faking,,pdfs/10160619.pdf
+10.1109/ICRA48891.2023.10160853,,,,https://hippocampusrobotics.github.io,,pdfs/10160853.pdf
+10.1109/ICRA48891.2023.10161203,https://github.com/HR-zju/ZJU-Radar-Dataset,ieee_pdf,https://github.com/HR-zju/ZJU-Radar-Dataset,,nd feasibility of the proposed system. The rest of this paper is organized as follows: Section II summarizes the related works in recent years. Our system is 1 https://github.com/HR-zju/ZJU-Radar-Dataset.git 3976 Authorized licensed use limited to: Univ jaume I. Do,pdfs/10161203.pdf
+10.1109/ICRA48891.2023.10160435,,,,https://sites.google.com/view/us2qnet,,pdfs/10160435.pdf
+10.1109/ICRA48891.2023.10161344,,,https://github.com/GeometryCollective/boundary-first-flattening https://github.com/nicolaistein/TSDF,,"d in the American Society of Hand Therapists [26]). Additionally, we used a 3D scan of a human index finger and the 3D 1 https://github.com/nicolaistein/TSDF 2 https://github.com/GeometryCollective/boundary-first-flattening model of a robot hand’s index finger (RH8D, Seed Robotics,",pdfs/10161344.pdf
+10.1109/ICRA48891.2023.10161233,,,,,,pdfs/10161233.pdf
+10.1109/ICRA48891.2023.10160775,,,https://github.com/fixstars/libSGM,,"ting of the costs is best differs between the datasets. While KITTI has a peak in the correctness at α = 0.4, the peaks for CARLA are at α = 0.7 and α = 0.8. 1 https://github.com/fixstars/libSGM 2843 Authorized licensed use limited to: Univ jaume I. Dow",pdfs/10160775.pdf
+10.1109/ICRA48891.2023.10160861,,,,,,pdfs/10160861.pdf
+10.1109/ICRA48891.2023.10160427,https://github.com/microsoft/airsim,ieee_pdf_website,,https://microsoft.github.io/AirSim,,pdfs/10160427.pdf
+10.1109/ICRA48891.2023.10161497,,,,,,pdfs/10161497.pdf
+10.1109/ICRA48891.2023.10161128,,,,,,pdfs/10161128.pdf
+10.1109/ICRA48891.2023.10160428,,,,,,pdfs/10160428.pdf
+10.1109/ICRA48891.2023.10161040,,,https://github.com/rohanpsingh/RapidPoseLabels,,mance against manually labeled unseen examples to see if using the synthetic examples improve performance on this downstream task. 1 Available here at the time https://github.com/rohanpsingh/RapidPoseLabels of writing: 0.8581 0.9280 0.9323 0.9471 0.9498 0.9524 0.,pdfs/10161040.pdf
+10.1109/ICRA48891.2023.10160714,,,,,,pdfs/10160714.pdf
+10.1109/ICRA48891.2023.10160692,,,https://github.com/KavrakiLab/sobti2023-icra-data,,in the right direction towards enabling efficient interactions between intelligent systems and nonexpert humans to infer tasks in collaborative applications. 2 https://github.com/KavrakiLab/sobti2023-icra-data 9769 Authorized licensed use limited to: Univ jaume I. Dow,pdfs/10160692.pdf
+10.1109/ICRA48891.2023.10160802,,,,,,pdfs/10160802.pdf
+10.1109/ICRA48891.2023.10160980,,,,,,pdfs/10160980.pdf
+10.1109/ICRA48891.2023.10160464,,,https://github.com/zarathustr/quat_norm,,. Experimental Results: Hand-eye Calibration We perform a hand-eye calibration work to verify the effectiveness of the proposed orthonormalizer. The experimen1 https://github.com/zarathustr/quat_norm 11492 Authorized licensed use limited to: Univ jaume I. Do,pdfs/10160464.pdf

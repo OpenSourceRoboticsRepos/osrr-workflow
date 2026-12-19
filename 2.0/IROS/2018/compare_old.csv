@@ -1,0 +1,79 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/IROS.2018.8593390,"both, same repository",Disparity Sliding Window: Object Proposals from Disparity Images,available,abstract,https://github.com/julimueller/disparity-sliding-window,abstract,https://github.com/julimueller/disparity-sliding-window,exists
+10.1109/IROS.2018.8593427,new only,C-blox: A Scalable and Consistent TSDF-based Dense Mapping Approach,,,,arxiv_pdf,https://github.com/ethz-asl/c-blox,exists
+10.1109/IROS.2018.8593429,neither (old lists it without a link),Multi-Agent Planning for Coordinated Robotic Weed Killing,available,,,,,
+10.1109/IROS.2018.8593435,new only,Egocentric Spatial Memory,,,,pdf,https://github.com/Mengmi/Egocentric-Spatial-Memory,exists
+10.1109/IROS.2018.8593510,new only,ArduSoar: An Open-Source Thermalling Controller for Resource-Constrained Autopilots,,,,pdf,https://github.com/microsoft/Frigatebird,exists
+10.1109/IROS.2018.8593513,"both, same repository",ROS Reality: A Virtual Reality Framework Using Consumer-Grade Hardware for ROS-Enabled Robots,available,pdf,https://github.com/h2r/ros_reality,ieee_pdf,https://github.com/h2r/ros_reality,exists
+10.1109/IROS.2018.8593514,new only,Tree Species Identification from Bark Images Using Convolutional Neural Networks,,,,arxiv_pdf,https://github.com/ulaval-damas/tree-bark-classification,exists
+10.1109/IROS.2018.8593516,new only,Fast Cylinder and Plane Extraction from Depth Cameras for Visual Odometry,,,,arxiv_pdf,https://github.com/pedropro/CAPE,exists
+10.1109/IROS.2018.8593545,new only,3D Human Pose Estimation on a Configurable Bed from a Pressure Image,,,,pdf,https://github.com/gt-ros-pkg/hrl-assistive,exists
+10.1109/IROS.2018.8593551,neither (old lists it without a link),Real-Time Edge Template Tracking via Homography Estimation,available,,,,,
+10.1109/IROS.2018.8593579,"old only: hit, no link found",Optimal Time Allocation for Quadrotor Trajectory Generation,available,github_search,https://github.com/HKUST-Aerial-Robotics/TimeOptimizer,,,
+10.1109/IROS.2018.8593593,new only,Reliable fusion of black-box estimates of underwater localization,,,,pdf,https://github.com/henferch/BAR-F,exists
+10.1109/IROS.2018.8593603,"old only: hit, no link found",Online Temporal Calibration for Monocular Visual-Inertial Systems,available,github_search,https://github.com/HKUST-Aerial-Robotics/VINS-Mono,,,
+10.1109/IROS.2018.8593612,new only,Electing an Approximate Center in a Huge Modular Robot with the k-BFS SumSweep Algorithm,,,,ieee_pdf,https://github.com/nazandre/thesis,exists
+10.1109/IROS.2018.8593618,new only,Probabilistic Dense Reconstruction from a Moving Camera,,,,arxiv_pdf,https://github.com/ygling2008/probabilistic_mapping,not_found
+10.1109/IROS.2018.8593627,new only,Unscented Kalman Filter on Lie Groups for Visual Inertial Odometry,,,,ieee_pdf,https://github.com/mbrossar/msckf_vio,exists
+10.1109/IROS.2018.8593636,"old only: hit, no link found",Intelligent Robotic IoT System (IRIS)Testbed,available,github_search,https://github.com/ANRGUSC/iris-testbed,,,
+10.1109/IROS.2018.8593707,"both, same repository",HTC Vive: Analysis and Accuracy Improvement,available,pdf,https://github.com/asymingt/deepdive,ieee_pdf,https://github.com/asymingt/deepdive,exists
+10.1109/IROS.2018.8593709,"old only: hit, no link found","Hands and Faces, Fast: Mono-Camera User Detection Robust Enough to Directly Control a UAV in Flight",available,pdf,https://github.com/AutonomyLab/autonomy_hri,,,
+10.1109/IROS.2018.8593714,neither (old lists it without a link),A Software Framework for Planning Under Partial Observability,available,,,,,
+10.1109/IROS.2018.8593724,new only,"Robot Imitation Through Vision, Kinesthetic and Force Features with Online Adaptation to Changing Environments",,,,arxiv_pdf,https://github.com/roboticslab-uc3m/xgnitive,exists
+10.1109/IROS.2018.8593739,new only,PAMPC: Perception-Aware Model Predictive Control for Quadrotors,,,,arxiv_pdf,https://github.com/uzh-rpg/rpg_mpc,exists
+10.1109/IROS.2018.8593740,"both, same repository",Interaction System Based on an Avatar Projected on a Pyramidal Display,available,pdf,https://github.com/DLMdevelopments/Hologram-pyramid,ieee_pdf,https://github.com/DLMdevelopments/Hologram-pyramid,exists
+10.1109/IROS.2018.8593758,new only,Multi-Agent Imitation Learning for Driving Simulation,,,,arxiv_pdf,https://github.com/sisl/ngsim_env,exists
+10.1109/IROS.2018.8593761,"old only: hit, no link found",OpenSeqSLAM2.0: An Open Source Toolbox for Visual Place Recognition Under Changing Conditions,available,github_search,https://github.com/qcr/openseqslam2,,,
+10.1109/IROS.2018.8593762,new only,Online Learning of Body Orientation Control on a Humanoid Robot Using Finite Element Goal Babbling,,,,ieee_pdf,https://github.com/loviken/fegb,exists
+10.1109/IROS.2018.8593786,"both, same repository",Modular Sensor Fusion for Semantic Segmentation,available,pdf,https://github.com/ethz-asl/modular_semantic_segmentation,arxiv_pdf,https://github.com/ethz-asl/modular_semantic_segmentation,exists
+10.1109/IROS.2018.8593798,neither (old lists it without a link),Development of the Research Platform of a Domestic Mobile Manipulator Utilized for International Competition and Field Test,available,,,,,
+10.1109/IROS.2018.8593803,"both, same repository",Navigation without localisation: reliable teach and repeat based on the convergence theorem,available,abstract,https://www.github.com/gestom/stroll_bearnav,abstract,https://github.com/gestom/stroll_bearnav,exists
+10.1109/IROS.2018.8593814,new only,Towards Real-Time Unsupervised Monocular Depth Estimation on CPU,,,,arxiv_pdf,https://github.com/mattpoggi/pydnet,exists
+10.1109/IROS.2018.8593829,"both, same repository",Move Base Flex A Highly Flexible Navigation Framework for Mobile Robots,available,pdf,https://github.com/magazino/move_base_flex,ieee_pdf,https://github.com/magazino/move_base_flex,exists
+10.1109/IROS.2018.8593830,new only,Projection-Aware Task Planning and Execution for Human-in-the-Loop Operation of Robots in a Mixed-Reality Workspace,,,,ieee_pdf,https://github.com/TathagataChakraborti/ppap,not_found
+10.1109/IROS.2018.8593844,"both, same repository",A Maximum Likelihood Approach to Extract Polylines from 2-D Laser Range Scans,available,abstract,https://github.com/acschaefer/ple,abstract,https://github.com/acschaefer/ple,exists
+10.1109/IROS.2018.8593858,"both, different repository",The HRC Model Set for Human-Robot Collaboration Research,available,pdf,https://github.com/scazlab/human_robot_collaboration,pdf,https://github.com/ScazLab/HRC-model-set,exists
+10.1109/IROS.2018.8593888,"old only: hit, no link found",CROC: Convex Resolution of Centroidal Dynamics Trajectories to Provide a Feasibility Criterion for the Multi Contact Planning Problem,available,github_search,https://github.com/humanoid-path-planner/hpp-bezier-com-traj,,,
+10.1109/IROS.2018.8593894,"both, same repository",Setting up a Reinforcement Learning Task with a Real-World Robot,available,abstract,https://github.com/kindredresearch/SenseAct,abstract,https://github.com/kindredresearch/SenseAct,exists
+10.1109/IROS.2018.8593899,new only,Multisensor Online Transfer Learning for 3D LiDAR-Based Human Detection with a Mobile Robot,,,,arxiv_pdf,https://github.com/LCAS/online_learning,exists
+10.1109/IROS.2018.8593901,new only,Incremental Semi-Supervised Learning from Streams for Object Classification,,,,ieee_pdf,https://github.com/johny-c/incremental-label-propagation,exists
+10.1109/IROS.2018.8593909,new only,A Framework for Modeling Closed Kinematic Chains with a Focus on Legged Robots,,,,ieee_pdf,https://github.com/RM-Lab/CKC_Framework,not_found
+10.1109/IROS.2018.8593936,"old only: hit, no link found",Adaptive Baseline Monocular Dense Mapping with Inter-Frame Depth Propagation,available,github_search,https://github.com/HKUST-Aerial-Robotics/Pinhole-Fisheye-Mapping,,,
+10.1109/IROS.2018.8593941,"old only: hit, no link found",A Tutorial on Quantitative Trajectory Evaluation for Visual(-Inertial) Odometry,available,github_search,https://github.com/uzh-rpg/rpg_trajectory_evaluation,,,
+10.1109/IROS.2018.8593942,new only,Situated Human–Robot Collaboration: predicting intent from grounded natural language,,,,pdf,https://github.com/ScazLab/human_robot_collaboration,exists
+10.1109/IROS.2018.8593947,new only,Deep Sequential Models for Sampling-Based Planning,,,,pdf,https://github.com/ylkuo/derrt,exists
+10.1109/IROS.2018.8593986,"both, same repository",Learning Synergies Between Pushing and Grasping with Self-Supervised Deep Reinforcement Learning,available,website,https://github.com/andyzeng/visual-pushing-grasping,website,https://github.com/andyzeng/visual-pushing-grasping,exists
+10.1109/IROS.2018.8594003,"old only: hit, no link found","A modular framework for model-based visual tracking using edge, texture and depth features",available,github_search,https://github.com/lagadic/visp,,,
+10.1109/IROS.2018.8594017,new only,A Bio-inspired Reinforcement Learning Rule to Optimise Dynamical Neural Networks for Robot Control,,,,pdf,https://github.com/InsectRobotics/DynamicSynapseSimplifiedPublic,exists
+10.1109/IROS.2018.8594018,new only,Synthesizing Neural Network Controllers with Probabilistic Model-Based Reinforcement Learning,,,,arxiv_pdf,https://github.com/mcgillmrl/robot_learning,exists
+10.1109/IROS.2018.8594027,new only,Active Model Learning and Diverse Action Sampling for Task and Motion Planning,,,,pdf,https://github.com/zi-w/Kitchen2D,exists
+10.1109/IROS.2018.8594028,new only,Learning Implicit Sampling Distributions for Motion Planning,,,,arxiv_pdf,https://github.com/chickensouple/learning_implicit_distributions,exists
+10.1109/IROS.2018.8594037,"both, same repository",Minimax Iterative Dynamic Game: Application to Nonlinear Robot Control Tasks,available,pdf,https://github.com/lakehanne/youbot,arxiv_metadata,https://github.com/lakehanne/youbot,exists
+10.1109/IROS.2018.8594049,"both, same repository",Joint 3D Proposal Generation and Object Detection from View Aggregation,available,abstract,https://github.com/kujason/avod,abstract,https://github.com/kujason/avod,exists
+10.1109/IROS.2018.8594059,new only,Dolphin: A Task Orchestration Language for Autonomous Vehicle Networks,,,,pdf,https://github.com/DolphinDSL/dolphin,exists
+10.1109/IROS.2018.8594088,"both, same repository","Real-Time Segmentation with Appearance, Motion and Geometry",available,pdf,https://github.com/MSiam/RTMotSeg_Geom,ieee_pdf,https://github.com/MSiam/RTMotSeg_Geom,exists
+10.1109/IROS.2018.8594094,"both, same repository",UNDERWORLDS: Cascading Situation Assessment for Robots,available,pdf,https://github.com/underworlds-robot/underworlds,ieee_pdf,https://github.com/underworlds-robot/underworlds,exists
+10.1109/IROS.2018.8594101,"both, same repository",Quadtree-Accelerated Real-Time Monocular Dense Mapping,available,abstract,https://github.com/HKUST-Aerial-Robotics/open_quadtree_mapping,abstract,https://github.com/HKUST-Aerial-Robotics/open_quadtree_mapping,exists
+10.1109/IROS.2018.8594105,new only,Adaptive Autonomous Grasp Selection via Pairwise Ranking,,,,pdf,https://github.com/fetchrobotics/fetch_grasp_suggestion,exists
+10.1109/IROS.2018.8594127,new only,Evaluating Methods for End-User Creation of Robot Task Plans,,,,arxiv_pdf,https://github.com/cpaxton/costar_stack,exists
+10.1109/IROS.2018.8594133,new only,Robust Robot Learning from Demonstration and Skill Repair Using Conceptual Constraints,,,,pdf,https://github.com/cairo-robotics/cairo-lfd,exists
+10.1109/IROS.2018.8594152,new only,Sparse 3D Topological Graphs for Micro-Aerial Vehicle Planning,,,,arxiv_pdf,https://github.com/ethz-asl/voxblox,exists
+10.1109/IROS.2018.8594175,new only,NDVI Point Cloud Generator Tool Using Low-Cost RGB-D Sensor,,,,ieee_pdf,https://github.com/CTTCGeoLab/VI_ROS,exists
+10.1109/IROS.2018.8594178,"old only: hit, no link found",Towards Automatic 3D Shape Instantiation for Deployed Stent Grafts: 2D Multiple-class and Class-imbalance Marker Segmentation with Equally-weighted Focal U-Net,available,github_search,https://github.com/SuzyZhou27/Equally-weighted-Focal-U-Net,,,
+10.1109/IROS.2018.8594185,new only,Semantic Segmentation from Sparse Labeling Using Multi-Level Superpixels,,,,ieee_pdf,https://github.com/Shathe/ML-Superpixels,exists
+10.1109/IROS.2018.8594189,new only,Improving Repeatability of Experiments by Automatic Evaluation of SLAM Algorithms,,,,pdf,https://github.com/AIRLab-POLIMI/predictivebenchmarking,exists
+10.1109/IROS.2018.8594223,new only,Leveraging Convolutional Pose Machines for Fast and Accurate Head Pose Estimation,,,,ieee_pdf,https://gitlab.idiap.ch/software/openheadpose,exists
+10.1109/IROS.2018.8594241,new only,A Workbench for Quantitative Comparison of Databases in Multi-Robot Applications,,,,pdf,https://github.com/rubanraj54/research-and-developement,exists
+10.1109/IROS.2018.8594264,"both, same repository",VarNet: Exploring Variations for Unsupervised Video Prediction,available,abstract,https://github.com/jinbeibei/VarNet,abstract,https://github.com/jinbeibei/VarNet,exists
+10.1109/IROS.2018.8594283,"old only: hit, no link found",Cost Adaptation for Robust Decentralized Swarm Behaviour,available,github_search,https://github.com/Breakend/SocraticSwarm,,,
+10.1109/IROS.2018.8594310,new only,Efficient Long-term Mapping in Dynamic Environments,,,,ieee_pdf,https://gitlab.com/srrg-software/srrg_mapper2d,exists
+10.1109/IROS.2018.8594314,new only,Online Shape Estimation based on Tactile Sensing and Deformation Modeling for Robot Manipulation,,,,ieee_pdf,https://github.com/jsanch2s/uca_deformation_sensing,exists
+10.1109/IROS.2018.8594318,new only,Joint Point Cloud and Image Based Localization for Efficient Inspection in Mixed Reality,,,,arxiv_pdf,https://bitbucket.org/castacks/jpil,exists
+10.1109/IROS.2018.8594335,new only,Detection- Tracking for Efficient Person Analysis: The DetTA Pipeline,,,,arxiv_metadata,https://github.com/sbreuers/detta,exists
+10.1109/IROS.2018.8594378,new only,A Robust Time-Stepping Scheme for Quasistatic Rigid Multibody Systems,,,,ieee_pdf,https://github.com/RobotLocomotion/drake,exists
+10.1109/IROS.2018.8594393,new only,Generative Modeling of Multimodal Multi-Human Behavior,,,,arxiv_pdf,https://github.com/StanfordASL/NHumanModeling,exists
+10.1109/IROS.2018.8594394,"both, different repository",LIMO: Lidar-Monocular Visual Odometry,available,pdf,https://github.com/johannesgraeter/limo,arxiv_pdf,https://github.com/johannes-graeter/limo,exists
+10.1109/IROS.2018.8594457,new only,Assisted Telemanipulation: A Stack-Of-Tasks Approach to Remote Manipulator Control,,,,ieee_pdf,https://github.com/OrebroUniversity/hiqp,exists
+10.1109/IROS.2018.8594462,new only,Procedurally Provisioned Access Control for Robotic Systems,,,,pdf,https://github.com/ruffsl/PPAC_ROS2,exists
+10.1109/IROS.2018.8594472,new only,A Deep Reinforcement Learning Technique for Vision-Based Autonomous Multirotor Landing on a Moving Platform,,,,ieee_pdf,https://github.com/alejodosr/drl-landing,exists
+10.1109/IROS.2018.8594519,new only,Transferring Visuomotor Learning from Simulation to the Real World for Robotics Manipulation Tasks,,,,pdf,https://github.com/robotology/visuomotor-learning,exists

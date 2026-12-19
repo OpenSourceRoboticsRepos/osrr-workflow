@@ -100,6 +100,10 @@ def record(r):
         'u': r['code_url'],
         'ev': r['evidence'],
         'us': r['code_url_source'],
+        'ud': r.get('code_url_detail', ''),
+        # the main search that found the paper: the Xplore full-text searches (q1, q2) first, then the abstract
+        # filter, the project page, the arXiv scan of the journals' other papers
+        'hb': 'xplore' if re.search(r'q\d', r.get('hit_by', '')) else r.get('hit_by', '').split('+')[0],
         'rf': r['repo_folder'],
         'cs': r['clone_status'],
         'fk': r.get('fork_url', ''),

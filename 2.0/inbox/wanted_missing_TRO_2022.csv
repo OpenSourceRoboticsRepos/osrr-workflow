@@ -1,0 +1,23 @@
+venue,year,xplore,doi,title,save_as
+TRO,2022,https://ieeexplore.ieee.org/document/9823311,10.1109/TRO.2022.3185831,A Novel Radar Point Cloud Generation Method for Robot Environment Perception,9823311.pdf
+TRO,2022,https://ieeexplore.ieee.org/document/9813359,10.1109/TRO.2022.3182503,Omni-Swarm: A Decentralized Omnidirectional Visual–Inertial–UWB State Estimation System for Aerial Swarms,9813359.pdf
+TRO,2022,https://ieeexplore.ieee.org/document/9805357,10.1109/TRO.2022.3180627,A Generalized Framework for Concentric Tube Robot Design Using Gradient-Based Optimization,9805357.pdf
+TRO,2022,https://ieeexplore.ieee.org/document/9794460,10.1109/TRO.2022.3178296,Byzantine Resilient Distributed Learning in Multirobot Systems,9794460.pdf
+TRO,2022,https://ieeexplore.ieee.org/document/9763059,10.1109/TRO.2022.3161765,Distributed Attack-Robust Submodular Maximization for Multirobot Planning,9763059.pdf
+TRO,2022,https://ieeexplore.ieee.org/document/9750919,10.1109/TRO.2022.3158227,Risk-Aware Submodular Optimization for Multirobot Coordination,9750919.pdf
+TRO,2022,https://ieeexplore.ieee.org/document/9749784,10.1109/TRO.2022.3158548,On Free Velocity Cones of Narrow Passages of High-DoF Kinematic Chains,9749784.pdf
+TRO,2022,https://ieeexplore.ieee.org/document/9747928,10.1109/TRO.2022.3153789,DiffCo: Autodifferentiable Proxy Collision Detection With Multiclass Labels for Safety-Aware Trajectory Optimization,9747928.pdf
+TRO,2022,https://ieeexplore.ieee.org/document/9745263,10.1109/TRO.2022.3155880,"Quadratic Pose Estimation Problems: Globally Optimal Solutions, Solvability/Observability Analysis, and Uncertainty Description",9745263.pdf
+TRO,2022,https://ieeexplore.ieee.org/document/9698245,10.1109/TRO.2022.3142660,Multirobot Field of View Control With Adaptive Decentralization,9698245.pdf
+TRO,2022,https://ieeexplore.ieee.org/document/9689055,10.1109/TRO.2021.3140147,Rock-and-Walk Manipulation: Object Locomotion by Passive Rolling Dynamics and Periodic Active Control,9689055.pdf
+TRO,2022,https://ieeexplore.ieee.org/document/9686364,10.1109/TRO.2021.3139964,Photometric Visual-Inertial Navigation With Uncertainty-Aware Ensembles,9686364.pdf
+TRO,2022,https://ieeexplore.ieee.org/document/9667780,10.1109/TRO.2021.3133730,GVINS: Tightly Coupled GNSS–Visual–Inertial Fusion for Smooth and Consistent State Estimation,9667780.pdf
+TRO,2022,https://ieeexplore.ieee.org/document/9662425,10.1109/TRO.2021.3130433,"Prehensile Manipulation Planning: Modeling, Algorithms and Implementation",9662425.pdf
+TRO,2022,https://ieeexplore.ieee.org/document/9623261,10.1109/TRO.2021.3120036,Graph-Based Thermal–Inertial SLAM With Probabilistic Neural Networks,9623261.pdf
+TRO,2022,https://ieeexplore.ieee.org/document/9570721,10.1109/TRO.2021.3113996,Robust Robotic 3-D Drawing Using Closed-Loop Planning and Online Picked Pens,9570721.pdf
+TRO,2022,https://ieeexplore.ieee.org/document/9543505,10.1109/TRO.2021.3106832,From Adaptive Locomotion to Predictive Action Selection – Cognitive Control for a Six-Legged Walker,9543505.pdf
+TRO,2022,https://ieeexplore.ieee.org/document/9540947,10.1109/TRO.2021.3104238,Physics-Based Modeling of Twisted-and-Coiled Actuators Using Cosserat Rod Theory,9540947.pdf
+TRO,2022,https://ieeexplore.ieee.org/document/9490231,10.1109/TRO.2021.3093674,Constructive Time-Varying Vector Fields for Robot Navigation,9490231.pdf
+TRO,2022,https://ieeexplore.ieee.org/document/9490372,10.1109/TRO.2021.3080235,MADER: Trajectory Planner in Multiagent and Dynamic Environments,9490372.pdf
+TRO,2022,https://ieeexplore.ieee.org/document/9480601,10.1109/TRO.2021.3091275,An Agile Samara-Inspired Single-Actuator Aerial Robot Capable of Autorotation and Diving,9480601.pdf
+TRO,2022,https://ieeexplore.ieee.org/document/9478068,10.1109/TRO.2021.3088060,Adaptive Feet for Quadrupedal Walkers,9478068.pdf

@@ -1,0 +1,34 @@
+venue,year,xplore,doi,title,save_as
+IROS,2016,https://ieeexplore.ieee.org/document/7759042,10.1109/IROS.2016.7759042,Development of a low-cost ultra-tiny line laser range sensor,7759042.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759043,10.1109/IROS.2016.7759043,Precise and efficient model-based vehicle tracking method using Rao-Blackwellized and scaling series particle filters,7759043.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759101,10.1109/IROS.2016.7759101,Automatic force-compliant robotic ultrasound screening of abdominal aortic aneurysms,7759101.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759116,10.1109/IROS.2016.7759116,A reservoir computing approach for learning forward dynamics of industrial manipulators,7759116.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759230,10.1109/IROS.2016.7759230,Ballistic motion planning,7759230.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759235,10.1109/IROS.2016.7759235,Trust-based human-robot interaction for multi-robot symbolic motion planning,7759235.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759280,10.1109/IROS.2016.7759280,Performance level profiles: A formal language for describing the expected performance of functional modules,7759280.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759297,10.1109/IROS.2016.7759297,Dynamic multi-target coverage with robotic cameras,7759297.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759298,10.1109/IROS.2016.7759298,"Multi-robot search for a moving target: Integrating world modeling, task assignment and context",7759298.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759347,10.1109/IROS.2016.7759347,Automatic configuration of ROS applications for near-optimal performance,7759347.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759388,10.1109/IROS.2016.7759388,Stereo vision-based localization for hexapod walking robots operating in rough terrains,7759388.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759423,10.1109/IROS.2016.7759423,Integrating realistic simulation engines within the MORSE framework,7759423.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759428,10.1109/IROS.2016.7759428,A deep-network solution towards model-less obstacle avoidance,7759428.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759454,10.1109/IROS.2016.7759454,Co-diagnosing configuration failures in co-robotic systems,7759454.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759501,10.1109/IROS.2016.7759501,Large-scale 3D scene reconstruction with Hilbert Maps,7759501.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759535,10.1109/IROS.2016.7759535,Robust constraint-based control of robot manipulators: An application to a visual aided grasping task,7759535.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759547,10.1109/IROS.2016.7759547,BI2RRT*: An efficient sampling-based path planning framework for task-constrained mobile manipulation,7759547.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759552,10.1109/IROS.2016.7759552,A new trajectory generation framework in robotic table tennis,7759552.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759560,10.1109/IROS.2016.7759560,Kilogrid: A modular virtualization environment for the Kilobot robot,7759560.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759561,10.1109/IROS.2016.7759561,The MPFA: A multiple-place foraging algorithm for biologically-inspired robot swarms,7759561.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759601,10.1109/IROS.2016.7759601,Recoverable recommended keypoint-aware visual tracking using coupled-layer appearance modelling,7759601.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759646,10.1109/IROS.2016.7759646,Considering human's non-deterministic behavior and his availability state when designing a collaborative human-robots system,7759646.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759652,10.1109/IROS.2016.7759652,A distributed deterministic spiral search algorithm for swarms,7759652.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759661,10.1109/IROS.2016.7759661,A framework for quality assessment of ROS repositories,7759661.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759679,10.1109/IROS.2016.7759679,Visual localization and loop closing using decision trees and binary features,7759679.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759682,10.1109/IROS.2016.7759682,Calibration of a dynamic camera cluster for multi-camera visual SLAM,7759682.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759694,10.1109/IROS.2016.7759694,Whole-body motion planning for humanoid robots with heuristic search,7759694.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759720,10.1109/IROS.2016.7759720,Object identification from few examples by improving the invariance of a Deep Convolutional Neural Network,7759720.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759745,10.1109/IROS.2016.7759745,Optimal robot selection by gaze direction in multi-human multi-robot interaction,7759745.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759783,10.1109/IROS.2016.7759783,A reactive stepping algorithm based on preview controller with observer for biped robots,7759783.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759804,10.1109/IROS.2016.7759804,Humanoid manipulation planning using backward-forward search,7759804.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759827,10.1109/IROS.2016.7759827,Gust disturbance alleviation with Incremental Nonlinear Dynamic Inversion,7759827.pdf
+IROS,2016,https://ieeexplore.ieee.org/document/7759842,10.1109/IROS.2016.7759842,Managing environment models in multi-robot teams,7759842.pdf

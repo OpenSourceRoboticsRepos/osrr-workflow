@@ -1,0 +1,37 @@
+venue,year,xplore,doi,title,save_as
+ICRA,2015,https://ieeexplore.ieee.org/document/7138978,10.1109/ICRA.2015.7138978,Efficient mixed-integer planning for UAVs in cluttered environments,7138978.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7138984,10.1109/ICRA.2015.7138984,Inverse depth for accurate photometric and geometric error minimisation in RGB-D dense visual odometry,7138984.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7138986,10.1109/ICRA.2015.7138986,A primal-dual framework for real-time dense RGB-D scene flow,7138986.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7138988,10.1109/ICRA.2015.7138988,Continuous on-board monocular-vision-based elevation mapping applied to autonomous landing of micro aerial vehicles,7138988.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7139025,10.1109/ICRA.2015.7139025,Dynamics-driven adaptive abstraction for reactive high-level mission and motion planning,7139025.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7139027,10.1109/ICRA.2015.7139027,Task scheduling for mobile robots using interval algebra,7139027.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7139259,10.1109/ICRA.2015.7139259,Person tracking and following with 2D laser scanners,7139259.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7139262,10.1109/ICRA.2015.7139262,Augmenting physical state prediction through structured activity inference,7139262.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7139291,10.1109/ICRA.2015.7139291,Automated robotic manipulation of individual sub-micro particles using a dual probe setup inside the scanning electron microscope,7139291.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7139315,10.1109/ICRA.2015.7139315,Now or later? Predicting and maximising success of navigation actions from long-term experience,7139315.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7139353,10.1109/ICRA.2015.7139353,A distributed multi-robot approach for the detection and tracking of multiple dynamic anomalies,7139353.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7139369,10.1109/ICRA.2015.7139369,Affordance detection of tool parts from geometric features,7139369.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7139420,10.1109/ICRA.2015.7139420,Automatic re-initialization and failure recovery for aggressive flight with a monocular vision-based quadrotor,7139420.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7139439,10.1109/ICRA.2015.7139439,Sensor fusion for semantic segmentation of urban scenes,7139439.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7139462,10.1109/ICRA.2015.7139462,Robot Programming by Demonstration with situated spatial language understanding,7139462.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7139476,10.1109/ICRA.2015.7139476,Inertial parameters identification and joint torques estimation with proximal force/torque sensing,7139476.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7139590,10.1109/ICRA.2015.7139590,"System design and locomotion of SUPERball, an untethered tensegrity robot",7139590.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7139702,10.1109/ICRA.2015.7139702,Efficient radius neighbor search in three-dimensional point clouds,7139702.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7139703,10.1109/ICRA.2015.7139703,Beyond points: Evaluating recent 3D scan-matching algorithms,7139703.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7139744,10.1109/ICRA.2015.7139744,Bayesian tactile object recognition: Learning and recognising objects using a new inexpensive tactile sensor,7139744.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7139762,10.1109/ICRA.2015.7139762,Coordinated launching of an ornithopter with a hexapedal robot,7139762.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7139789,10.1109/ICRA.2015.7139789,Fast grasp quality evaluation with partial convex hull computation,7139789.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7139828,10.1109/ICRA.2015.7139828,Running beyond the bio-inspired regime,7139828.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7139834,10.1109/ICRA.2015.7139834,Generalizing random-vector SLAM with random finite sets,7139834.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7139841,10.1109/ICRA.2015.7139841,Fast covariance recovery in incremental nonlinear least square solvers,7139841.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7139852,10.1109/ICRA.2015.7139852,Toward rapid prototyping of miniature Capsule Robots,7139852.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7139873,10.1109/ICRA.2015.7139873,Estimating structure of indoor scene from a single full-view image,7139873.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7139948,10.1109/ICRA.2015.7139948,Effects of master-slave tool misalignment in a teleoperated surgical robot,7139948.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7140000,10.1109/ICRA.2015.7140000,Meshing hybrid zero dynamics for rough terrain walking,7140000.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7140011,10.1109/ICRA.2015.7140011,Image based optimisation without global consistency for constant time monocular visual SLAM,7140011.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7140071,10.1109/ICRA.2015.7140071,Evaluating impact in the ROS ecosystem,7140071.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7140073,10.1109/ICRA.2015.7140073,The Affordance Template ROS package for robot task programming,7140073.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7140076,10.1109/ICRA.2015.7140076,OpenSoT: A whole-body control library for the compliant humanoid robot COMAN,7140076.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7140077,10.1109/ICRA.2015.7140077,SELECTSCRIPT: A query language for robotic world models and simulations,7140077.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7140098,10.1109/ICRA.2015.7140098,Sense and avoid for Unmanned Aerial Vehicles using ADS-B,7140098.pdf
+ICRA,2015,https://ieeexplore.ieee.org/document/7140105,10.1109/ICRA.2015.7140105,"Tact: Design and performance of an open-source, affordable, myoelectric prosthetic hand",7140105.pdf

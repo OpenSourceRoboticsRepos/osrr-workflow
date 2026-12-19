@@ -1,0 +1,4 @@
+doi,title,status,arxiv_id,code_url,source,candidates,context,page
+10.1109/TRO.2022.3174476,Observability-Aware Intrinsic and Extrinsic Calibration of LiDAR-IMU Systems,found,2205.03276v1,https://github.com/APRIL-ZJU/OA-LICalib,arxiv_metadata,,,metadata
+10.1109/TRO.2022.3160022,Geometrically Constrained Trajectory Optimization for Multicopters,found,2103.00190v4,https://github.com/ZJU-FAST-Lab/GCOPTER,arxiv_metadata,,,metadata
+10.1109/TRO.2021.3094159,A Topological Approach to Gait Generation for Biped Robots,found,2006.03785v2,https://github.com/nr-codes/BipedalGaitGeneration,arxiv_metadata,,,metadata

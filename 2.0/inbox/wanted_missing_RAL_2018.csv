@@ -1,0 +1,37 @@
+venue,year,xplore,doi,title,save_as
+RAL,2018,https://ieeexplore.ieee.org/document/8354896,10.1109/LRA.2018.2833142,A Dynamical-System-Based Approach for Controlling Robotic Manipulators During Noncontact/Contact Transitions,8354896.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8372447,10.1109/LRA.2018.2844304,MGRAPH: A Multigraph Homography Method to Generate Incremental Mosaics in Real-Time From UAV Swarms,8372447.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8386669,10.1109/LRA.2018.2847719,DCOP: Dubins Correlated Orienteering Problem Optimizing Sensing Missions of a Nonholonomic Vehicle Under Budget Constraints,8386669.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8387437,10.1109/LRA.2018.2848302,Computing the Forward Reachable Set for a Multirotor Under First-Order Aerodynamic Effects,8387437.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8387438,10.1109/LRA.2018.2848308,Integrating Deep Semantic Segmentation Into 3-D Point Cloud Registration,8387438.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8392450,10.1109/LRA.2018.2849514,Fruit Quantity and Ripeness Estimation Using a Robotic Vision System,8392450.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8403299,10.1109/LRA.2018.2852786,Interactive Text2Pickup Networks for Natural Language-Based Human–Robot Collaboration,8403299.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8403309,10.1109/LRA.2018.2852838,Paired Recurrent Autoencoders for Bidirectional Translation Between Robot Actions and Linguistic Descriptions,8403309.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8411093,10.1109/LRA.2018.2856264,Getting to Know Your Robot Customers: Automated Analysis of User Identity and Demographics for Robots in the Wild,8411093.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8411140,10.1109/LRA.2018.2856279,On-Manifold GMM Registration,8411140.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8412598,10.1109/LRA.2018.2856917,Learning to Segment Generic Handheld Objects Using Class-Agnostic Deep Comparison and Segmentation Network,8412598.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8419333,10.1109/LRA.2018.2859448,Extraction of Physically Plausible Support Relations to Predict and Validate Manipulation Action Effects,8419333.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8423079,10.1109/LRA.2018.2861080,Do Not Make the Same Mistakes Again and Again: Learning Local Recovery Policies for Navigation From Human Demonstrations,8423079.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8412590,10.1109/LRA.2018.2857004,A Game Theoretic Robotic Team Coordination Protocol For Intruder Herding,8412590.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8429058,10.1109/LRA.2018.2864353,Haptic-Based Shared-Control Methods for a Dual-Arm System,8429058.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8425723,10.1109/LRA.2018.2863358,A Magnetic Manipulator Cooled With Liquid Nitrogen,8425723.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8454815,10.1109/LRA.2018.2868866,Comparison of Trajectory Optimization Algorithms for High-Speed Quadrotor Flight Near Obstacles,8454815.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8458422,10.1109/LRA.2018.2869644,Reinforced Imitation: Sample Efficient Deep Reinforcement Learning for Mapless Navigation by Leveraging Prior Demonstrations,8458422.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8276241,10.1109/LRA.2018.2800109,Safe Local Exploration for Replanning in Cluttered Unknown Environments for Microaerial Vehicles,8276241.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8276269,10.1109/LRA.2018.2800121,"Localization, Grasping, and Transportation of Magnetic Objects by a Team of MAVs in Challenging Desert-Like Environments",8276269.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8276634,10.1109/LRA.2018.2800119,Visual Inertial Odometry Swarm: An Autonomous Swarm of Vision-Based Quadrotors,8276634.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8299487,10.1109/LRA.2018.2808363,Cooperative Path Following of Robotic Vehicles Using an Event-Based Control and Communication Strategy,8299487.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8292790,10.1109/LRA.2018.2806439,Nonlinear Optimization of Multimodal Two-Dimensional Map Alignment With Application to Prior Knowledge Transfer,8292790.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8304743,10.1109/LRA.2018.2810946,The Closure Signature: A Functional Approach to Model Underactuated Compliant Robotic Hands,8304743.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8336887,10.1109/LRA.2018.2825473,OREO: An Open-Hardware Robotic Head That Supports Practical Saccades and Accommodation,8336887.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8355581,10.1109/LRA.2018.2833497,Learning Augmented Joint-Space Task-Oriented Dynamical Systems: A Linear Parameter Varying and Synergetic Control Approach,8355581.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8246525,10.1109/LRA.2018.2789841,Stability-Based Scale Estimation for Monocular SLAM,8246525.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8258893,10.1109/LRA.2018.2793345,Full-GRU Natural Language Video Description for Service Robotics Applications,8258893.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8255551,10.1109/LRA.2018.2792536,Per-Contact Iteration Method for Solving Contact Dynamics,8255551.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8258890,10.1109/LRA.2018.2793308,"Lightweight, Viewpoint-Invariant Visual Place Recognition in Changing Environments",8258890.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8260881,10.1109/LRA.2018.2794608,Anytime Planning for Decentralized Multirobot Active Information Gathering,8260881.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8260864,10.1109/LRA.2018.2794626,The Exchange of Knowledge Using Cloud Robotics,8260864.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8260886,10.1109/LRA.2018.2794578,"An Evolutionary Algorithm for Online, Resource-Constrained, Multivehicle Sensing Mission Planning",8260886.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8269312,10.1109/LRA.2018.2798279,Approximate Value Iteration Based on Numerical Quadrature,8269312.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/7950928,10.1109/LRA.2017.2716423,Multidimensional Time-Series Shapelets Reliably Detect and Classify Contact Events in Force Measurements of Wiping Actions,7950928.pdf
+RAL,2018,https://ieeexplore.ieee.org/document/8047983,10.1109/LRA.2017.2755078,Task and Motion Planning for Manipulator Arms With Metric Temporal Logic Specifications,8047983.pdf

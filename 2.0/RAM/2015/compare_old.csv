@@ -1,0 +1,6 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/MRA.2014.2356937,"both, same repository",The Ach Library: A New Framework for Real-Time Communication,available,website,https://github.com/golems/ach,website,https://github.com/golems/ach,exists
+10.1109/MRA.2015.2408772,neither (old lists it without a link),SynGrasp: A MATLAB Toolbox for Underactuated and Compliant Hands,available,,,,,
+10.1109/MRA.2015.2432331,"old only: hit, no link found",Registration with the Point Cloud Library: A Modular Framework for Aligning in 3-D,available,github_search,https://github.com/PointCloudLibrary/pcl,,,
+10.1109/MRA.2015.2448279,"old only: hit, no link found","Wearable Inertial Sensors: Applications, Challenges, and Public Test Benches",available,pdf,https://github.com/centaurresearchgroup/WHARF,,,
+10.1109/MRA.2015.2482839,"both, same repository",Controlling Kuka Industrial Robots: Flexible Communication Interface JOpenShowVar,available,github_search,https://github.com/aauc-mechlab/JOpenShowVar,ieee_pdf,https://github.com/aauc-mechlab/jopenshowvar,exists

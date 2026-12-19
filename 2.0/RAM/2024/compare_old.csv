@@ -1,0 +1,10 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/MRA.2023.3244429,new only,Blockchain-Based Smart Contract and Edge AI Applied in a Multirobot System: An Approach,,,,pdf,https://github.com/Garrocho/HST,exists
+10.1109/MRA.2023.3256272,"old only: hit, no link found","GRASPA-fying the Panda: Easily Deployable, Fully Reproducible Benchmarking of Grasp Planning Algorithms",available,github_search,https://github.com/hsp-panda/grasping-benchmarks-panda,,,
+10.1109/MRA.2023.3270221,new only,Manipulator Differential Kinematics: Part 2: Acceleration and Advanced Applications,,,,arxiv_metadata,https://github.com/jhavl/dkt,exists
+10.1109/MRA.2023.3271203,new only,Reinforcement Learning for Outdoor Balloon Navigation: A Successful Controller for an Autonomous Balloon,,,,ieee_pdf,https://github.com/simonjeger/project_balloon,exists
+10.1109/MRA.2023.3310859,new only,Visual Place Recognition: A Tutorial [Tutorial],,,,ieee_pdf,https://github.com/stschubert/VPR_Tutorial,exists
+10.1109/MRA.2023.3336470,new only,Run to the Source: The Effective Reproducibility of Robotics Code Repositories,,,,ieee_pdf,https://github.com/RobInLabUJI/turtlebot3_simulations,exists
+10.1109/MRA.2023.3336472,"both, same repository","A Multiarm Robotic Platform for Scientific Exploration: Its Design, Digital Twins, and Validation",available,website,https://github.com/SmartArmStack/smart_arm_stack,website,https://github.com/SmartArmStack/smart_arm_stack,exists
+10.1109/MRA.2023.3336473,new only,Digital Robot Judge: Building a Task-Centric Performance Database of Real-World Manipulation With Electronic Task Boards,,,,ieee_pdf,https://github.com/peterso/robotlearningblock,exists
+10.1109/MRA.2023.3341257,"both, same repository",Open Source Dual-Purpose Acrobot and Pendubot Platform: Benchmarking Control Algorithms for Underactuated Robotics,available,github_search,https://github.com/dfki-ric-underactuated-lab/double_pendulum,ieee_pdf,https://github.com/dfki-ric-underactuated-lab/double_pendulum,exists

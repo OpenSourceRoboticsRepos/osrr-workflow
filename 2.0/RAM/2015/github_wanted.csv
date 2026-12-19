@@ -1,0 +1,4 @@
+doi,venue,year,code_status,title,authors
+10.1109/MRA.2015.2432331,RAM,2015,no_link,Registration with the Point Cloud Library: A Modular Framework for Aligning in 3-D,D. Holz; A. E. Ichim; F. Tombari; R. B. Rusu; S. Behnke
+10.1109/MRA.2015.2408772,RAM,2015,no_link,SynGrasp: A MATLAB Toolbox for Underactuated and Compliant Hands,M. Malvezzi; G. Gioioso; G. Salvietti; D. Prattichizzo
+10.1109/MRA.2015.2448279,RAM,2015,no_link,"Wearable Inertial Sensors: Applications, Challenges, and Public Test Benches",B. Bruno; F. Mastrogiovanni; A. Sgorbissa

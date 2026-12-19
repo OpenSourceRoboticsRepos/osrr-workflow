@@ -1,0 +1,40 @@
+venue,year,xplore,doi,title,save_as
+TRO,2026,https://ieeexplore.ieee.org/document/11803169,10.1109/TRO.2026.3754499,Kent-based Bayesian Estimation for Target Tracking with a Spherical Event Camera,11803169.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11792642,10.1109/TRO.2026.3752259,Ergodic Heat Coverage Control: Model-Free Robotic Regulation of Temperature Distributions,11792642.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11731804,10.1109/TRO.2026.3742237,"CoinFT: A Coin-Sized, Capacitive Six-Axis Force Torque Sensor for Robotic Applications",11731804.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11727086,10.1109/TRO.2026.3741519,Neural Fields and 3D Gaussian Splatting in Robotics: A Survey,11727086.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11720862,10.1109/TRO.2026.3740789,DynaHMRC: Decentralized Heterogeneous Multirobot Collaboration for Dynamic Tasks With Large Language Models,11720862.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11715874,10.1109/TRO.2026.3737887,A Safety-Projected Primal–Dual Neural Network for RCM-Gated Robot-Assisted Surgery,11715874.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11691610,10.1109/TRO.2026.3734325,LECTP: Lightweight and Efficient Cooperative Trajectory Planning for Multi-CAV at Unsignalized Intersections,11691610.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11680076,10.1109/TRO.2026.3731535,From Local Odometry to Global Awareness: A Two-Stage Filter-Based Distributed Odometry for Multirobot Systems,11680076.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11644312,10.1109/TRO.2026.3721783,Fetal SLAM: Monocular Endoscopic SLAM in Low-Texture Environment for Fetal Surgery,11644312.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11644314,10.1109/TRO.2026.3721737,Robust Optimal Agile Flight of Quadrotors: An Internal Model-Based Nonlinear Model Predictive Optimization Approach,11644314.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11617349,10.1109/TRO.2026.3716113,MagRobot: An Open Simulator for Magnetically Navigated Robots,11617349.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11613101,10.1109/TRO.2026.3714659,URGE: Efficient Decentralized Multirobot Exploration Guided by Unknown Regions Under Limited Communication,11613101.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11595558,10.1109/TRO.2026.3710399,Time-Optimal Convexified Reeds–Shepp Paths on a Sphere,11595558.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11595557,10.1109/TRO.2026.3710426,MA-APD: Multiagent Asynchronous Probability-Decomposed Policy Gradient for Time-Constrained Moving Target Search,11595557.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11575092,10.1109/TRO.2026.3706555,Nonholonomic Dynamic Movement Primitives,11575092.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11535311,10.1109/TRO.2026.3697171,Pushing Physical Limits and Uncovering Motion Templates of Spine-Based Quadruped Locomotion via Reinforcement Learning,11535311.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11535317,10.1109/TRO.2026.3697156,6-D Tip Wrench Estimation for Continuum Robots: A Koopman-UKF-Wrench Decomposition Approach,11535317.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11534126,10.1109/TRO.2026.3695992,Kinematically Constrained Marching for Optimal Reeds–Shepp Nonholonomic Path Planning on 2-D Cartesian Grids,11534126.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11534117,10.1109/TRO.2026.3696040,Future-Trend-Aware Filter-Based PD-MRAC Method for Quadrotors With Unknown Strong Disturbances,11534117.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11488932,10.1109/TRO.2026.3686224,Real-Time Dual-Arm Cooperative Manipulation Under Multiple Constraints: A Two-Stage Sampling MPC Approach,11488932.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11488900,10.1109/TRO.2026.3686265,Large-Scale Multirobot Task Planning Using Efficient Hierarchical Reinforcement Learning,11488900.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11457471,10.1109/TRO.2026.3677061,"On Solving the Differential Direct Kinematics of Planar, Spherical, Orientational, and Translational Linkages",11457471.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11455384,10.1109/TRO.2026.3677009,Spatial Balancing for RGB-Thermal Semantic Segmentation in Autonomous Driving: A Study From Analysis to Improvement,11455384.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11455390,10.1109/TRO.2026.3677083,Acceleration-Free Analytical Regressor Filtering for Robot Online Identification and Control,11455390.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11392769,10.1109/TRO.2026.3663976,Formal Specification and Control Synthesis of Autonomous Robots Using Rulebooks,11392769.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11364161,10.1109/TRO.2026.3658295,Risk-Aware Routing for a Robot in a Shared Dynamic Environment,11364161.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11353043,10.1109/TRO.2026.3653775,Safe and Efficient Quadrupedal Locomotion With a Chambolle–Pock Whole-Body Controller,11353043.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11353064,10.1109/TRO.2026.3653857,SEVAC: Sample Efficient Variational Actor Critic for Reliable Navigation Learning in Uncertain Topological Networks,11353064.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11353084,10.1109/TRO.2026.3653854,A Rotation–Translation Decoupled Solution for Visual–Inertial Initialization and Online Spatial–Temporal Calibration,11353084.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11353119,10.1109/TRO.2026.3653870,Stable Kinematics for Multirobot Collaborative Transporting System With a Deformable Sheet,11353119.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11353083,10.1109/TRO.2026.3653881,A Fifth-Order POE-Based Method for Kinematic Identification and Inverse Kinematics of Serial Robots,11353083.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11342338,10.1109/TRO.2026.3651683,Constrained Articulated Body Algorithms for Closed-Loop Mechanisms,11342338.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11301631,10.1109/TRO.2025.3644945,Actor–Critic Model Predictive Control: Differentiable Optimization Meets Reinforcement Learning for Agile Flight,11301631.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11288083,10.1109/TRO.2025.3641869,Online Approach to Near Time-Optimal Task-Space Trajectory Planning,11288083.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11288072,10.1109/TRO.2025.3641865,An Analysis of Constraint-Based Multiagent Pathfinding Algorithms,11288072.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11268974,10.1109/TRO.2025.3637148,db-ECBS: Interaction-Aware Multirobot Kinodynamic Motion Planning,11268974.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11219217,10.1109/TRO.2025.3626647,RAID-AgiVS: A Bioinspired Reciprocal Perceptual Control Framework for Agile Visual Servo,11219217.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11846203,10.1109/TRO.2026.3763891,Faster Sampling-Based Motion Planning via Restarts,11846203.pdf
+TRO,2026,https://ieeexplore.ieee.org/document/11840150,10.1109/TRO.2026.3760969,Real-Time Model Predictive Control of Cable-Driven Soft Robots via Equation-Driven Spectral-Submanifold Model Reduction,11840150.pdf

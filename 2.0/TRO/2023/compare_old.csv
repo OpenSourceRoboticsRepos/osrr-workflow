@@ -1,0 +1,64 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/TRO.2022.3188163,new only,Enabling Visual Action Planning for Object Manipulation Through Latent Space Roadmap,,,,arxiv_pdf_website,https://github.com/visual-action-planning/lsr-V2-code,exists
+10.1109/TRO.2022.3190221,new only,Learning From Human Directional Corrections,,,,arxiv_pdf,https://github.com/wanxinjin/Learning-from-Directional-Corrections,exists
+10.1109/TRO.2022.3191592,new only,Learning From Sparse Demonstrations,,,,arxiv_pdf,https://github.com/wanxinjin/Learning-from-Sparse-Demonstrations,exists
+10.1109/TRO.2022.3193792,new only,Design and Control of a Midair-Reconfigurable Quadcopter Using Unactuated Hinges,,,,arxiv_fulltext_auto,https://github.com/nlbucki/MidairReconfigurableQuadcopter,exists
+10.1109/TRO.2022.3197106,"old only: hit, no link found",Multitask Learning for Scalable and Dense Multilayer Bayesian Map Inference,available,pdf,https://github.com/ganlumomo/MultiLayerMapping,,,
+10.1109/TRO.2022.3198494,new only,Tombo Propeller: Bioinspired Deformable Structure Toward Collision-Accommodated Control for Drones,,,,ieee_pdf,https://github.com/Ho-lab-jaist/tombo-propeller,exists
+10.1109/TRO.2022.3200546,new only,Global Model Learning for Large Deformation Control of Elastic Deformable Linear Objects: An Efficient and Adaptive Approach,,,,arxiv_metadata_website,https://github.com/Mingrui-Yu/shape_control_DLO_2,exists
+10.1109/TRO.2022.3206711,new only,Kinegami: Algorithmic Design of Compliant Kinematic Chains From Tubular Origami,,,,ieee_pdf,https://github.com/weinitor/Kinegami,exists
+10.1109/TRO.2022.3209077,"old only: hit, no link found",An Unconstrained Convex Formulation of Compliant Contact,available,github_search,https://github.com/RobotLocomotion/drake,,,
+10.1109/TRO.2022.3214350,"both, same repository",Probabilistic Framework for Hand–Eye and Robot–World Calibration $AX = YB$,available,abstract,https://github.com/hjhdog1/probabilisticAXYB,abstract,https://github.com/hjhdog1/probabilisticAXYB,exists
+10.1109/TRO.2022.3215018,new only,BDIS: Bayesian Dense Inverse Searching Method for Real-Time Stereo Surgical Image Matching,,,,arxiv_fulltext_auto,https://github.com/JingweiSong/BDIS-v2,exists
+10.1109/TRO.2022.3216498,new only,Incremental Non-Gaussian Inference for SLAM Using Normalizing Flows,,,,pdf,https://github.com/MarineRoboticsGroup/NF-iSAM,exists
+10.1109/TRO.2022.3218992,new only,Auto-Optimizing Connection Planning Method for Chain-Type Modular Self-Reconfiguration Robots,,,,pdf,https://github.com/FreeformRobotics/MISO_connection,exists
+10.1109/TRO.2022.3224257,new only,Guiding Vector Fields for the Distributed Motion Coordination of Mobile Robots,,,,pdf,https://github.com/noether/paparazzi,exists
+10.1109/TRO.2022.3226144,new only,Active Inference and Behavior Trees for Reactive Action Planning and Execution in Robotics,,,,arxiv_pdf,https://github.com/cpezzato/discrete_active_inference,exists
+10.1109/TRO.2022.3226149,new only,Large-Dimensional Multibody Dynamics Simulation Using Contact Nodalization and Diagonalization,,,,arxiv_pdf,https://github.com/INRoL/inrol_sim_cablewinding,exists
+10.1109/TRO.2022.3228128,new only,Gaussian Belief Space Path Planning for Minimum Sensing Navigation,,,,pdf,https://github.com/AlirezaPedram/IG-RRTstar,exists
+10.1109/TRO.2022.3228130,"both, same repository",Learning Stable Models for Prediction and Control,page_code,project_page,https://github.com/MurpheyLab/StableKoopmanOperators,website,https://github.com/MurpheyLab/StableKoopmanOperators,exists
+10.1109/TRO.2022.3228713,"both, same repository",Efficient Anytime CLF Reactive Planning System for a Bipedal Robot on Undulating Terrain,available,abstract,https://github.com/UMich-BipedLab/CLF_reactive_planning_system,abstract,https://github.com/UMich-BipedLab/CLF_reactive_planning_system,exists
+10.1109/TRO.2022.3232542,new only,"Safe Control With Learned Certificates: A Survey of Neural Lyapunov, Barrier, and Contraction Methods for Robotics and Control",,,,ieee_pdf,https://github.com/MIT-REALM/neural_clbf,exists
+10.1109/TRO.2022.3233343,neither (old lists it without a link),Robust Sampling-Based Control of Mobile Manipulators for Interaction With Articulated Objects,available,,,,,
+10.1109/TRO.2023.3235591,"old only: hit, no link found",Close the Optical Sensing Domain Gap by Physics-Grounded Active Stereo Sensor Simulation,available,pdf,https://github.com/angli66/simsense,,,
+10.1109/TRO.2023.3236945,"both, different repository",RACER: Rapid Collaborative Exploration With a Decentralized Multi-UAV System,promised,pdf,https://github.com/Robotics-STAR-Lab/RACER,arxiv_pdf,https://github.com/HKUST-Aerial-Robotics/FUEL,exists
+10.1109/TRO.2023.3238171,new only,Cosserat Rod Modeling of Continuum Robots from Newtonian and Lagrangian Perspectives,,,,ieee_pdf,https://github.com/TIMClab-CAMI/Cosserat-Rod-Modeling-of-Tendon-Actuated-Continuum-Robots,exists
+10.1109/TRO.2023.3238910,new only,Hybrid Robotic Grasping With a Soft Multimodal Gripper and a Deep Multistage Learning Scheme,,,,arxiv_pdf,https://github.com/fukangl/SMG-multimodal-grasping,exists
+10.1109/TRO.2023.3238911,new only,Robust Active Visual Perching With Quadrotors on Inclined Surfaces,,,,arxiv_fulltext_auto,https://github.com/arplaboratory/TrajPlanARPL,exists
+10.1109/TRO.2023.3245986,new only,Semantic OcTree Mapping and Shannon Mutual Information Computation for Robot Exploration,,,,arxiv_pdf_website,https://github.com/ExistentialRobotics/SSMI,exists
+10.1109/TRO.2023.3250160,new only,Robotic Contact Juggling,,,,arxiv_metadata,https://github.com/zackwoodruff/rolling_dynamics,exists
+10.1109/TRO.2023.3255587,new only,Dynamic Optimization Fabrics for Motion Generation,,,,arxiv_fulltext_auto,https://github.com/tud-amr/fabrics,exists
+10.1109/TRO.2023.3257549,new only,DRL-VO: Learning to Navigate Through Crowded Dynamic Scenes Using Velocity Obstacles,,,,arxiv_pdf,https://github.com/TempleRAIL/drl_vo_nav,exists
+10.1109/TRO.2023.3258690,new only,Offline Time-Independent Multiagent Path Planning,,,,pdf,https://github.com/kei18/otimapp,exists
+10.1109/TRO.2023.3262186,"old only: hit, no link found",Inverse-Dynamics MPC via Nullspace Resolution,available,github_search,https://github.com/loco-3d/crocoddyl,,,
+10.1109/TRO.2023.3263459,new only,Cross-Entropy Regularized Policy Gradient for Multirobot Nonadversarial Moving Target Search,,,,pdf,https://github.com/kkallengit/CE-PG,exists
+10.1109/TRO.2023.3264950,"both, same repository",NEPTUNE: Nonentangling Trajectory Planning for Multiple Tethered Unmanned Vehicles,available,pdf,https://github.com/caomuqing/neptune,arxiv_pdf,https://github.com/caomuqing/neptune,exists
+10.1109/TRO.2023.3266993,new only,CBSS: A New Approach for Multiagent Combinatorial Path Finding,,,,ieee_pdf,https://github.com/wonderren/public_pymcpf,exists
+10.1109/TRO.2023.3266995,new only,Safe Data-Driven Model Predictive Control of Systems With Complex Dynamics,,,,ieee_pdf,https://github.com/imitsioni/SafeDDC,exists
+10.1109/TRO.2023.3267694,new only,Structure-to-Shape Aortic 3-D Deformation Reconstruction for Endovascular Interventions,,,,ieee_pdf,https://github.com/YanhaoZhang/MNT_And_SDF_cuda,exists
+10.1109/TRO.2023.3271568,new only,"Certifiable Object Pose Estimation: Foundations, Learning Models, and Self-Training",,,,arxiv_pdf,https://github.com/MIT-SPARK/C-3PO,exists
+10.1109/TRO.2023.3272847,new only,Toward Consistent and Efficient Map-Based Visual-Inertial Localization: Theory Framework and Filter Design,,,,arxiv_pdf,https://github.com/zhuqingzhang/MSOC-S-IKF,exists
+10.1109/TRO.2023.3277273,"both, same repository",Optimal and Robust Category-Level Perception: Object Pose and Shape Estimation From 2-D and 3-D Semantic Keypoints,available,abstract,https://github.com/MIT-SPARK/PACE,abstract,https://github.com/MIT-SPARK/PACE,exists
+10.1109/TRO.2023.3277282,"old only: hit, no link found",Geometric Algebra for Optimal Control With Applications in Manipulation Tasks,available,github_search,https://github.com/idiap/gafro,,,
+10.1109/TRO.2023.3279029,new only,Creating Star Worlds: Reshaping the Robot Workspace for Online Motion Planning,,,,arxiv_pdf,https://github.com/albindgit/starworlds,exists
+10.1109/TRO.2023.3280431,new only,An Efficient Paradigm for Feasibility Guarantees in Legged Locomotion,,,,arxiv_pdf,https://github.com/abdelrahman-h-abdalla/jet-leg,exists
+10.1109/TRO.2023.3284346,new only,N$^{2}$M$^{2}$: Learning Navigation for Arbitrary Mobile Manipulation Motions in Unseen and Dynamic Environments,,,,arxiv_metadata_website,https://github.com/robot-learning-freiburg/mobile-rl,exists
+10.1109/TRO.2023.3284358,new only,A Pareto-Optimal Local Optimization Framework for Multiobjective Ergodic Search,,,,ieee_pdf,https://github.com/bostoncleek/ergodic_exploration,exists
+10.1109/TRO.2023.3286069,new only,Robust Task-Space Quadratic Programming for Kinematic-Controlled Robots,,,,arxiv_pdf_website,https://github.com/jrl-umi3218/mc_rtc,exists
+10.1109/TRO.2023.3286070,new only,Real-Time Deformable-Contact-Aware Model Predictive Control for Force-Modulated Manipulation,,,,arxiv_pdf,https://github.com/lasithagt/admm,exists
+10.1109/TRO.2023.3288836,new only,Can Robots Mold Soft Plastic Materials by Shaping Depth Images?,,,,arxiv_pdf,https://github.com/gursoyege/lirmm-farine,exists
+10.1109/TRO.2023.3288837,new only,Optimal Control for Articulated Soft Robots,,,,pdf,https://github.com/spykspeigel/aslr_to,exists
+10.1109/TRO.2023.3289587,new only,EqVIO: An Equivariant Filter for Visual-Inertial Odometry,,,,arxiv_pdf,https://github.com/pvangoor/eqvio,exists
+10.1109/TRO.2023.3289597,new only,Stable Motion Primitives via Imitation and Contrastive Learning,,,,arxiv_pdf,https://github.com/rperezdattari/Stable-Motion-Primitives-via-Imitation-and-Contrastive-Learning,exists
+10.1109/TRO.2023.3291463,new only,Temporal Logic Motion Planning With Convex Optimization via Graphs of Convex Sets,,,,arxiv_fulltext_auto,https://github.com/vincekurtz/ltl_gcs,exists
+10.1109/TRO.2023.3297048,"both, same repository","Uniform Passive Fault-Tolerant Control of a Quadcopter With One, Two, or Three Rotor Failure",available,abstract,https://github.com/RflyBUAA/DegradedControl,abstract,https://github.com/RflyBUAA/DegradedControl,exists
+10.1109/TRO.2023.3299524,new only,Integrated Task and Motion Planning for Safe Legged Navigation in Partially Observable Environments,,,,arxiv_pdf,https://github.com/GTLIDAR/safe-nav-locomotion,exists
+10.1109/TRO.2023.3299548,new only,Dynamic Control of a Macro–Mini Aerial Manipulator With Elastic Suspension,,,,ieee_pdf,https://github.com/jacqu/teensyshot,exists
+10.1109/TRO.2023.3303035,new only,RING++: Roto-Translation Invariant Gram for Global Localization on a Sparse Scan Map,,,,arxiv_fulltext_auto,https://github.com/MaverickPeter/MR_SLAM,exists
+10.1109/TRO.2023.3304009,new only,"Physically Feasible Repair of Reactive, Linear Temporal Logic-Based, High-Level Tasks",,,,arxiv_pdf,https://github.com/apacheck/synthesis_based_repair,exists
+10.1109/TRO.2023.3304239,new only,The Foreseeable Future: Self-Supervised Learning to Predict Dynamic Scenes for Indoor Navigation,,,,pdf,https://github.com/utiasASRL/Crystal_Ball_Nav,exists
+10.1109/TRO.2023.3306613,new only,Statistical Stratification and Benchmarking of Robotic Grasping Performance,,,,ieee_pdf,https://github.com/ARQ-CRISP/stratified_statistical_analysis,exists
+10.1109/TRO.2023.3309230,"old only: hit, no link found",Invariant Descriptors of Motion and Force Trajectories for Interpreting Object Manipulation Tasks in Contact,available,pdf,https://gitlab.kuleuven.be/robotgenskill/public_code/invariants_mat,,,
+10.1109/TRO.2023.3311671,"both, same repository",Efficient and Consistent Bundle Adjustment on Lidar Point Clouds,available,pdf,https://github.com/hku-mars/BALM,pdf,https://github.com/hku-mars/BALM,exists
+10.1109/TRO.2023.3313811,new only,An Informative Path Planning Framework for Active Learning in UAV-Based Semantic Mapping,,,,arxiv_pdf,https://github.com/dmar-bonn/ipp-al-framework,exists
+10.1109/TRO.2023.3321227,new only,ImMesh: An Immediate LiDAR Localization and Meshing Framework,,,,arxiv_metadata,https://github.com/hku-mars/ImMesh,exists

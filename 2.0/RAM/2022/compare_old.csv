@@ -1,0 +1,8 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/MRA.2021.3128367,new only,A RoboStack Tutorial: Using the Robot Operating System Alongside the Conda and Jupyter Data Science Ecosystems,,,,arxiv_pdf_website,https://github.com/RoboStack/ros-noetic,exists
+10.1109/MRA.2021.3129448,old only: not a keyword hit,Learning Fast and Precise Pixel-to-Torque Control: A Platform for Reproducible Research of Learning on Hardware,available,pdf,https://git.rwth-aachen.de/quanser-vision/furuta-pixel-to-torque-control,,,
+10.1109/MRA.2021.3135760,"both, same repository",ARviz: An Augmented Reality-Enabled Visualization Platform for ROS Applications,available,abstract,https://github.com/hri-group/arviz,abstract,https://github.com/hri-group/arviz,exists
+10.1109/MRA.2021.3138384,new only,Spatial Computing and Intuitive Interaction: Bringing Mixed Reality and Robotics Together,,,,pdf,https://github.com/EricVoll/spot-mr-core,exists
+10.1109/MRA.2022.3174699,new only,Safety and Efficiency in Robotics: The Control Barrier Functions Approach,,,,ieee_pdf_website,https://github.com/DrewSingletary/manipulator_asif_ros,exists
+10.1109/MRA.2022.3175597,new only,Testing Gecko-Inspired Adhesives With Astrobee Aboard the International Space Station: Readying the Technology for Space,,,,ieee_pdf,https://github.com/StanfordASL/astrobee,exists
+10.1109/MRA.2022.3177355,new only,Dual-Arm Control for Coordinated Fast Grabbing and Tossing of an Object: Proposing a New Approach,,,,ieee_pdf,https://github.com/epfl-lasa/iam_dual_arm_control,exists

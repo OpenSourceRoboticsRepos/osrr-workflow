@@ -1,0 +1,20 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/TRO.2019.2923971,"both, same repository",Capturability-Based Pattern Generation for Walking With Variable Height,available,pdf,https://github.com/stephane-caron/capture-walking-pg,arxiv_pdf,https://github.com/stephane-caron/capture-walking-pg,exists
+10.1109/TRO.2019.2926491,new only,Geometric Robot Dynamic Identification: A Convex Programming Approach,,,,ieee_pdf,https://github.com/alex07143/Geometric-Robot-DynID,exists
+10.1109/TRO.2019.2937471,new only,Safety Assessment of Collaborative Robotics Through Automated Formal Verification,,,,ieee_pdf,https://github.com/Askarpour/SAFER-HRC,exists
+10.1109/TRO.2019.2943061,"both, same repository",Efficient Algorithms for Maximum Consensus Robust Fitting,available,github_search,https://github.com/FWen/emc,ieee_pdf,https://github.com/FWen/emc,exists
+10.1109/TRO.2019.2957669,new only,Multirobot Coordination With Counting Temporal Logics,,,,arxiv_pdf,https://github.com/sahiny/cLTL-synth,exists
+10.1109/TRO.2020.2964138,new only,"Good Feature Matching: Toward Accurate, Robust VO/VSLAM With Low Latency",,,,arxiv_pdf,https://github.com/ivalab/GF_ORB_SLAM,exists
+10.1109/TRO.2020.2964787,new only,C-CROC: Continuous and Convex Resolution of Centroidal Dynamic Trajectories for Legged Robots in Multicontact Scenarios,,,,ieee_pdf,https://github.com/loco-3d/multicontact-locomotion-planning,exists
+10.1109/TRO.2020.2974093,new only,Learning Manipulation Skills via Hierarchical Spatial Attention,,,,arxiv_fulltext_auto,https://github.com/mgualti/Seq6DofManip,exists
+10.1109/TRO.2020.2974094,"both, same repository",Learning-Based Proxy Collision Detection for Robot Motion Planning Applications,available,pdf,https://github.com/ucsdarclab/fastron,pdf,https://github.com/ucsdarclab/fastron,exists
+10.1109/TRO.2020.2974099,new only,MiniNet: An Efficient Semantic Segmentation ConvNet for Real-Time Robotic Applications,,,,ieee_pdf,https://github.com/Shathe/MiniNet-v2,exists
+10.1109/TRO.2020.2974108,neither (old lists it without a link),Accurate Energetic Constraints for Passive Grasp Stability Analysis,available,,,,,
+10.1109/TRO.2020.2991651,new only,Autonomous Steering of Concentric Tube Robots via Nonlinear Model Predictive Control,,,,ieee_pdf,https://github.com/RViMLab/TRO2020-CTR-Model-Predictive-Control,exists
+10.1109/TRO.2020.2992987,new only,Online Hybrid Motion Planning for Dyadic Collaborative Manipulation via Bilevel Optimization,,,,pdf,https://github.com/stoutheo/HybridManip,exists
+10.1109/TRO.2020.2993215,"both, same repository",Teach-Repeat-Replan: A Complete and Robust System for Aggressive Flight in Complex Environments,available,pdf,https://github.com/HKUST-Aerial-Robotics/Teach-Repeat-Replan,arxiv_metadata,https://github.com/HKUST-Aerial-Robotics/Teach-Repeat-Replan,exists
+10.1109/TRO.2020.2994002,new only,Towards Generalization in Target-Driven Visual Navigation by Using Deep Reinforcement Learning,,,,pdf,https://github.com/isarlab-department-engineering/DRL4TargetDrivenVN,exists
+10.1109/TRO.2020.2994457,"both, same repository",Characterizing the Uncertainty of Jointly Distributed Poses in the Lie Algebra,available,pdf,https://bitbucket.org/jmangelson/lie,arxiv_pdf,https://bitbucket.org/jmangelson/lie,exists
+10.1109/TRO.2020.3001674,new only,Uncertainty Estimation for Data-Driven Visual Odometry,,,,pdf,https://github.com/isarlab-department-engineering/UA-VO,exists
+10.1109/TRO.2020.3002432,"both, same repository","CLEAR: A Consistent Lifting, Embedding, and Alignment Rectification Algorithm for Multiview Data Association",available,github_search,https://github.com/mit-acl/clear,ieee_pdf,https://github.com/mit-acl/clear,exists
+10.1109/TRO.2020.3006717,"both, same repository",CPL-SLAM: Efficient and Certifiably Correct Planar Graph-Based SLAM Using the Complex Number Representation,available,abstract,https://github.com/MurpheyLab/CPL-SLAM,abstract,https://github.com/MurpheyLab/CPL-SLAM,exists

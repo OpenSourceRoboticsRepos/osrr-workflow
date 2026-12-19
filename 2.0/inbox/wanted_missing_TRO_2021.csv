@@ -1,0 +1,13 @@
+venue,year,xplore,doi,title,save_as
+TRO,2021,https://ieeexplore.ieee.org/document/9440682,10.1109/TRO.2021.3075644,"ORB-SLAM3: An Accurate Open-Source Library for Visual, Visual–Inertial, and Multimap SLAM",9440682.pdf
+TRO,2021,https://ieeexplore.ieee.org/document/9421378,10.1109/TRO.2021.3069140,Necessary and Sufficient Conditions for Observability of SLAM-Based TDOA Sensor Array Calibration and Source Localization,9421378.pdf
+TRO,2021,https://ieeexplore.ieee.org/document/9390394,10.1109/TRO.2021.3062306,A General Approach to Hand–Eye Calibration Through the Optimization of Atomic Transformations,9390394.pdf
+TRO,2021,https://ieeexplore.ieee.org/document/9385707,10.1109/TRO.2021.3061983,An Abstraction-Free Method for Multirobot Temporal Logic Optimal Control Synthesis,9385707.pdf
+TRO,2021,https://ieeexplore.ieee.org/document/9353237,10.1109/TRO.2020.3045643,Friction-Inclusive Modeling of Sliding Contact Transmission Systems in Robotics,9353237.pdf
+TRO,2021,https://ieeexplore.ieee.org/document/9347824,10.1109/TRO.2021.3052078,PHD-SLAM 2.0: Efficient SLAM in the Presence of Missdetections and Clutter,9347824.pdf
+TRO,2021,https://ieeexplore.ieee.org/document/9277915,10.1109/TRO.2020.3038693,Data-Driven Control of Soft Robots Using Koopman Operator Theory,9277915.pdf
+TRO,2021,https://ieeexplore.ieee.org/document/9257394,10.1109/TRO.2020.3033715,A Hierarchical Architecture for Human–Robot Cooperation Processes,9257394.pdf
+TRO,2021,https://ieeexplore.ieee.org/document/9247533,10.1109/TRO.2020.3031251,"Large-Scale Vision-Based Tactile Sensing for Robot Links: Design, Modeling, and Evaluation",9247533.pdf
+TRO,2021,https://ieeexplore.ieee.org/document/9194310,10.1109/TRO.2020.3018641,IN2LAAMA: Inertial Lidar Localization Autocalibration and Mapping,9194310.pdf
+TRO,2021,https://ieeexplore.ieee.org/document/9170578,10.1109/TRO.2020.3014036,Planning Grasps With Suction Cups and Parallel Grippers Using Superimposed Segmentation of Object Meshes,9170578.pdf
+TRO,2021,https://ieeexplore.ieee.org/document/9160859,10.1109/TRO.2020.3010632,A Bisection Algorithm for Time-Optimal Trajectory Planning Along Fully Specified Paths,9160859.pdf

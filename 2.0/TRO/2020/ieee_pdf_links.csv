@@ -1,0 +1,4 @@
+doi,code_url,source,candidates,websites,context,pdf
+10.1109/TRO.2020.2992981,,,https://github.com/openai/baselines https://bitbucket.org/osrf/drcsim,,"es off from the ground and hovers at the position pg = [0, 0, 1 m]T . 2) The learning-based controller starts to control the quadcopter. 2 [Online]. Available: https://github.com/openai/baselines IEEE TRANSACTIONS ON ROBOTICS, VOL. 36, NO. 5, OCTOBER 202",pdfs/9106864.pdf
+10.1109/TRO.2020.2980161,,,,,,pdfs/9089042.pdf
+10.1109/TRO.2020.2974108,,,,,,pdfs/9051795.pdf

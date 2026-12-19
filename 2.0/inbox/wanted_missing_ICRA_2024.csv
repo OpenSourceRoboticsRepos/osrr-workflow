@@ -1,0 +1,47 @@
+venue,year,xplore,doi,title,save_as
+ICRA,2024,https://ieeexplore.ieee.org/document/10610647,10.1109/ICRA57147.2024.10610647,Point Cloud-Based Control Barrier Function Regression for Safe and Efficient Vision-Based Control,10610647.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10611308,10.1109/ICRA57147.2024.10611308,Joint Response and Background Learning for UAV Visual Tracking,10611308.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610268,10.1109/ICRA57147.2024.10610268,Learning to Design 3D Printable Adaptations on Everyday Objects for Robot Manipulation,10610268.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610289,10.1109/ICRA57147.2024.10610289,Predicting the Intention to Interact with a Service Robot: the Role of Gaze Cues,10610289.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610192,10.1109/ICRA57147.2024.10610192,Real-time Whole-body Motion Planning for Mobile Manipulators Using Environment-adaptive Search and Spatial-temporal Optimization,10610192.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10611512,10.1109/ICRA57147.2024.10611512,JacobiGPU: GPU-Accelerated Numerical Differentiation for Loop Closure in Visual SLAM,10611512.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10611432,10.1109/ICRA57147.2024.10611432,Skill Transfer for Temporal Task Specification,10611432.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610734,10.1109/ICRA57147.2024.10610734,STNet: Spatio-Temporal Fusion-Based SelfAttention for Slip Detection in Visuo-Tactile Sensors,10610734.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610006,10.1109/ICRA57147.2024.10610006,Utilizing Inpainting for Training Keypoint Detection Algorithms Towards Markerless Visual Servoing,10610006.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610784,10.1109/ICRA57147.2024.10610784,How to Prompt Your Robot: A PromptBook for Manipulation Skills with Code as Policies,10610784.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10611413,10.1109/ICRA57147.2024.10611413,Is it a Bug? Understanding Physical Unit Mismatches in Robot Software,10611413.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610130,10.1109/ICRA57147.2024.10610130,"Multi-modal jumping and crawling in an autonomous, springtail-inspired microrobot",10610130.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610904,10.1109/ICRA57147.2024.10610904,Highway-Driving with Safe Velocity Bounds on Occluded Traffic,10610904.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10611062,10.1109/ICRA57147.2024.10611062,Accurate Kinematic Modeling using Autoencoders on Differentiable Joints,10611062.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10611247,10.1109/ICRA57147.2024.10611247,Learn to Navigate in Dynamic Environments with Normalized LiDAR Scans,10611247.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610037,10.1109/ICRA57147.2024.10610037,"Perception through Cognitive Emulation : ""A Second Iteration of NaivPhys4RP for Learningless and Safe Recognition and 6D-Pose Estimation of (Transparent) Objects""",10610037.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610174,10.1109/ICRA57147.2024.10610174,Looking Beneath More: A Sequence-based Localizing Ground Penetrating Radar Framework,10610174.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610760,10.1109/ICRA57147.2024.10610760,CURL-MAP: Continuous Mapping and Positioning with CURL Representation†,10610760.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10611717,10.1109/ICRA57147.2024.10611717,Efficient and Accurate Transformer-Based 3D Shape Completion and Reconstruction of Fruits for Agricultural Robots,10611717.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10611496,10.1109/ICRA57147.2024.10611496,Hierarchical Planning for Long-Horizon Multi-Agent Collective Construction,10611496.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610889,10.1109/ICRA57147.2024.10610889,A Two-step Nonlinear Factor Sparsification for Scalable Long-term SLAM Backend,10610889.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610962,10.1109/ICRA57147.2024.10610962,Effectively Detecting Loop Closures using Point Cloud Density Maps,10610962.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610719,10.1109/ICRA57147.2024.10610719,HabitatDyn 2.0: Dataset for Spatial Anticipation and Dynamic Object Localization,10610719.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10611156,10.1109/ICRA57147.2024.10611156,Force Feedback Model-Predictive Control via Online Estimation,10611156.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610359,10.1109/ICRA57147.2024.10610359,A Compiler Framework for Proactive UAV Regulation Enforcement,10610359.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10611718,10.1109/ICRA57147.2024.10611718,A Nonlinear Estimator for Dead Reckoning of Aquatic Surface Vehicles Using an IMU and a Doppler Velocity Log,10611718.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10611457,10.1109/ICRA57147.2024.10611457,Efficient Pose Prediction with Rational Regression applied to vSLAM,10611457.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610377,10.1109/ICRA57147.2024.10610377,HAC-SLAM: Human Assisted Collaborative 3D-SLAM Through Augmented Reality,10610377.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10611239,10.1109/ICRA57147.2024.10611239,Integrated Data-driven Inference and Planning-based Human Motion Prediction for Safe Human-Robot Interaction,10611239.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610358,10.1109/ICRA57147.2024.10610358,Learning Multi-Scale Context Mask-RCNN Network for Slant Angled Aerial Imagery in Instance Segmentation in a Sim2Real setup,10610358.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610778,10.1109/ICRA57147.2024.10610778,3D Object Detection with VI-SLAM Point Clouds: The Impact of Object and Environment Characteristics on Model Performance,10610778.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10611005,10.1109/ICRA57147.2024.10611005,"Benchmarking Multi-Robot Coordination in Realistic, Unstructured Human-Shared Environments",10611005.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610076,10.1109/ICRA57147.2024.10610076,NaviFormer: A Data-Driven Robot Navigation Approach via Sequence Modeling and Path Planning with Safety Verification,10610076.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610036,10.1109/ICRA57147.2024.10610036,iBoW3D: Place Recognition Based on Incremental and General Bag of Words in 3D Scans,10610036.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10611437,10.1109/ICRA57147.2024.10611437,A New Perspective of Deep Learning Testing Framework: Human-Computer Interaction Based Neural Network Testing,10611437.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610073,10.1109/ICRA57147.2024.10610073,Tree-based Representation of Locally Shortest Paths for 2D k-Shortest Non-homotopic Path Planning,10610073.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10611244,10.1109/ICRA57147.2024.10611244,Dynamic Coalition Formation and Routing for Multirobot Task Allocation via Reinforcement Learning,10611244.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10611470,10.1109/ICRA57147.2024.10611470,LB-R2R-Calib: Accurate and Robust Extrinsic Calibration of Multiple Long Baseline 4D Imaging Radars for V2X,10611470.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610375,10.1109/ICRA57147.2024.10610375,MuRoSim – A Fast and Efficient Multi-Robot Simulation for Learning-based Navigation,10610375.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610574,10.1109/ICRA57147.2024.10610574,STARK: A Unified Framework for Strongly Coupled Simulation of Rigid and Deformable Bodies with Frictional Contact,10610574.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610347,10.1109/ICRA57147.2024.10610347,PanNote: an Automatic Tool for Panoramic Image Annotation of People’s Positions,10610347.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10609999,10.1109/ICRA57147.2024.10609999,Introducing CEA-IMSOLD: an Industrial Multi-Scale Object Localization Dataset,10609999.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10611169,10.1109/ICRA57147.2024.10611169,Tree Instance Segmentation and Traits Estimation for Forestry Environments Exploiting LiDAR Data Collected by Mobile Robots,10611169.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610343,10.1109/ICRA57147.2024.10610343,"The New Dexterity Modular, Dexterous, Anthropomorphic, Open-Source, Bimanual Manipulation Platform: Combining Adaptive and Hybrid Actuation Systems with Lockable Joints",10610343.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610120,10.1109/ICRA57147.2024.10610120,Pluck and Play: Self-supervised Exploration of Chordophones for Robotic Playing,10610120.pdf
+ICRA,2024,https://ieeexplore.ieee.org/document/10610715,10.1109/ICRA57147.2024.10610715,Design and Implementation of a Robotic Testbench for Analyzing Pincer Grip Execution in Human Specimen Hands,10610715.pdf

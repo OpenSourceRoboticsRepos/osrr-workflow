@@ -1,0 +1,42 @@
+venue,year,xplore,doi,title,save_as
+RAL,2020,https://ieeexplore.ieee.org/document/9145654,10.1109/LRA.2020.3010720,Self-Attention Based Visual-Tactile Fusion Learning for Predicting Grasp Outcomes,9145654.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/9144425,10.1109/LRA.2020.3010484,"Modular, Accessible, Sensorized Objects for Evaluating the Grasping and Manipulation Capabilities of Grippers and Hands",9144425.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/9146714,10.1109/LRA.2020.3011394,Cluster-based Penalty Scaling for Robust Pose Graph Optimization,9146714.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/9162465,10.1109/LRA.2020.3015180,Adaptive-Gains Enforcing Constraints in Closed-Loop QP Control,9162465.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/9158395,10.1109/LRA.2020.3013914,Autonomous Tissue Retraction in Robotic Assisted Minimally Invasive Surgery – A Feasibility Study,9158395.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/9165096,10.1109/LRA.2020.3015692,Robot Gaze Behaviors in Human-to-Robot Handovers,9165096.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/9170777,10.1109/LRA.2020.3017475,Interact With Me: An Exploratory Study on Interaction Factors for Active Physical Human-Robot Interaction,9170777.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/9144371,10.1109/LRA.2020.3010460,TiltDrone: A Fully-Actuated Tilting Quadrotor Platform,9144371.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/9184965,10.1109/LRA.2020.3021382,Path Planning Under Malicious Injections and Removals of Perceived Obstacles: A Probabilistic Programming Approach,9184965.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/9204417,10.1109/LRA.2020.3025736,Context-Adaptive Management of Drivers’ Trust in Automated Vehicles,9204417.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/9050905,10.1109/LRA.2020.2983707,Soft Magnetic Tactile Skin for Continuous Force and Location Estimation Using Neural Networks,9050905.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/9093162,10.1109/LRA.2020.2994485,Precise Landing of Autonomous Aerial Vehicles Using Vector Fields,9093162.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/9121693,10.1109/LRA.2020.3003883,Point Cloud Projective Analysis for Part-Based Grasp Planning,9121693.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/9126193,10.1109/LRA.2020.3004802,3D Instance Embedding Learning With a Structure-Aware Loss Function for Point Cloud Segmentation,9126193.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/9126194,10.1109/LRA.2020.3004771,Task Priority Matrix at the Acceleration Level: Collision Avoidance Under Relaxed Constraints,9126194.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/8949740,10.1109/LRA.2019.2963821,SLAM-Based Follow-the-Leader Deployment of Concentric Tube Robots,8949740.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/8954776,10.1109/LRA.2020.2965418,Improving Robotic Cooking Using Batch Bayesian Optimization,8954776.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/8957434,10.1109/LRA.2020.2966411,mROBerTO 2.0 – An Autonomous Millirobot With Enhanced Locomotion for Swarm Robotics,8957434.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/8957044,10.1109/LRA.2020.2965891,Benchmarking Bimanual Cloth Manipulation,8957044.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/8957297,10.1109/LRA.2020.2965857,Deep Reinforcement Learning for Instruction Following Visual Navigation in 3D Maze-Like Environments,8957297.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/8966298,10.1109/LRA.2020.2968067,Motor Synergy Development in High-Performing Deep Reinforcement Learning Algorithms,8966298.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/8954746,10.1109/LRA.2020.2965076,A Bin-Picking Benchmark for Systematic Evaluation of Robotic Pick-and-Place Systems,8954746.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/8963603,10.1109/LRA.2020.2967685,Hand-Eye Calibration of Surgical Instrument for Robotic Surgery Using Interactive Manipulation,8963603.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/8972364,10.1109/LRA.2020.2969937,Exploiting Bias for Cooperative Planning in Multi-Agent Tree Search,8972364.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/8977358,10.1109/LRA.2020.2970654,In-Field Grape Cluster Size Assessment for Vine Yield Estimation Using a Mobile Robot and a Consumer Level RGB-D Camera,8977358.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/8977331,10.1109/LRA.2020.2970665,Broadcast Your Weaknesses: Cooperative Active Pose-Graph SLAM for Multiple Robots,8977331.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/8978737,10.1109/LRA.2020.2970944,6-DOF Force Sensing for the Master Tool Manipulator of the da Vinci Surgical System,8978737.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/8978727,10.1109/LRA.2020.2970985,A Control Scheme With a Novel DMP-Robot Coupling Achieving Compliance and Tracking Accuracy Under Unknown Task Dynamics and Model Uncertainties,8978727.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/8979165,10.1109/LRA.2020.2970975,Canopy-Based Monte Carlo Localization in Orchards Using Top-View Imagery,8979165.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/8977388,10.1109/LRA.2020.2970685,Self-Reconfiguration in Response to Faults in Modular Aerial Systems,8977388.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/9000707,10.1109/LRA.2020.2974391,Grasp It Like a Pro: Grasp of Unknown Objects With Robotic Hands Based on Skilled Human Expertise,9000707.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/9004469,10.1109/LRA.2020.2975414,See the Future: A Semantic Segmentation Network Predicting Ego-Vehicle Trajectory With a Single Monocular Camera,9004469.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/9006844,10.1109/LRA.2020.2975705,Cooperative Human-Robot Grasping With Extended Contact Patches,9006844.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/9006956,10.1109/LRA.2020.2975769,Quantifying Robot Localization Safety: A New Integrity Monitoring Method for Fixed-Lag Smoothing,9006956.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/9013061,10.1109/LRA.2020.2976295,"37,000 Human-Planned Robotic Grasps With Six Degrees of Freedom",9013061.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/9007450,10.1109/LRA.2020.2975956,Scalable Cooperative Transport of Cable-Suspended Loads With UAVs Using Distributed Trajectory Optimization,9007450.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/9001249,10.1109/LRA.2020.2974652,PneuAct-II: Hybrid Manufactured Electromagnetically Stealth Pneumatic Stepper Actuator,9001249.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/8844088,10.1109/LRA.2019.2942203,Efficient Wrench-Closure and Interference-Free Conditions Verification for Cable-Driven Parallel Robot Trajectories Using a Ray-Based Method,8844088.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/8851170,10.1109/LRA.2019.2944304,Robotic Manipulation Planning for Shaping Deformable Linear Objects WithEnvironmental Contacts,8851170.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/8854968,10.1109/LRA.2019.2945261,Online Identification of Interaction Behaviors From Haptic Data During Collaborative Object Transfer,8854968.pdf
+RAL,2020,https://ieeexplore.ieee.org/document/8922756,10.1109/LRA.2019.2956456,Chordal Based Error Function for 3-D Pose-Graph Optimization,8922756.pdf

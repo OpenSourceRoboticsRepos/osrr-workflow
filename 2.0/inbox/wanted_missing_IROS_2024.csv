@@ -1,0 +1,27 @@
+venue,year,xplore,doi,title,save_as
+IROS,2024,https://ieeexplore.ieee.org/document/10801966,10.1109/IROS58592.2024.10801966,Learning When to Stop: Efficient Active Tactile Perception with Deep Reinforcement Learning,10801966.pdf
+IROS,2024,https://ieeexplore.ieee.org/document/10802317,10.1109/IROS58592.2024.10802317,Image to Patterning: Density-specified Patterning of Micro-structured Surfaces with a Mobile Robot,10802317.pdf
+IROS,2024,https://ieeexplore.ieee.org/document/10801311,10.1109/IROS58592.2024.10801311,Robust Precision Landing of a Quadrotor with Online Temporal Scaling Adaptation of Dynamic Movement Primitives,10801311.pdf
+IROS,2024,https://ieeexplore.ieee.org/document/10802507,10.1109/IROS58592.2024.10802507,Automating ROS2 Security Policies Extraction through Static Analysis,10802507.pdf
+IROS,2024,https://ieeexplore.ieee.org/document/10801550,10.1109/IROS58592.2024.10801550,Exploratory Motion Guided Tactile Learning for Shape-Consistent Robotic Insertion,10801550.pdf
+IROS,2024,https://ieeexplore.ieee.org/document/10801673,10.1109/IROS58592.2024.10801673,React to This! How Humans Challenge Interactive Agents using Nonverbal Behaviors,10801673.pdf
+IROS,2024,https://ieeexplore.ieee.org/document/10802269,10.1109/IROS58592.2024.10802269,SocialNav-FTI: Field-Theory-Inspired Social-aware Navigation Framework based on Human Behavior and Social Norms,10802269.pdf
+IROS,2024,https://ieeexplore.ieee.org/document/10802511,10.1109/IROS58592.2024.10802511,Knowledge-based Programming by Demonstration using semantic action models for industrial assembly,10802511.pdf
+IROS,2024,https://ieeexplore.ieee.org/document/10802531,10.1109/IROS58592.2024.10802531,Generating Continuous Paths On Learned Constraint Manifolds Using Policy Search,10802531.pdf
+IROS,2024,https://ieeexplore.ieee.org/document/10801546,10.1109/IROS58592.2024.10801546,Camera Pose Estimation from Bounding Boxes,10801546.pdf
+IROS,2024,https://ieeexplore.ieee.org/document/10801404,10.1109/IROS58592.2024.10801404,Geolocation on Cartographic Maps with Multi-Modal Fusion,10801404.pdf
+IROS,2024,https://ieeexplore.ieee.org/document/10801603,10.1109/IROS58592.2024.10801603,MERSYS: A Collaborative Estimation and Dense Mapping System for Multi-Agent Generic SLAM,10801603.pdf
+IROS,2024,https://ieeexplore.ieee.org/document/10801699,10.1109/IROS58592.2024.10801699,2mm Diameter Continuum Robot Tools for Suturing in Open Spina Bifida Repair,10801699.pdf
+IROS,2024,https://ieeexplore.ieee.org/document/10802005,10.1109/IROS58592.2024.10802005,ParametricNet++: A 6DoF Pose Estimation Network with Sparse Keypoint Recovery for Parametric Shapes in Stacked Scenarios,10802005.pdf
+IROS,2024,https://ieeexplore.ieee.org/document/10801830,10.1109/IROS58592.2024.10801830,REF2-NeRF: Reflection and Refraction aware Neural Radiance Field,10801830.pdf
+IROS,2024,https://ieeexplore.ieee.org/document/10802461,10.1109/IROS58592.2024.10802461,GESCE: Graph-based Ergodic Search in Cluttered Environments,10802461.pdf
+IROS,2024,https://ieeexplore.ieee.org/document/10802140,10.1109/IROS58592.2024.10802140,SDPL-SLAM: Introducing Lines in Dynamic Visual SLAM and Multi-Object Tracking,10802140.pdf
+IROS,2024,https://ieeexplore.ieee.org/document/10801418,10.1109/IROS58592.2024.10801418,"C3P-VoxelMap: Compact, Cumulative and Coalescible Probabilistic Voxel Mapping",10801418.pdf
+IROS,2024,https://ieeexplore.ieee.org/document/10802526,10.1109/IROS58592.2024.10802526,Mastering Scene Rearrangement with Expert-Assisted Curriculum Learning and Adaptive Trade-Off Tree-Search,10802526.pdf
+IROS,2024,https://ieeexplore.ieee.org/document/10802337,10.1109/IROS58592.2024.10802337,GenerOcc: Self-supervised Framework of Real-time 3D Occupancy Prediction for Monocular Generic Cameras,10802337.pdf
+IROS,2024,https://ieeexplore.ieee.org/document/10802048,10.1109/IROS58592.2024.10802048,Inverse Kinematics of Robotic Manipulators Using a New Learning-by-Example Method,10802048.pdf
+IROS,2024,https://ieeexplore.ieee.org/document/10802426,10.1109/IROS58592.2024.10802426,Using Graphs of Convex Sets to Guide Nonconvex Trajectory Optimization,10802426.pdf
+IROS,2024,https://ieeexplore.ieee.org/document/10801701,10.1109/IROS58592.2024.10801701,Scalability of Platoon-based Coordination for Mixed Autonomy Intersections,10801701.pdf
+IROS,2024,https://ieeexplore.ieee.org/document/10801762,10.1109/IROS58592.2024.10801762,MUP-LIO: Mapping Uncertainty-aware Point-wise Lidar Inertial Odometry,10801762.pdf
+IROS,2024,https://ieeexplore.ieee.org/document/10802162,10.1109/IROS58592.2024.10802162,CAIS: Culvert Autonomous Inspection Robotic System,10802162.pdf
+IROS,2024,https://ieeexplore.ieee.org/document/10801499,10.1109/IROS58592.2024.10801499,Recovering Missed Detections in an Elevator Button Segmentation Task,10801499.pdf

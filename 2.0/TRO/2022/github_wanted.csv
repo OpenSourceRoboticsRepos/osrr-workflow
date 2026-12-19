@@ -1,0 +1,18 @@
+doi,venue,year,code_status,title,authors
+10.1109/TRO.2022.3183785,TRO,2022,no_link,Dynamic Complementarity Conditions and Whole-Body Trajectory Optimization for Humanoid Robot Locomotion,S. Dafarra; G. Romualdi; D. Pucci
+10.1109/TRO.2022.3185831,TRO,2022,no_link,A Novel Radar Point Cloud Generation Method for Robot Environment Perception,Y. Cheng; J. Su; M. Jiang; Y. Liu
+10.1109/TRO.2022.3181004,TRO,2022,no_link,Innate Motivation for Robot Swarms by Minimizing Surprise: From Simple Simulations to Real-World Experiments,T. K. Kaiser; H. Hamann
+10.1109/TRO.2022.3181047,TRO,2022,no_link,Adaptive Constrained Kinematic Control Using Partial or Complete Task-Space Measurements,M. M. Marinho; B. V. Adorno
+10.1109/TRO.2022.3170281,TRO,2022,no_link,Modeling and Control of Morphing Covers for the Adaptive Morphology of Humanoid Robots,F. Bergonti; G. Nava; L. Fiorio; G. L’Erario; D. Pucci
+10.1109/TRO.2022.3158548,TRO,2022,no_link,On Free Velocity Cones of Narrow Passages of High-DoF Kinematic Chains,G. Liu; J. C. Trinkle; Y. Yang; J. Li
+10.1109/TRO.2022.3142660,TRO,2022,no_link,Multirobot Field of View Control With Adaptive Decentralization,M. Santilli; P. Mukherjee; R. K. Williams; A. Gasparri
+10.1109/TRO.2021.3140147,TRO,2022,no_link,Rock-and-Walk Manipulation: Object Locomotion by Passive Rolling Dynamics and Periodic Active Control,A. Nazir; P. Xu; J. Seo
+10.1109/TRO.2021.3130433,TRO,2022,no_link,"Prehensile Manipulation Planning: Modeling, Algorithms and Implementation",F. Lamiraux; J. Mirabel
+10.1109/TRO.2021.3125863,TRO,2022,no_link,Handling Concurrency in Behavior Trees,M. Colledanchise; L. Natale
+10.1109/TRO.2021.3111718,TRO,2022,no_link,Quori: A Community-Informed Design of a Socially Interactive Humanoid Robot,A. Specian; R. Mead; S. Kim; M. Matarić; M. Yim
+10.1109/TRO.2021.3113996,TRO,2022,no_link,Robust Robotic 3-D Drawing Using Closed-Loop Planning and Online Picked Pens,R. Liu; W. Wan; K. Koyama; K. Harada
+10.1109/TRO.2021.3106832,TRO,2022,no_link,From Adaptive Locomotion to Predictive Action Selection – Cognitive Control for a Six-Legged Walker,M. Schilling; J. Paskarbeit; H. Ritter; A. Schneider; H. Cruse
+10.1109/TRO.2021.3104254,TRO,2022,no_link,EPSILON: An Efficient Planning System for Automated Vehicles in Highly Interactive Environments,W. Ding; L. Zhang; J. Chen; S. Shen
+10.1109/TRO.2021.3096650,TRO,2022,no_link,Elasticity Meets Continuous-Time: Map-Centric Dense 3D LiDAR SLAM,C. Park; P. Moghadam; J. L. Williams; S. Kim; S. Sridharan; C. Fookes
+10.1109/TRO.2021.3093674,TRO,2022,no_link,Constructive Time-Varying Vector Fields for Robot Navigation,A. M. C. Rezende; V. M. Goncalves; L. C. A. Pimenta
+10.1109/TRO.2021.3088060,TRO,2022,no_link,Adaptive Feet for Quadrupedal Walkers,M. G. Catalano; M. J. Pollayil; G. Grioli; G. Valsecchi; H. Kolvenbach; M. Hutter; A. Bicchi; M. Garabini

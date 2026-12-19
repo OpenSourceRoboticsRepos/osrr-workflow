@@ -1,0 +1,35 @@
+venue,year,xplore,doi,title,save_as
+IROS,2019,https://ieeexplore.ieee.org/document/8967554,10.1109/IROS40897.2019.8967554,Infrastructure-free NLoS Obstacle Detection for Autonomous Cars,8967554.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8967919,10.1109/IROS40897.2019.8967919,Estimating Metric Scale Visual Odometry from Videos using 3D Convolutional Networks,8967919.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8967862,10.1109/IROS40897.2019.8967862,"Right of Way, Assertiveness and Social Recognition in Human-Robot Doorway Interaction",8967862.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8968182,10.1109/IROS40897.2019.8968182,Better Lost in Transition Than Lost in Space: SLAM State Machine,8968182.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8967644,10.1109/IROS40897.2019.8967644,A Convolutional Network for Joint Deraining and Dehazing from A Single Image for Autonomous Driving in Rain,8967644.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8968130,10.1109/IROS40897.2019.8968130,Responsive Joint Attention in Human-Robot Interaction,8968130.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8967526,10.1109/IROS40897.2019.8967526,An Interactive Physically-based Model for Active Suction Phenomenon Simulation,8967526.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8967682,10.1109/IROS40897.2019.8967682,Toward model-based benchmarking of robot components,8967682.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8967675,10.1109/IROS40897.2019.8967675,Teaching a Drone to Accompany a Person from Demonstrations using Non-Linear ASFM,8967675.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8967799,10.1109/IROS40897.2019.8967799,A Bi-directional Multiple Timescales LSTM Model for Grounding of Actions and Verbs,8967799.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8968256,10.1109/IROS40897.2019.8968256,Humanoid Robot’s Force-Based Heavy Manipulation Tasks with Torque-Controlled Arms and Wrist Force Sensors,8968256.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8968240,10.1109/IROS40897.2019.8968240,Timed-Elastic Smooth Curve Optimization for Mobile-Base Motion Planning,8968240.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8968013,10.1109/IROS40897.2019.8968013,Learning the Scope of Applicability for Task Planning Knowledge in Experience-Based Planning Domains,8968013.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8968294,10.1109/IROS40897.2019.8968294,Multi-step Pick-and-Place Tasks Using Object-centric Dense Correspondences,8968294.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8968543,10.1109/IROS40897.2019.8968543,Synthesizing Robot Manipulation Programs from a Single Observed Human Demonstration,8968543.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8967755,10.1109/IROS40897.2019.8967755,Pose-Aware Placement of Objects with Semantic Labels - Brandname-based Affordance Prediction and Cooperative Dual-Arm Active Manipulation,8967755.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8968147,10.1109/IROS40897.2019.8968147,Maximum Information Bounds for Planning Active Sensing Trajectories,8968147.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8968095,10.1109/IROS40897.2019.8968095,Simultaneous Transparent and Non-Transparent Object Segmentation With Multispectral Scenes,8968095.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8967805,10.1109/IROS40897.2019.8967805,"Explore, Approach, and Terminate: Evaluating Subtasks in Active Visual Object Search Based on Deep Reinforcement Learning",8967805.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8968127,10.1109/IROS40897.2019.8968127,An Autonomous Quadrotor System for Robust High-Speed Flight Through Cluttered Environments Without GPS,8968127.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8967694,10.1109/IROS40897.2019.8967694,Benchmarking and Workload Analysis of Robot Dynamics Algorithms,8967694.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8967652,10.1109/IROS40897.2019.8967652,Robotic Ultrasound for Catheter Navigation in Endovascular Procedures,8967652.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8967953,10.1109/IROS40897.2019.8967953,Underactuated Gripper with Forearm Roll Estimation for Human Limbs Manipulation in Rescue Robotics,8967953.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8967521,10.1109/IROS40897.2019.8967521,Introducing a Scalable and Modular Control Framework for Low-cost Monocular Robots in Hazardous Environments,8967521.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8968246,10.1109/IROS40897.2019.8968246,Multi-Robot Assembly Sequencing via Discrete Optimization,8968246.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8967747,10.1109/IROS40897.2019.8967747,Measuring engagement elicited by eye contact in Human-Robot Interaction,8967747.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8967882,10.1109/IROS40897.2019.8967882,An Evaluation of Robot-to-Human Handover Configurations for Commercial Robots,8967882.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8968519,10.1109/IROS40897.2019.8968519,A GPS-aided Omnidirectional Visual-Inertial State Estimator in Ubiquitous Environments,8968519.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8967893,10.1109/IROS40897.2019.8967893,MuSe: Multi-Sensor Integration Strategies Applied to Sequential Monte Carlo Methods,8967893.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8968106,10.1109/IROS40897.2019.8968106,Simulation-based physics reasoning for consistent scene estimation in an HRI context,8968106.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8967663,10.1109/IROS40897.2019.8967663,TerrainFusion: Real-time Digital Surface Model Reconstruction based on Monocular SLAM,8967663.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8968146,10.1109/IROS40897.2019.8968146,A Generative Model of Underwater Images for Active Landmark Detection and Docking,8968146.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8968035,10.1109/IROS40897.2019.8968035,Collaborative Mapping with Pose Uncertainties using different Radio Frequencies and Communication Modules,8968035.pdf
+IROS,2019,https://ieeexplore.ieee.org/document/8967567,10.1109/IROS40897.2019.8967567,Learning by Demonstration and Robust Control of Dexterous In-Hand Robotic Manipulation Skills,8967567.pdf

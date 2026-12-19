@@ -1,0 +1,13 @@
+doi,venue,year,code_status,title,result,repo,similarity,author_match,stars,pushed,candidates
+10.1109/LRA.2016.2524981,RAL,2016,no_link,Design Principles of a High-Speed Omni-Scannable Gaze Controller,none,,,,,,
+10.1109/LRA.2016.2526072,RAL,2016,no_link,Efficient Computation of Inverse Dynamics and Feedback Linearization for VSA-Based Robots,weak,https://github.com/DirtyHarryLYL/Transformer-in-Vision,0.42,False,1343,2023-08-22,DirtyHarryLYL/Transformer-in-Vision(0.42)
+10.1109/LRA.2016.2527830,RAL,2016,no_link,"MBSlib–An Efficient Multibody Systems Library for Kinematics and Dynamics Simulation, Optimization and Sensitivity Analysis",none,,,,,,
+10.1109/LRA.2016.2529686,RAL,2016,no_link,Action Recognition Based on Efficient Deep Feature Learning in the Spatio-Temporal Domain,weak,https://github.com/ritchieng/the-incredible-pytorch,0.45,False,12669,2026-12-13,ritchieng/the-incredible-pytorch(0.45)
+10.1109/LRA.2015.2506119,RAL,2016,no_link,Introducing Geometric Constraint Expressions Into Robot Constrained Motion Specification and Control,weak,https://github.com/luohongk/Embodied-AI-Daily,0.18,False,525,2026-12-15,luohongk/Embodied-AI-Daily(0.18)
+10.1109/LRA.2016.2523555,RAL,2016,no_link,From Feature Detection in Truncated Signed Distance Fields to Sparse Stable Scene Graphs,weak,https://github.com/zhulf0804/3D-PointCloud,0.41,False,2953,2024-08-30,zhulf0804/3D-PointCloud(0.41)
+10.1109/LRA.2016.2532928,RAL,2016,no_link,A Filter Formulation for Computing Real Time Optical Flow,match,https://github.com/jadarve/optical-flow-filter,1.00,True,165,2020-04-11,jadarve/optical-flow-filter(1.00+a) ov2slam/ov2slam(0.48)
+10.1109/LRA.2015.2506901,RAL,2016,no_link,Viewpoint Evaluation for Online 3-D Active Object Classification,none,,,,,,
+10.1109/LRA.2015.2502921,RAL,2016,no_link,An Enhanced Unified Camera Model,weak,https://github.com/Wan-Video/Wan2.1,0.44,False,17649,2026-03-05,Wan-Video/Wan2.1(0.44) ApolloAuto/apollo(0.42)
+10.1109/LRA.2016.2514420,RAL,2016,no_link,Tactile Manipulation With a TacThumb Integrated on the Open-Hand M2 Gripper,match,https://github.com/felix-newman/TinyCosmos,1.00,True,0,2026-03-24,felix-newman/TinyCosmos(1.00+a)
+10.1109/LRA.2016.2519149,RAL,2016,no_link,On the Problem of Moving Objects With Autonomous Robots: A Unifying High-Level Planning Approach,none,,,,,,
+10.1109/LRA.2016.2525002,RAL,2016,no_link,Multitype Activity Recognition in Robot-Centric Scenarios,none,,,,,,

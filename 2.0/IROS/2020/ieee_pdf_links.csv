@@ -1,0 +1,13 @@
+doi,code_url,source,candidates,websites,context,pdf
+10.1109/IROS45743.2020.9341094,,,https://gitlab.com/altairLab/yeast-dataset,,the same points. We solved this problem using ad hoc functions provided by the OpenCV library. The dataset and related detailed documentation are available at gitlab.com/altairLab/yeast-dataset.git C. Sub-actions The main surgical activity was sub-divided i,pdfs/9341094.pdf
+10.1109/IROS45743.2020.9341000,,,,,,pdfs/9341000.pdf
+10.1109/IROS45743.2020.9341798,https://github.com/camel-clarkson/Indoor,ieee_pdf,https://github.com/camel-clarkson/Indoor,,for LiDAR-sonar indoor mapping. We also release the first dataset containing LiDAR and sonar range data in real-world environments. Our dataset is available at https://github.com/camel-clarkson/Indoor Mapping II. RELATED WORK LiDAR SLAM algorithms are of commo,pdfs/9341798.pdf
+10.1109/IROS45743.2020.9341304,,,,https://vsislab.github.io/arnmcp,,pdfs/9341304.pdf
+10.1109/IROS45743.2020.9341202,,,,,,pdfs/9341202.pdf
+10.1109/IROS45743.2020.9340912,,,,,,pdfs/9340912.pdf
+10.1109/IROS45743.2020.9340698,,,,,,pdfs/9340698.pdf
+10.1109/IROS45743.2020.9340883,,,https://github.com/loco-3d/crocoddyl,,"hole body. As in the previous case, we limit the maximum torque to 40% of the full torque capacity, and warm-start the solver with the quasi-static solution. 3 https://github.com/loco-3d/crocoddyl. Fig. 5: ANYmal quadruped performing a jump. Image order: c",pdfs/9340883.pdf
+10.1109/IROS45743.2020.9340837,,,,,,pdfs/9340837.pdf
+10.1109/IROS45743.2020.9340946,,,,,,pdfs/9340946.pdf
+10.1109/IROS45743.2020.9340693,https://github.com/dexrob/fast_texture_recognition,ieee_pdf_website,,https://dexrob.github.io/dexrob/fast_texture_classification_iros_2020,,pdfs/9340693.pdf
+10.1109/IROS45743.2020.9341254,,,https://github.com/traveller59/second.pytorch,,". 1) Input Fusion: The fusion of point clouds is performed at the input stage. We transform raw point clouds perceived 3 We use SECOND V1.5 in our experiments: https://github.com/traveller59/second.pytorch. Different from the original SECOND [10], the FLN of SECOND",pdfs/9341254.pdf

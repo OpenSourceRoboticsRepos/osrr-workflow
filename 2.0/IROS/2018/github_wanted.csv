@@ -1,0 +1,103 @@
+doi,venue,year,code_status,title,authors
+10.1109/IROS.2018.8593545,IROS,2018,no_link,3D Human Pose Estimation on a Configurable Bed from a Pressure Image,H. M. Clever; A. Kapusta; D. Park; Z. Erickson; Y. Chitalia; C. C. Kemp
+10.1109/IROS.2018.8593646,IROS,2018,no_link,Geometric-based Line Segment Tracking for HDR Stereo Sequences,R. Gomez-Ojeda; J. Gonzalez-Jimenez
+10.1109/IROS.2018.8594003,IROS,2018,no_link,"A modular framework for model-based visual tracking using edge, texture and depth features",S. Trinh; F. Spindler; E. Marchand; F. Chaumette
+10.1109/IROS.2018.8594434,IROS,2018,no_link,FSG: A statistical approach to line detection via fast segments grouping,I. Suárez; E. Muñoz; J. M. Buenaposada; L. Baumela
+10.1109/IROS.2018.8594463,IROS,2018,no_link,LIPS: LiDAR-Inertial 3D Plane SLAM,P. Geneva; K. Eckenhoff; Y. Yang; G. Huang
+10.1109/IROS.2018.8593435,IROS,2018,no_link,Egocentric Spatial Memory,M. Zhang; K. T. Ma; S. -C. Yen; J. H. Lim; Q. Zhao; J. Feng
+10.1109/IROS.2018.8594310,IROS,2018,no_link,Efficient Long-term Mapping in Dynamic Environments,M. T. Lázaro; R. Capobianco; G. Grisetti
+10.1109/IROS.2018.8593632,IROS,2018,no_link,Real-time Control of Whole-body Robot Motion and Trajectory Generation for Physiotherapeutic Juggling in VR,P. Mohammadi; M. Malekzadeh; J. Kodl; A. Mukovskiy; D. L. Wigand; M. Giese; J. J. Steil
+10.1109/IROS.2018.8594177,IROS,2018,no_link,CultureNet: A Deep Learning Approach for Engagement Intensity Estimation from Face Images of Children with Autism,O. Rudovic; Y. Utsumi; J. Lee; J. Hernandez; E. C. Ferrer; B. Schuller; R. W. Picard
+10.1109/IROS.2018.8593543,IROS,2018,no_link,A Unified Controller for Region-reaching and Deforming of Soft Objects,Z. Wang; X. Li; D. Navarro-Alarcon; Y. -h. Liu
+10.1109/IROS.2018.8594314,IROS,2018,no_link,Online Shape Estimation based on Tactile Sensing and Deformation Modeling for Robot Manipulation,J. Sanchez; C. M. Mateo; J. A. Corrales; B. -C. Bouzgarrou; Y. Mezouar
+10.1109/IROS.2018.8594017,IROS,2018,no_link,A Bio-inspired Reinforcement Learning Rule to Optimise Dynamical Neural Networks for Robot Control,T. Wei; B. Webb
+10.1109/IROS.2018.8593551,IROS,2018,no_link,Real-Time Edge Template Tracking via Homography Estimation,X. Qin; S. He; Z. Zhang; M. Dehghan; J. Jin; M. Jagersand
+10.1109/IROS.2018.8593627,IROS,2018,no_link,Unscented Kalman Filter on Lie Groups for Visual Inertial Odometry,M. Brossard; S. Bonnabel; A. Barrau
+10.1109/IROS.2018.8594021,IROS,2018,no_link,Robotic Sewing and Knot Tying for Personalized Stent Graft Manufacturing,Y. Hu; L. Zhang; W. Li; G. -Z. Yang
+10.1109/IROS.2018.8593622,IROS,2018,no_link,Cross-Scene Suture Thread Parsing for Robot Assisted Anastomosis based on Joint Feature Learning,Y. Gu; Y. Hu; L. Zhang; J. Yang; G. -Z. Yang
+10.1109/IROS.2018.8593942,IROS,2018,no_link,Situated Human–Robot Collaboration: predicting intent from grounded natural language,J. Brawer; O. Mangin; A. Roncone; S. Widder; B. Scassellati
+10.1109/IROS.2018.8593571,IROS,2018,no_link,On the Robustness of Speech Emotion Recognition for Human-Robot Interaction with Deep Neural Networks,E. Lakomkin; M. A. Zamani; C. Weber; S. Magg; S. Wermter
+10.1109/IROS.2018.8594472,IROS,2018,no_link,A Deep Reinforcement Learning Technique for Vision-Based Autonomous Multirotor Landing on a Moving Platform,A. Rodriguez-Ramos; C. Sampedro; H. Bavle; I. G. Moreno; P. Campoy
+10.1109/IROS.2018.8593706,IROS,2018,no_link,Laser-Based Reactive Navigation for Multirotor Aerial Robots using Deep Reinforcement Learning,C. Sampedro; H. Bavle; A. Rodriguez-Ramos; P. de la Puente; P. Campoy
+10.1109/IROS.2018.8594223,IROS,2018,no_link,Leveraging Convolutional Pose Machines for Fast and Accurate Head Pose Estimation,Y. Cao; O. Canévet; J. -M. Odobez
+10.1109/IROS.2018.8593693,IROS,2018,no_link,CalibNet: Geometrically Supervised Extrinsic Calibration using 3D Spatial Transformer Networks,G. Iyer; R. K. Ram; J. K. Murthy; K. M. Krishna
+10.1109/IROS.2018.8593722,IROS,2018,no_link,Feedback Control For Cassie With Deep Reinforcement Learning,Z. Xie; G. Berseth; P. Clary; J. Hurst; M. van de Panne
+10.1109/IROS.2018.8594178,IROS,2018,no_link,Towards Automatic 3D Shape Instantiation for Deployed Stent Grafts: 2D Multiple-class and Class-imbalance Marker Segmentation with Equally-weighted Focal U-Net,X. -Y. Zhou; C. Riga; S. -L. Lee; G. -Z. Yang
+10.1109/IROS.2018.8594311,IROS,2018,no_link,Cognition-enabled Framework for Mixed Human-Robot Rescue Teams,F. Yazdani; G. Kazhoyan; A. K. Bozcuoğlu; A. Haidu; F. Bálint-Benczédi; D. Beßler; M. Pomarlan; M. Beetz
+10.1109/IROS.2018.8594278,IROS,2018,no_link,Accurate Mix-Norm-Based Scan Matching,D. Wang; J. Xue; Z. Tao; Y. Zhong; D. Cui; S. Du; N. Zheng
+10.1109/IROS.2018.8593419,IROS,2018,no_link,The TUM VI Benchmark for Evaluating Visual-Inertial Odometry,D. Schubert; T. Goll; N. Demmel; V. Usenko; J. Stückler; D. Cremers
+10.1109/IROS.2018.8593858,IROS,2018,no_link,The HRC Model Set for Human-Robot Collaboration Research,S. Zeylikman; S. Widder; A. Roncone; O. Mangin; B. Scassellati
+10.1109/IROS.2018.8593593,IROS,2018,no_link,Reliable fusion of black-box estimates of underwater localization,H. F. Chame; M. M. dos Santos; S. S. da Costa Botelho
+10.1109/IROS.2018.8594163,IROS,2018,no_link,Target Localization with Drones using Mobile CNNs,Y. Lu; Z. Wang; Z. Tang; T. Javidi
+10.1109/IROS.2018.8593707,IROS,2018,no_link,HTC Vive: Analysis and Accuracy Improvement,M. Borges; A. Symington; B. Coltin; T. Smith; R. Ventura
+10.1109/IROS.2018.8593602,IROS,2018,no_link,Efficient Map Representations for Multi-Dimensional Normal Distributions Transforms,C. Schulz; R. Hanten; A. Zell
+10.1109/IROS.2018.8593909,IROS,2018,no_link,A Framework for Modeling Closed Kinematic Chains with a Focus on Legged Robots,V. R. Kamidi; A. Williams; P. Ben–Tzvi
+10.1109/IROS.2018.8593644,IROS,2018,no_link,Workspace Aware Online Grasp Planning,I. Akinola; J. Varley; B. Chen; P. K. Allen
+10.1109/IROS.2018.8594105,IROS,2018,no_link,Adaptive Autonomous Grasp Selection via Pairwise Ranking,D. Kent; R. Toris
+10.1109/IROS.2018.8593871,IROS,2018,no_link,"Motion Planning Among Dynamic, Decision-Making Agents with Deep Reinforcement Learning",M. Everett; Y. F. Chen; J. P. How
+10.1109/IROS.2018.8594146,IROS,2018,no_link,Mobile Robot Localization Considering Class of Sensor Observations,N. Akai; L. Y. Morales; H. Murase
+10.1109/IROS.2018.8594358,IROS,2018,no_link,VLASE: Vehicle Localization by Aggregating Semantic Edges,X. Yu; S. Chaturvedi; C. Feng; Y. Taguchi; T. -Y. Lee; C. Fernandes; S. Ramalingam
+10.1109/IROS.2018.8593936,IROS,2018,no_link,Adaptive Baseline Monocular Dense Mapping with Inter-Frame Depth Propagation,K. Wang; S. Shen
+10.1109/IROS.2018.8594041,IROS,2018,no_link,Directional Grid Maps: Modeling Multimodal Angular Uncertainty in Dynamic Environments,R. Senanayake; F. Ramos
+10.1109/IROS.2018.8594034,IROS,2018,no_link,After You: Doorway Negotiation for Human-Robot and Robot-Robot Interaction,J. Thomas; R. Vaughan
+10.1109/IROS.2018.8593829,IROS,2018,no_link,Move Base Flex A Highly Flexible Navigation Framework for Mobile Robots,S. Pütz; J. Santos Simón; J. Hertzberg
+10.1109/IROS.2018.8593933,IROS,2018,no_link,Domain Randomization and Generative Models for Robotic Grasping,J. Tobin; L. Biewald; R. Duan; M. Andrychowicz; A. Handa; V. Kumar; B. McGrew; A. Ray; J. Schneider; P. Welinder; W. Zaremba; P. Abbeel
+10.1109/IROS.2018.8593723,IROS,2018,no_link,Reactive Collision Avoidance Using Real-Time Local Gaussian Mixture Model Maps,A. Dhawale; X. Yang; N. Michael
+10.1109/IROS.2018.8594071,IROS,2018,no_link,A Novel OCR-RCNN for Elevator Button Recognition,D. Zhu; T. Li; D. Ho; T. Zhou; M. Q. -H. Meng
+10.1109/IROS.2018.8593603,IROS,2018,no_link,Online Temporal Calibration for Monocular Visual-Inertial Systems,T. Qin; S. Shen
+10.1109/IROS.2018.8594354,IROS,2018,no_link,Trifo-VIO: Robust and Efficient Stereo Visual Inertial Odometry Using Points and Lines,F. Zheng; G. Tsai; Z. Zhang; S. Liu; C. -C. Chu; H. Hu
+10.1109/IROS.2018.8594287,IROS,2018,no_link,Plugo: A Scalable Visible Light Communication System Towards Low-Cost Indoor Localization,Q. Liang; L. Wang; Y. Li; M. Liu
+10.1109/IROS.2018.8594241,IROS,2018,no_link,A Workbench for Quantitative Comparison of Databases in Multi-Robot Applications,R. Ravichandran; E. Prassler; N. Huebel; S. Blumenthal
+10.1109/IROS.2018.8593532,IROS,2018,no_link,Optimal Redeployment of Multirobot Teams for Communication Maintenance,J. Banfi; N. Basilico; S. Carpin
+10.1109/IROS.2018.8593649,IROS,2018,no_link,Establishing Appropriate Trust via Critical States,S. H. Huang; K. Bhatia; P. Abbeel; A. D. Dragan
+10.1109/IROS.2018.8593740,IROS,2018,no_link,Interaction System Based on an Avatar Projected on a Pyramidal Display,D. Loza Matovelle; S. Marcos; E. Zalama; J. Gómez García Bermejo
+10.1109/IROS.2018.8593762,IROS,2018,no_link,Online Learning of Body Orientation Control on a Humanoid Robot Using Finite Element Goal Babbling,P. Loviken; N. Hemion; A. Laflaquière; M. Spranger; A. Cangelosi
+10.1109/IROS.2018.8594283,IROS,2018,no_link,Cost Adaptation for Robust Decentralized Swarm Behaviour,P. Henderson; M. Vertescher; D. Meger; M. Coates
+10.1109/IROS.2018.8594027,IROS,2018,no_link,Active Model Learning and Diverse Action Sampling for Task and Motion Planning,Z. Wang; C. R. Garrett; L. P. Kaelbling; T. Lozano-Pérez
+10.1109/IROS.2018.8593830,IROS,2018,no_link,Projection-Aware Task Planning and Execution for Human-in-the-Loop Operation of Robots in a Mixed-Reality Workspace,T. Chakraborti; S. Sreedharan; A. Kulkarni; S. Kambhampati
+10.1109/IROS.2018.8594193,IROS,2018,no_link,Learning Image-Conditioned Dynamics Models for Control of Underactuated Legged Millirobots,A. Nagabandi; G. Yang; T. Asmar; R. Pandya; G. Kahn; S. Levine; R. S. Fearing
+10.1109/IROS.2018.8593579,IROS,2018,no_link,Optimal Time Allocation for Quadrotor Trajectory Generation,F. Gao; W. Wu; J. Pan; B. Zhou; S. Shen
+10.1109/IROS.2018.8593859,IROS,2018,no_link,Planning to Monitor Wildfires with a Fleet of UAVs,R. Bailon-Ruiz; S. Lacroix; A. Bit-Monnot
+10.1109/IROS.2018.8594299,IROS,2018,no_link,LeGO-LOAM: Lightweight and Ground-Optimized Lidar Odometry and Mapping on Variable Terrain,T. Shan; B. Englot
+10.1109/IROS.2018.8593953,IROS,2018,no_link,Scan Context: Egocentric Spatial Descriptor for Place Recognition Within 3D Point Cloud Map,G. Kim; A. Kim
+10.1109/IROS.2018.8593612,IROS,2018,no_link,Electing an Approximate Center in a Huge Modular Robot with the k-BFS SumSweep Algorithm,A. Naz; B. Piranda; J. Bourgeois; S. C. Goldstein
+10.1109/IROS.2018.8594377,IROS,2018,no_link,Comparison of Dynamic Models for Non-Contact Micromanipulation Based on Dielectrophoretic Actuation,V. Gauthier; A. Bolopion; M. Gauthier
+10.1109/IROS.2018.8594150,IROS,2018,no_link,On Designing 2D Discrete Workspacesto Sort or Classify Polyominoes,P. Keldenich; S. Manzoor; L. Huang; D. Krupke; A. Schmidt; S. P. Fekete; A. T. Becker
+10.1109/IROS.2018.8594043,IROS,2018,no_link,Comparison of Multimodal Heading and Pointing Gestures for Co-Located Mixed Reality Human-Robot Interaction,D. Krupke; F. Steinicke; P. Lubos; Y. Jonetzko; M. Görner; J. Zhang
+10.1109/IROS.2018.8593513,IROS,2018,no_link,ROS Reality: A Virtual Reality Framework Using Consumer-Grade Hardware for ROS-Enabled Robots,D. Whitney; E. Rosen; D. Ullman; E. Phillips; S. Tellex
+10.1109/IROS.2018.8594502,IROS,2018,no_link,History-Aware Autonomous Exploration in Confined Environments Using MAVs,C. Witting; M. Fehr; R. Bähnemann; H. Oleynikova; R. Siegwart
+10.1109/IROS.2018.8593709,IROS,2018,no_link,"Hands and Faces, Fast: Mono-Camera User Detection Robust Enough to Directly Control a UAV in Flight",S. MohaimenianPour; R. Vaughan
+10.1109/IROS.2018.8593741,IROS,2018,no_link,Classification of Hanging Garments Using Learned Features Extracted from 3D Point Clouds,J. Stria; V. Hlavác
+10.1109/IROS.2018.8594378,IROS,2018,no_link,A Robust Time-Stepping Scheme for Quasistatic Rigid Multibody Systems,T. Pang; R. Tedrake
+10.1109/IROS.2018.8593856,IROS,2018,no_link,Skill-Oriented Designer of Conceptual Robotic Structures,F. Ramos; C. O. Scrob; A. S. Vázquez; R. Fernández; A. Olivares-Alarcos
+10.1109/IROS.2018.8593581,IROS,2018,no_link,DREGON: Dataset and Methods for UAV-Embedded Sound Source Localization,M. Strauss; P. Mordel; V. Miguet; A. Deleforge
+10.1109/IROS.2018.8593901,IROS,2018,no_link,Incremental Semi-Supervised Learning from Streams for Object Classification,I. Chiotellis; F. Zimmermann; D. Cremers; R. Triebel
+10.1109/IROS.2018.8594185,IROS,2018,no_link,Semantic Segmentation from Sparse Labeling Using Multi-Level Superpixels,I. Alonso; A. C. Murillo
+10.1109/IROS.2018.8594088,IROS,2018,no_link,"Real-Time Segmentation with Appearance, Motion and Geometry",M. Siam; S. Eikerdawy; M. Gamal; M. Abdel-Razek; M. Jagersand; H. Zhang
+10.1109/IROS.2018.8593860,IROS,2018,no_link,A Self-Tuning Impedance Controller for Autonomous Robotic Manipulation,P. Balatti; D. Kanoulas; G. F. Rigano; L. Muratore; N. G. Tsagarakis; A. Ajoudani
+10.1109/IROS.2018.8594133,IROS,2018,no_link,Robust Robot Learning from Demonstration and Skill Repair Using Conceptual Constraints,C. Mueller; J. Venicx; B. Hayes
+10.1109/IROS.2018.8593510,IROS,2018,no_link,ArduSoar: An Open-Source Thermalling Controller for Resource-Constrained Autopilots,S. Tabor; I. Guilliard; A. Kolobov
+10.1109/IROS.2018.8594379,IROS,2018,no_link,Object Detection and Pose Estimation Based on Convolutional Neural Networks Trained with Synthetic Data,J. Josifovski; M. Kerzel; C. Pregizer; L. Posniak; S. Wermter
+10.1109/IROS.2018.8593643,IROS,2018,no_link,Robocentric Visual-Inertial Odometry,Z. Huai; G. Huang
+10.1109/IROS.2018.8593947,IROS,2018,no_link,Deep Sequential Models for Sampling-Based Planning,Y. -L. Kuo; A. Barbu; B. Katz
+10.1109/IROS.2018.8593518,IROS,2018,no_link,Simultaneous End-User Programming of Goals and Actions for Robotic Shelf Organization,Y. S. Liang; D. Pellier; H. Fiorino; S. Pesty; M. Cakmak
+10.1109/IROS.2018.8594474,IROS,2018,no_link,Incremental Skill Learning of Stable Dynamical Systems,M. Saveriano; D. Lee
+10.1109/IROS.2018.8594457,IROS,2018,no_link,Assisted Telemanipulation: A Stack-Of-Tasks Approach to Remote Manipulator Control,T. Stoyanov; R. Krug; A. Kiselev; D. Sun; A. Loutfi
+10.1109/IROS.2018.8594519,IROS,2018,no_link,Transferring Visuomotor Learning from Simulation to the Real World for Robotics Manipulation Tasks,P. D. H. Nguyen; T. Fischer; H. J. Chang; U. Pattacini; G. Metta; Y. Demiris
+10.1109/IROS.2018.8594189,IROS,2018,no_link,Improving Repeatability of Experiments by Automatic Evaluation of SLAM Algorithms,F. Amigoni; V. Castelli; M. Luperto
+10.1109/IROS.2018.8593941,IROS,2018,no_link,A Tutorial on Quantitative Trajectory Evaluation for Visual(-Inertial) Odometry,Z. Zhang; D. Scaramuzza
+10.1109/IROS.2018.8593714,IROS,2018,no_link,A Software Framework for Planning Under Partial Observability,M. Hoerger; H. Kurniawati; A. Elfes
+10.1109/IROS.2018.8594060,IROS,2018,no_link,PiRat: An Autonomous Framework for Studying Social Behaviour in Rats and Robots,S. Heath; C. A. Ramirez-Brinez; J. Arnold; O. Olsson; J. Taufatofua; P. Pounds; J. Wiles; E. Leonardis; E. Gygi; E. Leija; L. K. Quinn; A. A. Chiba
+10.1109/IROS.2018.8593798,IROS,2018,no_link,Development of the Research Platform of a Domestic Mobile Manipulator Utilized for International Competition and Field Test,T. Yamamoto; K. Terada; A. Ochiai; F. Saito; Y. Asahara; K. Murase
+10.1109/IROS.2018.8594094,IROS,2018,no_link,UNDERWORLDS: Cascading Situation Assessment for Robots,S. Lemaignan; Y. Sallami; C. Wallbridge; A. Clodic; T. Belpaeme; R. Alami
+10.1109/IROS.2018.8593761,IROS,2018,no_link,OpenSeqSLAM2.0: An Open Source Toolbox for Visual Place Recognition Under Changing Conditions,B. Talbot; S. Garg; M. Milford
+10.1109/IROS.2018.8594462,IROS,2018,no_link,Procedurally Provisioned Access Control for Robotic Systems,R. White; H. I. Christensen; G. Caiazza; A. Cortesi
+10.1109/IROS.2018.8593587,IROS,2018,no_link,XBotCloud: A Scalable Cloud Computing Infrastructure for XBot Powered Robots,L. Muratore; B. Lennox; N. G. Tsagarakis
+10.1109/IROS.2018.8594175,IROS,2018,no_link,NDVI Point Cloud Generator Tool Using Low-Cost RGB-D Sensor,D. Calero; E. Fernández; M. E. Parés; E. Angelats
+10.1109/IROS.2018.8593429,IROS,2018,no_link,Multi-Agent Planning for Coordinated Robotic Weed Killing,W. McAllister; D. Osipychev; G. Chowdhary; A. Davis
+10.1109/IROS.2018.8593636,IROS,2018,no_link,Intelligent Robotic IoT System (IRIS)Testbed,J. A. Tran; P. Ghosh; Y. Gu; R. Kim; D. D'Souza; N. Ayanian; B. Krishnamachari
+10.1109/IROS.2018.8594038,IROS,2018,no_link,Planning Topological Navigation for Complex Indoor Environments,F. Martín; J. Ginés; D. Vargas; F. J. Rodríguez-Lera; V. Matellán
+10.1109/IROS.2018.8594059,IROS,2018,no_link,Dolphin: A Task Orchestration Language for Autonomous Vehicle Networks,K. Lima; E. R. B. Marques; J. Pinto; J. B. Sousa
+10.1109/IROS.2018.8593927,IROS,2018,no_link,An Optimization-Based Approach to Dual-Arm Motion Planning with Closed Kinematics,A. Völz; K. Graichen
+10.1109/IROS.2018.8593888,IROS,2018,no_link,CROC: Convex Resolution of Centroidal Dynamics Trajectories to Provide a Feasibility Criterion for the Multi Contact Planning Problem,P. Fernbach; S. Tonneau; M. Taïx
+10.1109/IROS.2018.8593575,IROS,2018,no_link,Attitude Estimation from Polarimetric Cameras,M. Rastgoo; C. Demonceaux; R. Seulin; O. Morel

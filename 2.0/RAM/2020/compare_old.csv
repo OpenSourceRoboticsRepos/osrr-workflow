@@ -1,0 +1,4 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/MRA.2020.2977601,new only,GPU-Accelerated Vision for Robots: Improving System Throughput Using OpenCV and CUDA,,,,ieee_pdf,https://github.com/RobInLabUJI/opencv-cuda,exists
+10.1109/MRA.2020.2979954,new only,The XBot Real-Time Software Framework for Robotics: From the Developer to the User Perspective,,,,pdf,https://github.com/ADVRHumanoids/XBotControl,exists
+10.1109/MRA.2020.2983649,new only,Interactive Learning of Temporal Features for Control: Shaping Policies and State Representations From Human Feedback,,,,ieee_pdf,https://github.com/rperezdattari/Interactive-Learning-of-Temporal-Features-for-Control,exists

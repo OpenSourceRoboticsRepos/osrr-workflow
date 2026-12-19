@@ -1,0 +1,5 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/LRA.2015.2506119,new only,Introducing Geometric Constraint Expressions Into Robot Constrained Motion Specification and Control,,,,pdf,https://github.com/gborghesan/jgeom_constr,exists
+10.1109/LRA.2016.2519145,"both, same repository",Energy-Bounded Caging: Formal Definition and 2-D Energy Lower Bound Algorithm Based on Weighted Alpha Shapes,available,website,https://github.com/BerkeleyAutomation/caging,website,https://github.com/BerkeleyAutomation/caging,exists
+10.1109/LRA.2016.2526072,neither (old lists it without a link),Efficient Computation of Inverse Dynamics and Feedback Linearization for VSA-Based Robots,available,,,,,
+10.1109/LRA.2016.2529686,neither (old lists it without a link),Action Recognition Based on Efficient Deep Feature Learning in the Spatio-Temporal Domain,available,,,,,

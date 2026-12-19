@@ -1,0 +1,31 @@
+doi,venue,year,code_status,title,authors
+10.1109/TRO.2024.3474851,TRO,2024,no_link,A Black-Box Physics-Informed Estimator Based on Gaussian Process Regression for Robot Inverse Dynamics Identification,G. Giacomuzzo; R. Carli; D. Romeres; A. Dalla Libera
+10.1109/TRO.2024.3468770,TRO,2024,no_link,Using Implicit Behavior Cloning and Dynamic Movement Primitive to Facilitate Reinforcement Learning for Robot Motion Planning,Z. Zhang; J. Hong; A. M. S. Enayati; H. Najjaran
+10.1109/TRO.2024.3468768,TRO,2024,no_link,Learning to Assist Different Wearers in Multitasks: Efficient and Individualized Human-in-the-Loop Adaptation Framework for Lower-Limb Exoskeleton,Y. Chen; S. Miao; G. Chen; J. Ye; C. Fu; B. Liang; S. Song; X. Li
+10.1109/TRO.2024.3454570,TRO,2024,no_link,Toward Globally Optimal State Estimation Using Automatically Tightened Semidefinite Relaxations,F. Dümbgen; C. Holmes; B. Agro; T. Barfoot
+10.1109/TRO.2024.3454572,TRO,2024,no_link,An Exploration-Enhanced Search Algorithm for Robot Indoor Source Searching,M. Wang; B. Xin; M. Jing; Y. Qu
+10.1109/TRO.2024.3443696,TRO,2024,no_link,Sensor Observability Analysis for Maximizing Task-Space Observability of Articulated Robots,C. Y. Wong; W. Suleiman
+10.1109/TRO.2024.3433868,TRO,2024,no_link,A Consistent Parallel Estimation Framework for Visual-Inertial SLAM,Z. Huai; G. Huang
+10.1109/TRO.2024.3426368,TRO,2024,no_link,Robotic Gas Source Localization With Probabilistic Mapping and Online Dispersion Simulation,P. Ojeda; J. Monroy; J. Gonzalez-Jimenez
+10.1109/TRO.2024.3415235,TRO,2024,no_link,Exploiting Trust for Resilient Hypothesis Testing With Malicious Robots,M. Cavorsi; O. E. Akgün; M. Yemini; A. J. Goldsmith; S. Gil
+10.1109/TRO.2024.3401020,TRO,2024,no_link,Mitigating Distributional Shift in Semantic Segmentation via Uncertainty Estimation From Unlabeled Data,D. S. W. Williams; D. D. Martini; M. Gadd; P. Newman
+10.1109/TRO.2024.3400938,TRO,2024,no_link,Keypoint-Guided Efficient Pose Estimation and Domain Adaptation for Micro Aerial Vehicles,Y. Zheng; C. Zheng; J. Shen; P. Liu; S. Zhao
+10.1109/TRO.2024.3392149,TRO,2024,no_link,Autonomous Vehicle Localization Without Prior High-Definition Map,S. Lee; J. -H. Ryu
+10.1109/TRO.2024.3390052,TRO,2024,no_link,PRIMP: PRobabilistically-Informed Motion Primitives for Efficient Affordance Learning From Demonstration,S. Ruan; W. Liu; X. Wang; X. Meng; G. S. Chirikjian
+10.1109/TRO.2024.3386370,TRO,2024,no_link,GJK++: Leveraging Acceleration Methods for Faster Collision Detection,L. Montaut; Q. Le Lidec; V. Petrik; J. Sivic; J. Carpentier
+10.1109/TRO.2024.3381551,TRO,2024,no_link,Impact-Aware Bimanual Catching of Large-Momentum Objects,L. Yan; T. Stouraitis; J. Moura; W. Xu; M. Gienger; S. Vijayakumar
+10.1109/TRO.2024.3370048,TRO,2024,no_link,Enabling Versatility and Dexterity of the Dual-Arm Manipulators: A General Framework Toward Universal Cooperative Manipulation,Y. Ren; Z. Zhou; Z. Xu; Y. Yang; G. Zhai; M. Leibold; F. Ni; Z. Zhang; M. Buss; Y. Zheng
+10.1109/TRO.2024.3365993,TRO,2024,no_link,An Optimal Control Formulation of Tool Affordance Applied to Impact Tasks,B. Ti; Y. Gao; J. Zhao; S. Calinon
+10.1109/TRO.2024.3355802,TRO,2024,no_link,Line Coverage With Multiple Robots: Algorithms and Experiments,S. Agarwal; S. Akella
+10.1109/TRO.2024.3354176,TRO,2024,no_link,Safe Reinforcement Learning in Uncertain Contexts,D. Baumann; T. B. Schön
+10.1109/TRO.2024.3352969,TRO,2024,no_link,General-Purpose Sim2Real Protocol for Learning Contact-Rich Manipulation With Marker-Based Visuotactile Sensors,W. Chen; J. Xu; F. Xiang; X. Yuan; H. Su; R. Chen
+10.1109/TRO.2024.3351554,TRO,2024,no_link,Fast Contact-Implicit Model Predictive Control,S. Le Cleac'h; T. A. Howell; S. Yang; C. -Y. Lee; J. Zhang; A. Bishop; M. Schwager; Z. Manchester
+10.1109/TRO.2023.3343994,TRO,2024,no_link,Persistent Homology Meets Object Unity: Object Recognition in Clutter,E. U. Samani; A. G. Banerjee
+10.1109/TRO.2023.3344051,TRO,2024,no_link,Receding Horizon Re-Ordering of Multi-Agent Execution Schedules,A. Berndt; N. van Duijkeren; L. Palmieri; A. Kleiner; T. Keviczky
+10.1109/TRO.2023.3344033,TRO,2024,no_link,Autogeneration of Mission-Oriented Robot Controllers Using Bayesian-Based Koopman Operator,J. Pan; D. Li; J. Wang; P. Zhang; J. Shao; J. Yu
+10.1109/TRO.2023.3339543,TRO,2024,no_link,Active Learning of Discrete-Time Dynamics for Uncertainty-Aware Model Predictive Control,A. Saviolo; J. Frey; A. Rathod; M. Diehl; G. Loianno
+10.1109/TRO.2023.3335691,TRO,2024,no_link,X-ICP: Localizability-Aware LiDAR Registration for Robust Localization in Extreme Environments,T. Tuna; J. Nubert; Y. Nava; S. Khattak; M. Hutter
+10.1109/TRO.2023.3334642,TRO,2024,no_link,Enabling Kubernetes Orchestration of Mixed-Criticality Software for Autonomous Mobile Robots,F. Lumpp; F. Fummi; H. D. Patel; N. Bombieri
+10.1109/TRO.2023.3333108,TRO,2024,no_link,Tight Fusion of Events and Inertial Measurements for Direct Velocity Estimation,W. Xu; X. Peng; L. Kneip
+10.1109/TRO.2023.3332224,TRO,2024,no_link,The voraus-AD Dataset for Anomaly Detection in Robot Applications,J. T. Brockmann; M. Rudolph; B. Rosenhahn; B. Wandt
+10.1109/TRO.2023.3323841,TRO,2024,no_link,Continuous Occupancy Mapping in Dynamic Environments Using Particles,G. Chen; W. Dong; P. Peng; J. Alonso-Mora; X. Zhu

@@ -1,0 +1,33 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/ICRA.2016.7487138,new only,Stream-based Active Learning for efficient and adaptive classification of 3D objects,,,,ieee_pdf,https://github.com/SpeedyN/StreamBasedAL,exists
+10.1109/ICRA.2016.7487155,new only,A convex polynomial force-motion model for planar sliding: Identification and application,,,,arxiv_pdf,https://github.com/robinzhoucmu/MLab_EXP,exists
+10.1109/ICRA.2016.7487167,new only,SHIV: Reducing supervisor burden in DAgger using support vectors for efficient learning from demonstrations in high dimensional state spaces,,,,ieee_pdf_website,https://github.com/BerkeleyAutomation/shiv,exists
+10.1109/ICRA.2016.7487206,new only,"Fast, robust, continuous monocular egomotion computation",,,,arxiv_pdf,https://github.com/stephenphillips42/erl_egomotion,exists
+10.1109/ICRA.2016.7487210,new only,Benefit of large field-of-view cameras for visual odometry,,,,ieee_pdf,https://github.com/uzh-rpg/rpg_blender_omni_camera,exists
+10.1109/ICRA.2016.7487234,"old only: hit, no link found","Room segmentation: Survey, implementation, and analysis",available,github_search,https://github.com/ipa320/ipa_coverage_planning,,,
+10.1109/ICRA.2016.7487247,"both, same repository",Fast image mosaicing using incremental bags of binary words,available,github_search,https://github.com/emiliofidalgo/bimos,ieee_pdf,https://github.com/emiliofidalgo/bimos,exists
+10.1109/ICRA.2016.7487259,new only,Improving accuracy of feature-based RGB-D SLAM by modeling spatial uncertainty of point features,,,,pdf,https://github.com/LRMPUT/PUTSLAM,exists
+10.1109/ICRA.2016.7487271,neither (old lists it without a link),Simultaneous optimization of gait and design parameters for bipedal robots,available,,,,,
+10.1109/ICRA.2016.7487280,new only,Optimized and trusted collision avoidance for unmanned aerial vehicles using approximate dynamic programming,,,,pdf,https://github.com/StanfordASL/UASEncounter,exists
+10.1109/ICRA.2016.7487282,new only,Aggressive quadrotor flight through cluttered environments using mixed integer programming,,,,pdf,https://github.com/blandry/crazyflie-tools,exists
+10.1109/ICRA.2016.7487286,"both, same repository",Aggressive quadrotor flight using dense visual-inertial fusion,available,pdf,https://github.com/ygling2008/dense_new,ieee_pdf,https://github.com/ygling2008/dense_new,not_found
+10.1109/ICRA.2016.7487297,new only,Focused online visual-motor coordination for a dual-arm robot manipulator,,,,pdf,https://github.com/AIS-Bonn/vismotcoord,exists
+10.1109/ICRA.2016.7487305,"both, same repository",Learning convolutional action primitives for fine-grained action recognition,available,pdf,https://github.com/colincsl/LCTM,pdf,https://github.com/colincsl/LCTM,exists
+10.1109/ICRA.2016.7487342,"both, same repository",Dex-Net 1.0: A cloud-based network of 3D objects for robust grasp planning using a Multi-Armed Bandit model with correlated rewards,available,website,https://github.com/BerkeleyAutomation/dex-net,website,https://github.com/BerkeleyAutomation/dex-net,exists
+10.1109/ICRA.2016.7487382,new only,Detection of pedestrians at far distance,,,,pdf,https://github.com/bunelr/utc-caltech,not_found
+10.1109/ICRA.2016.7487383,new only,Integrated on-line robot-camera calibration and object pose estimation,,,,ieee_pdf,https://github.com/karlpauwels/simtrack,exists
+10.1109/ICRA.2016.7487399,new only,Recognising the clothing categories from free-configuration using Gaussian-Process-based interactive perception,,,,pdf,https://bitbucket.org/kevinlisun/multi-class-gpc,not_found
+10.1109/ICRA.2016.7487442,new only,Human-robot collaborative high-level control with application to rescue robotics,,,,ieee_pdf,https://github.com/team-vigir/flexbe_behavior_engine,exists
+10.1109/ICRA.2016.7487511,neither (old lists it without a link),An architectural approach to safety of component-based robotic systems,available,,,,,
+10.1109/ICRA.2016.7487527,"old only: hit, no link found",An information gain formulation for active volumetric 3D reconstruction,available,github_search,https://github.com/uzh-rpg/rpg_ig_active_reconstruction,,,
+10.1109/ICRA.2016.7487607,"both, same repository",TSC-DL: Unsupervised trajectory segmentation of multi-modal surgical demonstrations with Deep Learning,available,website,https://github.com/BerkeleyAutomation/tsc-dl,website,https://github.com/BerkeleyAutomation/tsc-dl,exists
+10.1109/ICRA.2016.7487611,"both, same repository",Automating multi-throw multilateral surgical suturing with a mechanical needle guide and sequential convex optimization,page_code,project_page,https://github.com/BerkeleyAutomation/amts,website,https://github.com/BerkeleyAutomation/amts,exists
+10.1109/ICRA.2016.7487613,"both, different repository",Reactive high-level behavior synthesis for an Atlas humanoid robot,available,github_search,https://github.com/team-vigir/flexbe_behavior_engine,pdf,https://github.com/team-vigir/vigir_behavior_synthesis,exists
+10.1109/ICRA.2016.7487628,new only,Extending kalibr: Calibrating the extrinsics of multiple IMUs and of individual axes,,,,ieee_pdf,https://github.com/ethz-asl/kalibr,exists
+10.1109/ICRA.2016.7487632,new only,Instance selection for efficient and reliable camera calibration,,,,pdf,https://github.com/Humhu/calotypes,exists
+10.1109/ICRA.2016.7487647,"old only: hit, no link found",Planar odometry from a radial laser scanner. A range flow-based approach,available,github_search,https://github.com/MAPIRlab/rf2o_laser_odometry,,,
+10.1109/ICRA.2016.7487653,neither (old lists it without a link),Real-time high-accuracy 2D localization with structured patterns,available,,,,,
+10.1109/ICRA.2016.7487678,new only,Absolute pose estimation using multiple forms of correspondences from RGB-D frames,,,,ieee_html,https://github.com/Mavericklsd/rgbd_pose_estimation,exists
+10.1109/ICRA.2016.7487691,new only,Denoising auto-encoders for learning of objects and tools affordances in continuous space,,,,ieee_html,https://github.com/atabakd/Continuousaffordances,not_found
+10.1109/ICRA.2016.7487757,new only,"From human instructions to robot actions: Formulation of goals, affordances and probabilistic planning",,,,ieee_html,https://github.com/robotology/poeticon,exists
+10.1109/ICRA.2016.7487797,new only,SceneNet: An annotated model generator for indoor scene understanding,,,,ieee_html,https://github.com/ankurhanda/blender_scripts,exists

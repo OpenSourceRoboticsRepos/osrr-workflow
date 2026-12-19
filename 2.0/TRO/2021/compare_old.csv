@@ -1,0 +1,26 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/TRO.2020.3014022,neither (old lists it without a link),Robust Distributed Planar Formation Control for Higher Order Holonomic and Nonholonomic Agents,available,,,,,
+10.1109/TRO.2020.3014036,new only,Planning Grasps With Suction Cups and Parallel Grippers Using Superimposed Segmentation of Object Meshes,,,,pdf,https://gitlab.com/wanweiwei07/wrs_nedo,exists
+10.1109/TRO.2020.3031251,new only,"Large-Scale Vision-Based Tactile Sensing for Robot Links: Design, Modeling, and Evaluation",,,,ieee_pdf,https://github.com/lacduong/TacLINK,exists
+10.1109/TRO.2020.3031267,"both, same repository",Empty Cities: A Dynamic-Object-Invariant Space for Visual SLAM,available,abstract,https://github.com/bertabescos/EmptyCities_SLAM,abstract,https://github.com/bertabescos/EmptyCities_SLAM,exists
+10.1109/TRO.2020.3033695,"both, same repository",TEASER: Fast and Certifiable Point Cloud Registration,available,pdf,https://github.com/MIT-SPARK/TEASER-plusplus,arxiv_metadata,https://github.com/MIT-SPARK/TEASER-plusplus,exists
+10.1109/TRO.2020.3033715,new only,A Hierarchical Architecture for Human–Robot Cooperation Processes,,,,pdf,https://github.com/TheEngineRoom-UniGe/ANDOR,exists
+10.1109/TRO.2020.3036617,new only,"Safe, Optimal, Real-Time Trajectory Planning With a Parallel Constrained Bernstein Algorithm",,,,arxiv_pdf,https://github.com/ramvasudevan/GlobOptBernstein,exists
+10.1109/TRO.2020.3038693,new only,Data-Driven Control of Soft Robots Using Koopman Operator Theory,,,,ieee_pdf,https://github.com/ramvasudevan/soft-robot-koopman,exists
+10.1109/TRO.2020.3043690,new only,Singularity-Free Guiding Vector Field for Robot Navigation,,,,pdf,https://github.com/noether/paparazzi,exists
+10.1109/TRO.2020.3045643,new only,Friction-Inclusive Modeling of Sliding Contact Transmission Systems in Robotics,,,,pdf,https://github.com/RViMLab/TRO2021-Dynamic-Modelling,exists
+10.1109/TRO.2021.3050328,"both, same repository",Sparse Pose Graph Optimization in Cycle Space,available,pdf,https://bitbucket.org/FangBai/cycleBasedPGO,arxiv_metadata,https://bitbucket.org/FangBai/cycleBasedPGO,not_found
+10.1109/TRO.2021.3056043,"both, same repository",PoseRBPF: A Rao–Blackwellized Particle Filter for 6-D Object Pose Tracking,available,abstract,https://github.com/NVlabs/PoseRBPF,abstract,https://github.com/NVlabs/PoseRBPF,exists
+10.1109/TRO.2021.3061364,"both, same repository",Spatiotemporal Multisensor Calibration via Gaussian Processes Moving Target Tracking,available,abstract,https://bitbucket.org/unizg-fer-lamor/calirad,abstract,https://bitbucket.org/unizg-fer-lamor/calirad,exists
+10.1109/TRO.2021.3061983,new only,An Abstraction-Free Method for Multirobot Temporal Logic Optimal Control Synthesis,,,,pdf,https://github.com/XushengLuo/TLRRT_star,exists
+10.1109/TRO.2021.3062252,"both, same repository",Event-Based Stereo Visual Odometry,available,pdf,https://github.com/HKUST-Aerial-Robotics/ESVO,arxiv_pdf,https://github.com/HKUST-Aerial-Robotics/ESVO,exists
+10.1109/TRO.2021.3062306,new only,A General Approach to Hand–Eye Calibration Through the Optimization of Atomic Transformations,,,,pdf,https://github.com/lardemua/atom,exists
+10.1109/TRO.2021.3069132,new only,Memory Clustering Using Persistent Homology for Multimodality- and Discontinuity-Sensitive Learning of Optimal Control Warm-Starts,,,,arxiv_metadata,https://github.com/wxmerkt/topological_memory_clustering,exists
+10.1109/TRO.2021.3069140,new only,Necessary and Sufficient Conditions for Observability of SLAM-Based TDOA Sensor Array Calibration and Source Localization,,,,ieee_pdf,https://github.com/daobilige-su/obs-mic-array-calib,exists
+10.1109/TRO.2021.3070102,new only,6DLS: Modeling Nonplanar Frictional Surface Contacts for Grasping Using 6-D Limit Surfaces,,,,arxiv_pdf,https://github.com/martinajingyixu/non-planar-surface-contact,exists
+10.1109/TRO.2021.3070975,new only,Section Patterns: Efficiently Solving Narrow Passage Problems in Multilevel Motion Planning,,,,pdf,https://github.com/aorthey/MotionExplorer,exists
+10.1109/TRO.2021.3071527,"both, same repository",RAPTOR: Robust and Perception-Aware Trajectory Replanning for Quadrotor Fast Flight,available,pdf,https://github.com/HKUST-Aerial-Robotics/Fast-Planner,arxiv_metadata,https://github.com/HKUST-Aerial-Robotics/Fast-Planner,exists
+10.1109/TRO.2021.3072021,new only,Decentralized Adaptive Control for Collaborative Manipulation of Rigid Bodies,,,,arxiv_pdf,https://github.com/pculbertson/hamilton_ac,exists
+10.1109/TRO.2021.3075644,"both, same repository","ORB-SLAM3: An Accurate Open-Source Library for Visual, Visual–Inertial, and Multimap SLAM",available,github_search,https://github.com/UZ-SLAMLab/ORB_SLAM3,ieee_pdf,https://github.com/UZ-SLAMLab/ORB_SLAM3,exists
+10.1109/TRO.2021.3076454,new only,Fast UAV Trajectory Optimization Using Bilevel Optimization With Analytical Gradients,,,,pdf,https://github.com/OxDuke/Bilevel-Planner,exists
+10.1109/TRO.2021.3076581,new only,Derivative-Based Koopman Operators for Real-Time Control of Robotic Systems,,,,arxiv_fulltext_auto,https://github.com/giorgosmamakoukas/dataDrivenControlOfRoboticFish,exists

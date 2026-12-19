@@ -1,0 +1,23 @@
+venue,year,xplore,doi,title,save_as
+TRO,2023,https://ieeexplore.ieee.org/document/10242148,10.1109/TRO.2023.3306613,Statistical Stratification and Benchmarking of Robotic Grasping Performance,10242148.pdf
+TRO,2023,https://ieeexplore.ieee.org/document/10230883,10.1109/TRO.2023.3302239,LSTP: Long Short-Term Motion Planning for Legged and Legged-Wheeled Systems,10230883.pdf
+TRO,2023,https://ieeexplore.ieee.org/document/10227733,10.1109/TRO.2023.3299548,Dynamic Control of a Macro–Mini Aerial Manipulator With Elastic Suspension,10227733.pdf
+TRO,2023,https://ieeexplore.ieee.org/document/10189174,10.1109/TRO.2023.3290300,ContourPose: Monocular 6-D Pose Estimation Method for Reflective Textureless Metal Parts,10189174.pdf
+TRO,2023,https://ieeexplore.ieee.org/document/10183654,10.1109/TRO.2023.3290449,KT-BT: A Framework for Knowledge Transfer Through Behavior Trees in Multirobot Systems,10183654.pdf
+TRO,2023,https://ieeexplore.ieee.org/document/10169891,10.1109/TRO.2023.3286115,Grasp It Like a Pro 2.0: A Data-Driven Approach Exploiting Basic Shape Decomposition and Human Data for Grasping Unknown Objects,10169891.pdf
+TRO,2023,https://ieeexplore.ieee.org/document/10158414,10.1109/TRO.2023.3284358,A Pareto-Optimal Local Optimization Framework for Multiobjective Ergodic Search,10158414.pdf
+TRO,2023,https://ieeexplore.ieee.org/document/10124064,10.1109/TRO.2023.3267694,Structure-to-Shape Aortic 3-D Deformation Reconstruction for Endovascular Interventions,10124064.pdf
+TRO,2023,https://ieeexplore.ieee.org/document/10114055,10.1109/TRO.2023.3268585,"SSK: Robotic Pen-Art System for Large, Nonplanar Canvas",10114055.pdf
+TRO,2023,https://ieeexplore.ieee.org/document/10113472,10.1109/TRO.2023.3266995,Safe Data-Driven Model Predictive Control of Systems With Complex Dynamics,10113472.pdf
+TRO,2023,https://ieeexplore.ieee.org/document/10109784,10.1109/TRO.2023.3266993,CBSS: A New Approach for Multiagent Combinatorial Path Finding,10109784.pdf
+TRO,2023,https://ieeexplore.ieee.org/document/10105289,10.1109/TRO.2023.3238171,Cosserat Rod Modeling of Continuum Robots from Newtonian and Lagrangian Perspectives,10105289.pdf
+TRO,2023,https://ieeexplore.ieee.org/document/10102606,10.1109/TRO.2023.3263459,Cross-Entropy Regularized Policy Gradient for Multirobot Nonadversarial Moving Target Search,10102606.pdf
+TRO,2023,https://ieeexplore.ieee.org/document/10101687,10.1109/TRO.2023.3257541,Asymmetric Self-Play-Enabled Intelligent Heterogeneous Multirobot Catching System Using Deep Multiagent Reinforcement Learning,10101687.pdf
+TRO,2023,https://ieeexplore.ieee.org/document/10092929,10.1109/TRO.2023.3258690,Offline Time-Independent Multiagent Path Planning,10092929.pdf
+TRO,2023,https://ieeexplore.ieee.org/document/10086700,10.1109/TRO.2023.3255512,Design and Fabrication of Concentric Tube Robots: A Survey,10086700.pdf
+TRO,2023,https://ieeexplore.ieee.org/document/10066157,10.1109/TRO.2023.3247951,Rules of the Road: Formal Guarantees for Autonomous Vehicles With Behavioral Contract Design,10066157.pdf
+TRO,2023,https://ieeexplore.ieee.org/document/10015199,10.1109/TRO.2022.3232542,"Safe Control With Learned Certificates: A Survey of Neural Lyapunov, Barrier, and Contraction Methods for Robotics and Control",10015199.pdf
+TRO,2023,https://ieeexplore.ieee.org/document/9962372,10.1109/TRO.2022.3218992,Auto-Optimizing Connection Planning Method for Chain-Type Modular Self-Reconfiguration Robots,9962372.pdf
+TRO,2023,https://ieeexplore.ieee.org/document/9914656,10.1109/TRO.2022.3206711,Kinegami: Algorithmic Design of Compliant Kinematic Chains From Tubular Origami,9914656.pdf
+TRO,2023,https://ieeexplore.ieee.org/document/9868241,10.1109/TRO.2022.3198494,Tombo Propeller: Bioinspired Deformable Structure Toward Collision-Accommodated Control for Drones,9868241.pdf
+TRO,2023,https://ieeexplore.ieee.org/document/9866888,10.1109/TRO.2022.3199087,"Dynam-SLAM: An Accurate, Robust Stereo Visual-Inertial SLAM Method in Dynamic Environments",9866888.pdf

@@ -1,0 +1,67 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/ICRA.2018.8460184,"both, same repository",Sparse-to-Dense: Depth Prediction from Sparse Depth Samples and a Single Image,available,abstract,https://github.com/fangchangma/sparse-to-dense,abstract,https://github.com/fangchangma/sparse-to-dense,exists
+10.1109/ICRA.2018.8460220,new only,Optimization Beyond the Convolution: Generalizing Spatial Relations with End-to-End Metric Learning,,,,arxiv_metadata_website,https://github.com/PhilJd/generalize_spatial_relations,exists
+10.1109/ICRA.2018.8460487,new only,End-to-End Driving Via Conditional Imitation Learning,,,,arxiv_pdf,https://github.com/carla-simulator/imitation-learning,exists
+10.1109/ICRA.2018.8460537,"both, same repository",On Time Optimization of Centroidal Momentum Dynamics,available,abstract,https://git-amd.tuebingen.mpg.de/bponton/timeoptimization,abstract,https://git-amd.tuebingen.mpg.de/bponton/timeoptimization,not_found
+10.1109/ICRA.2018.8460552,new only,Enhancing Underwater Imagery Using Generative Adversarial Networks,,,,arxiv_pdf,https://github.com/cameronfabbri/Underwater-Color-Correction,exists
+10.1109/ICRA.2018.8460558,"both, same repository",SLAMBench2: Multi-Objective Head-to-Head Benchmarking for Visual SLAM,available,pdf,https://github.com/pamela-project/slambench2,arxiv_pdf,https://github.com/pamela-project/slambench2,exists
+10.1109/ICRA.2018.8460569,"both, same repository",Correlation Flow: Robust Optical Flow Using Kernel Cross-Correlators,available,pdf,https://github.com/wang-chen/correlation_flow,arxiv_pdf,https://github.com/wang-chen/correlation_flow,exists
+10.1109/ICRA.2018.8460581,"both, same repository",RoboTSP – A Fast Solution to the Robotic Task Sequencing Problem,available,pdf,https://github.com/crigroup/robotsp,arxiv_pdf,https://github.com/crigroup/robotsp,exists
+10.1109/ICRA.2018.8460583,"both, same repository",Fast and Reliable Autonomous Surgical Debridement with Cable-Driven Robots Using a Two-Phase Calibration Procedure,available,website,https://github.com/DanielTakeshi/debridement-code,website,https://github.com/DanielTakeshi/debridement-code,exists
+10.1109/ICRA.2018.8460635,new only,Verifying Controllers Against Adversarial Examples with Bayesian Optimization,,,,arxiv_pdf,https://github.com/shromonag/adversarial_testing,exists
+10.1109/ICRA.2018.8460650,new only,Adaptive Deep Learning Through Visual Domain Localization,,,,arxiv_pdf,https://github.com/blackecho/LoAd-Network,exists
+10.1109/ICRA.2018.8460655,"both, same repository",Self-Supervised Deep Reinforcement Learning with Generalized Computation Graphs for Robot Navigation,available,abstract,https://github.com/gkahn13/gcg,abstract,https://github.com/gkahn13/gcg,exists
+10.1109/ICRA.2018.8460689,new only,Neural Task Programming: Learning to Generalize Across Hierarchical Tasks,,,,arxiv_pdf_website,https://github.com/StanfordVL/ntp,exists
+10.1109/ICRA.2018.8460721,new only,Feature-constrained Active Visual SLAM for Mobile Robot Navigation,,,,ieee_pdf,https://github.com/XinkeAE/Active-ORB-SLAM2,exists
+10.1109/ICRA.2018.8460730,new only,Learning Sampling Distributions for Robot Motion Planning,,,,pdf,https://github.com/StanfordASL/LearnedSamplingDistributions,exists
+10.1109/ICRA.2018.8460743,new only,CDDT: Fast Approximate 2D Ray Casting for Accelerated Localization,,,,arxiv_pdf,https://github.com/kctess5/range_libc,exists
+10.1109/ICRA.2018.8460756,new only,Composable Deep Reinforcement Learning for Robotic Manipulation,,,,arxiv_metadata_website,https://github.com/haarnoja/softqlearning,exists
+10.1109/ICRA.2018.8460766,new only,Multimodal Probabilistic Model-Based Planning for Human-Robot Interaction,,,,pdf,https://github.com/StanfordASL/TrafficWeavingCVAE,exists
+10.1109/ICRA.2018.8460780,"both, same repository","Relocalization, Global Optimization and Map Merging for Monocular Visual-Inertial SLAM",available,abstract,https://github.com/HKUST-Aerial-Robotics/VINS-Mono,abstract,https://github.com/HKUST-Aerial-Robotics/VINS-Mono,exists
+10.1109/ICRA.2018.8460799,"both, same repository",Cost Functions to Specify Full-Body Motion and Multi-Goal Manipulation Tasks,available,github_search,https://github.com/TAMS-Group/bio_ik,ieee_pdf,https://github.com/TAMS-Group/bio_ik,exists
+10.1109/ICRA.2018.8460802,new only,Distributed Learning for the Decentralized Control of Articulated Mobile Robots,,,,ieee_pdf,https://github.com/gsartoretti/Deep-SEA-Snake,exists
+10.1109/ICRA.2018.8460817,new only,Robust Collision Avoidance via Sliding Control,,,,ieee_pdf,https://bitbucket.org/brettlopez/snap,not_found
+10.1109/ICRA.2018.8460818,new only,Gradient-Informed Path Smoothing for Wheeled Mobile Robots,,,,ieee_pdf,https://github.com/eric-heiden/grips,exists
+10.1109/ICRA.2018.8460839,new only,Robust Model-Aided Inertial Localization for Autonomous Underwater Vehicles,,,,pdf,https://github.com/rock-slam/slam-uwv_kalman_filters,exists
+10.1109/ICRA.2018.8460851,new only,Learning Human-Aware Path Planning with Fully Convolutional Networks,,,,arxiv_pdf,https://github.com/robotics-upo/upo_fcn_learning,exists
+10.1109/ICRA.2018.8460863,new only,"Planning, Fast and Slow: A Framework for Adaptive Real-Time Safe Trajectory Planning",,,,pdf,https://github.com/HJReachability/meta_fastrack,exists
+10.1109/ICRA.2018.8460866,new only,Distributed Real Time Control of Multiple UAVs in Adversarial Environment: Algorithm and Flight Testing Results,,,,ieee_pdf,https://github.com/mzahana/dlp,exists
+10.1109/ICRA.2018.8460887,"both, same repository",Dex-Net 3.0: Computing Robust Vacuum Suction Grasp Targets in Point Clouds Using a New Analytic Model and Deep Learning,available,website,https://github.com/BerkeleyAutomation/gqcnn,website,https://github.com/BerkeleyAutomation/gqcnn,exists
+10.1109/ICRA.2018.8460902,"both, same repository",AffordanceNet: An End-to-End Deep Learning Approach for Object Affordance Detection,available,abstract,https://github.com/nqanh/affordance-net,abstract,https://github.com/nqanh/affordance-net,exists
+10.1109/ICRA.2018.8460936,new only,Trajectory-Optimized Sensing for Active Search of Tissue Abnormalities in Robotic Surgery,,,,arxiv_pdf,https://github.com/biorobotics/trajectory-optimized-active-search,not_found
+10.1109/ICRA.2018.8460942,new only,Balance Control Using Both ZMP and COM Height Variations: A Convex Boundedness Approach,,,,arxiv_pdf,https://github.com/stephane-caron/3d-balance,exists
+10.1109/ICRA.2018.8460947,new only,Ctrl-MORE: A Framework to Integrate Controllers of Multi-DoF Robot for Developers and Users,,,,pdf,https://github.com/ADVRHumanoids/Ctrl-MORE,exists
+10.1109/ICRA.2018.8460950,"both, same repository",Label Fusion: A Pipeline for Generating Ground Truth Labels for Real RGBD Data of Cluttered Scenes,page_code,project_page,https://github.com/RobotLocomotion/LabelFusion,website,https://github.com/RobotLocomotion/LabelFusion,exists
+10.1109/ICRA.2018.8460968,new only,Socially Compliant Navigation Through Raw Depth Inputs with Generative Adversarial Imitation Learning,,,,pdf,https://github.com/onlytailei/gym_ped_sim,exists
+10.1109/ICRA.2018.8460988,new only,LOGOS: Local Geometric Support for High-Outlier Spatial Verification,,,,ieee_pdf,https://github.com/short-circuitt/LOGOS,exists
+10.1109/ICRA.2018.8461018,"both, same repository",Beyond Pixels: Leveraging Geometry and Shape Cues for Online Multi-Object Tracking,page_code,project_page,https://github.com/JunaidCS032/MOTBeyondPixels,website,https://github.com/JunaidCS032/MOTBeyondPixels,exists
+10.1109/ICRA.2018.8461019,"both, different repository",Fast Image-Based Geometric Change Detection Given a 3D Model,available,github_search,https://github.com/PRBonn/fast_change_detection,ieee_pdf,https://github.com/Photogrammetry-Robotics-Bonn/fast_change_detection,exists
+10.1109/ICRA.2018.8461044,"old only: hit, no link found",Robotic Pick-and-Place of Novel Objects in Clutter with Multi-Affordance Grasping and Cross-Domain Image Matching,available,github_search,https://github.com/andyzeng/arc-robot-vision,,,
+10.1109/ICRA.2018.8461049,"both, same repository",A General Framework for Flexible Multi-Cue Photometric Point Cloud Registration,available,pdf,https://gitlab.com/srrg-software/srrg_mpr,arxiv_pdf,https://gitlab.com/srrg-software/srrg_mpr,exists
+10.1109/ICRA.2018.8461053,new only,VisualBackProp: Efficient Visualization of CNNs for Autonomous Driving,,,,ieee_pdf,https://github.com/mbojarski/VisualBackProp,exists
+10.1109/ICRA.2018.8461063,new only,AA-ICP: Iterative Closest Point with Anderson Acceleration,,,,arxiv_pdf,https://github.com/SkoltechRobotics/pcl,exists
+10.1109/ICRA.2018.8461071,new only,Dijkstra Model for Stereo-Vision Based Road Detection: A Non-Parametric Method,,,,ieee_pdf,https://github.com/kiki0378/Dijkstra-based-Road-Detection,exists
+10.1109/ICRA.2018.8461076,new only,Vision-Based Multi-Task Manipulation for Inexpensive Robots Using End-to-End Learning from Demonstration,,,,pdf,https://github.com/rrahmati/roboinstruct-2,exists
+10.1109/ICRA.2018.8461077,new only,Sparse Gaussian Processes on Matrix Lie Groups: A Unified Framework for Optimizing Continuous-Time Trajectories,,,,pdf,https://github.com/gtrll/gpslam,exists
+10.1109/ICRA.2018.8461083,new only,Using Parameterized Black-Box Priors to Scale Up Model-Based Policy Search for Robotics,,,,pdf,https://github.com/resibots/blackdrops,exists
+10.1109/ICRA.2018.8461128,new only,A Method to Segment Maps from Different Modalities Using Free Space Layout MAORIS: Map of Ripples Segmentation,,,,arxiv_pdf,https://github.com/MalcolmMielle/maoris,exists
+10.1109/ICRA.2018.8461155,"both, same repository",Data-Efficient Decentralized Visual SLAM,available,abstract,https://github.com/uzh-rpg/dslam_open,abstract,https://github.com/uzh-rpg/dslam_open,exists
+10.1109/ICRA.2018.8461180,"both, same repository",ProSLAM: Graph SLAM from a Programmer's Perspective,available,pdf,https://gitlab.com/srrg-software/srrg_proslam,pdf,https://gitlab.com/srrg-software/srrg_proslam,exists
+10.1109/ICRA.2018.8461182,new only,Data-driven Construction of Symbolic Process Models for Reinforcement Learning,,,,ieee_pdf,https://github.com/erik-derner/SR4RL,exists
+10.1109/ICRA.2018.8461196,new only,Deep Object-Centric Representations for Generalizable Robot Learning,,,,arxiv_pdf,https://github.com/cdevin/objectattention,exists
+10.1109/ICRA.2018.8462830,new only,Human Motion Capture Using a Drone,,,,arxiv_pdf,https://github.com/daniilidis-group/drocap,exists
+10.1109/ICRA.2018.8462837,new only,Interactive Robot Knowledge Patching Using Augmented Reality,,,,pdf,https://github.com/xiaozhuchacha/AOG_AR,exists
+10.1109/ICRA.2018.8462870,new only,MaestROB: A Robotics Framework for Integrated Orchestration of Low-Level Control and High-Level Reasoning,,,,arxiv_pdf,https://github.com/watson-intu/self,not_found
+10.1109/ICRA.2018.8462878,"both, same repository",Online Safe Trajectory Generation for Quadrotors Using Fast Marching Method and Bernstein Basis Polynomial,available,github_search,https://github.com/HKUST-Aerial-Robotics/Btraj,ieee_pdf,https://github.com/HKUST-Aerial-Robotics/Btraj,exists
+10.1109/ICRA.2018.8462891,"both, same repository",Time-Contrastive Networks: Self-Supervised Learning from Video,available,website,https://github.com/tensorflow/models,website,https://github.com/tensorflow/models,exists
+10.1109/ICRA.2018.8462902,new only,Monocular Visual Odometry Scale Recovery Using Geometrical Constraint,,,,ieee_pdf,https://github.com/TimingSpace/MVOScaleRecovery,exists
+10.1109/ICRA.2018.8462914,new only,Markerless Visual Servoing on Unknown Objects for Humanoid Robot Platforms,,,,arxiv_pdf,https://github.com/robotology/visual-tracking-control,exists
+10.1109/ICRA.2018.8462926,"old only: hit, no link found",SqueezeSeg: Convolutional Neural Nets with Recurrent CRF for Real-Time Road-Object Segmentation from 3D LiDAR Point Cloud,available,github_search,https://github.com/BichenWuUCB/SqueezeSeg,,,
+10.1109/ICRA.2018.8462969,new only,Robust Human Following by Deep Bayesian Trajectory Prediction for Home Service Robots,,,,ieee_pdf,https://github.com/soseazi/pal_pepper,exists
+10.1109/ICRA.2018.8462974,"both, same repository",Robust Dense Mapping for Large-Scale Dynamic Environments,available,website,https://github.com/AndreiBarsan/DynSLAM,website,https://github.com/AndreiBarsan/DynSLAM,exists
+10.1109/ICRA.2018.8463161,new only,Improving Superquadric Modeling and Grasping with Prior on Object Shapes,,,,ieee_pdf,https://github.com/robotology/superquadric-model,exists
+10.1109/ICRA.2018.8463172,new only,Fast Disparity Estimation Using Dense Networks,,,,arxiv_pdf,https://github.com/roatienza/densemapnet,exists
+10.1109/ICRA.2018.8463173,new only,Omnidirectional CNN for Visual Place Recognition and Navigation,,,,arxiv_pdf_website,https://github.com/zswang666/Omni-CNN,exists
+10.1109/ICRA.2018.8463189,"both, same repository",Neural Network Dynamics for Model-Based Deep Reinforcement Learning with Model-Free Fine-Tuning,page_code,project_page,https://github.com/nagaban2/nn_dynamics,website,https://github.com/nagaban2/nn_dynamics,exists
+10.1109/ICRA.2018.8463195,"both, same repository","NanoMap: Fast, Uncertainty-Aware Proximity Queries with Lazy Search Over Local 3D Data",available,pdf,https://github.com/peteflorence/nanomap,arxiv_pdf,https://github.com/peteflorence/nanomap,exists
+10.1109/ICRA.2018.8463197,new only,Bayesian Optimization with Automatic Prior Selection for Data-Efficient Direct Policy Search,,,,arxiv_pdf_website,https://github.com/resibots/pautrat_2018_mlei,exists

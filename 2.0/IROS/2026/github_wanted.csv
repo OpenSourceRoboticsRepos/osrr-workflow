@@ -1,0 +1,131 @@
+doi,venue,year,code_status,title,authors
+10.1109/IROS61738.2026.11776618,IROS,2026,no_link,Learning to build covering structures with continuous adjustments,G. Vallat; M. Kamgarpour; S. Parascho
+10.1109/IROS61738.2026.11776825,IROS,2026,no_link,Event-Triggered Coverage Planning for Towable Sensing Systems,A. Devesa; D. Correa; C. Roa; L. Bobadilla; R. N. Smith; M. H. Amini
+10.1109/IROS61738.2026.11777363,IROS,2026,no_link,VECTOR: Decentralized Task Planning with Verification and Adaptive Execution for Multi-Robot Systems,S. Sarker; S. Hasan; B. Kessler; N. Lyall; T. Iqbal
+10.1109/IROS61738.2026.11776500,IROS,2026,no_link,Global Sampling-Based Trajectory Optimization for Contact-Rich Manipulation via KernelSOS,Z. Wei; F. Dümbgen
+10.1109/IROS61738.2026.11777498,IROS,2026,no_link,VTAP Gripper: Synergizing Fingertip Sensing and a Visuo-Tactile Active Palm for Dexterous In-Hand Manipulation,Y. Zhou; S. Athar; Z. Hu; B. Huang; Y. Li; J. Wachs; Y. She
+10.1109/IROS61738.2026.11777357,IROS,2026,no_link,Concurrent Prehensile and Nonprehensile Manipulation: A Practical Approach to Multi-Stage Dexterous Tasks,
+10.1109/IROS61738.2026.11776726,IROS,2026,no_link,Autonomously Acquiring Robot Manipulation Skills with Language-Driven Quality-Diversity,É. Garrabé; M. Khoramshahi; S. Doncieux
+10.1109/IROS61738.2026.11776205,IROS,2026,no_link,GeCCo - a Generalist Contact-Conditioned Policy for Loco-Manipulation Skills on Legged Robots,V. Atanassov; W. Yu; S. Gangapurwala; J. Wilson; I. Havoutis
+10.1109/IROS61738.2026.11776940,IROS,2026,no_link,DreamControl-v2: Simpler and Scalable Autonomous Humanoid Skills via Trainable Guided Diffusion Priors,S. Harithas; S. Kwak; P. Katara; S. Deolasee; D. Kalaria; S. Sridhar; S. Vemprala; A. Kapoor; J. C. -K. Huang
+10.1109/IROS61738.2026.11777019,IROS,2026,no_link,Online Learning of Deceptive Policies under Intermittent Observation,G. Puthumanaillam; R. Padmanabhan; J. Fuentes; N. Cruz; P. Padrao; R. Hernandez; H. Jiang; W. Schafer; L. Bobadilla; M. Ornik
+10.1109/IROS61738.2026.11777461,IROS,2026,no_link,DM3-Nav: Decentralized Multi-Agent Multimodal Multi-Object Semantic Navigation,A. Kashiri; A. Jamsandekar; Y. Yazıcıoğlu
+10.1109/IROS61738.2026.11777089,IROS,2026,no_link,Dense Robotic Packing of Heterogeneous Deformable Objects,J. Han; S. Yao; W. -C. Huang; K. Hauser
+10.1109/IROS61738.2026.11776659,IROS,2026,no_link,A-SLIP: Acoustic Sensing for Continuous In-hand Slip Estimation,U. Yoo; Y. Mao; J. Oh; J. Ichnowski
+10.1109/IROS61738.2026.11776364,IROS,2026,no_link,SG-DOR: Learning Scene Graphs with Direction-Conditioned Occlusion Reasoning for Pepper Plants,R. Menon; N. Mueller-Goldingen; S. Pan; G. K. Chenchani; M. Bennewitz
+10.1109/IROS61738.2026.11776734,IROS,2026,no_link,Training Fast Robot Policies with Slow Foundation Models,U. Singh; P. Bhattacharyya; V. P. Namboodiri; A. S. Bedi
+10.1109/IROS61738.2026.11776716,IROS,2026,no_link,RobotFD: GPU-Accelerated Fréchet Distance for Robot Path Analysis,Z. Yuan; R. Lee; X. Zhang
+10.1109/IROS61738.2026.11776485,IROS,2026,no_link,RetrDex: Efficient Object Retrieval in Cluttered Scenes with a Dexterous Hand,F. Bai; Y. Li; J. Chu; T. Chou; R. Zhu; Y. Wen; Y. Yang; Y. Chen
+10.1109/IROS61738.2026.11776284,IROS,2026,no_link,Pre-Execution Safety Gate for LLM-Controlled Robot Systems,I. Obi; V. L. N. Venkatesh; W. Wang; R. Wang; D. Suh; T. I. Amosa; W. Jo; B. -C. Min
+10.1109/IROS61738.2026.11776536,IROS,2026,no_link,Safety-Constrained Reinforcement Learning with Post-Training Reachability Verification for Robot Navigation,Q. He; X. Huang; J. Hu; Z. Li; Y. Dong; C. Wu; X. Huang
+10.1109/IROS61738.2026.11777210,IROS,2026,no_link,Synthesis of Control Barrier Functions from Spatial Safety Specifications,M. C. Ebere; C. Pek
+10.1109/IROS61738.2026.11776760,IROS,2026,no_link,Full-Body Dynamic Safety for Robot Manipulators: 3D Poisson Safety Functions for CBF-Based Safety Filters,M. Wilkinson; G. Bahati; R. M. Bena; E. Fourney; J. W. Burdick; A. D. Ames
+10.1109/IROS61738.2026.11777214,IROS,2026,no_link,"Probabilistic Joint Calibration of Camera, LiDAR, Radar, and GNSS-Based Navigation Systems for Georeferenced Sensor Extrinsics",B. Forkel; P. Berthold; T. Luettel; M. Maehlisch
+10.1109/IROS61738.2026.11776535,IROS,2026,no_link,A Pivot-Based Kirigami Utensil for Hand-Held and Robot-Assisted Feeding,K. Leao; G. Brotherson; I. Mischel; S. Parekh; D. P. Losey
+10.1109/IROS61738.2026.11777527,IROS,2026,no_link,Dual-Horizon Hybrid Internal Model for Low-Gravity Quadrupedal Jumping with Hardware-in-the-Loop Validation,H. Xu; Y. Zhao; W. Feng; Z. Wang; H. Sang; C. Cheng; X. Li; Z. Yin; B. He
+10.1109/IROS61738.2026.11776179,IROS,2026,no_link,Multi-ORFT: Stable Online Reinforcement Fine-Tuning on Diffusion-Based Multi-Agent Planning for Cooperative Driving,H. Bai; A. Li; R. Yao; X. Zhao; T. Zhang; X. Zhang; C. Li; L. Gao; J. Ma
+10.1109/IROS61738.2026.11776487,IROS,2026,no_link,A multi-modal tactile fingertip design for robotic hands to enhance dexterous manipulation,Z. Xu; Z. Si; O. Kroemer; Z. Temel
+10.1109/IROS61738.2026.11776721,IROS,2026,no_link,Latent-Space Action Optimization under Implicit Constraints for Robotic Manipulation,Y. Wang; K. Ayusawa; G. Venture; E. Yoshida
+10.1109/IROS61738.2026.11777490,IROS,2026,no_link,Gondola: Grounded Vision Language Planning for Robotic Manipulation,S. Chen; R. Garcia; P. Pacaud; C. Schmid
+10.1109/IROS61738.2026.11777290,IROS,2026,no_link,WPMoE: A Reinforcement Learning Method for Motion Control in a Musculoskeletal Robot via Workspace Partitioning and Mixture of Experts,L. Wei; Y. Yuan; Z. Meng; M. Wang; H. Liu
+10.1109/IROS61738.2026.11776357,IROS,2026,no_link,Congestion-Aware Robot Tour Planning in Crowded Environments,S. Bernagozzi; C. Street; M. Mansouri; L. Natale
+10.1109/IROS61738.2026.11776209,IROS,2026,no_link,Beyond Fixed Goal Delivery: Online POMDP Planning for Target Interception in Crowds,H. Gupta; K. Aladum; N. Ahmed; B. Hayes; Z. Sunberg
+10.1109/IROS61738.2026.11776146,IROS,2026,no_link,Closed-loop Diffusion Planning over Multi-Modal Distributions for Robot Follow-Ahead,Q. Jiang; J. -J. Chao; V. Isler
+10.1109/IROS61738.2026.11776852,IROS,2026,no_link,AeroPlace-Flow: Language-Grounded Object Placement for Aerial Manipulators via Visual Foresight and Object Flow,S. Mishra; R. D. Yadav; N. Nair; W. Pan; S. Roy
+10.1109/IROS61738.2026.11777541,IROS,2026,no_link,Communication-Efficient Relative Pose Estimation with Vision Foundation Models for Ephemeral Collaborative Perception,Q. Li; J. -H. Huang; J. Liu; S. Kang; H. Zhang; P. Gao
+10.1109/IROS61738.2026.11776080,IROS,2026,no_link,Real-Time FEM Simulation and Force-Aware Local Planning of Soft Robots via Model Order Reduction,G. Lipa; A. Rodríguez-Sanz; L. Mena; J. Muñoz; C. A. Monje
+10.1109/IROS61738.2026.11777382,IROS,2026,no_link,THREAD: Trajectory Planning for Hybrid Rigid-Soft Manipulators with Environment-Aware Diffusion,S. Kamtikar; P. Asthana; N. K. Uppalapati; G. Krishnan; G. Chowdhary
+10.1109/IROS61738.2026.11777201,IROS,2026,no_link,The Talking Robot: Distortion-Robust Acoustic Models for Robot-Robot Communication,H. Li; K. Kamalahasan; J. Li; K. Nakadai; S. Kousik
+10.1109/IROS61738.2026.11776639,IROS,2026,no_link,From Pixels to Concepts: Growing Rich 3D Semantic Scene Graph Forests utilizing Foundation Models,D. Oberacker; M. Deitersen; N. Spielbauer; T. Schnell; G. Heppner; A. Roennau
+10.1109/IROS61738.2026.11777607,IROS,2026,no_link,TD-GRPC: Temporal Difference Learning with Group Relative Policy Constraint for Humanoid Locomotion,K. Nguyen; A. T. Le; K. Nguyen; J. Peters; M. Huber; V. Ngo; M. N. Vu
+10.1109/IROS61738.2026.11777487,IROS,2026,no_link,Grounded Vision-Language Interpreter for Long-Horizon Bimanual Task and Motion Planning,J. Siburian; K. Shirai; C. C. Beltran-Hernandez; M. Hamaya; M. Görner; A. Hashimoto
+10.1109/IROS61738.2026.11776709,IROS,2026,no_link,MultiPark: Multimodal Parking Transformer with Next-Segment Prediction,H. Zheng; Z. Zhou; G. Zhang; Z. Wang; K. Wang; P. Li; S. Shen; M. Yang; T. Qin
+10.1109/IROS61738.2026.11777396,IROS,2026,no_link,FISRF: Flexible Instructional Scaffolding Reflection Framework for Robotics Task Planning with Large Language Model,Q. Liang; J. Zhang; R. Zou; Y. Song; W. Song; Y. Zheng
+10.1109/IROS61738.2026.11777243,IROS,2026,no_link,OG-VLA: Orthographic Image Generation for 3D-Aware Vision-Language Action Model,I. Singh; A. Goyal; S. Birchfield; D. Fox; A. Garg; V. Blukis
+10.1109/IROS61738.2026.11777027,IROS,2026,no_link,SOFTMAP: Sim2Real Soft Robot Forward Modeling via Topological Mesh Alignment and Physics Prior,Z. Ma; U. Yoo; J. Francis; W. Zhi; J. Ichnowski; J. Oh
+10.1109/IROS61738.2026.11776307,IROS,2026,no_link,QuaMa: Extending Skill Learning with Delta Dynamics Modeling for Precise and Generalizable Quantitative Manipulation,Y. Hou; Y. Cheng; J. Luo; Z. Xu; C. Gao; J. Guo; L. Shao
+10.1109/IROS61738.2026.11776648,IROS,2026,no_link,CRISP: Context-Robust Skill Inference for Long-Horizon Offline Robotic Control,T. Zaidi; A. Munir; S. A. Masud Zaidi
+10.1109/IROS61738.2026.11777540,IROS,2026,no_link,SuperX3D: Structural LiDAR Point Cloud Registration with Lines and Planes,S. Ding; Y. Wang
+10.1109/IROS61738.2026.11777007,IROS,2026,no_link,PanoGS-SLAM: Panoramic 3D Gaussian Splatting SLAM,Y. Mao; H. Shi; Y. Zhang; Z. Yi; X. Guo; K. Wang
+10.1109/IROS61738.2026.11776786,IROS,2026,no_link,Global-Local Unified Encoding for Steering Visual Attention in Robotic Manipulation,Y. Chen; Z. Zhou; J. Dou; Q. Shao; T. Cui; L. Zhao; Y. Yang; Y. Yue
+10.1109/IROS61738.2026.11777125,IROS,2026,no_link,FCAR: Force-Conditioned Action Residual Policies for Contact-Rich Manipulation,L. Xu; H. Ao; H. Lu; T. Cui; T. Zhou; Z. Zhou; Z. Wang; Y. Yue
+10.1109/IROS61738.2026.11777546,IROS,2026,no_link,Self-Curriculum Model-based Reinforcement Learning for Shape Control of Deformable Linear Objects,Z. Liang; S. Wang; Z. Jin; S. Wu; D. Wu
+10.1109/IROS61738.2026.11777403,IROS,2026,no_link,ChunkFlow: Towards Continuity-Consistent Chunked Policy Learning,Z. Yang; Y. Shi; M. Yao; W. Xue; Y. Jueluo; L. Liu
+10.1109/IROS61738.2026.11777170,IROS,2026,no_link,SynthLA: Synthetic Language–Action Multi–task Policies for Zero–shot Real–world Manipulation via Structured Perception,M. Maccarini; A. Moroncelli; A. A. Shahid; S. Mara; M. Nava; L. Roveda
+10.1109/IROS61738.2026.11776107,IROS,2026,no_link,Jointly Learning Predicates and Actions Enables Zero-Shot Skill Composition,B. Quartey; S. Castro; E. Rosen; W. Thomason; G. Konidaris; S. Tellex
+10.1109/IROS61738.2026.11777235,IROS,2026,no_link,VE2VF: Vision-Enabled to Vision-Free Distillation via Real-world Reinforcement Learning for Robust Contact-Rich Manipulation,V. Kowalski; C. Li; D. Lee
+10.1109/IROS61738.2026.11776175,IROS,2026,no_link,Learning Semantic Atomic Skills for Multi-Task Robotic Manipulation,Y. Zhu; W. Wang; S. Wu; Y. Shi; J. Wang
+10.1109/IROS61738.2026.11776933,IROS,2026,no_link,KeyGen: Unsupervised Keypoint based Object-Centric Representations for Category-Level Policy Generalization,S. Cao; L. Wang; M. Moghani; B. Joffe; A. Garg
+10.1109/IROS61738.2026.11776616,IROS,2026,no_link,Geometric Entropy: When Trajectory Diversity Helps and Hurts in Imitation Learning,Q. Luo; R. Liu; P. Zhou; X. Zhou; Y. Yang
+10.1109/IROS61738.2026.11777360,IROS,2026,no_link,HapticVLA: Contact-Rich Manipulation via Vision-Language-Action Model without Inference-Time Tactile Sensing,K. Gubernatorov; M. Sannikov; I. Mikhalchuk; E. Kuznetsov; M. Artemov; O. F. Oluwatobi; M. Julio Fernando; A. Asanov; Z. Guo; D. Tsetserukou
+10.1109/IROS61738.2026.11776715,IROS,2026,no_link,PhaForce: Phase-Scheduled Visual–Force Policy Learning with Slow Planning and Fast Correction for Contact-Rich Manipulation,M. Wang; Z. Yue; R. Lu; Y. Li; Z. Wang; G. Pan; K. Dong; J. Cheng; Y. Cheng; H. Liu
+10.1109/IROS61738.2026.11776730,IROS,2026,no_link,Bi-AQUA: Bilateral Control-Based Imitation Learning for Underwater Robot Arms via Lighting-Aware Action Chunking with Transformers,T. Tsunoori; M. Kobayashi; Y. Uranishi
+10.1109/IROS61738.2026.11777310,IROS,2026,no_link,Feeling the Unexpected: ResTacVLA for Contact-Rich Manipulation via Residual Tactile Representation,P. Zhang; B. Xie; X. Meng; X. Guo; C. Hao; F. Deng; L. Cheng; T. Wang
+10.1109/IROS61738.2026.11777110,IROS,2026,no_link,Tailorable Force-Sensing Skins for Manipulators Using Textile and Additive Manufacturing,A. Imdieke; H. Woelfle; B. Holschuh; K. Desingh
+10.1109/IROS61738.2026.11777020,IROS,2026,no_link,TactSpace: Learning a Physics-enriched Shared Latent Space for Tactile Sim-to-Real Transfer,A. Joarder; A. Bhardwaj; R. Zurbrügg; M. Mittal; F. Püntener; S. Bielefeldt; C. Roman; V. Patil; M. Hutter
+10.1109/IROS61738.2026.11777065,IROS,2026,no_link,Image-to-Point Cloud Registration Made Easy with Rectified Flow-based LiDAR Upsampling,R. Tabata; K. Koide; S. Oishi; M. Yokozuka; T. Okawara; A. Takanose; J. Miura
+10.1109/IROS61738.2026.11776974,IROS,2026,no_link,MoRE: Mixture of Residual Experts for Learning Multiple Vision-based Humanoid Gaits,D. Wang; X. Wang; X. Liu; J. Shi; Y. Zhao; C. Bai; X. Li
+10.1109/IROS61738.2026.11777157,IROS,2026,no_link,Towards Socially Compliant Navigation in Deep Reinforcement Learning via Proxemics-Based Reward Modeling,T. Soualhi; J. Saraydaryan; L. Matignon
+10.1109/IROS61738.2026.11777354,IROS,2026,no_link,PPReg: Prior-Guided Photometric Registration of 3D Gaussian Splats in Low-Overlap Scenes,
+10.1109/IROS61738.2026.11777281,IROS,2026,no_link,UCON: Uncertainty-aware Navigation with Historical Re-association in Dynamic Environments,B. Sun; Y. Lin; Y. Yuan; Y. Liu; D. Wang; H. Lu
+10.1109/IROS61738.2026.11776387,IROS,2026,no_link,Collision avoidance from monocular vision trained with novel view synthesis,V. Tordjman--Levavasseur; S. Caron
+10.1109/IROS61738.2026.11776203,IROS,2026,no_link,μA-VLA: A Multi-Agent Online Self-Healing Framework for Long-Horizon Robotic Manipulation,Z. Liu; Y. Wang; C. Wang; J. Fu
+10.1109/IROS61738.2026.11777518,IROS,2026,no_link,FailSafe: Reasoning and Recovery from Failures in Vision-Language-Action Models,Z. Lin; J. Duan; H. Fang; D. Fox; R. Krishna; C. Tan; B. Wen
+10.1109/IROS61738.2026.11776967,IROS,2026,no_link,Learning Forward & Reverse Skills from a Single Unfinished Demonstration for Constrained Manipulation Tasks,Y. Hu; H. Zheng; J. Heidersberger; D. Lee
+10.1109/IROS61738.2026.11775917,IROS,2026,no_link,Bi-HIL: Bilateral Control-Based Multimodal Hierarchical Imitation Learning via Subtask-Level Progress Rate and Keyframe Memory for Long-Horizon Contact-Rich Robotic Manipulation,T. Buamanee; M. Kobayashi; Y. Uranishi
+10.1109/IROS61738.2026.11776232,IROS,2026,no_link,AtomVLA: Scalable Post-Training for Robotic Manipulation via Predictive Latent World Models,X. Sun; Z. Xu; C. Cao; Z. Liu; Y. Sun; J. Pang; R. Zhang; Z. Yang; K. Pang; D. He; M. Yuan; J. Chen
+10.1109/IROS61738.2026.11776928,IROS,2026,no_link,ObjRetarget: An Object-Aware Motion Retargeting Framework with Anthropomorphic Arm Constraints and Polyhedral Hand Modeling,Y. Lai; Q. Gao; Z. Liang; J. Hu; Z. Ju
+10.1109/IROS61738.2026.11777042,IROS,2026,no_link,LibraryNav: Vision-Language Navigation for Quadruped Robots in Library Environments,A. Li; H. Lv; J. Li; J. Xian; P. Lin; Y. Li; Z. Li; X. Chen
+10.1109/IROS61738.2026.11776637,IROS,2026,no_link,BronchoTop: Bronchoscopy Navigation via RGB-Only Topological Localization,C. Tomasini; A. C. Murillo; L. Riazuelo
+10.1109/IROS61738.2026.11777566,IROS,2026,no_link,Frontier-as-Token: Structured Spatial Reasoning for Zero-shot Object Navigation,M. Shi; M. Ding
+10.1109/IROS61738.2026.11777208,IROS,2026,no_link,BEACON: Language-Conditioned Navigation Affordance Prediction under Occlusion,X. Gao; G. Chen; J. Alonso-Mora
+10.1109/IROS61738.2026.11776365,IROS,2026,no_link,EPANav: An Exploration-Progress-Aware Object Navigation Framework,S. Zuo; J. Jiang; Y. Tang; X. Zhang; Y. Yue
+10.1109/IROS61738.2026.11777494,IROS,2026,no_link,Robot Drummer: Learning Rhythmic Skills for Humanoid Drumming,A. A. Shahid; F. Braghin; L. Roveda
+10.1109/IROS61738.2026.11777433,IROS,2026,no_link,TRACE: Interactive Bi-Directional Tracing of Monochrome Cables Amid Clutter,N. Shivakumar; E. Ransing; J. Zhang; S. Gowda; K. Yang; M. Hua; A. Agrawal; J. Yu; K. Goldberg
+10.1109/IROS61738.2026.11776678,IROS,2026,no_link,RigPI: Dynamic Parameter Identification of Rigid Body via VLM-Seeded Differentiable Simulation,X. He; R. Zhang; W. Jiang; W. Xu
+10.1109/IROS61738.2026.11776334,IROS,2026,no_link,All-St3R SLAM: Real-time RGB Dynamic SLAM with Pixel-wise Motion Masking,Y. Kim; P. H. Seo; S. Chul Ahn
+10.1109/IROS61738.2026.11776201,IROS,2026,no_link,Stroke Planning with Hitting Position Optimizing in Robotic Table Tennis with a Collaborative Robot,Q. Guo; X. Shi; C. Yang; R. Jia; K. Murakami; Y. Yamakawa
+10.1109/IROS61738.2026.11776242,IROS,2026,no_link,Boundary-by-Mask: Few-Shot Instance Segmentation with Mask-Conditioned Boundary Learning for Texture-Poor Industrial Parts,Y. Yoshinaga; N. Chiba; K. Hashimoto
+10.1109/IROS61738.2026.11776641,IROS,2026,no_link,SemanticFlow: A Self-Supervised Framework for Joint Scene Flow Prediction and Instance Segmentation in Dynamic Environments,Y. Chen; M. Zhang; Q. Hao
+10.1109/IROS61738.2026.11776437,IROS,2026,no_link,A Generative Partially Specified Finite State Machine Approach to Complex Behaviour Planning,K. Ratnayake; M. Pritchard; D. Hinwood; M. Jayasuriya; D. Herath
+10.1109/IROS61738.2026.11776463,IROS,2026,no_link,Multi-Scale Nonlinear Wrench Allocation for Jet-Powered VTOL,D. Pastor; J. Lathrop; M. Anderson; J. Cho; S. -J. Chung
+10.1109/IROS61738.2026.11777055,IROS,2026,no_link,Disturbance-Aware Flight for Aerial Robots in Narrow Space,L. Qiang; T. He; C. Sun; X. Liu; M. Wang; X. Zhou
+10.1109/IROS61738.2026.11776435,IROS,2026,no_link,Lidea: Human-to-Robot Imitation Learning via Implicit Feature Distillation and Explicit Geometry Alignment,Y. Xu; B. Lin; X. Zhan; H. Fang; Y. -L. Li; C. Lu; L. Yang
+10.1109/IROS61738.2026.11777033,IROS,2026,no_link,SparseWorld: Enhancing End-to-End Autonomous Driving via World Models with Sparse Scene Representation,R. Wang; J. Wang; Y. Ma; Y. Huang; S. Lei; G. Xu; A. Ye; Y. Liu
+10.1109/IROS61738.2026.11776740,IROS,2026,no_link,RCG: Safety-Critical Scenario Generation for Robust Autonomous Driving via Real-World Crash Grounding,B. Stoler; J. Yang; J. Francis; J. Oh
+10.1109/IROS61738.2026.11776942,IROS,2026,no_link,Warming-up and Shaping Robot Policy Learning with Large Language Model-Based Critic Feedback,Y. Hayamizu; T. Ai; T. Hou; G. Li; S. Zhang
+10.1109/IROS61738.2026.11776696,IROS,2026,no_link,IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner,L. Huang; Z. Zhu; T. Ren; Z. Zou
+10.1109/IROS61738.2026.11777228,IROS,2026,no_link,MRPoS: Mixed Reality-Based Robot Navigation Interface Using Spatial Pointing and Speech with Large Language Model,E. Iglesius; M. Kobayashi; Y. Uranishi
+10.1109/IROS61738.2026.11777095,IROS,2026,no_link,VR-DAgger: Immersive VR for Dexterous Data Collection and Uncertainty-Guided On-Policy Correction,R. Zurbrügg; T. Portela; A. Bhardwaj; A. E. Vijayan; M. Wilder-Smith; M. Hutter
+10.1109/IROS61738.2026.11777414,IROS,2026,no_link,A Goal-Conditioned Deep Reinforcement Learning Approach to Gaze Modulation for Attention Regulation,N. H. Wijesinghe; M. Jayasuriya; D. Hinwood; J. B. Grant; D. Herath
+10.1109/IROS61738.2026.11777600,IROS,2026,no_link,Automatic Assessment of Motor Performance with Disturbance Forces by a Force-Controlled Robotic Walker using Machine Learning,A. Zachariae; M. Schelkle; J. Krell-Roesch; A. Woll; C. Wurll; B. Hein
+10.1109/IROS61738.2026.11776501,IROS,2026,no_link,ActiveVital: Geometry-Aware Embodied Vital Signs Monitoring for Home Healthcare Robots,Y. Hu; S. Li; Y. Xiao; G. Li; F. Xu; J. Yang
+10.1109/IROS61738.2026.11777325,IROS,2026,no_link,EM-Fall: Embodied mmWave Sensing for Day-and-Night Fall Detection on Humanoid Robots,Y. Lu; Y. Hu; S. Yuan; X. Zhou; K. Zuo; B. Lyu; X. Yuan; J. Yang
+10.1109/IROS61738.2026.11777278,IROS,2026,no_link,Kinematic Nonlinear Spatio-Temporal Trajectory Warping for Contact-Rich Dexterous Manipulation Demonstrations,H. Park; A. S. Lakshmipathy; N. S. Pollard
+10.1109/IROS61738.2026.11776281,IROS,2026,no_link,PropHand: A Force-Aware Open-Source Dexterous Robot Hand,Q. Zhang; X. Zhang; J. Ichnowski
+10.1109/IROS61738.2026.11776537,IROS,2026,no_link,CADRE: Dynamic Catching via Implicit Contact Descriptors and Task-Appropriate Recovery Affordances,F. Yang; Z. Huang; A. Kumar; S. A. Marinovic; S. Iba; R. S. Zarrin; D. Berenson
+10.1109/IROS61738.2026.11776970,IROS,2026,no_link,Relational Dexterity: Transferring Human Dexterity via Relational Geometric Prior,J. Chen; B. Zhang; Q. Liu; Y. Ge; W. Ouyang; A. Chen; Q. Ye
+10.1109/IROS61738.2026.11777413,IROS,2026,no_link,Task-Oriented Dexterous Grasping via Grasp Taxonomy,H. Kim; J. Choi; D. Kim; J. Hwang; I. Jin; D. Kim
+10.1109/IROS61738.2026.11776161,IROS,2026,no_link,3DCarGen: Scalable 3D Car Generation via 3D-consistent Multi-view Synthesis,H. Xiao; Y. Zhang; Y. Jin; X. Ren; W. Yang; L. Lan
+10.1109/IROS61738.2026.11776882,IROS,2026,no_link,PlanRL: A Trajectory Planning Architecture for Reinforcement Learning-based Driving Experts,J. Lim; Y. Lee; J. Shin; D. Kum
+10.1109/IROS61738.2026.11776932,IROS,2026,no_link,Polysona: Modular Driving Styles in Trajectory Prediction,L. Zheng; H. Y. Araghi; T. Wu; T. Zhou; M. C. Lin
+10.1109/IROS61738.2026.11776268,IROS,2026,no_link,MAMMOTH: A Multi-Modal End-to-End Policy for Off-Road Mobility Robust to Missing Modality,A. Kotian; S. Subramanyan; S. Sundaram
+10.1109/IROS61738.2026.11776809,IROS,2026,no_link,UniScale: Unified Scale-Aware 3D Reconstruction for Multi-View Understanding via Prior Injection for Robotic Perception,M. Mahdavian; G. Tan; B. Xu; Y. Ren; D. Bai; B. Liu
+10.1109/IROS61738.2026.11777014,IROS,2026,no_link,Evidential-LIO: Uncertainty-Aware Resource Allocation and Information-Theoretic Mapping for Dynamic Environments,P. Li; Y. Li; Z. Gao; Q. Wang
+10.1109/IROS61738.2026.11777087,IROS,2026,no_link,Localization in Spatiotemporal Fields via Environmental PDEs,J. Fuentes; A. Al Redwan Newaz; A. Cavalcanti; L. Bobadilla
+10.1109/IROS61738.2026.11777416,IROS,2026,no_link,"SVIn+: Multi-Modal Framework for Robust Underwater State Estimation using 3D Sonar, Visual-Inertial, Water-Pressure, and DVL",C. Burgul; X. Zhao; Y. Huang; M. Chatzispyrou; M. Xanthidis; I. Rekleitis; A. Q. Li
+10.1109/IROS61738.2026.11777327,IROS,2026,no_link,Modeling Branches for Active Manipulation using Iterative Parameter Estimation,M. Rijal; R. Shrestha; T. Smith; Y. Gu
+10.1109/IROS61738.2026.11776938,IROS,2026,no_link,MS-AIS: Multi-Sensor Autonomous Inspection System,C. P. Le; P. Walunj; A. D. Nguyen; V. C. Nguyen; A. Netchaev; H. M. La
+10.1109/IROS61738.2026.11776164,IROS,2026,no_link,CAMoE: Context-Aware MoE Policy for Adaptive and Scalable Quadruped Locomotion,S. Lin; R. Jin; G. Qiao; R. Ouyang; S. He; G. Liu
+10.1109/IROS61738.2026.11777187,IROS,2026,no_link,KiVi: Kinesthetic-Visuospatial Integration for Dynamic and Safe Egocentric Legged Locomotion,P. Li; H. Li; Y. Ma; L. Chang; X. Yang; R. Yu; S. Liao; Y. Zhang; Y. Cao; Q. Zhu; G. Sartoretti
+10.1109/IROS61738.2026.11776515,IROS,2026,no_link,GRACE: A Tunable Metric Unifying Accuracy and Efficiency for Robotics Evaluation,K. Sakaguchi
+10.1109/IROS61738.2026.11776907,IROS,2026,no_link,RIX: A Minimal POSIX-compliant Robot Operating System for Portable Robotics Education,B. Riopelle; M. Greenbaum; W. Mahmood; W. Doss; D. Cleeman; O. C. Jenkins
+10.1109/IROS61738.2026.11777571,IROS,2026,no_link,JOP-VLN: Joint On-and-Off Policy Learning for Vision-and-Language Navigation,Q. He; L. Zhao; K. Zheng; L. Lin
+10.1109/IROS61738.2026.11777172,IROS,2026,no_link,Robot Planning and Situation Handling with Active Perception,A. Oloo; Z. Altaweel; Y. Hayamizu; P. Liu; Y. Ding; S. Amiri; H. Yang; A. Kaminski; C. Esselink; C. Paxton; X. Zhang; S. Zhang
+10.1109/IROS61738.2026.11776575,IROS,2026,no_link,SCOPE: Scene-graph Construction Optimized by Plan Error-correction for Robot Long-term Planning Datasets,C. Li; Z. Gao; Y. Lu; F. Luo
+10.1109/IROS61738.2026.11777153,IROS,2026,no_link,Efficient Timing-Aware Planning via Detachable Task Modeling,S. Kim; K. Park; I. Jung; H. Kim; D. Park; Y. Lee; I. Lee; Y. Oh; K. Lee; S. Choi
+10.1109/IROS61738.2026.11776948,IROS,2026,no_link,GRACE: Grounded Recovery via Action-based Conflict-directed Execution for Long-Horizon Robotic Manipulation,Z. Jia; X. Zhang; J. Pang; H. Li; H. Gao
+10.1109/IROS61738.2026.11777094,IROS,2026,no_link,Web2Grasp: Learning Functional Grasps from Web Images of Hand-Object Interactions,H. Chen; Y. Yao; Y. Ye; Z. Xu; H. Bharadhwaj; J. Wang; A. Jakobsson; R. Zhao; S. Tulsiani; Z. Erickson; J. Ichnowski
+10.1109/IROS61738.2026.11776914,IROS,2026,no_link,IndoorR2X: Indoor Robot-to-Everything Coordination with LLM-Driven Planning,F. Yang; S. Teotia; S. A. Mehta; P. KrisshnaKumar; Q. Xie; J. Liu; Y. Song; W. Li; A. Moteki; K. Uchino; Y. Bisk
+10.1109/IROS61738.2026.11776369,IROS,2026,no_link,LLaDA-VLA: Vision Language Diffusion Action Models,Y. Wen; H. Li; K. Gu; Y. Zhao; T. Wang; X. Sun
+10.1109/IROS61738.2026.11776744,IROS,2026,no_link,ReMAP-DP: Reprojected Multi-view Aligned PointMaps for Diffusion Policy,X. Yang; R. Wu; J. Liu; X. Li

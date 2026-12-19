@@ -1,0 +1,34 @@
+doi,code_url,source,candidates,websites,context,pdf
+10.1109/ICRA57147.2024.10611120,,,,,,pdfs/10611120.pdf
+10.1109/ICRA57147.2024.10610268,,,,https://object-adaptation.github.io,,pdfs/10610268.pdf
+10.1109/ICRA57147.2024.10610192,,,https://github.com/SYSU-STAR/REMANI-Planner,,sk requirements in real time. 3) We demonstrate the effectiveness of the proposed method in simulation and real-world experiments. The code will be released at https://github.com/SYSU-STAR/REMANI-Planner. (a) (b) Fig. 2: The definition of coordinates (a) and th,pdfs/10610192.pdf
+10.1109/ICRA57147.2024.10610923,,,,https://sites.google.com/view/dinobot,,pdfs/10610923.pdf
+10.1109/ICRA57147.2024.10610784,,,,https://promptbook.github.io https://robot-promptbook.github.io,,pdfs/10610784.pdf
+10.1109/ICRA57147.2024.10611218,https://github.com/minaek/reward_design_with_llms,ieee_pdf_website,,https://minaek.github.io,,pdfs/10611218.pdf
+10.1109/ICRA57147.2024.10610130,,,,,,pdfs/10610130.pdf
+10.1109/ICRA57147.2024.10611216,https://github.com/gira3d/gira3d-docs,ieee_pdf_website,https://github.com/OrebroUniversity/perception_oru https://github.com/Octomap/octomap https://github.com/ethz-asl/voxblox https://github.com/nvidia-isaac/nvblox https://github.com/UnknownFreeOccupied/ufomap https://bitbucket.org/smartroboticslab/supereight2 https://github.com/ethz-asl/wavemap https://github.com/RobustFieldAutonomyLab/la3dm,https://gira3d.github.io https://gira3d.github.io/docs/index.html,"tion via Iterative-Closest-Point (ICP) alignment. However, Supereight uses RAM to assess memory efficiency, but does not provide statistics on space required 2 https://github.com/OrebroUniversity/perception_oru 3 https://github.com/Octomap/octomap 4 https://github.com/e",pdfs/10611216.pdf
+10.1109/ICRA57147.2024.10610037,,,,,,pdfs/10610037.pdf
+10.1109/ICRA57147.2024.10610841,https://github.com/robotperf/benchmarks,ieee_pdf,https://github.com/robotperf/benchmarks,,xisting robotics benchmarks with RobotPerf across essential characteristics for robotic systems. 1 RobotPerf’s source code and documentation are available at: https://github.com/robotperf/benchmarks Functional Performance Testing Non-functional Performance,pdfs/10610841.pdf
+10.1109/ICRA57147.2024.10611569,,,,,,pdfs/10611569.pdf
+10.1109/ICRA57147.2024.10610174,,,https://github.com/Pyxel970524/SeqLGPR,,us stages and challenging scenarios using both the GROUNDED dataset and a self-collected dataset. The code will be released to the community upon acceptance at https://github.com/Pyxel970524/SeqLGPR II. R ELATED W ORK LGPR achieves localization by matching t,pdfs/10610174.pdf
+10.1109/ICRA57147.2024.10611496,,,,https://28shambhavi.github.io/hierarchical_macc,,pdfs/10611496.pdf
+10.1109/ICRA57147.2024.10611106,,,,https://klresearch.github.io/dyncatch,,pdfs/10611106.pdf
+10.1109/ICRA57147.2024.10611461,,,,https://sites.google.com/view/lcs-rl,,pdfs/10611461.pdf
+10.1109/ICRA57147.2024.10611456,,,,,,pdfs/10611456.pdf
+10.1109/ICRA57147.2024.10610759,,,,https://sites.google.com/view/fogros2-ls,,pdfs/10610759.pdf
+10.1109/ICRA57147.2024.10610719,https://github.com/igncresearch/HabitatDyn-2.0,ieee_pdf,https://github.com/igncresearch/HabitatDyn-2.0,,"it contains six different dynamic objects, which are depicted Further information about the dataset HabidtatDyn 2.0 can be viewed in the following repository: https://github.com/igncresearch/HabitatDyn-2.0. C. Kinematics Furthermore, the dataset contains the top-dow",pdfs/10610719.pdf
+10.1109/ICRA57147.2024.10611191,,,,,,pdfs/10611191.pdf
+10.1109/ICRA57147.2024.10610017,,,,,,pdfs/10610017.pdf
+10.1109/ICRA57147.2024.10611718,,,,,,pdfs/10611718.pdf
+10.1109/ICRA57147.2024.10611457,,,https://github.com/terzakig/RRP,,al-world data originating from a featurebased vSLAM pipeline have demonstrated the effectiveness of the approach. A C++ implementation is publicly available at https://github.com/terzakig/RRP. ACKNOWLEDGMENT This work was partially funded by the EU’s H,pdfs/10611457.pdf
+10.1109/ICRA57147.2024.10611669,,,,,,pdfs/10611669.pdf
+10.1109/ICRA57147.2024.10610358,,,,,,pdfs/10610358.pdf
+10.1109/ICRA57147.2024.10610778,https://github.com/timscargill/VIP-Datasets,ieee_pdf,https://github.com/timscargill/VIP-Datasets,,"onuniform spatial distributions, and the accuracy of ts352@duke.edu, ying.chen151@duke.edu, maria.gorlatova@duke.edu 979-8-3503-8457-4/24/$31.00 ©2024 IEEE 1 https://github.com/timscargill/VIP-Datasets 14014 Authorized licensed use limited to: Univ jaume I. D",pdfs/10610778.pdf
+10.1109/ICRA57147.2024.10611311,,,,https://adityang.github.io/TrajNet,,pdfs/10611311.pdf
+10.1109/ICRA57147.2024.10611521,,,,,,pdfs/10611521.pdf
+10.1109/ICRA57147.2024.10610560,,,,,,pdfs/10610560.pdf
+10.1109/ICRA57147.2024.10611437,,,,,,pdfs/10611437.pdf
+10.1109/ICRA57147.2024.10610574,,,,,,pdfs/10610574.pdf
+10.1109/ICRA57147.2024.10609999,,,,https://cea-list.github.io/CEA-IMSOLD,,pdfs/10609999.pdf
+10.1109/ICRA57147.2024.10610366,,,,https://mahdi-slh.github.io/deform,,pdfs/10610366.pdf
+10.1109/ICRA57147.2024.10610131,,,,https://sites.google.com/view/robot-soft,,pdfs/10610131.pdf

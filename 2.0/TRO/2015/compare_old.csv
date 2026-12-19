@@ -1,0 +1,4 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/TRO.2015.2428512,neither (old lists it without a link),Fast Visual Odometry for 3-D Range Sensors,available,,,,,
+10.1109/TRO.2015.2463671,"both, same repository",ORB-SLAM: A Versatile and Accurate Monocular SLAM System,available,github_search,https://github.com/raulmur/ORB_SLAM,arxiv_metadata_website,https://github.com/raulmur/ORB_SLAM,exists
+10.1109/TRO.2015.2489498,new only,Building a 3-D Line-Based Map Using Stereo SLAM,,,,ieee_pdf,https://github.com/slslam/slslam,exists

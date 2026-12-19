@@ -1,0 +1,7 @@
+doi,venue,year,code_status,title,result,repo,similarity,author_match,stars,pushed,candidates
+10.1109/MRA.2016.2546700,RAM,2016,no_link,Learning by Teaching a Robot: The Case of Handwriting,weak,https://github.com/dfki-ric/movement_primitives,0.44,False,310,2025-06-18,dfki-ric/movement_primitives(0.44) nbfigueroa/ds-opt(0.43)
+10.1109/MRA.2016.2535081,RAM,2016,no_link,Musculoskeletal Robots: Scalability in Neural Control,none,,,,,,
+10.1109/MRA.2016.2546703,RAM,2016,no_link,"STORMLab for STEM Education: An Affordable Modular Robotic Kit for Integrated Science, Technology, Engineering, and Math Education",none,,,,,,
+10.1109/MRA.2016.2548800,RAM,2016,no_link,Skinning a Robot: Design Methodologies for Large-Scale Robot Skin,none,,,,,,
+10.1109/MRA.2016.2580466,RAM,2016,no_link,Graph-Based Simultaneous Localization and Mapping: Computational Complexity Reduction on a Multicore Heterogeneous Architecture,weak,https://github.com/fengbintu/Neural-Networks-on-Silicon,0.48,False,2136,2026-03-30,fengbintu/Neural-Networks-on-Silicon(0.48) mikeroyal/ISP-Guide(0.42) mikeroyal/Neuromorphic-Computing-Guide(0.42) mikeroyal/Machine-Learning-Guide(0.42)
+10.1109/MRA.2016.2533038,RAM,2016,no_link,The Game of Science: An Experiment in Synthetic Roboethology with Primary School Children,none,,,,,,

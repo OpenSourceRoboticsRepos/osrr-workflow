@@ -1,0 +1,47 @@
+venue,year,xplore,doi,title,save_as
+ICRA,2021,https://ieeexplore.ieee.org/document/9560904,10.1109/ICRA48506.2021.9560904,Robotic Indoor Scene Captioning from Streaming Video,9560904.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561872,10.1109/ICRA48506.2021.9561872,Reachability-based Push Recovery for Humanoid Robots with Variable-Height Inverted Pendulum,9561872.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561727,10.1109/ICRA48506.2021.9561727,Model based evaluation of human and lower-limb exoskeleton interaction during sit to stand motion,9561727.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561106,10.1109/ICRA48506.2021.9561106,Deep Learning on 3D Object Detection for Automatic Plug-in Charging Using a Mobile Manipulator,9561106.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9560981,10.1109/ICRA48506.2021.9560981,Continuous Shortest Path Vector Field Navigation on 3D Triangular Meshes for Mobile Robots,9560981.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561047,10.1109/ICRA48506.2021.9561047,Efficient Multi-scale POMDPs for Robotic Object Search and Delivery,9561047.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561835,10.1109/ICRA48506.2021.9561835,Go Fetch! - Dynamic Grasps using Boston Dynamics Spot with External Robotic Arm,9561835.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561178,10.1109/ICRA48506.2021.9561178,No Face-Touch: Exploiting Wearable Devices and Machine Learning for Gesture Detection,9561178.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561796,10.1109/ICRA48506.2021.9561796,Efficient Recovery of Multi-Camera Motion from Two Affine Correspondences,9561796.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561529,10.1109/ICRA48506.2021.9561529,Improving Dynamics of an Aerial Manipulator with Elastic Suspension Using Nonlinear Model Predictive Control,9561529.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9562087,10.1109/ICRA48506.2021.9562087,SoftMP: Attentive feature pooling for joint local feature detection and description for place recognition in changing environments,9562087.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9562069,10.1109/ICRA48506.2021.9562069,Poisson Surface Reconstruction for LiDAR Odometry and Mapping,9562069.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9560919,10.1109/ICRA48506.2021.9560919,An efficient approach to closed-loop shape control of deformable objects using finite element models,9560919.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561941,10.1109/ICRA48506.2021.9561941,A Robot Walks into a Bar: Automatic Robot Joke Success Assessment,9561941.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561258,10.1109/ICRA48506.2021.9561258,Deep Reinforcement Learning for Active Target Tracking,9561258.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561057,10.1109/ICRA48506.2021.9561057,RASCAL: Robotic Arm for Sherds and Ceramics Automated Locomotion,9561057.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9562076,10.1109/ICRA48506.2021.9562076,Freyja: A Full Multirotor System for Agile & Precise Outdoor Flights,9562076.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9560921,10.1109/ICRA48506.2021.9560921,Robot Motion Planning with Human-Like Motion Patterns based on Human Arm Movement Primitive Chains,9560921.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561951,10.1109/ICRA48506.2021.9561951,Invariant EKF based 2D Active SLAM with Exploration Task,9561951.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9562070,10.1109/ICRA48506.2021.9562070,Anticipatory Planning and Dynamic Lost Person Models for Human-Robot Search and Rescue,9562070.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561631,10.1109/ICRA48506.2021.9561631,Autonomous Multi-View Navigation via Deep Reinforcement Learning,9561631.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9560863,10.1109/ICRA48506.2021.9560863,An Efficient Parallel Self-assembly Planning Algorithm for Modular Robots in Environments with Obstacles,9560863.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561181,10.1109/ICRA48506.2021.9561181,ParametricNet: 6DoF Pose Estimation Network for Parametric Shapes in Stacked Scenarios,9561181.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561596,10.1109/ICRA48506.2021.9561596,Robust Improvement in 3D Object Landmark Inference for Semantic Mapping,9561596.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561540,10.1109/ICRA48506.2021.9561540,Directed Acyclic Graph Neural Network for Human Motion Prediction,9561540.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9562065,10.1109/ICRA48506.2021.9562065,Online Recommendation-based Convolutional Features for Scale-Aware Visual Tracking,9562065.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561975,10.1109/ICRA48506.2021.9561975,Toward intraoperative endomicroscopy with a GPU-accelerated deformable video mosaicking algorithm,9561975.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9562024,10.1109/ICRA48506.2021.9562024,ENCODE: a dEep poiNt Cloud ODometry nEtwork,9562024.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561945,10.1109/ICRA48506.2021.9561945,Chip-Less Wireless Sensing of Kirigami Structural Morphing Under Various Mechanical Stimuli Using Home-Based Ink-Jet Printable Materials,9561945.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561829,10.1109/ICRA48506.2021.9561829,An Overconstrained Robotic Leg with Coaxial Quasi-direct Drives for Omni-directional Ground Mobility,9561829.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561077,10.1109/ICRA48506.2021.9561077,Semantically Guided Multi-View Stereo for Dense 3D Road Mapping,9561077.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561092,10.1109/ICRA48506.2021.9561092,Fabric defect detection using tactile information,9561092.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561238,10.1109/ICRA48506.2021.9561238,Markov Parallel Tracking and Mapping for Probabilistic SLAM,9561238.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561366,10.1109/ICRA48506.2021.9561366,Not your grandmother’s toolbox – the Robotics Toolbox reinvented for Python,9561366.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9560890,10.1109/ICRA48506.2021.9560890,Route Coverage Testing for Autonomous Vehicles via Map Modeling,9560890.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9562023,10.1109/ICRA48506.2021.9562023,Simple But Effective Redundant Odometry for Autonomous Vehicles,9562023.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561191,10.1109/ICRA48506.2021.9561191,Formal Verification of ROS Based Systems Using a Linear Logic Theorem Prover,9561191.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561438,10.1109/ICRA48506.2021.9561438,ALTRO-C: A Fast Solver for Conic Model-Predictive Control,9561438.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561240,10.1109/ICRA48506.2021.9561240,World-in-the-Loop Simulation for Autonomous Systems Validation,9561240.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561823,10.1109/ICRA48506.2021.9561823,AXLE: Computationally-efficient trajectory smoothing using factor graph chains,9561823.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9562096,10.1109/ICRA48506.2021.9562096,MultiViewStereoNet: Fast Multi-View Stereo Depth Estimation using Incremental Viewpoint-Compensated Feature Extraction,9562096.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561246,10.1109/ICRA48506.2021.9561246,Artificial Neural Networks to Solve Forward Kinematics of a Wearable Parallel Robot with Semi-rigid Links,9561246.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561521,10.1109/ICRA48506.2021.9561521,Contact-Implicit Trajectory Optimization With Learned Deformable Contacts Using Bilevel Optimization,9561521.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9560765,10.1109/ICRA48506.2021.9560765,A Graph-Based Method for Joint Instance Segmentation of Point Clouds and Image Sequences,9560765.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561590,10.1109/ICRA48506.2021.9561590,Tiny Robot Learning (tinyRL) for Source Seeking on a Nano Quadcopter,9561590.pdf
+ICRA,2021,https://ieeexplore.ieee.org/document/9561566,10.1109/ICRA48506.2021.9561566,Decentralized Nested Gaussian Processes for Multi-Robot Systems,9561566.pdf

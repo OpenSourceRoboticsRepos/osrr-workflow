@@ -1,0 +1,20 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/IROS.2015.7353405,"old only: hit, no link found",COSΦ: Artificial pheromone system for robotic swarms research,available,github_search,https://github.com/gestom/CosPhi,,,
+10.1109/IROS.2015.7353407,new only,Stochastic swarm control with global inputs,,,,pdf,https://github.com/aabecker/SwarmControlSandbox,exists
+10.1109/IROS.2015.7353450,"new only (old: listed, no link)",Rotation and translation invariant 3D descriptor for surfaces,available,,,pdf,https://github.com/ipa-josh/cob_environment_perception,exists
+10.1109/IROS.2015.7353536,"both, same repository",SimTrack: A simulation-based framework for scalable real-time object pose detection and tracking,available,pdf,https://github.com/karlpauwels/simtrack,ieee_pdf,https://github.com/karlpauwels/simtrack,exists
+10.1109/IROS.2015.7353612,new only,An approach for a distributed world model with QoS-based perception algorithm adaptation,,,,ieee_pdf,https://github.com/blumenthal/brics_3d_function_blocks,exists
+10.1109/IROS.2015.7353625,neither (old lists it without a link),A minimal solution for the calibration of a 2D laser-rangefinder and a camera based on scene corners,available,,,,,
+10.1109/IROS.2015.7353633,new only,2D-SDF-SLAM: A signed distance function based SLAM frontend for laser scanners,,,,pdf,https://github.com/smARTLab-liv/sdf_slam_2d,exists
+10.1109/IROS.2015.7353703,new only,Multimodal joint visual attention model for natural human-robot interaction in domestic environments,,,,ieee_pdf,https://github.com/JDomhof/joint_visual_attention_model,exists
+10.1109/IROS.2015.7353717,neither (old lists it without a link),Optimized color models for high-quality 3D scanning,available,,,,,
+10.1109/IROS.2015.7353731,new only,Real-time software module design framework for building self-adaptive robotic systems,,,,pdf,https://github.com/yc5629/ReFrESH,exists
+10.1109/IROS.2015.7353746,new only,Multimodal sensor fusion for foot state estimation in bipedal robots using the Extended Kalman Filter,,,,ieee_pdf,https://github.com/jeljaik/extended-kalman-filter,exists
+10.1109/IROS.2015.7353769,"both, same repository","PYROBOTS, a toolset for robot executive control",available,pdf,https://github.com/chili-epfl/pyrobots,ieee_pdf,https://github.com/chili-epfl/pyrobots,exists
+10.1109/IROS.2015.7353777,new only,Semi-supervised online learning for efficient classification of objects in 3D data streams,,,,ieee_pdf,https://github.com/mmmonkeytao/oscl,exists
+10.1109/IROS.2015.7353783,new only,Counterfactual reasoning about intent for interactive navigation in dynamic environments,,,,arxiv_pdf,https://github.com/ipab-rad/Youbot-RVO,exists
+10.1109/IROS.2015.7353848,"new only (old: listed, no link)",Simultaneous state and dynamics estimation in articulated structures,available,,,pdf,https://github.com/iron76/bnt_time_varying,exists
+10.1109/IROS.2015.7354021,"new only (old: listed, no link)",Robot Web Tools: Efficient messaging for cloud robotics,available,,,pdf,https://github.com/RobotWebTools/rosbridge_suite,exists
+10.1109/IROS.2015.7354138,new only,Mixed reality for robotics,,,,ieee_pdf,https://github.com/whoenig/crazyflie_ros,exists
+10.1109/IROS.2015.7354195,new only,Communicating robotic navigational intentions,,,,pdf,https://github.com/at-wat/trajectory_tracker,exists
+10.1109/IROS.2015.7354300,new only,Online task merging with a hierarchical hybrid task planner for mobile service robots,,,,ieee_pdf_website,https://github.com/sebastianstock/chimp,exists

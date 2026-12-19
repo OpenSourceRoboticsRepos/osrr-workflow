@@ -1,0 +1,66 @@
+venue,year,xplore,doi,title,save_as
+IROS,2022,https://ieeexplore.ieee.org/document/9981789,10.1109/IROS47612.2022.9981789,Testing Service Robots in the Field: An Experience Report,9981789.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981862,10.1109/IROS47612.2022.9981862,A Hierarchical Framework for Long Horizon Planning of Object-Contact Trajectories,9981862.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981309,10.1109/IROS47612.2022.9981309,Towards Safety-Aware Pedestrian Detection in Autonomous Systems,9981309.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981312,10.1109/IROS47612.2022.9981312,Efficient Concurrent Design of the Morphology of Unmanned Aerial Systems and their Collective-Search Behavior,9981312.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981679,10.1109/IROS47612.2022.9981679,To ask for help or not to ask: A predictive approach to human-in-the-loop motion planning for robot manipulation tasks,9981679.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981048,10.1109/IROS47612.2022.9981048,Effects of Multiple Avatar Images Presented Consecutively with Temporal Delays on Self-Body Recognition,9981048.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9982047,10.1109/IROS47612.2022.9982047,Efficient 2D LIDAR-Based Map Updating For Long-Term Operations in Dynamic Environments,9982047.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9982282,10.1109/IROS47612.2022.9982282,Keeping Humans in the Loop: Teaching via Feedback in Continuous Action Space Environments,9982282.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9982152,10.1109/IROS47612.2022.9982152,LiDAR-Aided Visual-Inertial Localization with Semantic Maps,9982152.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981143,10.1109/IROS47612.2022.9981143,Fast Scan Context Matching for Omnidirectional 3D Scan,9981143.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9982088,10.1109/IROS47612.2022.9982088,Inference of Multi-Class STL Specifications for Multi-Label Human-Robot Encounters,9982088.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9982170,10.1109/IROS47612.2022.9982170,ULSM: Underground Localization and Semantic Mapping with Salient Region Loop Closure under Perceptually-Degraded Environment,9982170.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981530,10.1109/IROS47612.2022.9981530,Learn from Interaction: Learning to Pick via Reinforcement Learning in Challenging Clutter,9981530.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9982211,10.1109/IROS47612.2022.9982211,Learning Suction Cup Dynamics from Motion Capture: Accurate Prediction of an Object's Vertical Motion during Release,9982211.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981224,10.1109/IROS47612.2022.9981224,A Training-Evaluation Method for Nursing Telerobot Operator with Unsupervised Trajectory Segmentation,9981224.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9982024,10.1109/IROS47612.2022.9982024,Improving Single-View Mesh Reconstruction for Unseen Categories via Primitive-Based Representation and Mesh Augmentation,9982024.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981970,10.1109/IROS47612.2022.9981970,Monocular Event Visual Inertial Odometry based on Event-corner using Sliding Windows Graph-based Optimization,9981970.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981708,10.1109/IROS47612.2022.9981708,Beyond the Limit Automated Driving with Performance Constrained Reachability Analysis,9981708.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981674,10.1109/IROS47612.2022.9981674,Enhanced Quadruped Locomotion of a Rat Robot Based on the Lateral Flexion of a Soft Actuated Spine,9981674.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981462,10.1109/IROS47612.2022.9981462,Robot Dance Generation with Music Based Trajectory Optimization,9981462.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981152,10.1109/IROS47612.2022.9981152,Autonomous Emergency Landing for Multicopters using Deep Reinforcement Learning,9981152.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981573,10.1109/IROS47612.2022.9981573,"Robust Sim2Real Transfer with the da Vinci Research Kit: A Study On Camera, Lighting, and Physics Domain Randomization",9981573.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981474,10.1109/IROS47612.2022.9981474,Modular and Hybrid Numerical-Analytical Approach - A Case Study on Improving Computational Efficiency for Series-Parallel Hybrid Robots,9981474.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9982172,10.1109/IROS47612.2022.9982172,"A Framework of Rehabilitation-assisted Robot Skill Representation, Learning, and Modulation via Manifold-Mappings and Gaussian Processes",9982172.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9982174,10.1109/IROS47612.2022.9982174,Shape Estimation of Concentric Tube Robots Using Single Point Position Measurement,9982174.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981179,10.1109/IROS47612.2022.9981179,Optimal and Risk-Aware Path Planning considering Localization Uncertainty for Space Exploration Rovers,9981179.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981866,10.1109/IROS47612.2022.9981866,On the Importance of Label Encoding and Uncertainty Estimation for Robotic Grasp Detection,9981866.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981168,10.1109/IROS47612.2022.9981168,Kinematics-Inertial Fusion for Localization of a 4-Cable Underactuated Suspended Robot Considering Cable Sag,9981168.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981066,10.1109/IROS47612.2022.9981066,Nonlinear Model Predictive Control with Cost Function Scheduling for a Wheeled Mobile Robot,9981066.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981136,10.1109/IROS47612.2022.9981136,Disk-Graph Probabilistic Roadmap: Biased Distance Sampling for Path Planning in a Partially Unknown Environment,9981136.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981934,10.1109/IROS47612.2022.9981934,Analysis of User Behavior and Workload During Simultaneous Tele-operation of Multiple Mobile Manipulators,9981934.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9982059,10.1109/IROS47612.2022.9982059,A Robust and Fast Occlusion-based Frontier Method for Autonomous Navigation in Unknown Cluttered Environments,9982059.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9982015,10.1109/IROS47612.2022.9982015,BOEM-SLAM: A Block Online EM Algorithm for the Visual-Inertial SLAM Backend,9982015.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981911,10.1109/IROS47612.2022.9981911,Model Learning and Predictive Control for Autonomous Obstacle Reduction via Bulldozing,9981911.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981691,10.1109/IROS47612.2022.9981691,Development and Field Testing of an Optimal Path Following ASV Controller for Marine Surveys,9981691.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9982019,10.1109/IROS47612.2022.9982019,Collective Decision-Making with Bayesian Robots in Dynamic Environments,9982019.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981583,10.1109/IROS47612.2022.9981583,A Dynamical System Approach to Decentralized Collision-free Autonomous Coordination of a Mobile Assistive Furniture Swarm,9981583.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981833,10.1109/IROS47612.2022.9981833,"On the Communication Channel in Bilateral Teleoperation: An Experimental Study for Ethernet, WiFi, LTE and 5G",9981833.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981627,10.1109/IROS47612.2022.9981627,Proactive Robotic Assistance via Theory of Mind,9981627.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981219,10.1109/IROS47612.2022.9981219,A Novel Perceptive Robotic Cane with Haptic Navigation for Enabling Vision-Independent Participation in the Social Dynamics of Seat Choice,9981219.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981404,10.1109/IROS47612.2022.9981404,Near Real-Time Vineyard Downy Mildew Detection and Severity Estimation,9981404.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9982139,10.1109/IROS47612.2022.9982139,Beyond mAP: Towards practical object detection for weed spraying in precision agriculture,9982139.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981808,10.1109/IROS47612.2022.9981808,Spotforming by NMF Using Multiple Microphone Arrays,9981808.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981578,10.1109/IROS47612.2022.9981578,Recognizing object surface material from impact sounds for robot manipulation,9981578.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981535,10.1109/IROS47612.2022.9981535,Controlling the Impression of Robots via GAN-based Gesture Generation,9981535.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981089,10.1109/IROS47612.2022.9981089,Transactional Transform Library for ROS,9981089.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981488,10.1109/IROS47612.2022.9981488,A Hierarchical Deliberative Architecture Framework based on Goal Decomposition,9981488.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9982002,10.1109/IROS47612.2022.9982002,On Coverage Control for Limited Range Multi-Robot Systems,9982002.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981213,10.1109/IROS47612.2022.9981213,Scalable Online Coverage Path Planning for Multi-Robot Systems,9981213.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981244,10.1109/IROS47612.2022.9981244,Efficient Multi-Task Learning via Iterated Single-Task Transfer,9981244.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981598,10.1109/IROS47612.2022.9981598,Real-Time Visual Inertial Odometry with a Resource-Efficient Harris Corner Detection Accelerator on FPGA Platform,9981598.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9982111,10.1109/IROS47612.2022.9982111,MPNP: Multi-Policy Neural Planner for Urban Driving,9982111.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981624,10.1109/IROS47612.2022.9981624,Temporal Logic Path Planning under Localization Uncertainty,9981624.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9982150,10.1109/IROS47612.2022.9982150,The Predictive Kinematic Control Tree: Enhancing Teleoperation of Redundant Robots through Probabilistic User Models,9982150.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981333,10.1109/IROS47612.2022.9981333,Non-blocking Asynchronous Training for Reinforcement Learning in Real-World Environments,9981333.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9982186,10.1109/IROS47612.2022.9982186,Watch out! There may be a Human. Addressing Invisible Humans in Social Navigation,9982186.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9982022,10.1109/IROS47612.2022.9982022,A Hybrid PSO Algorithm for Multi-robot Target Search and Decision Awareness,9982022.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981974,10.1109/IROS47612.2022.9981974,Learning Agile Hybrid Whole-body Motor Skills for Thruster-Aided Humanoid Robots,9981974.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9982264,10.1109/IROS47612.2022.9982264,Low-drift LiDAR-only Odometry and Mapping for UGVs in Environments with Non-level Roads,9982264.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981135,10.1109/IROS47612.2022.9981135,"BOBCAT: Behaviors, Objectives and Binary states for Coordinated Autonomous Tasks",9981135.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981275,10.1109/IROS47612.2022.9981275,From Timing Variations to Performance Degradation: Understanding and Mitigating the Impact of Software Execution Timing in SLAM,9981275.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981540,10.1109/IROS47612.2022.9981540,Embedding Koopman Optimal Control in Robot Policy Learning,9981540.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9982180,10.1109/IROS47612.2022.9982180,Fast Cost-aware Lazy-Theta over Euclidean distance functions for 3D planning of aerial robots in building-like environments,9982180.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9981483,10.1109/IROS47612.2022.9981483,A Saturation-Aware Trajectory-Based Explicit Reference Governor for a Robotic Arm,9981483.pdf
+IROS,2022,https://ieeexplore.ieee.org/document/9982075,10.1109/IROS47612.2022.9982075,Multi-Robot Dynamic Swarm Disablement,9982075.pdf

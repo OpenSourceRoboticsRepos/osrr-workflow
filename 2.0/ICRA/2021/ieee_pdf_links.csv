@@ -1,0 +1,31 @@
+doi,code_url,source,candidates,websites,context,pdf
+10.1109/ICRA48506.2021.9560904,,,,https://lixinghang12.github.io/IndoorSceneCaptioning,,pdfs/9560904.pdf
+10.1109/ICRA48506.2021.9561872,,,,,,pdfs/9561872.pdf
+10.1109/ICRA48506.2021.9561835,,,,,,pdfs/9561835.pdf
+10.1109/ICRA48506.2021.9561796,,,,,,pdfs/9561796.pdf
+10.1109/ICRA48506.2021.9561529,,,https://github.com/jacqu/teensyshot,,"Restrictions apply. EKF Plant Propeller dynamics NMPC Reference AWG dynamics Sensors (Vicon, gyro, ESC) Fig. 3. Block diagram. V. EXPERIMENTAL SETUP (https://github.com/jacqu/teensyshot) for the high bandwidth digital speed control of brushless",pdfs/9561529.pdf
+10.1109/ICRA48506.2021.9562087,,,,,,pdfs/9562087.pdf
+10.1109/ICRA48506.2021.9561006,,,,,,pdfs/9561006.pdf
+10.1109/ICRA48506.2021.9561437,,,,,,pdfs/9561437.pdf
+10.1109/ICRA48506.2021.9562043,,,,,,pdfs/9562043.pdf
+10.1109/ICRA48506.2021.9561206,,,,,,pdfs/9561206.pdf
+10.1109/ICRA48506.2021.9561941,,,,,,pdfs/9561941.pdf
+10.1109/ICRA48506.2021.9562070,,,,,,pdfs/9562070.pdf
+10.1109/ICRA48506.2021.9561631,,,,https://vsislab.github.io/mvrl,,pdfs/9561631.pdf
+10.1109/ICRA48506.2021.9561975,,,,,,pdfs/9561975.pdf
+10.1109/ICRA48506.2021.9561280,,,,,,pdfs/9561280.pdf
+10.1109/ICRA48506.2021.9561945,,,,,,pdfs/9561945.pdf
+10.1109/ICRA48506.2021.9561829,,,,,,pdfs/9561829.pdf
+10.1109/ICRA48506.2021.9561077,,,,,,pdfs/9561077.pdf
+10.1109/ICRA48506.2021.9561092,https://github.com/tsinghua-rll/fabric-texture-dataset,ieee_pdf,https://github.com/tsinghua-rll/fabric-texture-dataset,,"shown in Fig.3. The difference between the visual images and the tactile images can be clearly seen. The dataset of fabric is shared to the following website, https://github.com/tsinghua-rll/fabric-texture-dataset. B. Performance Evaluation At present, deep convolutional ne",pdfs/9561092.pdf
+10.1109/ICRA48506.2021.9561028,,,,,,pdfs/9561028.pdf
+10.1109/ICRA48506.2021.9561238,,,,,,pdfs/9561238.pdf
+10.1109/ICRA48506.2021.9560890,,,,https://avtesting.github.io/croute,,pdfs/9560890.pdf
+10.1109/ICRA48506.2021.9561191,,,,,,pdfs/9561191.pdf
+10.1109/ICRA48506.2021.9561240,,,,,,pdfs/9561240.pdf
+10.1109/ICRA48506.2021.9561122,,,,,,pdfs/9561122.pdf
+10.1109/ICRA48506.2021.9561823,,,,,,pdfs/9561823.pdf
+10.1109/ICRA48506.2021.9562096,,,,,,pdfs/9562096.pdf
+10.1109/ICRA48506.2021.9561521,,,https://github.com/anassinator/ilqr https://github.com/openai/baselines,,"with 2 baselines: standard trajectory optimization (iLQR) and reinforcement learning (RL). We use the open source implementation of the iLQR algorithm [17] at https://github.com/anassinator/ilqr. For RL, we tested open source implementation of the PPO [25",pdfs/9561521.pdf
+10.1109/ICRA48506.2021.9560765,,,,,,pdfs/9560765.pdf
+10.1109/ICRA48506.2021.9561590,,,,,,pdfs/9561590.pdf

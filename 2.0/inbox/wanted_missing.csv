@@ -1,0 +1,56 @@
+venue,year,xplore,doi,title,save_as
+ICRA,2017,https://ieeexplore.ieee.org/document/7989523,10.1109/ICRA.2017.7989523,O-POCO: Online point cloud compression mapping for visual odometry and SLAM,7989523.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989462,10.1109/ICRA.2017.7989462,Manipulation planning: Addressing the crossed foliation issue,7989462.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989297,10.1109/ICRA.2017.7989297,Incremental contour-based topological segmentation for robot exploration,7989297.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989309,10.1109/ICRA.2017.7989309,A cloud service for robotic mental simulations,7989309.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989602,10.1109/ICRA.2017.7989602,RRD-SLAM: Radial-distorted rolling-shutter direct SLAM,7989602.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989323,10.1109/ICRA.2017.7989323,Semantic web-mining and deep vision for lifelong object discovery,7989323.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989508,10.1109/ICRA.2017.7989508,Accelerating energy-aware spatiotemporal path planning for the lunar poles,7989508.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989240,10.1109/ICRA.2017.7989240,Rate impact analysis in robotic systems,7989240.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989459,10.1109/ICRA.2017.7989459,Fast odometry and scene flow from RGB-D cameras based on geometric clustering,7989459.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989529,10.1109/ICRA.2017.7989529,Real-time monocular dense mapping on aerial robots using visual-inertial fusion,7989529.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989575,10.1109/ICRA.2017.7989575,Real-time simulation of hydraulic components for interactive control of soft robots,7989575.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989618,10.1109/ICRA.2017.7989618,SegMatch: Segment based place recognition in 3D point clouds,7989618.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989443,10.1109/ICRA.2017.7989443,PennCOSYVIO: A challenging Visual Inertial Odometry benchmark,7989443.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989522,10.1109/ICRA.2017.7989522,PL-SLAM: Real-time monocular visual SLAM with points and lines,7989522.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989376,10.1109/ICRA.2017.7989376,Crazyswarm: A large nano-quadcopter swarm,7989376.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989531,10.1109/ICRA.2017.7989531,Uncertainty-aware receding horizon exploration and mapping using aerial robots,7989531.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989652,10.1109/ICRA.2017.7989652,3D printed soft actuators for a legged robot capable of navigating unstructured terrain,7989652.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989418,10.1109/ICRA.2017.7989418,The Robotanist: A ground-based agricultural robot for high-throughput crop phenotyping,7989418.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989275,10.1109/ICRA.2017.7989275,Multilateral surgical pattern cutting in 2D orthotropic gauze with deep reinforcement learning policies for tensioning,7989275.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989122,10.1109/ICRA.2017.7989122,Transparent role assignment and task allocation in human robot collaboration,7989122.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989525,10.1109/ICRA.2017.7989525,Illumination change robustness in direct visual SLAM,7989525.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989671,10.1109/ICRA.2017.7989671,Fast-SeqSLAM: A fast appearance based place recognition algorithm,7989671.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989022,10.1109/ICRA.2017.7989022,"A comparative analysis of tightly-coupled monocular, binocular, and stereo VINS",7989022.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989751,10.1109/ICRA.2017.7989751,Aerial grasping of cylindrical object using visual servoing based on stochastic model predictive control,7989751.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989657,10.1109/ICRA.2017.7989657,Multi-robot path planning for a swarm of robots that can both fly and drive,7989657.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989348,10.1109/ICRA.2017.7989348,NimbRo picking: Versatile part handling for warehouse automation,7989348.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989464,10.1109/ICRA.2017.7989464,Multi-bound tree search for logic-geometric programming in cooperative manipulation domains,7989464.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989187,10.1109/ICRA.2017.7989187,A grasping approach based on superquadric models,7989187.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989664,10.1109/ICRA.2017.7989664,Using 2 point+normal sets for fast registration of point clouds with small overlap,7989664.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989208,10.1109/ICRA.2017.7989208,EEG-controlled meal assistance robot with camera-based automatic mouth position tracking and mouth open detection,7989208.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989390,10.1109/ICRA.2017.7989390,"Optimal, sampling-based manipulation planning",7989390.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989450,10.1109/ICRA.2017.7989450,Bringing Mobile Robot Olfaction to the next dimension — UAV-based remote sensing of gas clouds and source localization,7989450.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989274,10.1109/ICRA.2017.7989274,Roboscope: A flexible and bendable surgical robot for single portal Minimally Invasive Surgery,7989274.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989718,10.1109/ICRA.2017.7989718,What does the person feel? Learning to infer applied forces during robot-assisted dressing,7989718.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989692,10.1109/ICRA.2017.7989692,Robust obstacle avoidance for aerial platforms using adaptive model predictive control,7989692.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989655,10.1109/ICRA.2017.7989655,Autonomous navigation of hexapod robots with vision-based controller adaptation,7989655.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989685,10.1109/ICRA.2017.7989685,Quadrotor collision characterization and recovery control,7989685.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989695,10.1109/ICRA.2017.7989695,Learning task-parametrized assistive strategies for exoskeleton robots by multi-task reinforcement learning,7989695.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989340,10.1109/ICRA.2017.7989340,An intervening ethical governor for a robot mediator in patient-caregiver relationship: Implementation and evaluation,7989340.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989293,10.1109/ICRA.2017.7989293,Dense monocular reconstruction using surface normals,7989293.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989094,10.1109/ICRA.2017.7989094,Multi-objective search for optimal multi-robot planning with finite LTL specifications and resource constraints,7989094.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989444,10.1109/ICRA.2017.7989444,MSGD: Scalable back-end for indoor magnetic field-based GraphSLAM,7989444.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989599,10.1109/ICRA.2017.7989599,Monocular visual odometry: Sparse joint optimisation or dense alternation?,7989599.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989451,10.1109/ICRA.2017.7989451,Design and experiments for a transformable solar-UAV,7989451.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989030,10.1109/ICRA.2017.7989030,An online probabilistic road intersection detector,7989030.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989373,10.1109/ICRA.2017.7989373,Robust sensor fusion for finding HRI partners in a crowd,7989373.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989355,10.1109/ICRA.2017.7989355,AtomMap: A probabilistic amorphous 3D map representation for robotics and surface reconstruction,7989355.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989600,10.1109/ICRA.2017.7989600,Initialization of 3D pose graph optimization using Lagrangian duality,7989600.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989492,10.1109/ICRA.2017.7989492,What no robot has seen before — Probabilistic interpretation of natural-language object descriptions,7989492.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989244,10.1109/ICRA.2017.7989244,Active target tracking with self-triggered communications,7989244.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989144,10.1109/ICRA.2017.7989144,"PaintPots: Low cost, accurate, highly customizable potentiometers for position sensing",7989144.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989071,10.1109/ICRA.2017.7989071,Planning cuts for mobile robots with bladed tools,7989071.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989503,10.1109/ICRA.2017.7989503,Collision detection for 3D rigid body motion planning with narrow passages,7989503.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7989170,10.1109/ICRA.2017.7989170,Accurate stereo visual odometry with gamma distributions,7989170.pdf
+ICRA,2017,https://ieeexplore.ieee.org/document/7988682,10.1109/ICRA.2017.7988682,Special sessions on emerging robotics technology,7988682.pdf

@@ -1,0 +1,2 @@
+doi,title,status,arxiv_id,code_url,source,candidates,context,page
+10.1109/LRA.2019.2894915,Multi-View Incremental Segmentation of 3-D Point Clouds for Mobile Robots,found,1902.06768v1,https://github.com/jingdao/multiview_segmentation,arxiv_pdf,https://github.com/jingdao/multiview_segmentation,"hyperlink in the PDF (page 7), not in its text; the only repository in the PDF",?

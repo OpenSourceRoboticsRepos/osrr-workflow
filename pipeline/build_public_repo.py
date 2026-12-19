@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Build the public copy of this workspace (GitHub: OpenSourceRoboticsRepos/osrr-workflow) in
-../OSRR_workflow, leaving out copyrighted and third-party material. Run from anywhere:
+../OSRR_workflow, leaving out copyrighted and third-party material (workflow 2.0 in 2.0/ included, with the same exclusions:
+its Xplore query exports lose their 'Abstract' column like every other CSV that has one, and its saved Xplore
+pages, arXiv and IEEE PDFs are left out). Run from anywhere:
 
     python3 pipeline/build_public_repo.py        # then commit and push in ../OSRR_workflow
 
@@ -12,7 +14,7 @@ database/web/build_pages.py makes); logs, caches and local session files. The fo
 database CSV are copied without their 'Abstract' column. Everything else (scripts, READMEs, curation
 files, link lists, summary and reports) is copied as is. The copy is rebuilt from scratch except for
 its .git folder, so files removed here disappear there too."""
-import json, os, re, shutil
+import csv, json, os, re, shutil
 import pandas as pd
 
 TOP = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -20,8 +22,15 @@ OUT = os.path.join(os.path.dirname(TOP), 'OSRR_workflow')
 
 SKIP_DIRS = {'.claude', 'repos', 'pdfs', 'websites', '__pycache__', '.git'}
 SKIP_FILE = re.compile(r'(^|/)(export[^/]*\.csv|resume_this_session_with\.txt|[^/]*\.log|[^/]*\.pdf|[^/]*\.PDF|[^/]*\.err|[^/]*\.pyc)$')
-SKIP_PATH = re.compile(r'^(([A-Z]+)/\2_\d{4}\.csv|TRO/not_TRO_rows\.csv|RAM/not_RAM_rows\.csv|RAM/front_matter_rows\.csv|database/pages/.*|database/web/papers\.json|inbox/arxiv/.*\.pdf)$')
+SKIP_PATH = re.compile(r'^(([A-Z]+)/\2_\d{4}\.csv|TRO/not_TRO_rows\.csv|RAM/not_RAM_rows\.csv|RAM/front_matter_rows\.csv|database/pages/.*|database/web/papers\.json|inbox/arxiv/.*\.pdf'
+                       r'|2\.0/inbox/(html|arxiv|hold_[^/]*|xplore_check_[^/]*)/.*|2\.0/[^/]*\.log|.*\.html?\.orig)$')
 STRIP_ABSTRACT = re.compile(r'(^([A-Z]+)/\d{4}/\2_\d{4}_code_available\.csv|^database/code_available_2015_2026\.csv)$')
+
+
+def has_abstract(path):
+    """True if the CSV's header (quoted or not, with or without a BOM) has an 'Abstract' column."""
+    line = open(path, encoding='utf-8-sig', errors='ignore').readline()
+    return 'Abstract' in next(csv.reader([line]), [])
 
 
 def main():
@@ -40,7 +49,7 @@ def main():
             if rel == os.path.join('inbox', 'replications.csv'):  # the Replication project's agent usage columns stay private
                 k = pd.read_csv(src, dtype=str, keep_default_na=False)
                 k.drop(columns=[c for c in k.columns if c.startswith('agent_')]).to_csv(dst, index=False)
-            elif STRIP_ABSTRACT.match(rel):
+            elif STRIP_ABSTRACT.match(rel) or (f.endswith('.csv') and has_abstract(src)):
                 k = pd.read_csv(src, dtype=str, keep_default_na=False)
                 k.drop(columns=[c for c in k.columns if c == 'Abstract']).to_csv(dst, index=False)
                 stripped += 1
@@ -63,7 +72,7 @@ def main():
         if '.git' in root: continue
         for f in files:
             p = os.path.join(root, f)
-            if f.endswith('.csv') and 'Abstract' in open(p, encoding='utf-8', errors='ignore').readline().split(','):
+            if f.endswith('.csv') and has_abstract(p):
                 raise SystemExit(f'abstract column left in {p}')
             if f == 'papers.json' and any('ab' in r for r in json.load(open(p))):
                 raise SystemExit(f'abstracts left in {p}')

@@ -1,0 +1,110 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/TRO.2024.3475047,new only,Topology-Driven Parallel Trajectory Optimization in Dynamic Environments,,,,arxiv_pdf,https://github.com/tud-amr/mpc_planner,exists
+10.1109/TRO.2024.3484634,new only,SICNav: Safe and Interactive Crowd Navigation Using Model Predictive Control and Bilevel Optimization,,,,arxiv_pdf,https://github.com/sepsamavi/safe-interactive-crowdnav,exists
+10.1109/TRO.2024.3492375,new only,Using Fiber Optic Bundles to Miniaturize Vision-Based Tactile Sensors,,,,arxiv_metadata,https://github.com/facebookresearch/digit-design,exists
+10.1109/TRO.2024.3502198,"both, same repository","FAST-LIVO2: Fast, Direct LiDAR–Inertial–Visual Odometry",available,github_search,https://github.com/hku-mars/FAST-LIVO2,ieee_pdf,https://github.com/hku-mars/FAST-LIVO2,exists
+10.1109/TRO.2024.3502214,new only,Collision Detection Between Convex Objects Using Pseudodistance and Unconstrained Optimization,,,,ieee_pdf,https://github.com/Petrichor2333/DeltaDistance6Objects,exists
+10.1109/TRO.2024.3502215,new only,E-BTS: Event-Based Tactile Sensor for Haptic Teleoperation in Augmented Reality,,,,ieee_pdf,https://gitlab.com/roboticsNU/Teleoperation_haptic_AR,exists
+10.1109/TRO.2024.3502505,new only,iDb-A*: Iterative Search and Optimization for Optimal Kinodynamic Motion Planning,,,,arxiv_fulltext_auto,https://github.com/quimortiz/dynoplan,exists
+10.1109/TRO.2024.3502515,"old only: hit, no link found",Constrained Articulated Body Dynamics Algorithms,available,github_search,https://github.com/stack-of-tasks/pinocchio,,,
+10.1109/TRO.2024.3507993,new only,Integrating One-Shot View Planning With a Single Next-Best View via Long-Tail Multiview Sampling,,,,arxiv_pdf,https://github.com/psc0628/MA-SCVP,exists
+10.1109/TRO.2024.3508053,new only,Applications of Spiking Neural Networks in Visual Place Recognition,,,,pdf,https://github.com/QVPR/VPRSNN,exists
+10.1109/TRO.2024.3508141,new only,Achieving Subpixel Platform Accuracy With Pan–Tilt–Zoom Cameras in Uncertain Times,,,,pdf,https://github.com/ffi-no/Paper-ptz-subpix-accuracy,exists
+10.1109/TRO.2024.3508193,new only,PRIOR-SLAM: Enabling Visual SLAM for Loop Closure Under Large Viewpoint Variations,,,,ieee_pdf,https://github.com/wangyizhao/PRIOR-SLAM,exists
+10.1109/TRO.2024.3521856,"both, same repository",Continuous-Time Radar-Inertial and Lidar-Inertial Odometry Using a Gaussian Process Motion Prior,available,abstract,https://github.com/utiasASRL/steam_icp,abstract,https://github.com/utiasASRL/steam_icp,exists
+10.1109/TRO.2024.3521859,"both, same repository",State Estimation for Continuum Multirobot Systems on SE(3),available,pdf,https://github.com/SvenLilge/Continuum-MultiRobot-Estimation,ieee_pdf,https://github.com/SvenLilge/Continuum-MultiRobot-Estimation,exists
+10.1109/TRO.2024.3521862,new only,Generative Graphical Inverse Kinematics,,,,arxiv_pdf,https://github.com/utiasSTARS/generative-graphik,exists
+10.1109/TRO.2024.3521963,new only,Task-Driven Detection of Distribution Shifts With Statistical Guarantees for Robot Learning,,,,arxiv_pdf,https://github.com/irom-lab/Task_Relevant_OOD_Detection,exists
+10.1109/TRO.2024.3522148,"both, same repository",FALCON: Fast Autonomous Aerial Exploration Using Coverage Path Guidance,available,pdf,https://github.com/HKUST-Aerial-Robotics/FALCON,arxiv_metadata,https://github.com/HKUST-Aerial-Robotics/FALCON,exists
+10.1109/TRO.2025.3526078,new only,Toward Efficient MPPI Trajectory Generation With Unscented Guidance: U-MPPI Control Strategy,,,,arxiv_pdf,https://github.com/IhabMohamed/U-MPPI,exists
+10.1109/TRO.2025.3526102,new only,Autonomous Tail-Sitter Flights in Unknown Environments,,,,arxiv_metadata,https://github.com/hku-mars/EFOPT,exists
+10.1109/TRO.2025.3526295,new only,Riemannian Optimization for Active Mapping With Robot Teams,,,,arxiv_pdf,https://github.com/ExistentialRobotics/ROAM,exists
+10.1109/TRO.2025.3530348,"both, same repository",GCBF+: A Neural Graph Control Barrier Function Framework for Distributed Safe Multiagent Control,page_code,project_page,https://github.com/MIT-REALM/gcbfplus,website,https://github.com/MIT-REALM/gcbfplus,exists
+10.1109/TRO.2025.3532506,new only,iKalibr: Unified Targetless Spatiotemporal Calibration for Resilient Integrated Inertial Systems,,,,arxiv_fulltext_auto,https://github.com/Unsigned-Long/iKalibr,exists
+10.1109/TRO.2025.3532513,new only,Tactile Ergodic Coverage on Curved Surfaces,,,,arxiv_metadata_website,https://github.com/idiap/TactileErgodicExploration,exists
+10.1109/TRO.2025.3539171,new only,AirSLAM: An Efficient and Illumination-Robust Point-Line Visual SLAM System,,,,arxiv_metadata,https://github.com/sair-lab/AirSLAM,exists
+10.1109/TRO.2025.3539192,new only,Simulation-Aided Policy Tuning for Black-Box Robot Learning,,,,pdf,https://github.com/Data-Science-in-Mechanical-Engineering/hci-gibo,exists
+10.1109/TRO.2025.3539198,new only,ZISVFM: Zero-Shot Object Instance Segmentation in Indoor Robotic Environments With Vision Foundation Models,,,,arxiv_fulltext_auto,https://github.com/Yinmlmaoliang/zisvfm,exists
+10.1109/TRO.2025.3543296,new only,An Analytical Approach for Dealing With Explicit Physical Constraints in Excitation Optimization Problems of Dynamic Identification,,,,ieee_pdf,https://github.com/HuangShifengHUST/AnaAp.PhyConst.ExcitOptimi.DynIDen,exists
+10.1109/TRO.2025.3543302,new only,COLA: COarse-LAbel Multisource LiDAR Semantic Segmentation for Autonomous Driving,,,,ieee_pdf,https://github.com/JulesSanchez/CoarseLabel,exists
+10.1109/TRO.2025.3544113,new only,Robotic Haptic Exploration of Object Shape With Autonomous Symmetry Detection,,,,ieee_pdf,https://github.com/abonzini/GPUtil,exists
+10.1109/TRO.2025.3546784,new only,CMRNext: Camera to LiDAR Matching in the Wild for Localization and Extrinsic Calibration,,,,arxiv_metadata_website,https://github.com/robot-learning-freiburg/CMRNext,exists
+10.1109/TRO.2025.3547266,new only,UniphorM: A New Uniform Spherical Image Representation for Robotic Vision,,,,ieee_pdf,https://github.com/PerceptionRobotique/VisualGyroscope,exists
+10.1109/TRO.2025.3547272,new only,Hierarchical Diffusion Policy: Manipulation Trajectory Generation via Contact Guidance,,,,arxiv_fulltext_auto,https://github.com/dexin-wang/Hierarchical-Diffusion-Policy,exists
+10.1109/TRO.2025.3547296,new only,CAT-ORA: Collision-Aware Time-Optimal Formation Reshaping for Efficient Robot Coordination in 3-D Environments,,,,arxiv_fulltext_auto,https://github.com/ctu-mrs/catora,exists
+10.1109/TRO.2025.3548495,new only,Physics-Informed Neural Mapping and Motion Planning in Unknown Environments,,,,arxiv_fulltext_auto,https://github.com/Rtlyc/antfields-demo,exists
+10.1109/TRO.2025.3548523,"both, same repository",ESVO2: Direct Visual-Inertial Odometry With Stereo Event Cameras,available,pdf,https://github.com/NAIL-HNU/ESVO2,arxiv_pdf,https://github.com/NAIL-HNU/ESVO2,exists
+10.1109/TRO.2025.3548525,"old only: hit, no link found",Autonomous Flights Inside Narrow Tunnels,available,pdf,https://github.com/HKUST-Aerial-Robotics/FINT,,,
+10.1109/TRO.2025.3548528,new only,Inspection Planning Under Execution Uncertainty,,,,pdf,https://github.com/CRL-Technion/IRIS-UU,exists
+10.1109/TRO.2025.3548540,new only,Night-Voyager: Consistent and Efficient Nocturnal Vision-Aided State Estimation in Object Maps,,,,arxiv_pdf,https://github.com/IMRL/Night-Voyager,exists
+10.1109/TRO.2025.3548546,new only,CURE: Simulation-Augmented Autotuning in Robotics,,,,ieee_pdf,https://github.com/softsys4ai/cure,exists
+10.1109/TRO.2025.3551197,new only,A Compact 6D Suction Cup Model for Robotic Manipulation via Symmetry Reduction,,,,ieee_pdf,https://gitlab.tue.nl/robotics-lab-public/suction-cup-modeling,exists
+10.1109/TRO.2025.3551198,new only,RADIUM: Predicting and Repairing End-to-End Robot Failures Using Gradient-Accelerated Sampling,,,,arxiv_metadata_website,https://github.com/MIT-REALM/radium_tro_24,exists
+10.1109/TRO.2025.3552348,new only,Splat-Nav: Safe Real-Time Robot Navigation in Gaussian Splatting Maps,,,,arxiv_metadata,https://github.com/chengine/splatnav,exists
+10.1109/TRO.2025.3552350,new only,AVOCADO: Adaptive Optimal Collision Avoidance Driven by Opinion,,,,arxiv_pdf,https://github.com/dmartinezbaselga/AVOCADO,exists
+10.1109/TRO.2025.3554252,new only,NeuPAN: Direct Point Robot Navigation With End-to-End Model-Based Learning,,,,arxiv_metadata_website,https://github.com/hanruihua/NeuPAN,exists
+10.1109/TRO.2025.3554380,new only,Simultaneous Trajectory Optimization and Contact Selection for Contact-Rich Manipulation With High-Fidelity Geometry,,,,arxiv_fulltext_auto,https://github.com/zmccmzty/STOCS-3D,exists
+10.1109/TRO.2025.3554396,"old only: hit, no link found",AQUA-SLAM: Tightly Coupled Underwater Acoustic-Visual-Inertial SLAM With Sensor Calibration,promised,pdf,https://github.com/SenseRoboticsLab/AQUA-SLAM,,,
+10.1109/TRO.2025.3554400,new only,SLIM: Scalable and Lightweight LiDAR Mapping in Urban Environments,,,,arxiv_fulltext_auto,https://github.com/HKUST-Aerial-Robotics/SLIM,exists
+10.1109/TRO.2025.3554406,"both, same repository",Accelerated Reeds–Shepp and Underspecified Reeds–Shepp Algorithms for Mobile Robot Path Planning,available,pdf,https://github.com/IbrahimSquared/accelerated-RS-planner,ieee_pdf,https://github.com/IbrahimSquared/accelerated-RS-planner,exists
+10.1109/TRO.2025.3554437,"old only: hit, no link found",ProxDDP: Proximal Constrained Trajectory Optimization,available,github_search,https://github.com/Simple-Robotics/aligator,,,
+10.1109/TRO.2025.3562048,"both, same repository","ACSim: A Novel Acoustic Camera Simulator With Recursive Ray Tracing, Artifact Modeling, and Ground Truthing",promised,github_search,https://github.com/sollynoay/ACSim,ieee_pdf,https://github.com/sollynoay/ACSim,exists
+10.1109/TRO.2025.3562482,neither (old lists it without a link),Fast Iterative Region Inflation for Computing Large 2-D/3-D Convex Regions of Obstacle-Free Space,promised,,,,,
+10.1109/TRO.2025.3567476,new only,Large-Scale Multirobot Coverage Path Planning on Grids With Path Deconfliction,,,,arxiv_pdf_website,https://github.com/reso1/LS-MCPP,exists
+10.1109/TRO.2025.3567478,new only,R-FAC: Resilient Value Function Factorization for Multirobot Efficient Search With Individual Failure Probabilities,,,,ieee_pdf,https://github.com/kevinkang1125/r-fac,exists
+10.1109/TRO.2025.3567529,new only,Embedded Hierarchical MPC for Autonomous Navigation,,,,arxiv_pdf,https://github.com/dbenders1/hmpc,exists
+10.1109/TRO.2025.3567532,new only,CornerVINS: Accurate Localization and Layout Mapping for Structural Environments Leveraging Hierarchical Geometric Representations,,,,ieee_pdf,https://github.com/zydddd/CornerVINS,exists
+10.1109/TRO.2025.3567540,new only,Communication- and Computation-Efficient Distributed Submodular Optimization in Robot Mesh Networks,,,,arxiv_metadata,https://github.com/UM-iRaL/Resource-Aware-Coordination-AirSim,exists
+10.1109/TRO.2025.3573667,"old only: hit, no link found",Primitive-Swarm: An Ultra-Lightweight and Scalable Planner for Large-Scale Aerial Swarms,promised,pdf,https://github.com/ZJU-FAST-Lab/Primitive-Planner,,,
+10.1109/TRO.2025.3576969,new only,Simultaneous System Identification and Model Predictive Control With No Dynamic Regret,,,,arxiv_fulltext_auto,https://github.com/UM-iRaL/SSI-MPC,exists
+10.1109/TRO.2025.3576970,"both, same repository",TacFlex: Multimode Tactile Imprints Simulation for Visuotactile Sensors With Coating Patterns,available,website,https://github.com/Zhang-Chaofan/TacFlex,website,https://github.com/Zhang-Chaofan/TacFlex,exists
+10.1109/TRO.2025.3577015,new only,Real-Time Multilevel Terrain-Aware Path Planning for Ground Mobile Robots in Large-Scale Rough Terrains,,,,ieee_pdf,https://github.com/HITSZ-NRSL/terrain-aware-planning,exists
+10.1109/TRO.2025.3577020,new only,SG-Reg: Generalizable and Efficient Scene Graph Registration,,,,arxiv_metadata,http://github.com/HKUST-Aerial-Robotics/SG-Reg,exists
+10.1109/TRO.2025.3577028,"both, same repository",ERPoT: Effective and Reliable Pose Tracking for Mobile Robots Using Lightweight Polygon Maps,available,pdf,https://github.com/ghm0819/ERPoT,arxiv_metadata,https://github.com/ghm0819/ERPoT,exists
+10.1109/TRO.2025.3577030,"both, same repository",Seeing Through Uncertainty: Robot Pose Estimation Based on Imperfect Prior Kinematic Knowledge,available,pdf,https://github.com/DLR-RM/PK-ROKED,pdf,https://github.com/DLR-RM/PK-ROKED,exists
+10.1109/TRO.2025.3577037,new only,A Learning-Based Quadcopter Controller With Extreme Adaptation,,,,arxiv_fulltext_auto,https://github.com/muellerlab/xadapt_ctrl,exists
+10.1109/TRO.2025.3577054,"both, same repository",BotVIO: A Lightweight Transformer-Based Visual–Inertial Odometry for Robotics,available,github_search,https://github.com/wenhuiwei-ustc/BotVIO,ieee_pdf,https://github.com/wenhuiwei-ustc/BotVIO,exists
+10.1109/TRO.2025.3577437,new only,Tracking and Control of Multiple Objects During Nonprehensile Manipulation in Clutter,,,,ieee_pdf,https://github.com/ZisongXu/PBPF,exists
+10.1109/TRO.2025.3578227,new only,Occupancy-SLAM: An Efficient and Robust Algorithm for Simultaneously Optimizing Robot Poses and Occupancy Map,,,,arxiv_pdf,https://github.com/WANGYINGYU/Occupancy-SLAM,exists
+10.1109/TRO.2025.3578228,"both, same repository",SDPRLayers: Certifiable Backpropagation Through Polynomial Optimization Problems in Robotics,available,pdf,https://github.com/utiasASRL/sdprlayer,arxiv_pdf,https://github.com/utiasASRL/sdprlayer,exists
+10.1109/TRO.2025.3578234,new only,SCOPE: Stochastic Cartographic Occupancy Prediction Engine for Uncertainty-Aware Dynamic Navigation,,,,arxiv_pdf,https://github.com/TempleRAIL/scope,exists
+10.1109/TRO.2025.3582809,"both, same repository","GS-LIVO: Real-Time LiDAR, Inertial, and Visual Multisensor Fused Odometry With Gaussian Mapping",promised,github_search,https://github.com/HKUST-Aerial-Robotics/GS-LIVO,ieee_pdf,https://github.com/HKUST-Aerial-Robotics/GS-LIVO,exists
+10.1109/TRO.2025.3582812,"both, same repository",Leveraging Probabilistic Meshes for Robust LiDAR Mapping,available,pdf,https://github.com/grvcPerception/prob_mesh_mapping,pdf,https://github.com/grvcPerception/prob_mesh_mapping,exists
+10.1109/TRO.2025.3582816,new only,To Lead or to Follow? Adaptive Robot Task Planning in Human–Robot Collaboration,,,,pdf,https://github.com/aslali/lead-follow-cobot-simulation,exists
+10.1109/TRO.2025.3582817,neither (old lists it without a link),Help Me Through: Imitation Learning Based Active View Planning to Avoid SLAM Tracking Failures,available,,,,,
+10.1109/TRO.2025.3582829,new only,Learning Multimodal Latent Dynamics for Human–Robot Interaction,,,,ieee_pdf,https://github.com/souljaboy764/mild-hri,exists
+10.1109/TRO.2025.3582832,"both, same repository",A Closed-Chain Approach to Generating Affordance Joint Trajectories for Robotic Manipulators,available,pdf,https://github.com/UTNuclearRoboticsPublic/closed-chain-affordance,ieee_pdf,https://github.com/UTNuclearRoboticsPublic/closed-chain-affordance,exists
+10.1109/TRO.2025.3582836,new only,Physics-Informed Multiagent Reinforcement Learning for Distributed Multirobot Problems,,,,pdf,https://github.com/EduardoSebastianRodriguez/phMARL,exists
+10.1109/TRO.2025.3584557,new only,"Can Not Touch This: Real-Time, Safe Motion Planning and Control for Manipulators Under Uncertainty",,,,ieee_pdf,https://github.com/roahmlab/armour,exists
+10.1109/TRO.2025.3584559,new only,Let us Make a Splan: Risk-Aware Trajectory Optimization in a Normalized Gaussian Splat,,,,arxiv_metadata_website,https://github.com/roahmlab/splanning,exists
+10.1109/TRO.2025.3585385,new only,"BEVPlace++: Fast, Robust, and Lightweight LiDAR Global Localization for Autonomous Ground Vehicles",,,,ieee_pdf,https://github.com/zjuluolun/BEVPlace2,exists
+10.1109/TRO.2025.3587998,new only,Perceptive Mixed-Integer Footstep Control for Underactuated Bipedal Walking on Rough Terrain,,,,arxiv_pdf,https://github.com/DAIRLab/dairlib,exists
+10.1109/TRO.2025.3588442,"both, same repository",CURL-SLAM: Continuous and Compact LiDAR Mapping,promised,pdf,https://github.com/SenseRoboticsLab/CURL-SLAM,arxiv_pdf_website,https://github.com/SenseRoboticsLab/CURL-SLAM,exists
+10.1109/TRO.2025.3588448,new only,Learning Thin Deformable Object Manipulation With a Multisensory Integrated Soft Hand,,,,ieee_pdf_website,https://github.com/RobotLL/LTDOM,exists
+10.1109/TRO.2025.3588454,new only,End-to-End 2D-3D Registration Between Image and LiDAR Point Cloud for Vehicle Localization,,,,arxiv_fulltext_auto,https://github.com/IRMVLab/I2PNet,exists
+10.1109/TRO.2025.3593081,"both, same repository",A Propagation Perspective on Recursive Forward Dynamics for Systems With Kinematic Loops,available,pdf,https://github.com/ROAM-Lab-ND/generalized_rbda,arxiv_pdf,https://github.com/ROAM-Lab-ND/generalized_rbda,exists
+10.1109/TRO.2025.3593087,new only,"Vision-Based Proximity and Tactile Sensing for Robot Arms: Design, Perception, and Control",,,,ieee_pdf,https://github.com/Ho-lab-jaist/protac,exists
+10.1109/TRO.2025.3595674,new only,Structure-Exploiting Sequential Quadratic Programming for Model-Predictive Control,,,,pdf,https://github.com/machines-in-motion/mim_solvers,exists
+10.1109/TRO.2025.3595702,new only,ROEVO: Robust Organized Edge Feature-Based Visual Odometry Using RGB-D Cameras,,,,arxiv_fulltext_auto,https://github.com/liumingrui814/ROEVO,exists
+10.1109/TRO.2025.3598139,new only,Simultaneous Task Allocation and Planning for Multirobots Under Hierarchical Temporal Logic Specifications,,,,ieee_pdf,https://github.com/XushengLuo92/Hierarchical-LTL-STAP,exists
+10.1109/TRO.2025.3600135,new only,RGBlimp-Q: Robotic Gliding Blimp With Moving Mass Control Based on a Bird-Inspired Continuum Arm,,,,arxiv_pdf_website,https://github.com/RGBlimp/RGBlimp-Q,exists
+10.1109/TRO.2025.3600157,new only,Robust and Agile Quadrotor Flight via Adaptive Unwinding-Free Quaternion Sliding-Mode Control,,,,arxiv_fulltext_auto,https://github.com/AVL-TMU/CrazyAQSMC,exists
+10.1109/TRO.2025.3600159,new only,Deadlock-Aware Control for Multirobot Coordination With Multiple Safety Constraints,,,,ieee_pdf,https://github.com/Parker-Zhang/Shaping-CLF-MCBF,exists
+10.1109/TRO.2025.3600162,new only,Toward Physician-Level Performance in Robot-Assisted Ankle Rehabilitation via Imitation Learning With Empirical and Temporal Adaptation,,,,ieee_pdf,https://github.com/rhw-Grant/2-Level-KMP-Project,exists
+10.1109/TRO.2025.3600164,new only,Toward Predicting Collective Performance in Multirobot Teams,,,,ieee_pdf,https://github.com/TempleRAIL/mrs_performance_prediction,exists
+10.1109/TRO.2025.3603551,new only,HDVIO2.0: Wind and Disturbance Estimation With Hybrid Dynamics VIO,,,,ieee_pdf,https://github.com/uzh-rpg/hdvio2.0,exists
+10.1109/TRO.2025.3613472,new only,AUTO-IceNav: A Local Navigation Strategy for Autonomous Surface Ships in Broken Ice Fields,,,,arxiv_fulltext_auto,https://github.com/rdesc/AUTO-IceNav,exists
+10.1109/TRO.2025.3613536,new only,VINGS-Mono: Visual-Inertial Gaussian Splatting Monocular SLAM in Large Scenes,,,,arxiv_pdf_website,https://github.com/Fudan-MAGIC-Lab/VINGS-Mono,exists
+10.1109/TRO.2025.3613550,new only,Traffic-Rule-Compliant Trajectory Repair via Satisfiability Modulo Theories and Reachability Analysis,,,,arxiv_pdf_website,https://github.com/CommonRoad/repair-to-drive,exists
+10.1109/TRO.2025.3619042,new only,HiMo: High-Speed Objects Motion Compensation in Point Clouds,,,,arxiv_metadata_website,https://github.com/KTH-RPL/HiMo,exists
+10.1109/TRO.2025.3619047,new only,LPAC: Learnable Perception-Action-Communication Loops With Applications to Coverage Control,,,,arxiv_pdf,https://github.com/KumarRobotics/CoverageControl,exists
+10.1109/TRO.2025.3619058,new only,Continual Learning of Regions for Efficient Robot Localization on Large Maps,,,,ieee_pdf,https://github.com/MI-BioLab/continual-learning-regions,exists
+10.1109/TRO.2025.3619067,new only,Nonsubmodular Visual Attention for Robot Navigation,,,,ieee_pdf,https://github.com/SiamiLab/NonsubmodularVisualAttention,exists
+10.1109/TRO.2025.3621418,"old only: hit, no link found",Irrotational Contact Fields,available,github_search,https://github.com/RobotLocomotion/drake,,,
+10.1109/TRO.2025.3626601,neither (old lists it without a link),A Static Modeling and Evaluation Framework for Soft Continuum Robots With Reinforced Chambers,available,,,,,
+10.1109/TRO.2025.3626607,"old only: hit, no link found",$\sqrt{\mathbf {VINS}}$: Robust and Ultrafast Square-Root Filter-Based 3D Motion Tracking,available,pdf,https://github.com/rpng/sqrtVINS,,,
+10.1109/TRO.2025.3626619,new only,Whole-Body Integrated Motion Planning for Aerial Manipulators,,,,pdf,https://github.com/SYSU-HILAB/am-planner,exists
+10.1109/TRO.2025.3626651,new only,Heterogeneous Multirobot Task Allocation for Long-Endurance Missions in Dynamic Scenarios,,,,ieee_pdf,https://github.com/multirobot-use/mrta_execution_architecture,exists
+10.1109/TRO.2025.3629786,"both, same repository","SlideSLAM: Sparse, Lightweight, Decentralized Metric-Semantic SLAM for Multirobot Navigation",available,github_search,https://github.com/KumarRobotics/SLIDE_SLAM,ieee_pdf,https://github.com/KumarRobotics/SLIDE_SLAM,exists
+10.1109/TRO.2025.3629813,new only,Nonlinear Modeling of the Finite Helical Deformation of 3D-Printed PneuNets,,,,ieee_pdf,https://github.com/Wang-s-Lab/PneuNet,exists
+10.1109/TRO.2025.3629819,new only,Improving Robustness to Out-of-Distribution States in Imitation Learning via Deep Koopman-Boosted Diffusion Policy,,,,arxiv_fulltext_auto,https://github.com/dianyeHuang/D3P,exists

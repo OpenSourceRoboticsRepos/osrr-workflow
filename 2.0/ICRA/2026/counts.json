@@ -1,0 +1,22 @@
+{
+ "papers": 1875,
+ "hits": 644,
+ "hit_by": {
+  "q1+abstract": 290,
+  "q1": 272,
+  "abstract": 68,
+  "page": 14
+ },
+ "with_repository": 496,
+ "by_source": {
+  "website": 217,
+  "abstract": 195,
+  "none": 148,
+  "arxiv_pdf": 42,
+  "arxiv_pdf_website": 21,
+  "arxiv_metadata_website": 12,
+  "arxiv_metadata": 9
+ },
+ "repository_exists": 475,
+ "wanted_pdfs": 58
+}

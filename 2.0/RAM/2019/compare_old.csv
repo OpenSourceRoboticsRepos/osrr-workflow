@@ -1,0 +1,6 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/MRA.2018.2877776,new only,KUKA Sunrise Toolbox: Interfacing Collaborative Robots With MATLAB,,,,arxiv_pdf,https://github.com/Modi1987/KST-Kuka-Sunrise-Toolbox,exists
+10.1109/MRA.2018.2884744,new only,A 3D-Printable Docking System for Aerial Robots: Controlling Aerial Robotic Manipulators in Outdoor Industrial Applications,,,,pdf,https://github.com/Bardo91/hecatonquiros,exists
+10.1109/MRA.2019.2896360,new only,The Compliant Joint Toolbox for MATLAB: An Introduction With Examples,,,,ieee_pdf,https://github.com/geez0x1/CompliantJointToolbox,exists
+10.1109/MRA.2019.2916286,new only,ROSLab: Sharing ROS Code Interactively With Docker and JupyterLab,,,,ieee_pdf,https://github.com/RobInLabUJI/ROSLab,exists
+10.1109/MRA.2019.2923452,old only: not a keyword hit,Time-Constrained Exploration Using Toposemantic Spatial Models: A Reproducible Approach to Measurable Robotics,available,github_search,https://github.com/jsusarincon/Oriented_Topological_Maps_Framework,,,

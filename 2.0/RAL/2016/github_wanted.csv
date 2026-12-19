@@ -1,0 +1,13 @@
+doi,venue,year,code_status,title,authors
+10.1109/LRA.2016.2524981,RAL,2016,no_link,Design Principles of a High-Speed Omni-Scannable Gaze Controller,K. Kobayashi-Kirschvink; H. Oku
+10.1109/LRA.2016.2526072,RAL,2016,no_link,Efficient Computation of Inverse Dynamics and Feedback Linearization for VSA-Based Robots,G. Buondonno; A. De Luca
+10.1109/LRA.2016.2527830,RAL,2016,no_link,"MBSlib–An Efficient Multibody Systems Library for Kinematics and Dynamics Simulation, Optimization and Sensitivity Analysis",J. Wojtusch; J. Kunz; O. v. Stryk
+10.1109/LRA.2016.2529686,RAL,2016,no_link,Action Recognition Based on Efficient Deep Feature Learning in the Spatio-Temporal Domain,F. Husain; B. Dellen; C. Torras
+10.1109/LRA.2015.2506119,RAL,2016,no_link,Introducing Geometric Constraint Expressions Into Robot Constrained Motion Specification and Control,G. Borghesan; E. Scioni; A. Kheddar; H. Bruyninckx
+10.1109/LRA.2016.2523555,RAL,2016,no_link,From Feature Detection in Truncated Signed Distance Fields to Sparse Stable Scene Graphs,D. R. Canelhas; T. Stoyanov; A. J. Lilienthal
+10.1109/LRA.2016.2532928,RAL,2016,no_link,A Filter Formulation for Computing Real Time Optical Flow,J. D. Adarve; R. Mahony
+10.1109/LRA.2015.2506901,RAL,2016,no_link,Viewpoint Evaluation for Online 3-D Active Object Classification,T. Patten; M. Zillich; R. Fitch; M. Vincze; S. Sukkarieh
+10.1109/LRA.2015.2502921,RAL,2016,no_link,An Enhanced Unified Camera Model,B. Khomutenko; G. Garcia; P. Martinet
+10.1109/LRA.2016.2514420,RAL,2016,no_link,Tactile Manipulation With a TacThumb Integrated on the Open-Hand M2 Gripper,B. Ward-Cherrier; L. Cramphorn; N. F. Lepora
+10.1109/LRA.2016.2519149,RAL,2016,no_link,On the Problem of Moving Objects With Autonomous Robots: A Unifying High-Level Planning Approach,H. Marino; M. Ferrati; A. Settimi; C. Rosales; M. Gabiccini
+10.1109/LRA.2016.2525002,RAL,2016,no_link,Multitype Activity Recognition in Robot-Centric Scenarios,I. Gori; J. K. Aggarwal; L. Matthies; M. S. Ryoo

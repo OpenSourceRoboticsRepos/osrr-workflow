@@ -1,0 +1,64 @@
+doi,venue,year,code_status,title,authors
+10.1109/ICRA40945.2020.9197205,ICRA,2020,no_link,Keypoint Description by Descriptor Fusion Using Autoencoders,Z. Dai; X. Huang; W. Chen; C. Chen; L. He; S. Wen; H. Zhang
+10.1109/ICRA40945.2020.9196943,ICRA,2020,no_link,Keyfilter-Aware Real-Time UAV Object Tracking,Y. Li; C. Fu; Z. Huang; Y. Zhang; J. Pan
+10.1109/ICRA40945.2020.9196576,ICRA,2020,no_link,Aerial Regrasping: Pivoting with Transformable Multilink Aerial Robot,F. Shi; M. Zhao; M. Murooka; K. Okada; M. Inaba
+10.1109/ICRA40945.2020.9197320,ICRA,2020,no_link,Beyond Top-Grasps Through Scene Completion,J. Lundell; F. Verdoja; V. Kyrki
+10.1109/ICRA40945.2020.9197319,ICRA,2020,no_link,FisheyeDistanceNet: Self-Supervised Scale-Aware Distance Estimation using Monocular Fisheye Camera for Autonomous Driving,V. R. Kumar; S. A. Hiremath; M. Bach; S. Milz; C. Witt; C. Pinard; S. Yogamani; P. Mäder
+10.1109/ICRA40945.2020.9197213,ICRA,2020,no_link,Underwater Image Super-Resolution using Deep Residual Multipliers,M. J. Islam; S. Sakib Enan; P. Luo; J. Sattar
+10.1109/ICRA40945.2020.9197156,ICRA,2020,no_link,Test Your SLAM! The SubT-Tunnel dataset and metric for mapping,J. G. Rogers; J. M. Gregory; J. Fink; E. Stump
+10.1109/ICRA40945.2020.9197547,ICRA,2020,no_link,Natural Scene Facial Expression Recognition with Dimension Reduction Network,S. Hu; Y. Hu; J. Li; X. Long; M. Chen; Q. Gu
+10.1109/ICRA40945.2020.9197155,ICRA,2020,no_link,A 3D-Deep-Learning-based Augmented Reality Calibration Method for Robotic Environments using Depth Sensor Data,L. Kästner; V. C. Frasineanu; J. Lambrecht
+10.1109/ICRA40945.2020.9197564,ICRA,2020,no_link,Privacy-Aware UAV Flights through Self-Configuring Motion Planning,Y. Luo; Y. Yu; Z. Jin; Y. Li; Z. Ding; Y. Zhou; Y. Liu
+10.1109/ICRA40945.2020.9196612,ICRA,2020,no_link,RoadTrack: Realtime Tracking of Road Agents in Dense and Heterogeneous Environments,R. Chandra; U. Bhattacharya; T. Randhavane; A. Bera; D. Manocha
+10.1109/ICRA40945.2020.9197144,ICRA,2020,no_link,The OmniScape Dataset,A. R. Sekkat; Y. Dupuis; P. Vasseur; P. Honeine
+10.1109/ICRA40945.2020.9197324,ICRA,2020,no_link,Motion2Vec: Semi-Supervised Representation Learning from Surgical Videos,A. K. Tanwani; P. Sermanet; A. Yan; R. Anand; M. Phielipp; K. Goldberg
+10.1109/ICRA40945.2020.9197385,ICRA,2020,no_link,A*3D Dataset: Towards Autonomous Driving in Challenging Environments,Q. -H. Pham; P. Sevestre; R. S. Pahwa; H. Zhan; C. H. Pang; Y. Chen; A. Mustafa; V. Chandrasekhar; J. Lin
+10.1109/ICRA40945.2020.9196530,ICRA,2020,no_link,BiCF: Learning Bidirectional Incongruity-Aware Correlation Filter for Efficient UAV Object Tracking,F. Lin; C. Fu; Y. He; F. Guo; Q. Tang
+10.1109/ICRA40945.2020.9197508,ICRA,2020,no_link,Grasp for Stacking via Deep Reinforcement Learning,J. Zhang; W. Zhang; R. Song; L. Ma; Y. Li
+10.1109/ICRA40945.2020.9197465,ICRA,2020,no_link,DeepRacer: Autonomous Racing Platform for Experimentation with Sim2Real Reinforcement Learning,B. Balaji; S. Mallya; S. Genc; S. Gupta; L. Dirac; V. Khare; G. Roy; T. Sun; Y. Tao; B. Townsend; E. Calleja; S. Muralidhara; D. Karuppasamy
+10.1109/ICRA40945.2020.9197437,ICRA,2020,no_link,Heart Rate Sensing with a Robot Mounted mmWave Radar,P. Zhao; C. X. Lu; B. Wang; C. Chen; L. Xie; M. Wang; N. Trigoni; A. Markham
+10.1109/ICRA40945.2020.9196747,ICRA,2020,no_link,Prediction of Gait Cycle Percentage Using Instrumented Shoes with Artificial Neural Networks,A. Prado; X. Cao; X. Ding; S. K. Agrawal
+10.1109/ICRA40945.2020.9197348,ICRA,2020,no_link,Learning Face Recognition Unsupervisedly by Disentanglement and Self-Augmentation,Y. -L. Lee; M. -Y. Tseng; Y. -C. Luo; D. -R. Yu; W. -C. Chiu
+10.1109/ICRA40945.2020.9197440,ICRA,2020,no_link,"Loam livox: A fast, robust, high-precision LiDAR odometry and mapping package for LiDARs of small FoV",J. Lin; F. Zhang
+10.1109/ICRA40945.2020.9197292,ICRA,2020,no_link,Line Coverage with Multiple Robots,S. Agarwal; S. Akella
+10.1109/ICRA40945.2020.9197302,ICRA,2020,no_link,Efficient Uncertainty-aware Decision-making for Automated Driving Using Guided Branching,L. Zhang; W. Ding; J. Chen; S. Shen
+10.1109/ICRA40945.2020.9196740,ICRA,2020,no_link,PointNet++ Grasping: Learning An End-to-end Spatial Grasp Generation Algorithm from Sparse Point Clouds,P. Ni; W. Zhang; X. Zhu; Q. Cao
+10.1109/ICRA40945.2020.9196967,ICRA,2020,no_link,Highly Robust Visual Place Recognition Through Spatial Matching of CNN Features,L. G. Camara; C. Gäbert; L. Přeučil
+10.1109/ICRA40945.2020.9197097,ICRA,2020,no_link,"Act, Perceive, and Plan in Belief Space for Robot Localization",M. Colledanchise; D. Malafronte; L. Natale
+10.1109/ICRA40945.2020.9197550,ICRA,2020,no_link,Real-Time Robot Reach-To-Grasp Movements Control Via EOG and EMG Signals Decoding,B. Specht; Z. Tayeb; E. Dean; R. Soroushmojdehi; G. Cheng
+10.1109/ICRA40945.2020.9196802,ICRA,2020,no_link,R3T: Rapidly-exploring Random Reachable Set Tree for Optimal Kinodynamic Planning of Nonlinear Hybrid Systems,A. Wu; S. Sadraddini; R. Tedrake
+10.1109/ICRA40945.2020.9196828,ICRA,2020,no_link,DeepSemanticHPPC: Hypothesis-based Planning over Uncertain Semantic Point Clouds,Y. Han; H. Lin; J. Banfi; K. Bala; M. Campbell
+10.1109/ICRA40945.2020.9196942,ICRA,2020,no_link,Preliminary Study of an Aerial Manipulator with Elastic Suspension,A. Yiğit; G. Grappe; L. Cuvillon; S. Durand; J. Gangloff
+10.1109/ICRA40945.2020.9197044,ICRA,2020,no_link,Unsupervised Learning Methods for Visual Place Recognition in Discretely and Continuously Changing Environments,S. Schubert; P. Neubert; P. Protzel
+10.1109/ICRA40945.2020.9196524,ICRA,2020,no_link,OpenVINS: A Research Platform for Visual-Inertial Estimation,P. Geneva; K. Eckenhoff; W. Lee; Y. Yang; G. Huang
+10.1109/ICRA40945.2020.9196868,ICRA,2020,no_link,Cross-context Visual Imitation Learning from Demonstrations,S. Yang; W. Zhang; W. Lu; H. Wang; Y. Li
+10.1109/ICRA40945.2020.9197045,ICRA,2020,no_link,MAMS-A: Multi-Agent Multi-Scale A*,J. Lim; P. Tsiotras
+10.1109/ICRA40945.2020.9196681,ICRA,2020,no_link,Online Replanning in Belief Space for Partially Observable Task and Motion Problems,C. R. Garrett; C. Paxton; T. Lozano-Pérez; L. P. Kaelbling; D. Fox
+10.1109/ICRA40945.2020.9197029,ICRA,2020,no_link,Intermittent GPS-aided VIO: Online Initialization and Calibration,W. Lee; K. Eckenhoff; P. Geneva; G. Huang
+10.1109/ICRA40945.2020.9197355,ICRA,2020,no_link,"Joint Inference of States, Robot Knowledge, and Human (False-)Beliefs",T. Yuan; H. Liu; L. Fan; Z. Zheng; T. Gao; Y. Zhu; S. -C. Zhu
+10.1109/ICRA40945.2020.9197165,ICRA,2020,no_link,Slip-Based Nonlinear Recursive Backstepping Path Following Controller for Autonomous Ground Vehicles,M. Xin; K. Zhang; D. Lackner; M. A. Minor
+10.1109/ICRA40945.2020.9197573,ICRA,2020,no_link,An Open-Source Framework for Rapid Development of Interactive Soft-Body Simulations for Real-Time Training,A. Munawar; N. Srishankar; G. S. Fischer
+10.1109/ICRA40945.2020.9197371,ICRA,2020,no_link,SL1M: Sparse L1-norm Minimization for contact planning on uneven terrain,S. Tonneau; D. Song; P. Fernbach; N. Mansard; M. Taïx; A. Del Prete
+10.1109/ICRA40945.2020.9196621,ICRA,2020,no_link,Automatic tool for Gazebo world construction: from a grayscale image to a 3D solid model,B. Abbyasov; R. Lavrenov; A. Zakiev; K. Yakovlev; M. Svinin; E. Magid
+10.1109/ICRA40945.2020.9196914,ICRA,2020,no_link,A ROS Gazebo plugin to simulate ARVA sensors,J. Cacace; N. Mimmo; L. Marconi
+10.1109/ICRA40945.2020.9197384,ICRA,2020,no_link,Is That a Chair? Imagining Affordances Using Simulations of an Articulated Human Body,H. Wu; D. Misra; G. S. Chirikjian
+10.1109/ICRA40945.2020.9196913,ICRA,2020,no_link,Practical Persistence Reasoning in Visual SLAM,Z. Hashemifar; K. Dantu
+10.1109/ICRA40945.2020.9197038,ICRA,2020,no_link,"A Dynamical System Approach for Adaptive Grasping, Navigation and Co-Manipulation with Humanoid Robots",N. Figueroa; S. Faraji; M. Koptev; A. Billard
+10.1109/ICRA40945.2020.9196564,ICRA,2020,no_link,Motion Planning with Competency-Aware Transition Models for Underactuated Adaptive Hands,A. Sintov; A. Kimmel; K. E. Bekris; A. Boularias
+10.1109/ICRA40945.2020.9196511,ICRA,2020,no_link,Long-Horizon Prediction and Uncertainty Propagation with Residual Point Contact Learners,N. Fazeli; A. Ajay; A. Rodriguez
+10.1109/ICRA40945.2020.9197110,ICRA,2020,no_link,Development of a Robotic System for Automated Decaking of 3D-Printed Parts,H. Nguyen; N. Adrian; J. L. Xin Yan; J. M. Salfity; W. Allen; Q. -C. Pham
+10.1109/ICRA40945.2020.9197427,ICRA,2020,no_link,Determining and Improving the Localization Accuracy of AprilTag Detection,J. Kallwies; B. Forkel; H. -J. Wuensche
+10.1109/ICRA40945.2020.9197328,ICRA,2020,no_link,ACNN: a Full Resolution DCNN for Medical Image Segmentation,X. -Y. Zhou; J. -Q. Zheng; P. Li; G. -Z. Yang
+10.1109/ICRA40945.2020.9196874,ICRA,2020,no_link,Hyperproperties for Robotics: Planning via HyperLTL,Y. Wang; S. Nalluri; M. Pajic
+10.1109/ICRA40945.2020.9196928,ICRA,2020,no_link,T: A Heuristic Search Based Path Planning Algorithm for Temporal Logic Specifications,D. Khalidi; D. Gujarathi; I. Saha
+10.1109/ICRA40945.2020.9196845,ICRA,2020,no_link,AU-AIR: A Multi-modal Unmanned Aerial Vehicle Dataset for Low Altitude Traffic Surveillance,I. Bozcan; E. Kayacan
+10.1109/ICRA40945.2020.9196592,ICRA,2020,no_link,An Efficient and Continuous Approach to Information-Theoretic Exploration,T. Henderson; V. Sze; S. Karaman
+10.1109/ICRA40945.2020.9196680,ICRA,2020,no_link,A Feature-Based Underwater Path Planning Approach using Multiple Perspective Prior Maps,D. Cagara; M. Dunbabin; P. Rigby
+10.1109/ICRA40945.2020.9196755,ICRA,2020,no_link,Least-squares Optimal Relative Planar Motion for Vehicle-mounted Cameras,L. Hajder; D. Barath
+10.1109/ICRA40945.2020.9197567,ICRA,2020,no_link,LINS: A Lidar-Inertial State Estimator for Robust and Efficient Navigation,C. Qin; H. Ye; C. E. Pranata; J. Han; S. Zhang; M. Liu
+10.1109/ICRA40945.2020.9197514,ICRA,2020,no_link,Multispectral Domain Invariant Image for Retrieval-based Place Recognition,D. Han; Y. Hwang; N. Kim; Y. Choi
+10.1109/ICRA40945.2020.9197482,ICRA,2020,no_link,Generation of Object Candidates Through Simply Looking Around,D. Patar; H. I. Bozma
+10.1109/ICRA40945.2020.9197474,ICRA,2020,no_link,Predicting Obstacle Footprints from 2D Occupancy Maps by Learning from Physical Interactions,M. Kollmitz; D. Büscher; W. Burgard
+10.1109/ICRA40945.2020.9196833,ICRA,2020,no_link,Learn and Link: Learning Critical Regions for Efficient Planning,D. Molina; K. Kumar; S. Srivastava
+10.1109/ICRA40945.2020.9197053,ICRA,2020,no_link,DeepCrashTest: Turning Dashcam Videos into Virtual Crash Tests for Automated Driving Systems,S. K. Bashetty; H. Ben Amor; G. Fainekos
+10.1109/ICRA40945.2020.9197052,ICRA,2020,no_link,Evaluating Adaptation Performance of Hierarchical Deep Reinforcement Learning,N. Van Stolen; S. Hyun Kim; H. T. Tran; G. Chowdhary

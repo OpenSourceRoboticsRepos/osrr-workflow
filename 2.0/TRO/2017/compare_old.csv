@@ -1,0 +1,6 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/TRO.2016.2623335,new only,SVO: Semidirect Visual Odometry for Monocular and Multicamera Systems,,,,ieee_pdf,https://github.com/uzh-rpg/rpg_svo,exists
+10.1109/TRO.2016.2623338,new only,ZMP Support Areas for Multicontact Mobility Under Frictional Constraints,,,,pdf,https://github.com/stephane-caron/tro-2016,exists
+10.1109/TRO.2016.2623344,new only,Two-Stage Focused Inference for Resource-Constrained Minimal Collision Navigation,,,,ieee_pdf,https://github.com/BeipengMu/focused_slam,exists
+10.1109/TRO.2017.2705103,"both, same repository","ORB-SLAM2: An Open-Source SLAM System for Monocular, Stereo, and RGB-D Cameras",available,pdf,https://github.com/raulmur/ORB_SLAM2,arxiv_pdf,https://github.com/raulmur/ORB_SLAM2,exists
+10.1109/TRO.2017.2715342,new only,An Online Scalable Approach to Unified Multirobot Cooperative Localization and Object Tracking,,,,ieee_pdf,https://github.com/guilhermelawless/pfuclt_omni_dataset,exists

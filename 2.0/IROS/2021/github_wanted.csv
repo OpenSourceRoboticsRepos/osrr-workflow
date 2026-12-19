@@ -1,0 +1,57 @@
+doi,venue,year,code_status,title,authors
+10.1109/IROS51168.2021.9636747,IROS,2021,no_link,Learning to Drop Points for LiDAR Scan Synthesis,K. Nakashima; R. Kurazume
+10.1109/IROS51168.2021.9635905,IROS,2021,no_link,Lvio-Fusion: A Self-adaptive Multi-sensor Fusion SLAM Framework Using Actor-critic Method,Y. Jia; H. Luo; F. Zhao; G. Jiang; Y. Li; J. Yan; Z. Jiang; Z. Wang
+10.1109/IROS51168.2021.9636671,IROS,2021,no_link,Pain Expression-based Visual Feedback Method for Care Training Assistant Robot with Musculoskeletal Symptoms,M. Lee; D. T. Tran; J. -H. Lee
+10.1109/IROS51168.2021.9636039,IROS,2021,no_link,Connecting Deep-Reinforcement-Learning-based Obstacle Avoidance with Conventional Global Planners using Waypoint Generators,L. Kästner; X. Zhao; T. Buiyan; J. Li; Z. Shen; J. Lambrecht; C. Marx
+10.1109/IROS51168.2021.9635917,IROS,2021,no_link,Delay Aware Universal Notice Network: Real world multi-robot transfer learning,S. Beaussant; S. Lengagne; B. Thuilot; O. Stasse
+10.1109/IROS51168.2021.9636795,IROS,2021,no_link,Exploring Imitation Learning for Autonomous Driving with Feedback Synthesizer and Differentiable Rasterization,J. Zhou; R. Wang; X. Liu; Y. Jiang; S. Jiang; J. Tao; J. Miao; S. Song
+10.1109/IROS51168.2021.9636444,IROS,2021,no_link,Learning Environment Constraints in Collaborative Robotics: A Decentralized Leader-Follower Approach,M. Bujarbaruah; Y. R. Stürz; C. Holda; K. H. Johansson; F. Borrelli
+10.1109/IROS51168.2021.9636410,IROS,2021,no_link,Real-Time Hamilton-Jacobi Reachability Analysis of Autonomous System With An FPGA,M. Bui; M. Lu; R. Hojabr; M. Chen; A. Shriraman
+10.1109/IROS51168.2021.9635851,IROS,2021,no_link,"A Low-Cost Modular System of Customizable, Versatile, and Flexible Tactile Sensor Arrays",N. Fiedler; P. Ruppel; Y. Jonetzko; N. Hendrich; J. Zhang
+10.1109/IROS51168.2021.9636493,IROS,2021,no_link,Self-Contained Kinematic Calibration of a Novel Whole-Body Artificial Skin for Human-Robot Collaboration,K. Watanabe; M. Strong; M. West; C. Escobedo; A. Aramburu; K. C. Kodur; A. Roncone
+10.1109/IROS51168.2021.9636629,IROS,2021,no_link,Mechanical Search on Shelves using Lateral Access X-RAY,H. Huang; M. Dominguez-Kuhne; V. Satish; M. Danielczuk; K. Sanders; J. Ichnowski; A. Lee; A. Angelova; V. Vanhoucke; K. Goldberg
+10.1109/IROS51168.2021.9635930,IROS,2021,no_link,Plane Segmentation Using Depth-Dependent Flood Fill,A. Roychoudhury; M. Missura; M. Bennewitz
+10.1109/IROS51168.2021.9636532,IROS,2021,no_link,Robust Pose Estimation Based on Normalized Information Distance,Z. Chen; C. Heckman
+10.1109/IROS51168.2021.9636020,IROS,2021,no_link,Self-Supervised Online Reward Shaping in Sparse-Reward Environments,F. Memarian; W. Goo; R. Lioutikov; S. Niekum; U. Topcu
+10.1109/IROS51168.2021.9635886,IROS,2021,no_link,Robust and Long-term Monocular Teach and Repeat Navigation using a Single-experience Map,L. Sun; M. Taher; C. Wild; C. Zhao; Y. Zhang; F. Majer; Z. Yan; T. Krajník; T. Prescott; T. Duckett
+10.1109/IROS51168.2021.9635874,IROS,2021,no_link,A Control and Drive System for Pneumatic Soft Robots: PneuSoRD,T. R. Young; M. S. Xavier; Y. K. Yong; A. J. Fleming
+10.1109/IROS51168.2021.9636787,IROS,2021,no_link,Consistent SLAM using Local Optimization with Virtual Prior Topologies,G. Castro; F. Pessacg; P. De Cristóforis
+10.1109/IROS51168.2021.9636040,IROS,2021,no_link,Efficient Multimodal Belief Propagation for Robust SLAM Using Clustering Based Reparameterization,S. Choi; T. -W. Kim
+10.1109/IROS51168.2021.9636694,IROS,2021,no_link,LiDAR Degradation Quantification for Autonomous Driving in Rain,C. Zhang; Z. Huang; M. H. Ang; D. Rus
+10.1109/IROS51168.2021.9636012,IROS,2021,no_link,Simultaneous Semantic and Collision Learning for 6-DoF Grasp Pose Estimation,Y. Li; T. Kong; R. Chu; Y. Li; P. Wang; L. Li
+10.1109/IROS51168.2021.9636399,IROS,2021,no_link,DT*: Temporal Logic Path Planning in a Dynamic Environment,P. Purohit; I. Saha
+10.1109/IROS51168.2021.9636290,IROS,2021,no_link,RTVS: A Lightweight Differentiable MPC Framework for Real-Time Visual Servoing,M. N. Qureshi; P. Katara; A. Gupta; H. Pandya; Y. V. S. Harish; A. Sanchawala; G. Kumar; B. Bhowmick; K. M. Krishna
+10.1109/IROS51168.2021.9636059,IROS,2021,no_link,SoMo: Fast and Accurate Simulations of Continuum Robots in Complex Environments,M. A. Graule; C. B. Teeple; T. P. McCarthy; G. R. Kim; R. C. St. Louis; R. J. Wood
+10.1109/IROS51168.2021.9636345,IROS,2021,no_link,"A Wearable, Open-Source, Lightweight Forcemyography Armband: On Intuitive, Robust Muscle-Machine Interfaces",J. Chapman; A. Dwivedi; M. Liarokapis
+10.1109/IROS51168.2021.9636198,IROS,2021,no_link,"An Open-Source, Fiducial-Based, Underwater Stereo Visual-Inertial Localization Method with Refraction Correction",P. Zhang; Z. Wu; J. Wang; S. Kong; M. Tan; J. Yu
+10.1109/IROS51168.2021.9636655,IROS,2021,no_link,F-LOAM : Fast LiDAR Odometry and Mapping,H. Wang; C. Wang; C. -L. Chen; L. Xie
+10.1109/IROS51168.2021.9636414,IROS,2021,no_link,Active Perception for Ambiguous Objects Classification,E. Safronov; N. Piga; M. Colledanchise; L. Natale
+10.1109/IROS51168.2021.9636151,IROS,2021,no_link,Cooperative Autonomous Vehicles that Sympathize with Human Drivers,B. Toghi; R. Valiente; D. Sadigh; R. Pedarsani; Y. P. Fallah
+10.1109/IROS51168.2021.9636468,IROS,2021,no_link,Model-based Constrained Reinforcement Learning using Generalized Control Barrier Function,H. Ma; J. Chen; S. Eben; Z. Lin; Y. Guan; Y. Ren; S. Zheng
+10.1109/IROS51168.2021.9636212,IROS,2021,no_link,Category-Level 6D Object Pose Estimation via Cascaded Relation and Recurrent Reconstruction Networks,J. Wang; K. Chen; Q. Dou
+10.1109/IROS51168.2021.9635914,IROS,2021,no_link,PackerBot: Variable-Sized Product Packing with Heuristic Deep Reinforcement Learning,Z. Yang; S. Yang; S. Song; W. Zhang; R. Song; J. Cheng; Y. Li
+10.1109/IROS51168.2021.9636753,IROS,2021,no_link,Visibility-aware Trajectory Optimization with Application to Aerial Tracking,Q. Wang; Y. Gao; J. Ji; C. Xu; F. Gao
+10.1109/IROS51168.2021.9636592,IROS,2021,no_link,Semantic Tracklets: An Object-Centric Representation for Visual Multi-Agent Reinforcement Learning,I. -J. Liu; Z. Ren; R. A. Yeh; A. G. Schwing
+10.1109/IROS51168.2021.9636206,IROS,2021,no_link,Model Adaptation through Hypothesis Transfer with Gradual Knowledge Distillation,S. Tang; Y. Shi; Z. Ma; J. Li; J. Lyu; Q. Li; J. Zhang
+10.1109/IROS51168.2021.9636613,IROS,2021,no_link,Human-Aware Navigation Planner for Diverse Human-Robot Interaction Contexts,P. Teja Singamaneni; A. Favier; R. Alami
+10.1109/IROS51168.2021.9636462,IROS,2021,no_link,"A Series Elastic, Compact Differential Mechanism: On the Development of Adaptive, Lightweight Robotic Grippers and Hands",M. Shahmohammadi; M. Liarokapis
+10.1109/IROS51168.2021.9636453,IROS,2021,no_link,Force-based Formation Control of Omnidirectional Ground Vehicles,C. Gabellieri; A. Palleschi; L. Pallottino
+10.1109/IROS51168.2021.9635937,IROS,2021,no_link,An Efficient and Continuous Representation for Occupancy Mapping with Random Mapping,X. Liu; D. Li; Y. He
+10.1109/IROS51168.2021.9636241,IROS,2021,no_link,Joint Intention and Trajectory Prediction Based on Transformer,Z. Sui; Y. Zhou; X. Zhao; A. Chen; Y. Ni
+10.1109/IROS51168.2021.9636551,IROS,2021,no_link,Inferring Goals with Gaze during Teleoperated Manipulation,R. M. Aronson; N. Almutlak; H. Admoni
+10.1109/IROS51168.2021.9636634,IROS,2021,no_link,Force-feedback based Whole-body Stabilizer for Position-Controlled Humanoid Robots,S. Yang; H. Chen; Z. Fu; W. Zhang
+10.1109/IROS51168.2021.9635857,IROS,2021,no_link,Learning to Fly—a Gym Environment with PyBullet Physics for Reinforcement Learning of Multi-agent Quadcopter Control,J. Panerati; H. Zheng; S. Zhou; J. Xu; A. Prorok; A. P. Schoellig
+10.1109/IROS51168.2021.9636473,IROS,2021,no_link,DSVP: Dual-Stage Viewpoint Planner for Rapid Exploration by Dynamic Expansion,H. Zhu; C. Cao; Y. Xia; S. Scherer; J. Zhang; W. Wang
+10.1109/IROS51168.2021.9636463,IROS,2021,no_link,Human-Inspired Multi-Agent Navigation using Knowledge Distillation,P. Xu; I. Karamouzas
+10.1109/IROS51168.2021.9636757,IROS,2021,no_link,A Hierarchical Framework for Quadruped Locomotion Based on Reinforcement Learning,W. Tan; X. Fang; W. Zhang; R. Song; T. Chen; Y. Zheng; Y. Li
+10.1109/IROS51168.2021.9636009,IROS,2021,no_link,GPU-Accelerated Rapid Planar Region Extraction for Dynamic Behaviors on Legged Robots,B. Mishra; D. Calvert; S. Bertrand; S. McCrory; R. Griffin; H. E. Sevil
+10.1109/IROS51168.2021.9636172,IROS,2021,no_link,Grounding Linguistic Commands to Navigable Regions,N. Rufus; K. Jain; U. K. R. Nair; V. Gandhi; K. Madhava Krishna
+10.1109/IROS51168.2021.9636154,IROS,2021,no_link,From Aerobatics to Hydrobatics: Agile Trajectory Planning and Tracking for Micro Underwater Robots,D. A. Duecker; C. Horst; E. Kreuzer
+10.1109/IROS51168.2021.9635962,IROS,2021,no_link,Embedded Stochastic Field Exploration with Micro Diving Agents using Bayesian Optimization-Guided Tree-Search and GMRFs,D. A. Duecker; B. Mersch; R. C. Hochdahl; E. Kreuzer
+10.1109/IROS51168.2021.9636645,IROS,2021,no_link,"Coxgraph: Multi-Robot Collaborative, Globally Consistent, Online Dense Reconstruction System",X. Liu; W. Ye; C. Tian; Z. Cui; H. Bao; G. Zhang
+10.1109/IROS51168.2021.9635859,IROS,2021,no_link,Kalibrot: A Simple-To-Use Matlab Package for Robot Kinematic Calibration,F. Cursi; W. Bai; P. Kormushev
+10.1109/IROS51168.2021.9636088,IROS,2021,no_link,"Decentralized, Unlabeled Multi-Agent Navigation in Obstacle-Rich Environments using Graph Neural Networks",X. Ji; H. Li; Z. Pan; X. Gao; C. Tu
+10.1109/IROS51168.2021.9636376,IROS,2021,no_link,DiGNet: Learning Scalable Self-Driving Policies for Generic Traffic Scenarios with Graph Neural Networks,P. Cai; H. Wang; Y. Sun; M. Liu
+10.1109/IROS51168.2021.9636485,IROS,2021,no_link,Trust your supervisor: quadrotor obstacle avoidance using controlled invariant sets,L. Pannocchi; T. Anevlavis; P. Tabuada
+10.1109/IROS51168.2021.9635933,IROS,2021,no_link,Aerial Manipulator Suspended from a Cable-Driven Parallel Robot: Preliminary Experimental Results,A. Yiğit; M. A. Perozo; M. Ouafo; L. Cuvillon; S. Durand; J. Gangloff
+10.1109/IROS51168.2021.9635863,IROS,2021,no_link,A Large-Scale Dataset for Water Segmentation of SAR Satellite,M. U. Kim; H. Oh; S. -J. Lee; Y. Choi; S. Han

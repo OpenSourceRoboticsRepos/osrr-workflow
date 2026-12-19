@@ -1,0 +1,21 @@
+Subject: Full-text search does not index the first-page footnote of journal articles (e.g. RA-L)
+
+Hello,
+
+We are surveying robotics papers that release source code, using Advanced Search with the "Full Text & Metadata" field. In IEEE Robotics and Automation Letters (and T-RO, which has the same layout), authors usually put the code link in the unnumbered footnote at the bottom of page 1, next to the affiliations, e-mails and "Digital Object Identifier". The full-text search does not seem to index that footnote.
+
+Reproducible example: "Following is All You Need: Robot Crowd Navigation Using People as Planners", RA-L 2025, DOI 10.1109/LRA.2025.3598567 (article 11123734). Its PDF footnote on page 1 says: "Code will be available at https://github.com/centiLinda/PeopleAsPlanner.git". None of these searches returns it:
+
+1. ("Publication Title":"IEEE Robotics and Automation Letters") AND ("Full Text & Metadata":github), year 2025: not returned.
+2. The same with ("Full Text & Metadata":"code will be available"): not returned.
+3. ("Full Text & Metadata":PeopleAsPlanner): no results.
+
+The same happens with "Spatiotemporal Calibration for Laser Vision Sensor in Hand-Eye System Based on Straight-Line Constraint" (DOI 10.1109/LRA.2025.3630038), footnote link https://github.com/RoboticsPolyu/LVS_ST_CALIB.
+
+Another check: every RA-L footnote contains "recommended for publication by Associate Editor", which normally appears nowhere else. ("Publication Title":"IEEE Robotics and Automation Letters") AND ("Full Text & Metadata":"recommended for publication by associate editor") returns only 31 articles, 29 of them added in December 2026 (the 2027 issue 1 and early access). So the footnote seems to be searchable only for the newest articles.
+
+Scale: we downloaded the IEEE PDFs of 92 RA-L 2025 articles whose arXiv versions link code but that the "github" search misses. 87 of them have the link in the page-1 footnote, and none has a search term in the body text. Of 315 RA-L and T-RO articles the search does return, 305 have the term in the body text. About one in five RA-L 2025 articles that link their code cannot be found this way.
+
+Could the first-page footnote be included in the full-text index for the older articles too? We would also be grateful to know whether this is a known limitation.
+
+Thank you for your help.

@@ -1,0 +1,11 @@
+venue,year,xplore,doi,title,save_as
+ICRA,2026,https://ieeexplore.ieee.org/document/11696254,10.1109/ICRA57385.2026.11696254,Towards Versatile Opti-Acoustic Sensor Fusion and Volumetric Mapping for Safe Underwater Navigation,11696254.pdf
+ICRA,2026,https://ieeexplore.ieee.org/document/11696672,10.1109/ICRA57385.2026.11696672,SRCF-UAV: Sparse Radar-Camera Fusion for 3D UAV Detection,11696672.pdf
+ICRA,2026,https://ieeexplore.ieee.org/document/11696964,10.1109/ICRA57385.2026.11696964,Learning Forward Looking Adaptation to Dynamic Payloads for Quadruped Locomotion via Physics-Informed Neural Networks,11696964.pdf
+ICRA,2026,https://ieeexplore.ieee.org/document/11697598,10.1109/ICRA57385.2026.11697598,Stream-to-Act: ROS 2 Native Token Streaming for Continuous Motion Execution of Vision-Language-Action Models,11697598.pdf
+ICRA,2026,https://ieeexplore.ieee.org/document/11697518,10.1109/ICRA57385.2026.11697518,UCA-SLAM: Tightly Coupled Visual-LiDAR SLAM with DoF-wise Uncertainty-driven Constraint Analysis,11697518.pdf
+ICRA,2026,https://ieeexplore.ieee.org/document/11696431,10.1109/ICRA57385.2026.11696431,FineCycle: Towards a Full-Cycle Management Paradigm for Robotic Deployment and Development,11696431.pdf
+ICRA,2026,https://ieeexplore.ieee.org/document/11696015,10.1109/ICRA57385.2026.11696015,FineNav: A Versatile Framework Enhancing Ground Robot Navigation in Unstructured Environment,11696015.pdf
+ICRA,2026,https://ieeexplore.ieee.org/document/11696039,10.1109/ICRA57385.2026.11696039,"Y-MAP-Net: Learning from Foundation Models for Real-Time, Multi-Task Scene Perception",11696039.pdf
+ICRA,2026,https://ieeexplore.ieee.org/document/11696176,10.1109/ICRA57385.2026.11696176,Collaborative Quadruped Transportation in 3D Terrain with Constrained Diffusion,11696176.pdf
+ICRA,2026,https://ieeexplore.ieee.org/document/11696432,10.1109/ICRA57385.2026.11696432,Onion-LO++: An Adaptive and Degradation-Resistant Continuous-Time LiDAR Odometry,11696432.pdf

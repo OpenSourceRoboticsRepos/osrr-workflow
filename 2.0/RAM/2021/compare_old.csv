@@ -1,0 +1,7 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/MRA.2020.2997920,new only,DQ Robotics: A Library for Robot Modeling and Control,,,,arxiv_pdf,https://github.com/dqrobotics/matlab,exists
+10.1109/MRA.2020.3004149,"neither (old lists it without a link), not a hit",Robot Dynamics Identification: A Reproducible Comparison With Experiments on the Kinova Jaco,available,,,,,
+10.1109/MRA.2020.3014279,"neither (old lists it without a link), not a hit","A Simple Visual-Servoing Task on a Low-Accuracy, Low-Cost Arm: An Experimental Comparison Between Belief Space Planning and Proportional-Integral-Derivative Controllers",available,,,,,
+10.1109/MRA.2021.3066040,"both, same repository",Robotic Waste Sorting Technology: Toward a Vision-Based Categorization System for the Industrial Robotic Separation of Recyclable Waste,available,abstract,https://github.com/kskmar/ReSort-IT,abstract,https://github.com/kskmar/ReSort-IT,exists
+10.1109/MRA.2021.3075560,new only,Underwater Vision-Based Gesture Recognition: A Robustness Validation for Safe Human–Robot Interaction,,,,ieee_pdf,https://github.com/arturokkboss33/caddy-underwater-diver-classification,exists
+10.1109/MRA.2021.3105639,new only,Making an Opportunity Out of a Crisis: The Inclusive Approach of the Italian Robotics Community,,,,pdf,https://github.com/gmdn/I-RIM,exists

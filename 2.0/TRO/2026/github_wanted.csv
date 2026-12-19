@@ -1,0 +1,30 @@
+doi,venue,year,code_status,title,authors
+10.1109/TRO.2026.3760665,TRO,2026,no_link,SurgTAP-3D: A Large-Scale Cross-Surgery Video Dataset with Contact-Aware 3D Motion Tracking,J. Guo; W. Dong; T. Wu; H. Kuang; M. Xu; K. Shi; Z. Wang; T. Guan; M. Jia; Y. Wang; Q. Dou; Y. -H. Liu
+10.1109/TRO.2026.3758964,TRO,2026,no_link,DexRemo: A Force-Sensing Hand Platform and Task Suite for Contact-Rich Removal Manipulation,L. Wang; H. Zhong; Z. Sun; W. Cao; B. Jamil; A. Tyrrell; S. Luo; J. Zhu
+10.1109/TRO.2026.3758957,TRO,2026,no_link,CENIC: Convex Error-Controlled Numerical Integration for Contact,V. Kurtz; A. Castro
+10.1109/TRO.2026.3744513,TRO,2026,no_link,Hybrid System Planning Using a Mixed-Integer ADMM Heuristic and Hybrid Zonotopes,J. A. Robbins; A. F. Thompson; J. J. Glunt; H. C. Pangborn
+10.1109/TRO.2026.3741519,TRO,2026,no_link,Neural Fields and 3D Gaussian Splatting in Robotics: A Survey,M. Z. Irshad; M. Comi; Y. -C. Lin; N. Heppert; A. Valada; R. Ambrus; Z. Kira; J. Tremblay
+10.1109/TRO.2026.3740789,TRO,2026,no_link,DynaHMRC: Decentralized Heterogeneous Multirobot Collaboration for Dynamic Tasks With Large Language Models,W. Yu; Y. Xie; Y. Duan; J. Peng; G. Ye; K. -V. Yuen; Y. Zhang; J. Ji
+10.1109/TRO.2026.3734325,TRO,2026,no_link,LECTP: Lightweight and Efficient Cooperative Trajectory Planning for Multi-CAV at Unsignalized Intersections,Q. Wang; X. Duan; C. Shao; J. Zhou; K. Qu; C. Lin; D. Tian
+10.1109/TRO.2026.3731535,TRO,2026,no_link,From Local Odometry to Global Awareness: A Two-Stage Filter-Based Distributed Odometry for Multirobot Systems,C. Zhang; Q. Liu; W. Zhong; Y. Liu; J. Wu; J. Qin
+10.1109/TRO.2026.3721669,TRO,2026,no_link,Residual MPC: Blending Reinforcement Learning With GPU-Parallelized Model Predictive Control,S. H. Jeon; H. J. Lee; S. Hong; S. Kim
+10.1109/TRO.2026.3710426,TRO,2026,no_link,MA-APD: Multiagent Asynchronous Probability-Decomposed Policy Gradient for Time-Constrained Moving Target Search,Q. Peng; H. Guo; C. -Y. Wen; D. Rus
+10.1109/TRO.2026.3706552,TRO,2026,no_link,RaC: Robot Learning for Long-Horizon Tasks by Scaling Recovery and Correction,Z. Hu; R. Wu; N. Enock; J. Li; R. Kadakia; Z. Erickson; A. Kumar
+10.1109/TRO.2026.3706565,TRO,2026,no_link,"Parallel, Asymptotically Optimal Algorithms for Moving Target Traveling Salesman Problems",A. Bhat; G. Gutow; B. Vundurthy; Z. Ren; S. Rathinam; H. Choset
+10.1109/TRO.2026.3696040,TRO,2026,no_link,Future-Trend-Aware Filter-Based PD-MRAC Method for Quadrotors With Unknown Strong Disturbances,Y. Yang; C. Yu; X. Shi; C. Hua; J. Lam; Y. Gong; J. Mei
+10.1109/TRO.2026.3686265,TRO,2026,no_link,Large-Scale Multirobot Task Planning Using Efficient Hierarchical Reinforcement Learning,X. Zhou; X. Shi; L. Zhang; C. Chen; H. Li; L. Ma; F. Deng; J. Chen
+10.1109/TRO.2026.3686255,TRO,2026,no_link,Fast and Robust Online Initialization of Monocular Visual-Inertial Odometry via One-Dimensional Cost Approximation,J. Kang; J. Choe; D. Kong; B. Yoon; J. Cho; D. Lee
+10.1109/TRO.2026.3677077,TRO,2026,no_link,MoCom: Motion-Based Inter-MAV Visual Communication Using Event Vision and Spiking Neural Networks,N. Zhang; H. W. Ho; Y. Zhou
+10.1109/TRO.2026.3677010,TRO,2026,no_link,Safe and Agile Transportation of Cable-Suspended Payload via Multiple Aerial Robots,Y. Wang; J. Wang; X. Zhou; T. Yang; X. Zhou; C. Xu; F. Gao
+10.1109/TRO.2026.3672529,TRO,2026,no_link,Homotopic Information Gain for Sparse Active Target Tracking,J. Wakulicz; K. M. B. Lee; T. Vidal-Calleja; R. Fitch
+10.1109/TRO.2026.3666153,TRO,2026,no_link,Reproducibility in the Control of Autonomous Mobility-on-Demand Systems,X. Li; M. Alharbi; D. Gammelli; J. Harrison; F. Rodrigues; M. Schiffer; M. Pavone; E. Frazzoli; J. Zhao; G. Zardini
+10.1109/TRO.2026.3663976,TRO,2026,no_link,Formal Specification and Control Synthesis of Autonomous Robots Using Rulebooks,T. Wongpiromsarn; K. Slutsky; E. Frazzoli
+10.1109/TRO.2026.3658295,TRO,2026,no_link,Risk-Aware Routing for a Robot in a Shared Dynamic Environment,E. Stracca; G. Grioli; L. Pallottino; P. Salaris
+10.1109/TRO.2026.3653775,TRO,2026,no_link,Safe and Efficient Quadrupedal Locomotion With a Chambolle–Pock Whole-Body Controller,X. Yang; R. Wang; Y. Lu; Y. Mo
+10.1109/TRO.2026.3653870,TRO,2026,no_link,Stable Kinematics for Multirobot Collaborative Transporting System With a Deformable Sheet,W. Ma; J. Hu; J. Li; J. Yi; Z. Xiong
+10.1109/TRO.2026.3653881,TRO,2026,no_link,A Fifth-Order POE-Based Method for Kinematic Identification and Inverse Kinematics of Serial Robots,Y. Chen; Y. Wang; F. Bu; G. Xin; C. Dai; X. Liu; Y. Sun; X. Liu
+10.1109/TRO.2026.3651683,TRO,2026,no_link,Constrained Articulated Body Algorithms for Closed-Loop Mechanisms,A. S. Sathya; J. Carpentier
+10.1109/TRO.2025.3645934,TRO,2026,no_link,Rethink Repeatable Measures of Robot Performance With Statistical Query,B. Weng; L. Capito; G. A. Castillo; D. Khor
+10.1109/TRO.2025.3641865,TRO,2026,no_link,An Analysis of Constraint-Based Multiagent Pathfinding Algorithms,H. Lee; J. D. Motes; M. M. Aguirre; N. M. Amato
+10.1109/TRO.2025.3637127,TRO,2026,no_link,Scalable Factor Graph-Based Heterogeneous Bayesian DDF for Dynamic Systems,O. Dagan; T. L. Cinquini; N. R. Ahmed
+10.1109/TRO.2026.3763891,TRO,2026,no_link,Faster Sampling-Based Motion Planning via Restarts,S. Ashur; N. M. Amato; S. Har-Peled

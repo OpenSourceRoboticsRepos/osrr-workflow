@@ -2,6 +2,8 @@
 """Search GitHub for the repositories of the papers in inbox/wanted.csv. Run from the top level:
 
     python3 pipeline/find_github.py [--limit N]     # resumable; ~2.5 s per paper (GitHub allows 30 searches/min)
+    python3 pipeline/find_github.py --input LIST.csv --out RESULTS.csv   # another list (columns doi, venue, year,
+                                                    # code_status, title, and optionally authors), e.g. workflow 2.0's
 
 For each paper it searches GitHub's repositories by the title's distinctive words (name,
 description and README) and reads the README of the top 5 results. A repository is a match only if
@@ -19,7 +21,8 @@ import pandas as pd
 
 TOP = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(TOP)
-OUT = 'inbox/github_search.csv'
+OUT = sys.argv[sys.argv.index('--out') + 1] if '--out' in sys.argv else 'inbox/github_search.csv'
+WANTED = sys.argv[sys.argv.index('--input') + 1] if '--input' in sys.argv else 'inbox/wanted.csv'
 FIELDS = ['doi', 'venue', 'year', 'code_status', 'title', 'result', 'repo', 'similarity', 'author_match', 'stars', 'pushed', 'candidates']
 STOP = {'a', 'an', 'the', 'and', 'or', 'for', 'of', 'in', 'on', 'with', 'to', 'from', 'via', 'by', 'using', 'based',
         'towards', 'toward', 'through', 'into', 'its', 'is', 'are', 'at', 'as', 'how', 'can', 'we', 'our'}
@@ -64,7 +67,7 @@ def title_sim(title, text):
 
 def main():
     limit = int(sys.argv[sys.argv.index('--limit') + 1]) if '--limit' in sys.argv else None
-    w = pd.read_csv('inbox/wanted.csv', dtype=str, keep_default_na=False)
+    w = pd.read_csv(WANTED, dtype=str, keep_default_na=False)
     db = pd.read_csv('database/code_available_2015_2026.csv', dtype=str, keep_default_na=False).set_index('DOI')
     done = set(pd.read_csv(OUT, dtype=str).doi) if os.path.isfile(OUT) else set()
     new = not os.path.isfile(OUT)
@@ -73,7 +76,7 @@ def main():
     todo = [r for r in w.itertuples() if r.doi not in done][:limit]
     print(f'{len(todo)} papers to search ({len(done)} done before)', flush=True)
     for i, r in enumerate(todo, 1):
-        authors = db.loc[r.doi, 'Authors'] if r.doi in db.index else ''
+        authors = getattr(r, 'authors', '') or (db.loc[r.doi, 'Authors'] if r.doi in db.index else '')
         surnames = {norm(a).split()[-1] for a in authors.split(';') if norm(a)} - {''}
         words = [x for x in norm(r.title).split() if x not in STOP and len(x) > 2][:8]
         res = gh('-X', 'GET', 'search/repositories', '-f', f"q={' '.join(words)} in:name,description,readme", '-f', 'per_page=5') or {}

@@ -1,0 +1,7 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/MRA.2024.3417090,neither (old lists it without a link),HuBotVerse: Toward Internet of Human and Intelligent Robotic Things With a Digital Twin-Based Mixed Reality Framework,available,,,,,
+10.1109/MRA.2024.3433109,"both, different repository",GAFRO: Geometric Algebra for Robotics [Tutorial],available,github_search,https://github.com/idiap/gafro,ieee_pdf,https://gitlab.com/gafro/gafro,exists
+10.1109/MRA.2024.3433172,"both, same repository",Engine Agnostic Graph Environments for Robotics (EAGERx): A Graph-Based Framework for Sim2real Robot Learning,available,website,https://github.com/eager-dev/eagerx,website,https://github.com/eager-dev/eagerx,exists
+10.1109/MRA.2024.3487324,new only,Robotic Grape Inspection and Selective Harvesting in Vineyards: A Multisensory Robotic System With Advanced Cognitive Capabilities,,,,ieee_pdf,https://github.com/ibrahimhroob/lts_filter,exists
+10.1109/MRA.2025.3527291,new only,"Advancing Reproducibility, Benchmarks, and Education With Remote Sim2real: Remote Simulation to Real Robot Hardware",,,,ieee_pdf,https://github.com/utiasDSL/pycffirmware,exists
+10.1109/MRA.2025.3620101,new only,Managing Safety and Ethical Norm Violations in Robotic Industrial Cells: An Ontological System Based on the IEEE 7007-2021 Standard,,,,ieee_pdf,https://github.com/phir2-lab/robotic-cell-safety-monitoring,exists

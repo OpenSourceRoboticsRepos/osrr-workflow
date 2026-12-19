@@ -1,0 +1,21 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/LRA.2016.2602240,new only,A Fast Random Walk Approach to Find Diverse Paths for Robot Navigation,,,,ieee_pdf,https://github.com/srl-freiburg/srl_rhcf_planner,exists
+10.1109/LRA.2016.2617206,neither (old lists it without a link),Highly Maneuverable Low-Cost Underwater Glider: Design and Development,available,,,,,
+10.1109/LRA.2016.2626520,new only,Human-Comfortable Collision-Free Navigation for Personal Aerial Vehicles,,,,ieee_pdf_website,https://github.com/lis-epfl/SwarmSimulator,not_found
+10.1109/LRA.2016.2635686,"both, same repository",Direct Visual Odometry in Low Light Using Binary Descriptors,paper_code,earlier_study,https://github.com/halismai/bpvo,pdf,https://github.com/halismai/bpvo,exists
+10.1109/LRA.2016.2645124,"old only: hit, no link found",Probabilistic Articulated Real-Time Tracking for Robot Manipulation,available,earlier_study,https://github.com/bayesian-object-tracking/getting_started,,,
+10.1109/LRA.2017.2651376,"both, same repository",Convergence and Consistency Analysis for a 3-D Invariant-EKF SLAM,paper_code,earlier_study,https://github.com/RomaTeng/EKF-SLAM-on-Manifold,arxiv_pdf,https://github.com/RomaTeng/EKF-SLAM-on-Manifold,exists
+10.1109/LRA.2017.2657004,new only,VAM: Hypocycloid Mechanism for Efficient Bioinspired Robotic Gaits,,,,ieee_pdf,https://github.com/EspenKnoop/VAMOS,exists
+10.1109/LRA.2017.2658940,new only,Efficient Optical Flow and Stereo Vision for Velocity Estimation and Obstacle Avoidance on an Autonomous Pocket Drone,,,,pdf,https://github.com/knmcguire/EdgeFlow_matlab,exists
+10.1109/LRA.2017.2661801,new only,The Energetic Benefit of Robotic Gait Selection—A Case Study on the Robot RAMone,,,,pdf,https://bitbucket.org/ramlab/ral_2016,not_found
+10.1109/LRA.2017.2661803,"old only: hit, no link found",Probabilistic Air Flow Modelling Using Turbulent and Laminar Characteristics for Ground and Aerial Robots,paper_code,earlier_study,https://github.com/OrebroUniversity/LT-Algorithm,,,
+10.1109/LRA.2017.2663526,"old only: hit, no link found",Planning Dynamically Feasible Trajectories for Quadrotors Using Safe Flight Corridors in 3-D Complex Environments,paper_code,earlier_study,https://github.com/KumarRobotics/jps3d,,,
+10.1109/LRA.2017.2665694,new only,Shakey 2016—How Much Does it Take to Redo Shakey the Robot?,,,,ieee_pdf,https://github.com/speckdavid/shakey2016,exists
+10.1109/LRA.2017.2667721,"old only: hit, no link found",3DHoPD: A Fast Low-Dimensional 3-D Descriptor,available,github_search,https://github.com/saimanoj18/3DHoPD,,,
+10.1109/LRA.2017.2700059,"old only: hit, no link found",ARK: Augmented Reality for Kilobots,available,github_search,https://github.com/DiODeProject/KilobotArena,,,
+10.1109/LRA.2017.2708134,new only,Closed-Chain Manipulation of Large Objects by Multi-Arm Robotic Systems,,,,pdf,https://github.com/quangounet/bimanual,exists
+10.1109/LRA.2017.2714142,"both, same repository",Design and Adaptive Depth Control of a Micro Diving Agent,available,pdf,https://github.com/JohannLange/ADA_AFFL,ieee_pdf,https://github.com/JohannLange/ADA_AFFL,exists
+10.1109/LRA.2017.2718661,"both, same repository",Cartan-Sync: Fast and Global SE(d)-Synchronization,available,abstract,https://bitbucket.org/jesusbriales/cartan-sync,abstract,https://bitbucket.org/jesusbriales/cartan-sync,exists
+10.1109/LRA.2017.2719762,new only,Real-Time Certified Probabilistic Pedestrian Forecasting,,,,ieee_pdf,https://github.com/ramvasudevan/iros2017_pedestrian_forecasting,exists
+10.1109/LRA.2017.2720851,new only,Control of a Quadrotor With Reinforcement Learning,,,,arxiv_pdf,https://bitbucket.org/leggedrobotics/rai,exists
+10.1109/LRA.2017.2723470,"old only: hit, no link found",An Analytic Approach to Converting POE Parameters Into D–H Parameters for Serial-Link Robots,available,github_search,https://github.com/star2dust/Robotics-Toolbox,,,

@@ -1,0 +1,30 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/IROS.2016.7758087,"both, same repository",Probabilistic multi-class segmentation for the Amazon Picking Challenge,available,pdf,https://gitlab.tubit.tu-berlin.de/rbo-lab/rbo-apc-object-segmentation,ieee_pdf,https://gitlab.tubit.tu-berlin.de/rbo-lab/rbo-apc-object-segmentation,exists
+10.1109/IROS.2016.7759042,new only,Development of a low-cost ultra-tiny line laser range sensor,,,,ieee_pdf,https://github.com/cretaceous-creature/jsk_laser,exists
+10.1109/IROS.2016.7759050,"old only: hit, no link found",Fast range image-based segmentation of sparse 3D laser scans for online operation,available,github_search,https://github.com/PRBonn/depth_clustering,,,
+10.1109/IROS.2016.7759054,"both, same repository",Omni-directional person tracking on a flying robot using occlusion-robust ultra-wideband signals,available,pdf,https://github.com/bennihepp/uwb_tracker_ros,ieee_pdf,https://github.com/bennihepp/uwb_tracker_ros,exists
+10.1109/IROS.2016.7759083,"new only (old: listed, no link)",HPP: A new software for constrained motion planning,available,,,ieee_pdf_website,https://github.com/humanoid-path-planner/hpp-core,exists
+10.1109/IROS.2016.7759114,new only,High precision grasp pose detection in dense clutter,,,,arxiv_pdf,https://github.com/atenpas/gpd,exists
+10.1109/IROS.2016.7759245,"old only: hit, no link found",Log-space harmonic function path planning,available,github_search,https://github.com/kylewray/epic,,,
+10.1109/IROS.2016.7759280,new only,Performance level profiles: A formal language for describing the expected performance of functional modules,,,,ieee_pdf,https://github.com/PLPbgu/PLP-repo,exists
+10.1109/IROS.2016.7759297,new only,Dynamic multi-target coverage with robotic cameras,,,,ieee_pdf,https://github.com/USC-ACTLab/coverage_scenes,exists
+10.1109/IROS.2016.7759298,new only,"Multi-robot search for a moving target: Integrating world modeling, task assignment and context",,,,ieee_pdf,https://github.com/SPQRTeam/spqrnao2015,not_found
+10.1109/IROS.2016.7759331,neither (old lists it without a link),mROBerTO: A modular millirobot for swarm-behavior studies,available,,,,,
+10.1109/IROS.2016.7759347,new only,Automatic configuration of ROS applications for near-optimal performance,,,,ieee_pdf,https://github.com/ipab-rad/perf_ros,exists
+10.1109/IROS.2016.7759434,new only,Robotic playing for hierarchical complex skill learning,,,,arxiv_pdf,https://github.com/shangl/iros2016,exists
+10.1109/IROS.2016.7759454,new only,Co-diagnosing configuration failures in co-robotic systems,,,,ieee_pdf,https://github.com/aktaylor08/thresholdanalysis,exists
+10.1109/IROS.2016.7759465,"old only: hit, no link found",CASPR: A comprehensive cable-robot analysis and simulation platform for the research of cable-driven parallel robots,available,github_search,https://github.com/darwinlau/CASPR,,,
+10.1109/IROS.2016.7759501,new only,Large-scale 3D scene reconstruction with Hilbert Maps,,,,ieee_pdf,https://bitbucket.org/vguizilini/cvpp,not_found
+10.1109/IROS.2016.7759547,new only,BI2RRT*: An efficient sampling-based path planning framework for task-constrained mobile manipulation,,,,ieee_pdf,https://github.com/burgetf/mobile_manipulation_planning,exists
+10.1109/IROS.2016.7759549,"both, same repository",Particle filter framework for 6D seam tracking under large external forces using 2D laser sensors,available,pdf,https://github.com/baggepinnen/PFSeamTracking.jl,pdf,https://github.com/baggepinnen/PFSeamTracking.jl,exists
+10.1109/IROS.2016.7759552,new only,A new trajectory generation framework in robotic table tennis,,,,ieee_pdf,https://github.com/RobotLearning/traj-gen-and-tracking,exists
+10.1109/IROS.2016.7759561,new only,The MPFA: A multiple-place foraging algorithm for biologically-inspired robot swarms,,,,pdf,https://github.com/BCLab-UNM/iAnt-ARGoS,exists
+10.1109/IROS.2016.7759601,new only,Recoverable recommended keypoint-aware visual tracking using coupled-layer appearance modelling,,,,ieee_pdf,https://github.com/DUANRAN036/IROS_code_demo,exists
+10.1109/IROS.2016.7759652,new only,A distributed deterministic spiral search algorithm for swarms,,,,pdf,https://github.com/BCLab-UNM/DDSA-ARGoS,exists
+10.1109/IROS.2016.7759660,"old only: hit, no link found",OpenSwarm: An event-driven embedded operating system for miniature robots,available,github_search,https://github.com/OpenSwarm/OpenSwarm,,,
+10.1109/IROS.2016.7759661,new only,A framework for quality assessment of ROS repositories,,,,ieee_pdf,https://github.com/git-afsantos/haros,exists
+10.1109/IROS.2016.7759672,"old only: hit, no link found",Map2DFusion: Real-time incremental UAV image mosaicing based on monocular SLAM,available,github_search,https://github.com/zdzhaoyong/Map2DFusion,,,
+10.1109/IROS.2016.7759679,new only,Visual localization and loop closing using decision trees and binary features,,,,ieee_pdf,https://github.com/schdomin/bst,exists
+10.1109/IROS.2016.7759783,new only,A reactive stepping algorithm based on preview controller with observer for biped robots,,,,ieee_pdf,https://github.com/OliverUrbann/ReactiveStepping,exists
+10.1109/IROS.2016.7759827,new only,Gust disturbance alleviation with Incremental Nonlinear Dynamic Inversion,,,,pdf,https://github.com/EwoudSmeur/paparazzi,exists
+10.1109/IROS.2016.7759842,new only,Managing environment models in multi-robot teams,,,,pdf,https://github.com/pierriko/atlaas,exists

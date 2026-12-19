@@ -1,0 +1,24 @@
+doi,code_url,source,candidates,websites,context,pdf
+10.1109/IROS.2017.8202226,,,https://github.com/fkanehiro/hrpsys-base,,"ce of height of COG between standing upright and contacting with the ground would be reduced, contact force is also reduced because of lower kinetic energy. 2 https://github.com/fkanehiro/hrpsys-base 692 Authorized licensed use limited to: Univ jaume I. Down",pdfs/8202226.pdf
+10.1109/IROS.2017.8202233,,,https://github.com/gctronic/epuck https://github.com/mn416/QPULib https://github.com/nineties/py-videocore,,"t Operating System,” in ICRA workshop on open source software, vol. 3, no. 3.2, 2009, p. 5. [25] GCtronic C++ ROS driver for e-puck robot. [Online]. Available: https://github.com/gctronic/epuck driver cpp [26] G. Bradski, “The OpenCV Library,” Dr. Dobb’",pdfs/8202233.pdf
+10.1109/IROS.2017.8202313,https://github.com/srl-freiburg/pedsim_ros,ieee_pdf,https://github.com/srl-freiburg/pedsim_ros,,". In addition, we consider two pedestrian densities: light population and dense population. For light population, we place 25 pedestrians uniformly at random 4 https://github.com/srl-freiburg/pedsim_ros in the green area; for dense population, we distribute 60",pdfs/8202313.pdf
+10.1109/IROS.2017.8202316,,,,,,pdfs/8202316.pdf
+10.1109/IROS.2017.8206065,,,,,,pdfs/8206065.pdf
+10.1109/IROS.2017.8206081,,,,,,pdfs/8206081.pdf
+10.1109/IROS.2017.8206172,,,https://github.com/biomimetics/imageproc,,led with the ImageProc 2.51 robot control board [2]. The tail and thruster motors are driven from onboard H-bridges. Salto-1P uses a customized 1 Embedded PCB: https://github.com/biomimetics/imageproc pcb 3346 Authorized licensed use limited to: Univ jaume I.,pdfs/8206172.pdf
+10.1109/IROS.2017.8206190,,,,https://madratman.github.io/wire_detection_iros_,,pdfs/8206190.pdf
+10.1109/IROS.2017.8206192,,,,,,pdfs/8206192.pdf
+10.1109/IROS.2017.8206227,,,,,,pdfs/8206227.pdf
+10.1109/IROS.2017.8206229,,,https://github.com/sniekum/ar,,"to take out noise in the positions, as the fiducial marker detection can sometimes return errant poses. The filter chosen for this experiment eliminates the 5 https://github.com/sniekum/ar track alvar top 25% and bottom 25% of transforms as determ",pdfs/8206229.pdf
+10.1109/IROS.2017.8206253,,,,,,pdfs/8206253.pdf
+10.1109/IROS.2017.8206256,,,https://github.com/ros-industrial/industrial_moveit,,"the original STOMP, and our method, which is referred to as STOMP-New. We set the time 1 http://ompl.kavrakilab.org/classompl_1_1geometric_1_1LBKPIECE1.html 2 https://github.com/ros-industrial/industrial_moveit 4022 Authorized licensed use limited to: Univ jaume I. Dow",pdfs/8206256.pdf
+10.1109/IROS.2017.8206344,https://bitbucket.org/athapoly/datasets,ieee_pdf,https://bitbucket.org/athapoly/datasets,,"orithms over all the robot’s joints. In this case, the proposed algorithm performs similarly to LGP and I-SSGPR and also exhibits better relative performance 1 https://bitbucket.org/athapoly/datasets/ compared to the case of generalization. Thus, PC-ESN achi",pdfs/8206344.pdf
+10.1109/IROS.2017.8206422,,,,,,pdfs/8206422.pdf
+10.1109/IROS.2017.8206438,,,,,,pdfs/8206438.pdf
+10.1109/IROS.2017.8206468,,,,,,pdfs/8206468.pdf
+10.1109/IROS.2017.8206478,,,https://github.com/ProjectArtemis/aprilslam,,"an define only one tag-family and tag-size. Therefore, all other tag-families are not considered. This leads to problems if there are AprilTags with the same 1 https://github.com/ProjectArtemis/aprilslam ID and tag-family. Moreover the program only considers Apr",pdfs/8206478.pdf
+10.1109/IROS.2017.8206496,,,https://github.com/mahyaret/KUKA-UI,,"conducting the experiments. To exploit the control capabilities of Kuka LWR in parallel use with peripheral tools and sensors, we used the open-source KUKA UI (https://github.com/mahyaret/KUKA-UI). Load cells in fingers and an ATI 6axis force/torque senso",pdfs/8206496.pdf
+10.1109/IROS.2017.8206538,,,https://github.com/mahyaret/KUKA-UI,,"cquiring data (see Fig. 5). To exploit the control capabilities of Kuka LWR in parallel use with peripheral tools and sensors, we used the open-source KUKA UI (https://github.com/mahyaret/KUKA-UI). Load cells were calibrated for measuring the contact poin",pdfs/8206538.pdf
+10.1109/IROS.2017.8206575,,,,,,pdfs/8206575.pdf
+10.1109/IROS.2017.8206602,,,https://github.com/LSTS/neptus,,"ea action it has to then perform sampling or surveillance, respectively. This constraint is used to optimize the planning process 1 The models are available at https://github.com/LSTS/neptus/tree/develop/conf/pddl 6827 Authorized licensed use limite",pdfs/8206602.pdf
+10.1109/IROS.2017.8206604,,,,,,pdfs/8206604.pdf

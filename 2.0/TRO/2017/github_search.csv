@@ -1,0 +1,7 @@
+doi,venue,year,code_status,title,result,repo,similarity,author_match,stars,pushed,candidates
+10.1109/TRO.2017.2715342,TRO,2017,no_link,An Online Scalable Approach to Unified Multirobot Cooperative Localization and Object Tracking,none,,,,,,
+10.1109/TRO.2017.2707092,TRO,2017,no_link,Memory Unscented Particle Filter for 6-DOF Tactile Localization,none,,,,,,
+10.1109/TRO.2016.2623344,TRO,2017,no_link,Two-Stage Focused Inference for Resource-Constrained Minimal Collision Navigation,weak,https://github.com/fengbintu/Neural-Networks-on-Silicon,0.47,False,2136,2026-03-30,fengbintu/Neural-Networks-on-Silicon(0.47)
+10.1109/TRO.2016.2623338,TRO,2017,no_link,ZMP Support Areas for Multicontact Mobility Under Frictional Constraints,none,,,,,,
+10.1109/TRO.2016.2623335,TRO,2017,no_link,SVO: Semidirect Visual Odometry for Monocular and Multicamera Systems,match,https://github.com/uzh-rpg/rl_vo,1.00,True,302,2025-03-20,uzh-rpg/rl_vo(1.00+a) Apoorv-1009/RL-Meets-VIO(1.00+a)
+10.1109/TRO.2016.2597321,TRO,2017,no_link,On-Manifold Preintegration for Real-Time Visual--Inertial Odometry,match,https://github.com/ujasmandavia/IMU_Preintegration,1.00,True,86,2020-09-13,ujasmandavia/IMU_Preintegration(1.00+a) MIT-SPARK/Kimera-VIO(0.72+a)

@@ -1,0 +1,4 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/MRA.2017.2771326,"old only: hit, no link found",Build Your Own Visual-Inertial Drone: A Cost-Effective and Open-Source Autonomous Drone,available,github_search,https://github.com/ethz-asl/mav_dji_ros_interface,,,
+10.1109/MRA.2018.2810098,"old only: hit, no link found",In Pursuit of Safety: An Open-Source Library for Physical Human-Robot Interaction,available,github_search,https://github.com/open-phri/open-phri,,,
+10.1109/MRA.2018.2815081,"old only: hit, no link found","The Task-Motion Kit: An Open Source, General-Purpose Task and Motion-Planning Framework",available,github_search,https://github.com/KavrakiLab/tmkit,,,

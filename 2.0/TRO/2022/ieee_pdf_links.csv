@@ -1,0 +1,6 @@
+doi,code_url,source,candidates,websites,context,pdf
+10.1109/TRO.2022.3142660,,,,,,pdfs/9698245.pdf
+10.1109/TRO.2021.3130433,,,,https://humanoidpath-planner.github.io/hpp-doc,,pdfs/9662425.pdf
+10.1109/TRO.2021.3113996,,,https://github.com/wanweiwei07/wrs,,"The robot used is the one shown in Fig. 2, which includes a UR3e 7 WRS is an open-source environment developed in our laboratory. It is available on github at https://github.com/wanweiwei07/wrs  sm · sn  ||sm || · ||sn || m n  m n  − acos",pdfs/9570721.pdf
+10.1109/TRO.2021.3093674,,,https://github.com/dji-sdk/Onboard-SDK-ROS,,"is a gain that defines the convergence weight. Given the choice of the function G(D), 3 We used the localization packages provided by DJI [Online]. Available: https://github.com/dji-sdk/Onboard-SDK-ROS Fig. 5. Trajectory, in red, of the quadrotor following the",pdfs/9490231.pdf
+10.1109/TRO.2021.3088060,,,,,,pdfs/9478068.pdf

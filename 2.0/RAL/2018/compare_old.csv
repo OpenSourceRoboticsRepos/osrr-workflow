@@ -1,0 +1,46 @@
+doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/LRA.2017.2716423,new only,Multidimensional Time-Series Shapelets Reliably Detect and Classify Contact Events in Force Measurements of Wiping Actions,,,,ieee_pdf,https://github.com/code-iai/iai_shapelets,exists
+10.1109/LRA.2017.2730363,"both, same repository",WaterGAN: Unsupervised Generative Network to Enable Real-Time Color Correction of Monocular Underwater Images,available,pdf,https://github.com/kskin/WaterGAN,arxiv_metadata,https://github.com/kskin/WaterGAN,exists
+10.1109/LRA.2017.2773668,neither (old lists it without a link),Quadcopter Tracks Quadcopter via Real-Time Shape Fitting,available,,,,,
+10.1109/LRA.2017.2776353,new only,Differential Flatness of Quadrotor Dynamics Subject to Rotor Drag for Accurate Tracking of High-Speed Trajectories,,,,arxiv_fulltext_auto,https://github.com/uzh-rpg/rpg_quadrotor_control,exists
+10.1109/LRA.2018.2789841,new only,Stability-Based Scale Estimation for Monocular SLAM,,,,ieee_pdf,https://github.com/sunghoon031/stability_scale,exists
+10.1109/LRA.2018.2792142,"old only: hit, no link found",QuEst: A Quaternion-Based Approach for Camera Motion Estimation From Minimal Feature Points,available,github_search,https://github.com/KavehFathian/QuEst,,,
+10.1109/LRA.2018.2792152,new only,Re$^3$: Re al-Time Recurrent Regression Networks for Visual Tracking of Generic Objects,,,,pdf,https://gitlab.cs.washington.edu/xkcd/re3-tensorflow,exists
+10.1109/LRA.2018.2792694,new only,Planning High-Quality Grasps Using Mean Curvature Object Skeletons,,,,pdf,https://gitlab.com/Simox/simox-cgal,exists
+10.1109/LRA.2018.2793308,new only,"Lightweight, Viewpoint-Invariant Visual Place Recognition in Changing Environments",,,,ieee_pdf,https://github.com/short-circuitt/LWPR,exists
+10.1109/LRA.2018.2793349,"both, same repository",Robust Stereo Visual Inertial Odometry for Fast Autonomous Flight,available,abstract,https://github.com/KumarRobotics/msckf_vio,abstract,https://github.com/KumarRobotics/msckf_vio,exists
+10.1109/LRA.2018.2793357,"both, same repository","Ultimate SLAM? Combining Events, Images, and IMU for Robust Visual SLAM in HDR and High-Speed Scenarios",page_code,project_page,https://github.com/uzh-rpg/rpg_ultimate_slam_open,website,https://github.com/uzh-rpg/rpg_ultimate_slam_open,exists
+10.1109/LRA.2018.2794578,new only,"An Evolutionary Algorithm for Online, Resource-Constrained, Multivehicle Sensing Mission Planning",,,,pdf,https://github.com/lounick/lwga,exists
+10.1109/LRA.2018.2794608,new only,Anytime Planning for Decentralized Multirobot Active Information Gathering,,,,pdf,https://bitbucket.org/brentsc/infoplanner,exists
+10.1109/LRA.2018.2794626,new only,The Exchange of Knowledge Using Cloud Robotics,,,,pdf,https://github.com/asilx/openease_robot_interface,exists
+10.1109/LRA.2018.2795643,"old only: hit, no link found",DroNet: Learning to Fly by Driving,available,github_search,https://github.com/uzh-rpg/rpg_public_dronet,,,
+10.1109/LRA.2018.2795654,new only,Search-Based Motion Planning for Aggressive Flight in SE(3),,,,arxiv_pdf,https://github.com/sikang/mpl_ros,exists
+10.1109/LRA.2018.2798285,"old only: hit, no link found",Gait and Trajectory Optimization for Legged Systems Through Phase-Based End-Effector Parameterization,available,github_search,https://github.com/ethz-adrl/towr,,,
+10.1109/LRA.2018.2798286,"old only: hit, no link found",Real-Time 3-D Shape Instantiation From Single Fluoroscopy Projection for Fenestrated Stent Graft Deployment,available,github_search,https://github.com/SuzyZhou27/Stent-Graft-3D-Instantiation,,,
+10.1109/LRA.2018.2799741,new only,How to Train a CAT: Learning Canonical Appearance Transformations for Direct Visual Localization Under Illumination Change,,,,arxiv_metadata,https://github.com/utiasSTARS/cat-net,exists
+10.1109/LRA.2018.2800113,"both, same repository",Maplab: An Open Framework for Research in Visual-Inertial Mapping and Localization,available,pdf,https://github.com/ethz-asl/maplab,arxiv_pdf,https://github.com/ethz-asl/maplab,exists
+10.1109/LRA.2018.2800121,new only,"Localization, Grasping, and Transportation of Magnetic Objects by a Team of MAVs in Challenging Desert-Like Environments",,,,ieee_pdf,https://github.com/loiannog/MBZIRCgripper,exists
+10.1109/LRA.2018.2800786,new only,Real-Time Dense Stereo Matching With ELAS on FPGA-Accelerated Embedded Devices,,,,arxiv_pdf,https://github.com/torrvision/ELAS_SoC,exists
+10.1109/LRA.2018.2801794,new only,Learning Ground Traversability From Simulations,,,,arxiv_pdf_website,https://github.com/romarcg/traversability_estimation,exists
+10.1109/LRA.2018.2803213,"both, same repository",Incremental-Segment-Based Localization in 3-D Point Clouds,available,abstract,https://github.com/ethz-asl/segmatch,abstract,https://github.com/ethz-asl/segmatch,exists
+10.1109/LRA.2018.2806439,new only,Nonlinear Optimization of Multimodal Two-Dimensional Map Alignment With Application to Prior Knowledge Transfer,,,,pdf,https://github.com/saeedghsh/Map-Alignment-Nonrigid-Optimization-2D,exists
+10.1109/LRA.2018.2809549,"both, same repository",Unsupervised Deep Homography: A Fast and Robust Homography Estimation Model,available,abstract,https://github.com/tynguyen/unsupervisedDeepHomographyRAL2018,abstract,https://github.com/tynguyen/unsupervisedDeepHomographyRAL2018,exists
+10.1109/LRA.2018.2809700,new only,Robust Place Categorization With Deep Domain Generalization,,,,pdf,https://github.com/mancinimassimiliano/caffe,exists
+10.1109/LRA.2018.2812225,new only,(DE)$^2$CO: Deep Depth Colorization,,,,arxiv_pdf,https://github.com/fmcarlucci/de2co,exists
+10.1109/LRA.2018.2825473,new only,OREO: An Open-Hardware Robotic Head That Supports Practical Saccades and Accommodation,,,,ieee_pdf,https://github.com/bptripp/oreo,exists
+10.1109/LRA.2018.2833142,new only,A Dynamical-System-Based Approach for Controlling Robotic Manipulators During Noncontact/Contact Transitions,,,,pdf,https://github.com/sinamr66/CoDs_SDK,exists
+10.1109/LRA.2018.2833497,new only,Learning Augmented Joint-Space Task-Oriented Dynamical Systems: A Linear Parameter Varying and Synergetic Control Approach,,,,ieee_pdf,https://github.com/epfl-lasa/JT-DS-Learning,exists
+10.1109/LRA.2018.2837687,"old only: hit, no link found",VI-RPE: Visual-Inertial Relative Pose Estimation for Aerial Vehicles,available,github_search,https://github.com/v4rl-ucy/vi_rpe,,,
+10.1109/LRA.2018.2849609,new only,iBoW-LCD: An Appearance-Based Loop-Closure Detection Approach Using Incremental Bags of Binary Words,,,,arxiv_pdf,https://github.com/emiliofidalgo/ibow-lcd,exists
+10.1109/LRA.2018.2850224,neither (old lists it without a link),Deep Neural Network-Based Cooperative Visual Tracking Through Multiple Micro Aerial Vehicles,available,,,,,
+10.1109/LRA.2018.2852786,new only,Interactive Text2Pickup Networks for Natural Language-Based Human–Robot Collaboration,,,,pdf,https://github.com/hiddenmaze/InteractivePickup,exists
+10.1109/LRA.2018.2852788,"both, same repository",Nonlinear State Estimation for Humanoid Robot Walking,available,pdf,https://github.com/mrsp/serow,pdf,https://github.com/mrsp/serow,exists
+10.1109/LRA.2018.2852838,new only,Paired Recurrent Autoencoders for Bidirectional Translation Between Robot Actions and Linguistic Descriptions,,,,ieee_pdf,https://github.com/ogata-lab/PRAE,exists
+10.1109/LRA.2018.2855052,neither (old lists it without a link),An Effective Multi-Cue Positioning System for Agricultural Robotics,available,,,,,
+10.1109/LRA.2018.2856264,new only,Getting to Know Your Robot Customers: Automated Analysis of User Identity and Demographics for Robots in the Wild,,,,ieee_pdf,https://github.com/strands-project/aaf_deployment,exists
+10.1109/LRA.2018.2856542,"both, same repository",HBST: A Hamming Distance Embedding Binary Search Tree for Feature-Based Visual Place Recognition,available,pdf,https://gitlab.com/srrg-software/srrg_hbst,ieee_pdf,https://gitlab.com/srrg-software/srrg_hbst,exists
+10.1109/LRA.2018.2857004,new only,A Game Theoretic Robotic Team Coordination Protocol For Intruder Herding,,,,ieee_pdf,https://github.com/SimoneNardi/game-theoretic-coordination-protocol,exists
+10.1109/LRA.2018.2859448,new only,Extraction of Physically Plausible Support Relations to Predict and Validate Manipulation Action Effects,,,,ieee_pdf,https://gitlab.com/h2t/semantic-object-relations,exists
+10.1109/LRA.2018.2863358,new only,A Magnetic Manipulator Cooled With Liquid Nitrogen,,,,ieee_pdf,https://github.com/RoboticSwarmControl/magnetic-manipulator-l2n-source,exists
+10.1109/LRA.2018.2868866,new only,Comparison of Trajectory Optimization Algorithms for High-Speed Quadrotor Flight Near Obstacles,,,,pdf,https://github.com/genemerewether/torq,exists
+10.1109/LRA.2018.2869644,new only,Reinforced Imitation: Sample Efficient Deep Reinforcement Learning for Mapless Navigation by Leveraging Prior Demonstrations,,,,ieee_pdf,https://github.com/ethz-asl/rl-navigation,exists

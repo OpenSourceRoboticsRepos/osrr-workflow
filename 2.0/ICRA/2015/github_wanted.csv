@@ -1,0 +1,49 @@
+doi,venue,year,code_status,title,authors
+10.1109/ICRA.2015.7138978,ICRA,2015,no_link,Efficient mixed-integer planning for UAVs in cluttered environments,R. Deits; R. Tedrake
+10.1109/ICRA.2015.7138984,ICRA,2015,no_link,Inverse depth for accurate photometric and geometric error minimisation in RGB-D dense visual odometry,D. Gutiérrez-Gómez; W. Mayol-Cuevas; J. J. Guerrero
+10.1109/ICRA.2015.7138986,ICRA,2015,no_link,A primal-dual framework for real-time dense RGB-D scene flow,M. Jaimez; M. Souiai; J. Gonzalez-Jimenez; D. Cremers
+10.1109/ICRA.2015.7138988,ICRA,2015,no_link,Continuous on-board monocular-vision-based elevation mapping applied to autonomous landing of micro aerial vehicles,C. Forster; M. Faessler; F. Fontana; M. Werlberger; D. Scaramuzza
+10.1109/ICRA.2015.7139025,ICRA,2015,no_link,Dynamics-driven adaptive abstraction for reactive high-level mission and motion planning,J. A. DeCastro; V. Raman; H. Kress-Gazit
+10.1109/ICRA.2015.7139027,ICRA,2015,no_link,Task scheduling for mobile robots using interval algebra,L. Mudrova; N. Hawes
+10.1109/ICRA.2015.7139223,ICRA,2015,no_link,Location utility-based map reduction,T. J. Steiner; G. Huang; J. J. Leonard
+10.1109/ICRA.2015.7139259,ICRA,2015,no_link,Person tracking and following with 2D laser scanners,A. Leigh; J. Pineau; N. Olmedo; H. Zhang
+10.1109/ICRA.2015.7139262,ICRA,2015,no_link,Augmenting physical state prediction through structured activity inference,N. N. Vo; A. F. Bobick
+10.1109/ICRA.2015.7139291,ICRA,2015,no_link,Automated robotic manipulation of individual sub-micro particles using a dual probe setup inside the scanning electron microscope,S. Zimmermann; T. Tiemerding; O. C. Haenssler; S. Fatikow
+10.1109/ICRA.2015.7139315,ICRA,2015,no_link,Now or later? Predicting and maximising success of navigation actions from long-term experience,J. P. Fentanes; B. Lacerda; T. Krajník; N. Hawes; M. Hanheide
+10.1109/ICRA.2015.7139353,ICRA,2015,no_link,A distributed multi-robot approach for the detection and tracking of multiple dynamic anomalies,D. Saldaña; R. Assunção; M. F. M. Campos
+10.1109/ICRA.2015.7139369,ICRA,2015,no_link,Affordance detection of tool parts from geometric features,A. Myers; C. L. Teo; C. Fermüller; Y. Aloimonos
+10.1109/ICRA.2015.7139395,ICRA,2015,no_link,RoboSherlock: Unstructured information processing for robot perception,M. Beetz; F. Bálint-Benczédi; N. Blodow; D. Nyga; T. Wiedemeyer; Z. -C. Márton
+10.1109/ICRA.2015.7139420,ICRA,2015,no_link,Automatic re-initialization and failure recovery for aggressive flight with a monocular vision-based quadrotor,M. Faessler; F. Fontana; C. Forster; D. Scaramuzza
+10.1109/ICRA.2015.7139439,ICRA,2015,no_link,Sensor fusion for semantic segmentation of urban scenes,R. Zhang; S. A. Candra; K. Vetter; A. Zakhor
+10.1109/ICRA.2015.7139462,ICRA,2015,no_link,Robot Programming by Demonstration with situated spatial language understanding,M. Forbes; R. P. N. Rao; L. Zettlemoyer; M. Cakmak
+10.1109/ICRA.2015.7139476,ICRA,2015,no_link,Inertial parameters identification and joint torques estimation with proximal force/torque sensing,S. Traversaro; A. Del Prete; S. Ivaldi; F. Nori
+10.1109/ICRA.2015.7139526,ICRA,2015,no_link,Tracking benchmark and evaluation for manipulation tasks,A. Roy; Xi Zhang; N. Wolleb; C. P. Quintero; M. Jägersand
+10.1109/ICRA.2015.7139554,ICRA,2015,no_link,Dense visual-inertial navigation system for mobile robots,S. Omari; M. Bloesch; P. Gohl; R. Siegwart
+10.1109/ICRA.2015.7139590,ICRA,2015,no_link,"System design and locomotion of SUPERball, an untethered tensegrity robot",A. P. Sabelhaus; J. Bruce; K. Caluwaerts; P. Manovi; R. F. Firoozi; S. Dobi; A. M. Agogino; V. SunSpiral
+10.1109/ICRA.2015.7139617,ICRA,2015,no_link,Pushbroom stereo for high-speed navigation in cluttered environments,A. J. Barry; R. Tedrake
+10.1109/ICRA.2015.7139701,ICRA,2015,no_link,Range sensor and silhouette fusion for high-quality 3D Scanning,K. S. Narayan; J. Sha; A. Singh; P. Abbeel
+10.1109/ICRA.2015.7139702,ICRA,2015,no_link,Efficient radius neighbor search in three-dimensional point clouds,J. Behley; V. Steinhage; A. B. Cremers
+10.1109/ICRA.2015.7139703,ICRA,2015,no_link,Beyond points: Evaluating recent 3D scan-matching algorithms,M. Magnusson; N. Vaskevicius; T. Stoyanov; K. Pathak; A. Birk
+10.1109/ICRA.2015.7139744,ICRA,2015,no_link,Bayesian tactile object recognition: Learning and recognising objects using a new inexpensive tactile sensor,T. Corradi; P. Hall; P. Iravani
+10.1109/ICRA.2015.7139762,ICRA,2015,no_link,Coordinated launching of an ornithopter with a hexapedal robot,C. J. Rose; P. Mahmoudieh; R. S. Fearing
+10.1109/ICRA.2015.7139789,ICRA,2015,no_link,Fast grasp quality evaluation with partial convex hull computation,S. Liu; S. Carpin
+10.1109/ICRA.2015.7139828,ICRA,2015,no_link,Running beyond the bio-inspired regime,D. W. Haldane; R. S. Fearing
+10.1109/ICRA.2015.7139834,ICRA,2015,no_link,Generalizing random-vector SLAM with random finite sets,K. Y. K. Leung; F. Inostroza; M. Adams
+10.1109/ICRA.2015.7139841,ICRA,2015,no_link,Fast covariance recovery in incremental nonlinear least square solvers,V. Ila; L. Polok; M. Solony; P. Smrz; P. Zemcik
+10.1109/ICRA.2015.7139852,ICRA,2015,no_link,Toward rapid prototyping of miniature Capsule Robots,A. Taddese; M. Beccani; E. Susilo; P. Völgyesi; Á. Lédeczi; P. Valdastri
+10.1109/ICRA.2015.7139873,ICRA,2015,no_link,Estimating structure of indoor scene from a single full-view image,H. Jia; S. Li
+10.1109/ICRA.2015.7139948,ICRA,2015,no_link,Effects of master-slave tool misalignment in a teleoperated surgical robot,L. H. Kim; C. Bargar; Y. Che; A. M. Okamura
+10.1109/ICRA.2015.7139992,ICRA,2015,no_link,Whole-body self-calibration via graph-optimization and automatic configuration selection,D. Maier; S. Wrobel; M. Bennewitz
+10.1109/ICRA.2015.7140000,ICRA,2015,no_link,Meshing hybrid zero dynamics for rough terrain walking,C. O. Saglam; K. Byl
+10.1109/ICRA.2015.7140009,ICRA,2015,no_link,"Introducing SLAMBench, a performance and accuracy benchmarking methodology for SLAM",L. Nardi; B. Bodin; M. Z. Zia; J. Mawer; A. Nisbet; P. H. J. Kelly; A. J. Davison; M. Luján; M. F. P. O'Boyle; G. Riley; N. Topham; S. Furber
+10.1109/ICRA.2015.7140011,ICRA,2015,no_link,Image based optimisation without global consistency for constant time monocular visual SLAM,V. Lui; T. Drummond
+10.1109/ICRA.2015.7140056,ICRA,2015,no_link,AERobot: An affordable one-robot-per-student system for early robotics education,M. Rubenstein; B. Cimino; R. Nagpal; J. Werfel
+10.1109/ICRA.2015.7140071,ICRA,2015,no_link,Evaluating impact in the ROS ecosystem,W. Curran; T. Thornton; B. Arvey; W. D. Smart
+10.1109/ICRA.2015.7140072,ICRA,2015,no_link,TriggerSync: A time synchronisation tool,A. English; P. Ross; D. Ball; B. Upcroft; P. Corke
+10.1109/ICRA.2015.7140073,ICRA,2015,no_link,The Affordance Template ROS package for robot task programming,S. Hart; P. Dinh; K. Hambuchen
+10.1109/ICRA.2015.7140074,ICRA,2015,no_link,PX4: A node-based multithreaded open source robotics framework for deeply embedded platforms,L. Meier; D. Honegger; M. Pollefeys
+10.1109/ICRA.2015.7140076,ICRA,2015,no_link,OpenSoT: A whole-body control library for the compliant humanoid robot COMAN,A. Rocchi; E. M. Hoffman; D. G. Caldwell; N. G. Tsagarakis
+10.1109/ICRA.2015.7140077,ICRA,2015,no_link,SELECTSCRIPT: A query language for robotic world models and simulations,A. Dietrich; S. Zug; J. Kaiser
+10.1109/ICRA.2015.7140098,ICRA,2015,no_link,Sense and avoid for Unmanned Aerial Vehicles using ADS-B,Yucong Lin; S. Saripalli
+10.1109/ICRA.2015.7140101,ICRA,2015,no_link,Structural inspection path planning via iterative viewpoint resampling with application to aerial robotics,A. Bircher; K. Alexis; M. Burri; P. Oettershagen; S. Omari; T. Mantel; R. Siegwart
+10.1109/ICRA.2015.7140105,ICRA,2015,no_link,"Tact: Design and performance of an open-source, affordable, myoelectric prosthetic hand",P. Slade; A. Akhtar; M. Nguyen; T. Bretl

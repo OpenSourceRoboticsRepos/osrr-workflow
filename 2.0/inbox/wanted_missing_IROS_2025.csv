@@ -1,0 +1,45 @@
+venue,year,xplore,doi,title,save_as
+IROS,2025,https://ieeexplore.ieee.org/document/11247631,10.1109/IROS60139.2025.11247631,PlaceNet: Obstacle Aware Mobile Manipulator Base Placement through Deep Learning,11247631.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11247186,10.1109/IROS60139.2025.11247186,Robots that Suggest Safe Alternatives,11247186.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11247665,10.1109/IROS60139.2025.11247665,Differential-Flatness-Based Tracking Control for Tractor-Trailers in Reversing Maneuvers,11247665.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11246693,10.1109/IROS60139.2025.11246693,Deep Coarse-to-Fine Networks for Robust Segmentation and Pose Estimation of Surgical Suturing Threads,11246693.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11246419,10.1109/IROS60139.2025.11246419,Towards Extrinsic Dexterity Grasping in Unrestricted Environments,11246419.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11245864,10.1109/IROS60139.2025.11245864,Target Handling Modalities with Obstacle Avoidance for Planar Soft Growing Manipulator Design,11245864.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11246875,10.1109/IROS60139.2025.11246875,Any-shape Real-time Replanning via Swept Volume SDF,11246875.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11247515,10.1109/IROS60139.2025.11247515,Plane detection and ranking via model information optimisation,11247515.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11247437,10.1109/IROS60139.2025.11247437,Enhancing Navigational Scene Understanding using Integrated Language Models in Maritime Environments,11247437.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11246510,10.1109/IROS60139.2025.11246510,LI-SLAM: Lightweight and Incremental Semantic Visual Localization and Mapping for Autonomous Valet Parking,11246510.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11246014,10.1109/IROS60139.2025.11246014,Fusion Scene Context: Robust and Efficient LiDAR Place Recognition Across Season,11246014.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11247156,10.1109/IROS60139.2025.11247156,Reservoir Computing for Torque-Restricted Pendulum Control,11247156.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11247342,10.1109/IROS60139.2025.11247342,Collision-Free Trajectory Planning in Cluttered Environments for Efficient Bin Picking,11247342.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11246355,10.1109/IROS60139.2025.11246355,Learning Upright and Forward-Facing Object Poses using Category-level Canonical Representations,11246355.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11247021,10.1109/IROS60139.2025.11247021,Uncertain-aware Informative Task Planning and Assignment for Multiple-UUVs Cooperative Underwater Exploration,11247021.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11246596,10.1109/IROS60139.2025.11246596,Human-Robot Collaborative SLAM-XR,11246596.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11245851,10.1109/IROS60139.2025.11245851,HiTail: Hierarchical Neural Planner for Adaptive and Flexible Long-Tail Trajectory Planning,11245851.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11247286,10.1109/IROS60139.2025.11247286,Safe Corridor-Based MPC for Follow-Ahead and Obstacle Avoidance of Mobile Robot in Cluttered Environments,11247286.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11246063,10.1109/IROS60139.2025.11246063,MeGS-SLAM:Memory Efficient Gaussian Splatting SLAM with Graph Signal Processing,11246063.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11246227,10.1109/IROS60139.2025.11246227,Zero-Shot Semantic Segmentation for Robots in Agriculture,11246227.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11247463,10.1109/IROS60139.2025.11247463,Memory-Efficient Real Time Many-Class 3D Metric-Semantic Mapping,11247463.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11245949,10.1109/IROS60139.2025.11245949,A Multi-Task Learning System for Composites Defect Segmentation and Classification with TacRoller,11245949.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11246674,10.1109/IROS60139.2025.11246674,Self-Assembly Planning for Modular Robots via Multi-Agent Path Finding on Time-Expanded Networks,11246674.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11247589,10.1109/IROS60139.2025.11247589,Design of a Six-Bar Linkage-Inspired Reversible Wing for Stopped-Rotor Vehicles,11247589.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11246302,10.1109/IROS60139.2025.11246302,LHMM: A Tightly-Coupled LiDAR-Inertial Hybrid-Map Matching Approach for Robust and Efficient Global Localization,11246302.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11246806,10.1109/IROS60139.2025.11246806,BEVPointNet3D: Fusing Bird’s Eye View and Point Cloud Features for Robust 3D Lane Detection,11246806.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11247146,10.1109/IROS60139.2025.11247146,Mastering the Labyrinth Game: Efficient Multimodal Reinforcement Learning with Selective Reconstruction,11247146.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11246906,10.1109/IROS60139.2025.11246906,LAMPS: A Novel Robot Generalization Framework for Learning Adaptive Multi-Periodic Skills,11246906.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11247538,10.1109/IROS60139.2025.11247538,Mixed Integer Conic Programming for Multi-Agent Motion Planning in Continuous Space,11247538.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11246897,10.1109/IROS60139.2025.11246897,Modular Decision-Making and Drivable Areas for Multi-Agent Autonomous Racing,11246897.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11247533,10.1109/IROS60139.2025.11247533,An Open-Source Snake Hole-Digging Inspired Safety-Critical Insertion Planning and Replanning Framework for Continuum Robots,11247533.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11246771,10.1109/IROS60139.2025.11246771,Adaptive Visual Servoing Control Barrier Function of Robotic Manipulators with Uncalibrated Camera,11246771.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11247491,10.1109/IROS60139.2025.11247491,Real-Time Optimization-Based Quadrotor Trajectory Generation with Kinodynamic Constraints in Unknown Environments,11247491.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11246334,10.1109/IROS60139.2025.11246334,TerraX: Visual Terrain Classification Enhanced by Vision-Language Models,11246334.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11247028,10.1109/IROS60139.2025.11247028,DL-Clip: Online D-Learning with Clipping Operation for Fast Model-Free Stabilizing Control,11247028.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11246188,10.1109/IROS60139.2025.11246188,Towards an Extremely Robust Baby Robot With Rich Interaction Ability for Advanced Machine Learning Algorithms,11246188.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11247355,10.1109/IROS60139.2025.11247355,Code Generation and Monitoring for Deliberation Components in Autonomous Robots,11247355.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11247624,10.1109/IROS60139.2025.11247624,Lifelong Morphology Learning for Deformable Embodied Agents,11247624.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11246050,10.1109/IROS60139.2025.11246050,TacCap: A Wearable FBG-Based Tactile Sensor for Efficient Human-to-Robot Skill Transfer,11246050.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11247264,10.1109/IROS60139.2025.11247264,GLIC-Calib: Targetless and One-Shot Spatial-Temporal Calibration of LiDAR-IMU-Camera for Ground Vehicles,11247264.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11246370,10.1109/IROS60139.2025.11246370,Low-effort Iterative Dataset Generation Pipeline for Unknown Object Instance Segmentation,11246370.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11246114,10.1109/IROS60139.2025.11246114,Human-in-the-loop Learning for Adaptive Robot Manipulation using Large Language Models and Behavior Trees,11246114.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11246264,10.1109/IROS60139.2025.11246264,SILM: A Subjective Intent Based Low-Latency Framework for Multiple Traffic Participants Joint Trajectory Prediction,11246264.pdf
+IROS,2025,https://ieeexplore.ieee.org/document/11247570,10.1109/IROS60139.2025.11247570,Uni-Zipper: A Multi-modal Perception Framework of Deformable Objects with Unpaired Data,11247570.pdf
