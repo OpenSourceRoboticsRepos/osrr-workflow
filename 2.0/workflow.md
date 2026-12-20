@@ -13,5 +13,5 @@ Search for source code repositories in IEEE Xplore papers.
    b. If found, look for the repo/project in the arxiv metadata
    c. If there is no URL in the metadata, download the PDF and scan it
    d. If there is no arxiv version, add the Xplore URL to a list of wanted PDFs
-10. do not search github directly for papers yet
+10. If there is no arxiv version and still no URL (also after the IEEE PDF), search GitHub for the paper (title in the README or description, an author as owner or in the README); every match checked by hand, and counted apart as not given by the paper
 

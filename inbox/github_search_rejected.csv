@@ -1,0 +1,5 @@
+doi,repo,checked,reason
+10.1109/ICRA57385.2026.11696482,https://github.com/dinnno/dinnno,2026-12-20,profile README of a co-author listing the paper; no code
+10.1109/ICRA57385.2026.11696921,https://github.com/Fernandonar/Vistabot,2026-12-20,unrelated chatbot web page from 2021 (namesake)
+10.1109/IROS61738.2026.11777354,https://github.com/ptkhanmanhei96/PPREG,2026-12-20,spam repository
+10.1109/IROS61738.2026.11776232,https://github.com/pm1255/AtomVLA,2026-12-20,"different paper with the same system name (AtomVLA: Atomic Programs as a Bridge..., anonymous CVPR submission); owner not among the IEEE authors"

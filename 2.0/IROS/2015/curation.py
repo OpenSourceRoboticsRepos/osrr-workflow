@@ -45,3 +45,16 @@ URL_REVIEW.update({
     'https://github.com/rock-simulation/mars': '',  # MARS simulator the paper uses (footnote), found via its website
     'https://github.com/centaurresearchgroup/HOOD': '',  # the HOOD dataset only (rule 4)
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/kanezaki/selective_search_3d': 'https://github.com/kanezaki/selective_search_3d',   # README: cite this IROS 2015 paper; owner is author Kanezaki
+    'https://github.com/gestom/CosPhi': 'https://github.com/gestom/CosPhi',   # README reference 1 is this IROS 2015 paper; owner gestom is author Krajník
+    'https://github.com/dimatura/voxnet': 'https://github.com/dimatura/voxnet',   # README cites this IROS 2015 paper; owner is author Maturana
+    'https://github.com/lrse/sptam': 'https://github.com/lrse/sptam',   # README lists this IROS 2015 paper as related publication; lrse, authors' lab
+    'https://github.com/OntoBREP/ontobrep': '',   # doubtful, see review_doubtful.md: README cites this paper and org is authors' (OntoBREP), but holds only OWL ontology files, no code
+    'https://github.com/tmhoward/h2sl': 'https://github.com/tmhoward/h2sl',   # README cites this IROS 2015 paper; owner is author Howard; H2SL code
+    'https://github.com/sjentzsch/mopl': 'https://github.com/sjentzsch/mopl',   # README: MOPL planner, scenarios 'from our MOPL-paper'; owner is author Jentzsch
+})

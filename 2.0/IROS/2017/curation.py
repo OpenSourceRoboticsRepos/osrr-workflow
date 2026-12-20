@@ -49,3 +49,18 @@ URL_REVIEW.update({
     'https://github.com/srl-freiburg/pedsim_ros': '',  # pedestrian simulator the paper uses
     'https://bitbucket.org/athapoly/datasets': '',  # the authors' datasets only (rule 4)
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/yzrobot/online_learning': 'https://github.com/yzrobot/online_learning',   # README cites this IROS 2017 paper; owner yzrobot is author Zhi Yan
+    'https://github.com/ut-amrl/jpp': 'https://github.com/ut-amrl/jpp',   # README cites this IROS 2017 paper; ut-amrl, author Biswas' lab
+    'https://github.com/STAR-Center/shecar': 'https://github.com/STAR-Center/shecar',   # README: work presented at IROS 2017; STAR-Center, authors Zhi/Schwertfeger
+    'https://github.com/NoemieJaquier/Manipulability': 'https://github.com/NoemieJaquier/Manipulability',   # README reference [1] is this IROS 2017 paper; owner is author Jaquier
+    'https://github.com/robotology/event-driven': '',   # doubtful, see review_doubtful.md: Authors' event-driven library lists this paper among many references; main citation is the Frontiers 2018 library paper
+    'https://github.com/robotics-upo/siar_packages': 'https://github.com/robotics-upo/siar_packages',   # README: includes this paper's localization system (localization_siar, in branches demo_march_2017/alert_qt); authors' org robotics-upo
+    'https://github.com/yf225/Learn2Smile': '',   # Only project page, slides, PDF and video; no code
+    'https://github.com/HKUST-Aerial-Robotics/VINS-Mobile': 'https://github.com/HKUST-Aerial-Robotics/VINS-Mobile',   # VINS-Mobile lists this IROS 2017 paper among related papers; HKUST Aerial Robotics, author Qin; implements its initialization
+    'https://github.com/baceituno/LittleDog': 'https://github.com/baceituno/LittleDog',   # README cites this IROS 2017 paper; owner is author Aceituno-Cabezas
+})

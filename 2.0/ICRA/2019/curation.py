@@ -61,3 +61,13 @@ PICK.update({
     '10.1109/ICRA.2019.8793493': 'https://github.com/tensorflow/models',            # "Code ... made available at" tensorflow/models/tree/master/research/cognitive_planning (arXiv)
     '10.1109/ICRA.2019.8794240': 'https://github.com/BCLab-UNM/CPFA-ROS',           # "source code of the CPFA and DDSA are available" (lab's repos; DDSA-ROS the other one; IEEE PDF)
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/philip-long/constrained_manipulability': 'https://github.com/philip-long/constrained_manipulability',   # README cites this ICRA 2019 paper (Long2019Optimization); owner is author Philip Long; library code
+    'https://github.com/tudo-cni-atlas/atlas_rtls': 'https://github.com/tudo-cni-atlas/atlas_rtls',   # README cites this ICRA 2019 paper; tudo-cni-atlas, authors' lab; includes atlas_fast package
+    'https://github.com/ShaneTransue/generative_deformation': 'https://github.com/ShaneTransue/generative_deformation',   # README: implementation of this paper's method; owner is author Transue
+    'https://github.com/pamela-project/slambench': 'https://github.com/pamela-project/slambench',   # README cites SLAMBench 3.0 (this paper); pamela-project, authors' project org
+})

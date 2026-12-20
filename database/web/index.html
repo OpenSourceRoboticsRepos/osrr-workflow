@@ -304,7 +304,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
 
 <footer>
   <div class="wrap">
-    <p>Data: IEEE Xplore records of ICRA, IROS, T-RO and RAM (2015–2026) and RA-L (2016–2026), with citation counts as exported. Papers are those found by an IEEE Xplore full-text search for code hosts and code-release phrases, by the code statements of their abstracts, by abstracts that link a project page with code, and, for the journals, by their arXiv full texts (workflow 2.0, December 2026). Links are taken only from the paper itself: its abstract, project page, arXiv record or full text, or IEEE full text; every automatic pick was checked by hand. Workflow, data and reports: <a href="https://github.com/OpenSourceRoboticsRepos/osrr-workflow" target="_blank" rel="noopener">osrr-workflow</a>, DOI <a href="https://doi.org/10.5281/zenodo.24945690" target="_blank" rel="noopener">10.5281/zenodo.24945690</a> (code MIT, data CC BY 4.0), described in <a href="https://arxiv.org/abs/2612.13548" target="_blank" rel="noopener">arXiv:2612.13548</a>.</p>
+    <p>Data: IEEE Xplore records of ICRA, IROS, T-RO and RAM (2015–2026) and RA-L (2016–2026), with citation counts as exported. Papers are those found by an IEEE Xplore full-text search for code hosts and code-release phrases, by the code statements of their abstracts, by abstracts that link a project page with code, and, for RA-L, T-RO and the 2026 conferences, by their arXiv full texts (workflow 2.0, December 2026). Links are taken from the paper itself: its abstract, project page, arXiv record or full text, or IEEE full text; for papers that give no link and have no arXiv version, a GitHub search by title and author found more, shown as found by a GitHub search. Every automatic pick and search match was checked by hand. Workflow, data and reports: <a href="https://github.com/OpenSourceRoboticsRepos/osrr-workflow" target="_blank" rel="noopener">osrr-workflow</a>, DOI <a href="https://doi.org/10.5281/zenodo.24945690" target="_blank" rel="noopener">10.5281/zenodo.24945690</a> (code MIT, data CC BY 4.0), described in <a href="https://arxiv.org/abs/2612.13548" target="_blank" rel="noopener">arXiv:2612.13548</a>.</p>
     <p>Forks are copies in <a href="https://github.com/OpenSourceRoboticsRepos" target="_blank" rel="noopener">OpenSourceRoboticsRepos</a>, made from 2026-11-30 and not kept in sync. Replications (since 2026-12-04, so far without neural-network training) build a Docker image and run a headless demo; the log, Dockerfile and demo are on the fork's <span class="repo">osrr-replication</span> branch.</p>
     <p>Page by Claude Opus 5.5 (Anthropic), following instructions from Enric Cervera · November 2026.</p>
   </div>
@@ -327,7 +327,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
   const FACETS = [
     { key: 'v', title: 'Venue', vals: VENUES.map(v => [v[0], v[1]]) },
     { key: 's', title: 'Code link', vals: [['available', 'Link found'], ['no_link', 'No link found']] },
-    { key: 'us', title: 'Link found in', vals: [['abstract', 'The abstract'], ['website', 'The project page'], ['pdf', 'The paper (IEEE or arXiv full text)'], ['arxiv', 'The arXiv record'], ['', 'No link found']] },
+    { key: 'us', title: 'Link found in', vals: [['abstract', 'The abstract'], ['website', 'The project page'], ['pdf', 'The paper (IEEE or arXiv full text)'], ['arxiv', 'The arXiv record'], ['github_search', 'A GitHub search (not named by the paper)'], ['', 'No link found']] },
     { key: 'hb', title: 'Paper found by', vals: [['xplore', 'IEEE Xplore full-text search'], ['abstract', 'Code statement in the abstract'], ['page', 'Project page linking code'], ['fulltext', 'arXiv full text (journals)']] },
     // fs is derived in load(): forked if a fork exists; a cloned repository without one is empty (fe: GitHub cannot fork an
     // empty repository), on another host without an open licence, or not forked (left for review);
@@ -460,7 +460,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     const part = filtered.filter(r => r.xr === 'partial').length;
     const pct = (a, b) => b ? ` <span class="stat" title="Share of the ${fmt(b)} inspected repositories">(${Math.round(100 * a / b)}%)</span>` : '';
     $('summary').innerHTML =
-      `<span class="big">${fmt(n)}<small>${n === 1 ? 'paper' : 'papers'}</small></span>` +
+      `<span class="big">${fmt(n)}<small>${n === 1 ? 'candidate paper' : 'candidate papers'}</small></span>` +
       `<span class="stat"><b>${fmt(linked)}</b> with a repository link</span>` +
       `<span class="stat"><b>${fmt(forked)}</b> forked</span>` +
       `<span class="stat"><b>${fmt(ros)}</b> need ROS${pct(ros, inspected)}</span>` +
@@ -554,7 +554,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     const tip = $('tip');
     tip.innerHTML = `<div class="yr">${yr}</div>` +
       VENUES.map(([k, lab, tok]) => `<div class="row"><span><span class="sw" style="background:var(${tok})"></span>${lab}</span><span>${fmt(c[k])}</span></div>`).join('') +
-      `<div class="row" style="border-top:1px solid var(--line);margin-top:4px;padding-top:4px"><span>Total</span><b>${fmt(VENUES.reduce((a, [k]) => a + c[k], 0))}</b></div>`;
+      `<div class="row" style="border-top:1px solid var(--line);margin-top:4px;padding-top:4px"><span>Papers</span><b>${fmt(VENUES.reduce((a, [k]) => a + c[k], 0))}</b></div>`;
     tip.hidden = false;
     const host = $('chart').getBoundingClientRect();
     const b = el.getBoundingClientRect();
@@ -597,7 +597,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
   function badges(r) {
     const out = [];
     const s = r.s;
-    if (r.u) out.push(badge('good', `Code: ${r.us === 'website' ? 'project page' : r.us === 'pdf' ? 'paper full text' : r.us === 'arxiv' ? 'arXiv record' : 'abstract'}`, 'Where the link to the authors\' code was found'));
+    if (r.u) out.push(badge('good', `Code: ${r.us === 'website' ? 'project page' : r.us === 'pdf' ? 'paper full text' : r.us === 'arxiv' ? 'arXiv record' : r.us === 'github_search' ? 'GitHub search' : 'abstract'}`, 'Where the link to the authors\' code was found'));
     else out.push(badge('', 'No link found', 'A search hit (the paper mentions code or a code host), but no link to its own code was found'));
     if (r.cs === 'not_found') out.push(badge('bad', 'Repo not found', 'Deleted, private, or a wrong URL'));
     else if (r.cs === 'invalid_url') out.push(badge('bad', 'Invalid URL'));
@@ -891,8 +891,9 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     const opts = YEARS.map(y => `<option value="${y}">${y}</option>`).join('');
     $('yFrom').innerHTML = opts; $('yTo').innerHTML = opts;
     syncYears();
-    const nl = DATA.filter(r => r.u).length;
-    $('lede').innerHTML = `<b>${fmt(DATA.length)}</b> robotics papers from ICRA, IROS, RA-L, T-RO and RAM (${YEARS[0]}–${YEARS[YEARS.length - 1]}) that mention code or a code host in their full text or metadata, <b>${fmt(nl)}</b> of them with a link to their own code (found in the abstract, on the project page or in the paper's IEEE or arXiv full text and checked by hand), with what was found in each repository: Docker, ROS and pixi.`;
+    const nl = DATA.filter(r => r.u && r.us !== 'github_search').length;
+    const ng = DATA.filter(r => r.us === 'github_search').length;
+    $('lede').innerHTML = `<b>${fmt(DATA.length)}</b> robotics papers from ICRA, IROS, RA-L, T-RO and RAM (${YEARS[0]}–${YEARS[YEARS.length - 1]}) that mention code or a code host in their full text or metadata, <b>${fmt(nl)}</b> of them with a link to their own code (found in the abstract, on the project page or in the paper's IEEE or arXiv full text and checked by hand) and <b>${fmt(ng)}</b> more whose code a GitHub search found, with what was found in each repository: Docker, ROS and pixi.`;
     computeQMatch();
     bind();
     update();

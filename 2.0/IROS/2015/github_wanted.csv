@@ -2,36 +2,20 @@ doi,venue,year,code_status,title,authors
 10.1109/IROS.2015.7353358,IROS,2015,no_link,3D Selective Search for obtaining object candidates,A. Kanezaki; T. Harada
 10.1109/IROS.2015.7353387,IROS,2015,no_link,Generic sensor fusion package for ROS,D. Ratasich; B. Frömel; O. Höftberger; R. Grosu
 10.1109/IROS.2015.7353405,IROS,2015,no_link,COSΦ: Artificial pheromone system for robotic swarms research,F. Arvin; T. Krajník; A. E. Turgut; S. Yue
-10.1109/IROS.2015.7353407,IROS,2015,no_link,Stochastic swarm control with global inputs,S. Shahrokhi; A. T. Becker
-10.1109/IROS.2015.7353450,IROS,2015,no_link,Rotation and translation invariant 3D descriptor for surfaces,J. Hampp; R. Bormann
 10.1109/IROS.2015.7353481,IROS,2015,no_link,VoxNet: A 3D Convolutional Neural Network for real-time object recognition,D. Maturana; S. Scherer
-10.1109/IROS.2015.7353536,IROS,2015,no_link,SimTrack: A simulation-based framework for scalable real-time object pose detection and tracking,K. Pauwels; D. Kragic
 10.1109/IROS.2015.7353546,IROS,2015,no_link,Stereo parallel tracking and mapping for robot localization,T. Pire; T. Fischer; J. Civera; P. De Cristóforis; J. J. Berlles
-10.1109/IROS.2015.7353612,IROS,2015,no_link,An approach for a distributed world model with QoS-based perception algorithm adaptation,S. Blumenthal; N. Hochgeschwender; E. Prassler; H. Voos; H. Bruyninckx
 10.1109/IROS.2015.7353613,IROS,2015,no_link,Analysis and semantic modeling of modality preferences in industrial human-robot interaction,S. Profanter; A. Perzylo; N. Somani; M. Rickert; A. Knoll
 10.1109/IROS.2015.7353615,IROS,2015,no_link,"Robot programming from demonstration, feedback and transfer",Y. Mollard; T. Munzer; A. Baisero; M. Toussaint; M. Lopes
 10.1109/IROS.2015.7353625,IROS,2015,no_link,A minimal solution for the calibration of a 2D laser-rangefinder and a camera based on scene corners,J. Briales; J. Gonzalez-Jimenez
-10.1109/IROS.2015.7353633,IROS,2015,no_link,2D-SDF-SLAM: A signed distance function based SLAM frontend for laser scanners,J. -D. Fossel; K. Tuyls; J. Sturm
-10.1109/IROS.2015.7353703,IROS,2015,no_link,Multimodal joint visual attention model for natural human-robot interaction in domestic environments,J. Domhof; A. Chandarr; M. Rudinac; P. Jonker
 10.1109/IROS.2015.7353717,IROS,2015,no_link,Optimized color models for high-quality 3D scanning,K. S. Narayan; P. Abbeel
-10.1109/IROS.2015.7353731,IROS,2015,no_link,Real-time software module design framework for building self-adaptive robotic systems,Y. Cui; J. T. Lane; R. M. Voyles
 10.1109/IROS.2015.7353740,IROS,2015,no_link,Heuristic search in belief space for motion planning under uncertainties,D. Lenz; M. Rickert; A. Knoll
-10.1109/IROS.2015.7353746,IROS,2015,no_link,Multimodal sensor fusion for foot state estimation in bipedal robots using the Extended Kalman Filter,J. Eljaik; N. Kuppuswamy; F. Nori
-10.1109/IROS.2015.7353769,IROS,2015,no_link,"PYROBOTS, a toolset for robot executive control",S. Lemaignan; A. Hosseini; P. Dillenbourg
-10.1109/IROS.2015.7353777,IROS,2015,no_link,Semi-supervised online learning for efficient classification of objects in 3D data streams,Ye Tao; R. Triebel; D. Cremers
-10.1109/IROS.2015.7353848,IROS,2015,no_link,Simultaneous state and dynamics estimation in articulated structures,F. Nori; N. Kuppuswamy; S. Traversaro
 10.1109/IROS.2015.7353930,IROS,2015,no_link,Fast and accurate normal estimation by efficient 3d edge detection,R. Bormann; J. Hampp; M. Hägele; M. Vincze
 10.1109/IROS.2015.7353971,IROS,2015,no_link,An ontology for CAD data and geometric constraints as a link between product models and semantic robot task descriptions,A. Perzylo; N. Somani; M. Rickert; A. Knoll
 10.1109/IROS.2015.7353997,IROS,2015,no_link,A flexible architecture to enhance wearable robots: Integration of EMG-informed models,E. Ceseracciu; A. Mantoan; M. Bassa; J. C. Moreno; J. L. Pons; G. A. Prieto; A. J. del Ama; E. Marquez-Sanchez; Á. Gil-Agudo; C. Pizzolato; D. G. Lloyd; M. Reggiani
 10.1109/IROS.2015.7354009,IROS,2015,no_link,A generative spectral model for semantic mapping of buildings,M. Luperto; L. D'Emilio; F. Amigoni
 10.1109/IROS.2015.7354017,IROS,2015,no_link,Experience-based adaptation of locomotion behaviors for kinematically complex robots in unstructured terrain,A. Dettmann; A. Born; S. Bartsch; F. Kirchner
-10.1109/IROS.2015.7354021,IROS,2015,no_link,Robot Web Tools: Efficient messaging for cloud robotics,R. Toris; J. Kammerl; D. V. Lu; J. Lee; O. C. Jenkins; S. Osentoski; M. Wills; S. Chernova
 10.1109/IROS.2015.7354067,IROS,2015,no_link,HOOD: A real environment Human Odometry Dataset for wearable sensor placement analysis,B. Bruno; F. Mastrogiovanni; A. Sgorbissa
-10.1109/IROS.2015.7354078,IROS,2015,no_link,Correct-by-synthesis reinforcement learning with temporal logic constraints,M. Wen; R. Ehlers; U. Topcu
 10.1109/IROS.2015.7354106,IROS,2015,no_link,Robot action plans that form and maintain expectations,J. Winkler; M. Beetz
 10.1109/IROS.2015.7354117,IROS,2015,no_link,On the performance of hierarchical distributed correspondence graphs for efficient symbol grounding of robot instructions,I. Chung; O. Propp; M. R. Walter; T. M. Howard
-10.1109/IROS.2015.7354138,IROS,2015,no_link,Mixed reality for robotics,W. Hönig; C. Milanes; L. Scaria; T. Phan; M. Bolas; N. Ayanian
-10.1109/IROS.2015.7354195,IROS,2015,no_link,Communicating robotic navigational intentions,A. Watanabe; T. Ikeda; Y. Morales; K. Shinozawa; T. Miyashita; N. Hagita
 10.1109/IROS.2015.7354263,IROS,2015,no_link,MOPL: A multi-modal path planner for generic manipulation tasks,S. Jentzsch; A. Gaschler; O. Khatib; A. Knoll
-10.1109/IROS.2015.7354300,IROS,2015,no_link,Online task merging with a hierarchical hybrid task planner for mobile service robots,S. Stock; M. Mansouri; F. Pecora; J. Hertzberg
 10.1109/IROS.2015.7354301,IROS,2015,no_link,The HATP hierarchical planner: Formalisation and an initial study of its usability and practicality,L. De Silva; R. Lallement; R. Alami

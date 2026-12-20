@@ -3,3 +3,4 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/LRA.2016.2519145,"both, same repository",Energy-Bounded Caging: Formal Definition and 2-D Energy Lower Bound Algorithm Based on Weighted Alpha Shapes,available,website,https://github.com/BerkeleyAutomation/caging,website,https://github.com/BerkeleyAutomation/caging,exists
 10.1109/LRA.2016.2526072,neither (old lists it without a link),Efficient Computation of Inverse Dynamics and Feedback Linearization for VSA-Based Robots,available,,,,,
 10.1109/LRA.2016.2529686,neither (old lists it without a link),Action Recognition Based on Efficient Deep Feature Learning in the Spatio-Temporal Domain,available,,,,,
+10.1109/LRA.2016.2532928,new only,A Filter Formulation for Computing Real Time Optical Flow,,,,github_search,https://github.com/jadarve/optical-flow-filter,exists

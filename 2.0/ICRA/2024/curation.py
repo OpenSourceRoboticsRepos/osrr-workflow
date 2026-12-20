@@ -65,3 +65,17 @@ _N = _jm.load(open(_om.path.join(_om.path.dirname(_om.path.abspath(__file__)), '
 DOCKER_MANUAL = {**_N['DOCKER_MANUAL'], **DOCKER_MANUAL}
 ROS_MANUAL = {**_N['ROS_MANUAL'], **ROS_MANUAL}
 ROS_VERSION = {**_N['ROS_VERSION'], **ROS_VERSION}
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/Robotics-STAR-Lab/REMANI-Planner': 'https://github.com/Robotics-STAR-Lab/REMANI-Planner',   # README: this ICRA'24 paper; authors' lab org
+    'https://github.com/RobotFormAndFunction/Springtail_microrobot': 'https://github.com/RobotFormAndFunction/Springtail_microrobot',   # README cites this ICRA 2024 paper; hardware (PCB, mechanical) and firmware; author St. Pierre's lab
+    'https://github.com/NaivPhys4RP/naivphys4rp': '',   # doubtful, see review_doubtful.md: NaivPhys4RP system repo (first author's project org) lists this paper among several publications; main cited paper is Humanoids 2022
+    'https://github.com/Pyxel0524/SeqLGPR': 'https://github.com/Pyxel0524/SeqLGPR',   # README: implementation, cite this ICRA 2024 paper; owner is author Pengyu Zhang
+    'https://github.com/ignc-research/HabitatDyn': '',   # Earlier HabitatDyn (v1, 2023) dataset repo, not HabitatDyn 2.0; mostly dataset with eval scripts
+    'https://github.com/terzakig/RRP': 'https://github.com/terzakig/RRP',   # README: implementation of this ICRA24 paper; owner is author Terzakis
+    'https://github.com/AdityaNG/TrajNet': 'https://github.com/AdityaNG/TrajNet',   # README: this ICRA 2024 paper; owner is author Aditya NG; code
+    'https://github.com/InteractiveComputerGraphics/stark': 'https://github.com/InteractiveComputerGraphics/stark',   # README links this ICRA'24 STARK paper; InteractiveComputerGraphics, author Bender's group
+})

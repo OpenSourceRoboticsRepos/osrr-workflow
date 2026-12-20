@@ -1,11 +1,9 @@
 doi,venue,year,code_status,title,authors
-10.1109/ICRA.2015.7138978,ICRA,2015,no_link,Efficient mixed-integer planning for UAVs in cluttered environments,R. Deits; R. Tedrake
 10.1109/ICRA.2015.7138984,ICRA,2015,no_link,Inverse depth for accurate photometric and geometric error minimisation in RGB-D dense visual odometry,D. Gutiérrez-Gómez; W. Mayol-Cuevas; J. J. Guerrero
 10.1109/ICRA.2015.7138986,ICRA,2015,no_link,A primal-dual framework for real-time dense RGB-D scene flow,M. Jaimez; M. Souiai; J. Gonzalez-Jimenez; D. Cremers
 10.1109/ICRA.2015.7138988,ICRA,2015,no_link,Continuous on-board monocular-vision-based elevation mapping applied to autonomous landing of micro aerial vehicles,C. Forster; M. Faessler; F. Fontana; M. Werlberger; D. Scaramuzza
 10.1109/ICRA.2015.7139025,ICRA,2015,no_link,Dynamics-driven adaptive abstraction for reactive high-level mission and motion planning,J. A. DeCastro; V. Raman; H. Kress-Gazit
 10.1109/ICRA.2015.7139027,ICRA,2015,no_link,Task scheduling for mobile robots using interval algebra,L. Mudrova; N. Hawes
-10.1109/ICRA.2015.7139223,ICRA,2015,no_link,Location utility-based map reduction,T. J. Steiner; G. Huang; J. J. Leonard
 10.1109/ICRA.2015.7139259,ICRA,2015,no_link,Person tracking and following with 2D laser scanners,A. Leigh; J. Pineau; N. Olmedo; H. Zhang
 10.1109/ICRA.2015.7139262,ICRA,2015,no_link,Augmenting physical state prediction through structured activity inference,N. N. Vo; A. F. Bobick
 10.1109/ICRA.2015.7139291,ICRA,2015,no_link,Automated robotic manipulation of individual sub-micro particles using a dual probe setup inside the scanning electron microscope,S. Zimmermann; T. Tiemerding; O. C. Haenssler; S. Fatikow
@@ -20,7 +18,6 @@ doi,venue,year,code_status,title,authors
 10.1109/ICRA.2015.7139526,ICRA,2015,no_link,Tracking benchmark and evaluation for manipulation tasks,A. Roy; Xi Zhang; N. Wolleb; C. P. Quintero; M. Jägersand
 10.1109/ICRA.2015.7139554,ICRA,2015,no_link,Dense visual-inertial navigation system for mobile robots,S. Omari; M. Bloesch; P. Gohl; R. Siegwart
 10.1109/ICRA.2015.7139590,ICRA,2015,no_link,"System design and locomotion of SUPERball, an untethered tensegrity robot",A. P. Sabelhaus; J. Bruce; K. Caluwaerts; P. Manovi; R. F. Firoozi; S. Dobi; A. M. Agogino; V. SunSpiral
-10.1109/ICRA.2015.7139617,ICRA,2015,no_link,Pushbroom stereo for high-speed navigation in cluttered environments,A. J. Barry; R. Tedrake
 10.1109/ICRA.2015.7139701,ICRA,2015,no_link,Range sensor and silhouette fusion for high-quality 3D Scanning,K. S. Narayan; J. Sha; A. Singh; P. Abbeel
 10.1109/ICRA.2015.7139702,ICRA,2015,no_link,Efficient radius neighbor search in three-dimensional point clouds,J. Behley; V. Steinhage; A. B. Cremers
 10.1109/ICRA.2015.7139703,ICRA,2015,no_link,Beyond points: Evaluating recent 3D scan-matching algorithms,M. Magnusson; N. Vaskevicius; T. Stoyanov; K. Pathak; A. Birk
@@ -35,7 +32,6 @@ doi,venue,year,code_status,title,authors
 10.1109/ICRA.2015.7139948,ICRA,2015,no_link,Effects of master-slave tool misalignment in a teleoperated surgical robot,L. H. Kim; C. Bargar; Y. Che; A. M. Okamura
 10.1109/ICRA.2015.7139992,ICRA,2015,no_link,Whole-body self-calibration via graph-optimization and automatic configuration selection,D. Maier; S. Wrobel; M. Bennewitz
 10.1109/ICRA.2015.7140000,ICRA,2015,no_link,Meshing hybrid zero dynamics for rough terrain walking,C. O. Saglam; K. Byl
-10.1109/ICRA.2015.7140009,ICRA,2015,no_link,"Introducing SLAMBench, a performance and accuracy benchmarking methodology for SLAM",L. Nardi; B. Bodin; M. Z. Zia; J. Mawer; A. Nisbet; P. H. J. Kelly; A. J. Davison; M. Luján; M. F. P. O'Boyle; G. Riley; N. Topham; S. Furber
 10.1109/ICRA.2015.7140011,ICRA,2015,no_link,Image based optimisation without global consistency for constant time monocular visual SLAM,V. Lui; T. Drummond
 10.1109/ICRA.2015.7140056,ICRA,2015,no_link,AERobot: An affordable one-robot-per-student system for early robotics education,M. Rubenstein; B. Cimino; R. Nagpal; J. Werfel
 10.1109/ICRA.2015.7140071,ICRA,2015,no_link,Evaluating impact in the ROS ecosystem,W. Curran; T. Thornton; B. Arvey; W. D. Smart

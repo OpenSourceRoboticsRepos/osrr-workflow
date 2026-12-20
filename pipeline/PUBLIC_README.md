@@ -4,13 +4,15 @@
 
 This repository holds the workflow and the results of a survey of the source code linked by
 robotics papers: all 44,277 papers of ICRA, IROS, T-RO and the RA Magazine (RAM) 2015–2026 and
-RA-L 2016–2026. **Workflow 2.0** (December 2026, folder `2.0/`) finds 9,232 papers that mention
+RA-L 2016–2026. **Workflow 2.0** (December 2026, folder `2.0/`) finds 9,235 papers that mention
 code, by an IEEE Xplore full-text search for code hosts and release phrases, the code statements
 of the abstracts, abstracts that link a project page with code, and, for RA-L, T-RO and ICRA and
 IROS 2026, the papers' arXiv versions. For each it looks for the link to the paper's own repository
 in the abstract, on the project page, in the arXiv record and in the arXiv or IEEE full text, with
-every pick checked by hand under four written rules; 6,472 papers (14.6%) link their code. No
-repository is searched for by title. The repositories are cloned and inspected for Docker, ROS and
+every pick checked by hand under four written rules; 6,483 papers (14.6%) link their code. For the
+papers that give no link and have no arXiv version, a GitHub search by title and author found the
+code of 308 more (`code_url_source` `github_search`, every match checked by hand, counted apart).
+The repositories are cloned and inspected for Docker, ROS and
 pixi.
 
 ![Share of each year's papers that link their own code repository, by venue, 2015–2026 (workflow 2.0)](2.0/summary_2_0_chart.svg)
@@ -61,7 +63,7 @@ column. The workflow was run and every match reviewed by hand in November–Dece
 
 ## Notes
 
-- In the earlier workflow's folders, links whose `code_url_source` is `github_search` were **not given by the paper** (workflow 2.0 does not use them): the repository
+- Links whose `code_url_source` is `github_search` are **not given by the paper** (in workflow 2.0, step 10 searches only papers with no link and no arXiv version): the repository
   has the paper's title in its README or description and is tied to an author, and was checked by
   hand. They are counted apart from the authors' own links.
 - The data are as of the date in each file. Repositories change, move or disappear; the copies in

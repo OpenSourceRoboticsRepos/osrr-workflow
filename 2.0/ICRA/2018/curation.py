@@ -51,3 +51,12 @@ PICK.update({
     '10.1109/ICRA.2018.8461077': 'https://github.com/gtrll/gpslam',   # "We have open sourced the C++ code for our library ... for both estimation (gpslam) and planning (gtrll/gpmp2)"
     '10.1109/ICRA.2018.8460730': 'https://github.com/StanfordASL/LearnedSamplingDistributions',   # "Example code and the network architecture may be found at" (arXiv)
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/StanfordMSL/QuadsManip': 'https://github.com/StanfordMSL/QuadsManip',   # README: simulation code of this ICRA 18 paper; StanfordMSL, authors' lab
+    'https://github.com/v4rl-ucy/place_recognition_dataset_icra2018': '',   # Dataset-only repository (README only)
+    'https://github.com/mezl/deepvp': 'https://github.com/mezl/deepvp',   # Owner is author Chin-Kai Chang; repo names this paper and includes paper PDF; only the street-view dataset collection script
+})

@@ -95,3 +95,5 @@ doi,arnumber,title,status,arxiv_id,links,urls,pdf
 10.1109/ICRA40945.2020.9197017,9197017,"Leveraging the Template and Anchor Framework for Safe, Online Robotic Gait Design",found,1909.11125v1,,,
 10.1109/ICRA40945.2020.9197053,9197053,DeepCrashTest: Turning Dashcam Videos into Virtual Crash Tests for Automated Driving Systems,found,2003.11766v1,,,
 10.1109/ICRA40945.2020.9197052,9197052,Evaluating Adaptation Performance of Hierarchical Deep Reinforcement Learning,not_found,,,,
+10.1109/ICRA40945.2020.9196638,9196638,Are We Ready for Service Robots? The OpenLORIS-Scene Datasets for Lifelong SLAM,found,1911.05603v2,,https://lifelong-robotic-vision.github.io/dataset/scene,
+10.1109/ICRA40945.2020.9197298,9197298,MulRan: Multimodal Range Dataset for Urban Place Recognition,not_found,,,,

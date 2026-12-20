@@ -4,6 +4,7 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/TRO.2021.3087314,new only,Flow: A Modular Learning Framework for Mixed Autonomy Traffic,,,,arxiv_pdf,https://github.com/flow-project/flow,exists
 10.1109/TRO.2021.3087317,new only,Ergodic Exploration Using Tensor Train: Applications in Insertion Tasks,,,,arxiv_pdf_website,https://github.com/SuhanNShetty/Ergodic_Exploration_using_Tensor_Train,exists
 10.1109/TRO.2021.3091275,new only,An Agile Samara-Inspired Single-Actuator Aerial Robot Capable of Autorotation and Diving,,,,ieee_pdf,https://github.com/shanekhw/dSAW,exists
+10.1109/TRO.2021.3093674,new only,Constructive Time-Varying Vector Fields for Robot Navigation,,,,github_search,https://github.com/adrianomcr/vectorfield_stack,exists
 10.1109/TRO.2021.3094159,new only,A Topological Approach to Gait Generation for Biped Robots,,,,arxiv_fulltext_auto,https://github.com/nr-codes/BipedalGaitGeneration,exists
 10.1109/TRO.2021.3100142,new only,FASTER: Fast and Safe Trajectory Planner for Navigation in Unknown Environments,,,,arxiv_pdf,https://github.com/mit-acl/faster,exists
 10.1109/TRO.2021.3100156,new only,Associating Uncertainty to Extended Poses for on Lie Group IMU Preintegration With Rotating Earth,,,,arxiv_pdf,https://github.com/mbrossar/SE2-3-,exists

@@ -216,3 +216,5 @@ doi,arnumber,title,status,arxiv_id,links,urls,pdf
 10.1109/IROS55552.2023.10342140,10342140,PTDRL: Parameter Tuning Using Deep Reinforcement Learning,found,2306.10833v1,,,
 10.1109/IROS55552.2023.10342201,10342201,"Exploring Visual Pre-training for Robot Manipulation: Datasets, Models and Methods",found,2308.03620v1,,https://explore-pretrain-robot.github.io,
 10.1109/IROS55552.2023.10341369,10341369,Generating Scenarios from High-Level Specifications for Object Rearrangement Tasks,not_found,,,,
+10.1109/IROS55552.2023.10341824,10341824,Dynamic Hybrid Locomotion and Jumping for Wheeled-Legged Quadrupeds,not_found,,,,
+10.1109/IROS55552.2023.10341603,10341603,Kinematics-Only Differential Flatness Based Trajectory Tracking for Autonomous Racing,not_found,,,,

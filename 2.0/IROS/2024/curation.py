@@ -78,3 +78,19 @@ URL_REVIEW.update({
 PICK.update({
     '10.1109/IROS58592.2024.10802314': 'https://github.com/ZikangYuan/sr_lio',  # "We have released the source code of this work" footnote, "_" lost in the PDF
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/MohammadrezaDindarloo/ARASFactorSLAC': 'https://github.com/MohammadrezaDindarloo/ARASFactorSLAC',   # README says the project is based on this paper and cites it; first author's code.
+    'https://github.com/jasonxyliu/Lang2LTL-2': 'https://github.com/jasonxyliu/Lang2LTL-2',   # Description and README: code for this Lang2LTL-2 paper; first author.
+    'https://github.com/PRBonn/spatio-temporal-mapping': 'https://github.com/PRBonn/spatio-temporal-mapping',   # README cites this IROS 2024 paper; PRBonn (authors' lab) code.
+    'https://github.com/ETH-PBL/SwiftEagle': 'https://github.com/ETH-PBL/SwiftEagle',   # README says official code of this paper; ETH PBL (authors) hardware and code.
+    'https://github.com/jialuwang123321/wscloc': '',   # Project web page only (index.html); its code link wscloc_code is an empty repository.
+    'https://github.com/Nick-Zhang1996/BuzzRacer': 'https://github.com/Nick-Zhang1996/BuzzRacer',   # BuzzRacer platform repo of first author (DCSL, Georgia Tech); README does not cite the paper.
+    'https://github.com/horychen/CuryLegWebotSimulation': 'https://github.com/horychen/CuryLegWebotSimulation',   # README says it supports this IROS 2024 paper; co-author's URDF/Webots files for the leg.
+    'https://github.com/mariiak2021/EmbSCU': 'https://github.com/mariiak2021/EmbSCU',   # README is this paper (accepted IROS24); first author's code.
+    'https://github.com/skywoodsz/qm_control': 'https://github.com/skywoodsz/qm_control',   # README lists this IROS 2024 paper as related paper [2]; first author's controller code.
+    'https://github.com/NEU-REAL/EverySync-Hardware-Suite': 'https://github.com/NEU-REAL/EverySync-Hardware-Suite',   # Official EverySync hardware suite (paper title); authors' lab, PCB and code.
+})

@@ -125,3 +125,4 @@ doi,arnumber,title,status,arxiv_id,links,urls,pdf
 10.1109/IROS.2018.8593888,8593888,CROC: Convex Resolution of Centroidal Dynamics Trajectories to Provide a Feasibility Criterion for the Multi Contact Planning Problem,not_found,,,,
 10.1109/IROS.2018.8593575,8593575,Attitude Estimation from Polarimetric Cameras,not_found,,,,
 10.1109/IROS.2018.8594152,8594152,Sparse 3D Topological Graphs for Micro-Aerial Vehicle Planning,found,1803.04345v2,,,
+10.1109/IROS.2018.8593951,8593951,Learning Actionable Representations from Visual Observations,found,1808.00928v3,,https://sites.google.com/view/actionablerepresentations,

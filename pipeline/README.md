@@ -280,6 +280,24 @@ paper**, so they get their own source, `code_url_source = github_search`, and ar
 from the authors' own links in the summary, the folder READMEs and the browser. Like all links
 since 2026-12-01 they are linked and forked, not cloned.
 
+**GitHub search as a recurring step (2026-12-20).** Repositories often appear after a paper is
+published, above all for `promised` papers, so the search is run again on the whole of
+`../inbox/wanted.csv`, not only on papers never searched:
+
+```bash
+python3 pipeline/find_github.py --out inbox/github_search_<date>.csv   # all papers still without a link
+```
+
+Only candidates that are new compared with the earlier runs are checked by hand: a `match` or
+`title_only` whose repository is not in `github_search_accepted.csv` and was not rejected before.
+Rejections are recorded in `../inbox/github_search_rejected.csv` (repo, date, reason) so later runs
+skip them. First rerun, 2026-12-20: of 323 papers, 29 `match` and 34 `title_only`; 4 were new and
+all 4 were rejected (a co-author's profile page, a 2021 namesake, a spam repository, and another
+paper with the same system name), so no link was added.
+Kept ones are appended to `../inbox/github_search_accepted.csv` and to the folder's
+`search_links.csv`; then `python3 pipeline/scan_pdfs.py --run` reruns steps 2b-8 in the changed
+folders and regenerates the database. Run it about once a week, and after `wanted.csv` changes.
+
 **Public copy (2026-12-02).** `build_public_repo.py` copies the workspace to `../../OSRR_workflow`,
 published as https://github.com/OpenSourceRoboticsRepos/osrr-workflow (landing page:
 `PUBLIC_README.md`). It leaves out copyrighted and third-party material: the IEEE Xplore exports and

@@ -188,3 +188,4 @@ doi,arnumber,title,status,arxiv_id,links,urls,pdf
 10.1109/ICRA57147.2024.10610214,10610214,QUEST: Query Stream for Practical Cooperative Perception,found,2308.01804v3,,,
 10.1109/ICRA57147.2024.10610487,10610487,Probabilistic 3D Multi-Object Cooperative Tracking for Autonomous Driving via Differentiable Multi-Sensor Kalman Filter,found,2309.14655v2,https://github.com/eddyhkchiu/DMSTrack,https://github.com/eddyhkchiu/DMSTrack/ https://eddyhkchiu.github.io/dmstrack.github.io/,
 10.1109/ICRA57147.2024.10610715,10610715,Design and Implementation of a Robotic Testbench for Analyzing Pincer Grip Execution in Human Specimen Hands,not_found,,,,
+10.1109/ICRA57147.2024.10610480,10610480,WayIL: Image-based Indoor Localization with Wayfinding Maps,not_found,,,,

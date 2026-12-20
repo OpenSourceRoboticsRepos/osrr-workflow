@@ -44,7 +44,9 @@ def share(folder):
     papers = json.load(open(f'{folder}/counts.json'))['papers']   # 2.0: front matter left out
     k = pd.read_csv(f'{folder}/{conf}_{year}_code_available.csv', keep_default_na=False, dtype=str)
     if FOUND:
-        f = k[k.code_url != '']   # every link, also to repositories that no longer exist (rule 1 keeps them)
+        # every link the paper gives, also to repositories that no longer exist (rule 1 keeps them); the GitHub
+        # search's links (step 10, not named by the paper) are counted apart, in the title
+        f = k[(k.code_url != '') & ~k.code_url_source.str.startswith('github_search')]
         repos = set(f.code_url.str.lower().map(lambda u: re.sub(r'^(https?://[^/]+/[^/]+/[^/#?]+).*', r'\1', u)).str.replace(r'\.git$', '', regex=True))
         return int(year), papers, len(f), repos
     return int(year), papers, int((~k.code_status.isin(['page_code', 'paper_code', 'fulltext_code'])).sum())
@@ -105,7 +107,9 @@ def main():
     ax.tick_params(colors='#555', length=0)
     if not PDF:
         cand = sum(len(pd.read_csv(c, keep_default_na=False, dtype=str)) for c in glob.glob('*/20*/*_code_available.csv'))   # every search hit
-        fig.text(0.035, 0.955, f'Code repositories found for {total_p:,} of {cand:,} candidate papers',
+        gh = sum(pd.read_csv(c, keep_default_na=False, dtype=str).code_url_source.str.startswith('github_search').sum()
+                 for c in glob.glob('*/20*/*_code_available.csv'))
+        fig.text(0.035, 0.955, f'Code repositories found for {total_p:,} of {cand:,} candidate papers (+{gh:,} by a GitHub search)',
                  fontsize=12.5, color='#222')
         fig.text(0.035, 0.915, "Share of each year's papers that link their own code repository (workflow 2.0)", color='#666')
         fig.text(0.035, 0.045, 'ICRA and IROS 2026 are early snapshots (in IEEE Xplore since Sep. and Nov. 2026): '

@@ -144,3 +144,5 @@ doi,venue,year,code_status,title,result,repo,similarity,author_match,stars,pushe
 10.1109/IROS55552.2023.10342140,IROS,2023,no_link,PTDRL: Parameter Tuning Using Deep Reinforcement Learning,match,https://github.com/eliasgoldsztejn95/PTDRL,0.90,True,15,2024-10-20,eliasgoldsztejn95/PTDRL(0.90+a)
 10.1109/IROS55552.2023.10342201,IROS,2023,no_link,"Exploring Visual Pre-training for Robot Manipulation: Datasets, Models and Methods",none,,,,,,
 10.1109/IROS55552.2023.10341369,IROS,2023,no_link,Generating Scenarios from High-Level Specifications for Object Rearrangement Tasks,none,,,,,,
+10.1109/IROS55552.2023.10341824,IROS,2023,no_link,Dynamic Hybrid Locomotion and Jumping for Wheeled-Legged Quadrupeds,none,,,,,,
+10.1109/IROS55552.2023.10341603,IROS,2023,no_link,Kinematics-Only Differential Flatness Based Trajectory Tracking for Autonomous Racing,none,,,,,,

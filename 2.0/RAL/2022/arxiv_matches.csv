@@ -1569,3 +1569,4 @@ doi,arnumber,title,status,arxiv_id,links,urls,pdf
 10.1109/LRA.2021.3130376,9626457,Planning of Power Grasps Using Infinite Program Under Complementary Constraints,found,2108.00285v1,,,
 10.1109/LRA.2021.3135227,9661072,IEEE Robotics and Automation Society,not_found,,,,
 10.1109/LRA.2021.3135229,9661071,Information for Authors,not_found,,,,
+10.1109/LRA.2022.3174346,9772997,ros2_tracing: Multipurpose Low-Overhead Framework for Real-Time Tracing of ROS 2,found,2201.00393v4,https://github.com/ros2/ros2_tracing,,

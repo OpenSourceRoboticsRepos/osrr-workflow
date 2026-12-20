@@ -20,6 +20,7 @@ https://gitlab.ciirc.cvut.cz/imr/expro/tiledyn2
 https://gitlab.com/ArmarX/skills/navigation
 https://gitlab.com/BRAIN_Lab/public/PBJC
 https://gitlab.com/BRAIN_Lab/public/grab
+https://gitlab.com/LIRS_Projects_archives/LIRS-WCT
 https://gitlab.com/ReI08/perception-energy-planner
 https://gitlab.com/altairLab/banet
 https://gitlab.com/altairLab/robotic_breast_deformation_compensation
@@ -49,6 +50,7 @@ https://gitlab.surrey.ac.uk/gn00217/radiance-of-neural-fields-simulator
 https://gitlab.tue.nl/robotics-lab-public/aim-aware-collision-monitoring
 https://gitlab.tue.nl/robotics-lab-public/learning-1d-suction-cup-dynamics
 https://gitlab.tue.nl/robotics-lab-public/refined-post-impact-velocity-prediction
+https://gitlab.tue.nl/robotics-lab-public/savitzky-golay-filtering-on-so3
 https://gitlab.tue.nl/robotics-lab-public/suction-cup-modeling
 https://gitlab.tuebingen.mpg.de/okoc/learning-control
 https://gitsvn-nt.oru.se/ammlab-public/in-bilstm

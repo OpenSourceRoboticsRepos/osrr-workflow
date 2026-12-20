@@ -1,14 +1,4 @@
 doi,venue,year,code_status,title,authors
-10.1109/TRO.2021.3076454,TRO,2021,no_link,Fast UAV Trajectory Optimization Using Bilevel Optimization With Analytical Gradients,W. Sun; G. Tang; K. Hauser
-10.1109/TRO.2021.3070975,TRO,2021,no_link,Section Patterns: Efficiently Solving Narrow Passage Problems in Multilevel Motion Planning,A. Orthey; M. Toussaint
-10.1109/TRO.2021.3062306,TRO,2021,no_link,A General Approach to Hand–Eye Calibration Through the Optimization of Atomic Transformations,E. Pedrosa; M. Oliveira; N. Lau; V. Santos
-10.1109/TRO.2021.3061983,TRO,2021,no_link,An Abstraction-Free Method for Multirobot Temporal Logic Optimal Control Synthesis,X. Luo; Y. Kantaros; M. M. Zavlanos
-10.1109/TRO.2020.3045643,TRO,2021,no_link,Friction-Inclusive Modeling of Sliding Contact Transmission Systems in Robotics,A. Mablekos-Alexiou; L. da Cruz; C. Bergeles
 10.1109/TRO.2021.3052078,TRO,2021,no_link,PHD-SLAM 2.0: Efficient SLAM in the Presence of Missdetections and Clutter,L. Gao; G. Battistelli; L. Chisci
-10.1109/TRO.2020.3043690,TRO,2021,no_link,Singularity-Free Guiding Vector Field for Robot Navigation,W. Yao; H. G. de Marina; B. Lin; M. Cao
-10.1109/TRO.2020.3036623,TRO,2021,no_link,Active Interaction Force Control for Contact-Based Inspection With a Fully Actuated Aerial Vehicle,K. Bodie; M. Brunner; M. Pantic; S. Walser; P. Pfändler; U. Angst; R. Siegwart; J. Nieto
-10.1109/TRO.2020.3033715,TRO,2021,no_link,A Hierarchical Architecture for Human–Robot Cooperation Processes,K. Darvish; E. Simetti; F. Mastrogiovanni; G. Casalino
-10.1109/TRO.2020.3020739,TRO,2021,no_link,DefSLAM: Tracking and Mapping of Deforming Scenes From Monocular Sequences,J. Lamarca; S. Parashar; A. Bartoli; J. M. M. Montiel
-10.1109/TRO.2020.3014022,TRO,2021,no_link,Robust Distributed Planar Formation Control for Higher Order Holonomic and Nonholonomic Agents,K. Fathian; S. Safaoui; T. H. Summers; N. R. Gans
-10.1109/TRO.2020.3014036,TRO,2021,no_link,Planning Grasps With Suction Cups and Parallel Grippers Using Superimposed Segmentation of Object Meshes,W. Wan; K. Harada; F. Kanehiro
+10.1109/TRO.2020.3018641,TRO,2021,no_link,IN2LAAMA: Inertial Lidar Localization Autocalibration and Mapping,C. Le Gentil; T. Vidal-Calleja; S. Huang
 10.1109/TRO.2020.3010632,TRO,2021,no_link,A Bisection Algorithm for Time-Optimal Trajectory Planning Along Fully Specified Paths,E. Barnett; C. Gosselin

@@ -2,3 +2,4 @@ doi,venue,year,code_status,title,result,repo,similarity,author_match,stars,pushe
 10.1109/MRA.2018.2815081,RAM,2018,no_link,"The Task-Motion Kit: An Open Source, General-Purpose Task and Motion-Planning Framework",none,,,,,,
 10.1109/MRA.2017.2771326,RAM,2018,no_link,Build Your Own Visual-Inertial Drone: A Cost-Effective and Open-Source Autonomous Drone,weak,https://github.com/mikeroyal/Photogrammetry-Guide,0.48,False,1553,2025-06-27,mikeroyal/Photogrammetry-Guide(0.48) vmayoral/ros-robotics-companies(0.48) mathworks/MATLAB-Simulink-Challenge-Project-Hub(0.45)
 10.1109/MRA.2018.2810098,RAM,2018,no_link,In Pursuit of Safety: An Open-Source Library for Physical Human-Robot Interaction,none,,,,,,
+10.1109/MRA.2018.2822019,RAM,2018,no_link,IEEE RAS Society Awards,weak,https://github.com/balwinfernandes/ras-web,0.62,False,0,2026-09-20,balwinfernandes/ras-web(0.62) SakthiPranavS04/IEEE(0.60) yogeshsanodiya59-web/Ieee_Website(0.56) Florida-Poly-IEEE-RAS-Society/SECON26(0.42)

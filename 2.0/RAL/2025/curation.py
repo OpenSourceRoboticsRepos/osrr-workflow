@@ -114,3 +114,38 @@ URL_REVIEW.update({
 PICK.update({
     '10.1109/LRA.2025.3573628': 'https://github.com/rvp-group/mad-ba',   # MAD-BA's code (IEEE PDF fn 1), the authors' lab (Grisetti)
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/WangZX-SEU/TIPS': '',   # README and figures only; no code released.
+    'https://github.com/umass-hrsl/adjustable-compliance-footwear': 'https://github.com/umass-hrsl/adjustable-compliance-footwear',   # Hardware design files (CAD, STL, PCB, Arduino) for this paper by the authors' lab.
+    'https://github.com/KehanDing/IPAS_RAL': '',   # Supplementary documentation PDF only; no code or design files.
+    'https://github.com/CLASS-Lab/Aqua-Splat': 'https://github.com/CLASS-Lab/Aqua-Splat',   # Implementation of Aqua-Splat with the exact title; authors' lab.
+    'https://github.com/andreeatulbure/llm-handover': '',   # Project page only (index.html linking paper PDF and a Drive file); no code.
+    'https://github.com/BottleXu/advanced_evph': '',   # README and figures only; no code released.
+    'https://github.com/huashu996/Onion-LO': 'https://github.com/huashu996/Onion-LO',   # Onion-LO code; README cites this RA-L paper.
+    'https://github.com/Zhu-YQ/DB-SMF-UWB': 'https://github.com/Zhu-YQ/DB-SMF-UWB',   # Code; README gives exact title and IEEE link.
+    'https://github.com/robomt/supplementary': '',   # Only analysis plots; promised configs, scripts and data not uploaded.
+    'https://github.com/openswarm-eu/robotic-fabrics': 'https://github.com/openswarm-eu/robotic-fabrics',   # Kilobot controllers for this paper; README cites it; authors' project org.
+    'https://github.com/DotBots/alvarado24automatic': 'https://github.com/DotBots/alvarado24automatic',   # Code for this paper (title and authors in README).
+    'https://github.com/Multiplanet-Robot/Waliner-Lightweight-and-Resilient-Plugin-Mapping-Method-With-Wall-Features': '',   # README with author list and citation only; no code.
+    'https://github.com/anthonytec2/EV-TTC': 'https://github.com/anthonytec2/EV-TTC',   # EV-TTC code; README links this paper; first author.
+    'https://github.com/CupcakeCalibou/PLACE-LIO': 'https://github.com/CupcakeCalibou/PLACE-LIO',   # PLACE-LIO code; README cites this paper (DOI); authors.
+    'https://github.com/ZikangYuan/voxel_svio': 'https://github.com/ZikangYuan/voxel_svio',   # Voxel-SVIO code; README names the RA-L paper.
+    'https://github.com/mmkeskar/Vehicle-Substructures-Detection': 'https://github.com/mmkeskar/Vehicle-Substructures-Detection',   # Implementation of this paper by first author M. Keskar.
+    'https://github.com/ami-iit/paper_sathuluri_2024_ral_sso-dt': 'https://github.com/ami-iit/paper_sathuluri_2024_ral_sso-dt',   # ami-iit paper repository with the exact title; code and logs.
+    'https://github.com/Zhouxy-Debugging-Den/HeR-DRL': 'https://github.com/Zhouxy-Debugging-Den/HeR-DRL',   # Code for HeR-DRL (near-exact title) by first author.
+    'https://github.com/NeSC-IV/DEFORM': 'https://github.com/NeSC-IV/DEFORM',   # DEFORM code; README cites this RA-L paper.
+    'https://github.com/PANFEI-CHENG/RID-Net': 'https://github.com/PANFEI-CHENG/RID-Net',   # RID-Net code (model/RID_Net.py) by first author P. Cheng; README is minimal but name and owner match.
+    'https://github.com/PRBonn/SfmOcc': 'https://github.com/PRBonn/SfmOcc',   # Implementation of this paper (PRBonn, exact title).
+    'https://github.com/changukim-inrol/modulation_ral24': '',   # README with dataset link only; no code.
+    'https://github.com/DUTRobot/CLID-SLAM': 'https://github.com/DUTRobot/CLID-SLAM',   # CLID-SLAM code with exact title [RA-L'25].
+    'https://github.com/YanYuan98/KirinArm-Design': 'https://github.com/YanYuan98/KirinArm-Design',   # Supplementary CAD and IK code of this paper (named in description).
+    'https://github.com/jisehua/Degenerate-Detection': 'https://github.com/jisehua/Degenerate-Detection',   # Degeneracy detection code by S. Ji; README asks to cite both the ICRA 2024 paper and this P2d-DO paper.
+    'https://github.com/martin-bayon/CAD2SLAM': 'https://github.com/martin-bayon/CAD2SLAM',   # Implementation associated with this paper (cited with DOI link).
+    'https://github.com/Weixin-Ma/tripletloc': 'https://github.com/Weixin-Ma/tripletloc',   # TripletLoc code; README cites this paper.
+    'https://github.com/Meta-Sonic/metasonic': '',   # Unrelated C++ audio/UI framework (Meta-Sonic, 2022), no README mentioning the paper.
+    'https://github.com/fdcl-gwu/gym-rotor-modularRL': 'https://github.com/fdcl-gwu/gym-rotor-modularRL',   # Official implementation (description gives exact title).
+})

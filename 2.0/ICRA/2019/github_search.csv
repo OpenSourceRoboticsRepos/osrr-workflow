@@ -1,0 +1,30 @@
+doi,venue,year,code_status,title,result,repo,similarity,author_match,stars,pushed,candidates
+10.1109/ICRA.2019.8794207,ICRA,2019,no_link,Trajectory-based Probabilistic Policy Gradient for Learning Locomotion Behaviors,none,,,,,,
+10.1109/ICRA.2019.8794071,ICRA,2019,no_link,optimization-Based Human-in-the-Loop Manipulation Using Joint Space Polytopes,match,https://github.com/philip-long/constrained_manipulability,1.00,True,17,2025-04-23,philip-long/constrained_manipulability(1.00+a)
+10.1109/ICRA.2019.8793598,ICRA,2019,no_link,Unsupervised Gait Phase Estimation for Humanoid Robot Walking,none,,,,,,
+10.1109/ICRA.2019.8794061,ICRA,2019,no_link,Active Damping of Parallel Robots Driven by Flexible Cables Using Cold-Gas Thrusters,weak,https://github.com/K-Dense-AI/scientific-agents,0.40,False,282,2026-10-02,K-Dense-AI/scientific-agents(0.40)
+10.1109/ICRA.2019.8793569,ICRA,2019,no_link,Real-Time Minimum Snap Trajectory Generation for Quadcopters: Algorithm Speed-up Through Machine Learning,none,,,,,,
+10.1109/ICRA.2019.8793647,ICRA,2019,no_link,Efficient Kinodynamic Multi-Robot Replanning in Known Workspaces,none,,,,,,
+10.1109/ICRA.2019.8794006,ICRA,2019,no_link,Closed-loop MPC with Dense Visual SLAM - Stability through Reactive Stepping,none,,,,,,
+10.1109/ICRA.2019.8793555,ICRA,2019,no_link,Robust Area Coverage with Connectivity Maintenance,weak,https://github.com/aboutsecurity/blueteam_homelabs,0.41,False,959,2026-11-19,aboutsecurity/blueteam_homelabs(0.41)
+10.1109/ICRA.2019.8794244,ICRA,2019,no_link,Multimodal Semantic SLAM with Probabilistic Data Association,none,,,,,,
+10.1109/ICRA.2019.8793737,ICRA,2019,no_link,ATLAS FaST: Fast and Simple Scheduled TDOA for Reliable Ultra-Wideband Localization,match,https://github.com/tudo-cni-atlas/atlas_rtls,1.00,True,20,2021-11-30,tudo-cni-atlas/atlas_rtls(1.00+a) tudo-cni-atlas/atlas_config_example(1.00+a)
+10.1109/ICRA.2019.8793715,ICRA,2019,no_link,Learning Discriminative Embeddings for Object Recognition on-the-fly,none,,,,,,
+10.1109/ICRA.2019.8794161,ICRA,2019,no_link,Depth Completion with Deep Geometry and Context Guidance,weak,https://github.com/GeorgeDu/vision-based-robotic-grasping,0.53,False,1478,2023-06-22,GeorgeDu/vision-based-robotic-grasping(0.53) zhulf0804/3D-PointCloud(0.38+a)
+10.1109/ICRA.2019.8793522,ICRA,2019,no_link,Online Plan Repair in Multi-robot Coordination with Disturbances,none,,,,,,
+10.1109/ICRA.2019.8793836,ICRA,2019,no_link,A Linear-Complexity EKF for Visual-Inertial Navigation with Loop Closures,weak,https://github.com/LongruiDong/SLAMpaperLib,0.57,False,24,2022-01-09,LongruiDong/SLAMpaperLib(0.57) chenghao-li-1029/Mecanum_ros(0.48) emrealtindag/ai-path(0.36)
+10.1109/ICRA.2019.8793883,ICRA,2019,no_link,Generative Deformation: Procedural Perforation for Elastic Structures,match,https://github.com/ShaneTransue/generative_deformation,1.00,True,0,2026-12-17,ShaneTransue/generative_deformation(1.00+a) Dor5hacham/Motion-studio(0.45)
+10.1109/ICRA.2019.8793967,ICRA,2019,no_link,Towards Effective Tactile Identification of Textures using a Hybrid Touch Approach,none,,,,,,
+10.1109/ICRA.2019.8793770,ICRA,2019,no_link,Designing a Personality-Driven Robot for a Human-Robot Interaction Scenario,none,,,,,,
+10.1109/ICRA.2019.8793474,ICRA,2019,no_link,A Framework for Self-Training Perceptual Agents in Simulated Photorealistic Environments,none,,,,,,
+10.1109/ICRA.2019.8793800,ICRA,2019,no_link,"Analysis of 3D Position Control for a Multi-Agent System of Self-Propelled Agents Steered by a Shared, Global Control Input",none,,,,,,
+10.1109/ICRA.2019.8793933,ICRA,2019,no_link,Non-Parametric Informed Exploration for Sampling-Based Motion Planning,none,,,,,,
+10.1109/ICRA.2019.8794369,ICRA,2019,no_link,SLAMBench 3.0: Systematic Automated Reproducible Evaluation of SLAM Systems for Robot Vision Challenges and Scene Understanding,match,https://github.com/pamela-project/slambench,1.00,True,345,2024-04-02,pamela-project/slambench(1.00+a)
+10.1109/ICRA.2019.8794429,ICRA,2019,no_link,IN2LAMA: INertial Lidar Localisation And MApping,title_only,https://github.com/LongruiDong/SLAMpaperLib,1.00,False,24,2022-01-09,LongruiDong/SLAMpaperLib(1.00) zhangpur/ICRA2019-Autonomous-Driving(1.00)
+10.1109/ICRA.2019.8794413,ICRA,2019,no_link,Visual Localization at Intersections with Digital Maps,weak,https://github.com/msitarzewski/agency-agents,0.50,False,176998,2026-12-20,msitarzewski/agency-agents(0.50) mathworks/MATLAB-Simulink-Challenge-Project-Hub(0.45)
+10.1109/ICRA.2019.8794448,ICRA,2019,no_link,"Multi-Task Template Matching for Object Detection, Segmentation and Pose Estimation Using Depth Images",weak,https://github.com/GeorgeDu/vision-based-robotic-grasping,0.60,True,1478,2023-06-22,GeorgeDu/vision-based-robotic-grasping(0.60+a) zhulf0804/3D-PointCloud(0.48)
+10.1109/ICRA.2019.8794336,ICRA,2019,no_link,Wormhole Learning,weak,https://github.com/yapplabs/ember-modal-dialog,0.62,False,384,2025-12-08,yapplabs/ember-modal-dialog(0.62) saljam/webwormhole(0.54) dmlc/ps-lite(0.47) dmlc/wormhole(0.29) CNevd/Difacto_DMLC(0.29)
+10.1109/ICRA.2019.8794166,ICRA,2019,no_link,Sound-Indicated Visual Object Detection for Robotic Exploration,none,,,,,,
+10.1109/ICRA.2019.8793793,ICRA,2019,no_link,Benchmarking Resilience of Artificial Hands,none,,,,,,
+10.1109/ICRA.2019.8794410,ICRA,2019,no_link,Multimodal Spatio-Temporal Information in End-to-End Networks for Automotive Steering Prediction,weak,https://github.com/DirtyHarryLYL/Transformer-in-Vision,0.55,False,1344,2023-08-22,DirtyHarryLYL/Transformer-in-Vision(0.55) zhulf0804/3D-PointCloud(0.46)
+10.1109/ICRA.2019.8794341,ICRA,2019,no_link,IceVisionSet: lossless video dataset collected on Russian winter roads with traffic sign annotations,none,,,,,,

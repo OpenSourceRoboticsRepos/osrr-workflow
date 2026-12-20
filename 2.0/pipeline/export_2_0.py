@@ -11,7 +11,8 @@ code_status (available: a repository link was found; no_link: none). Then the IE
                    abstract filter), page (project page), fulltext (arXiv scan), joined by '+'
   code_url         the repository link
   code_url_source  where it was found: abstract, website (the project page, also when reached from the
-                   paper), arxiv (the arXiv metadata), pdf (the paper's text: IEEE or arXiv PDF)
+                   paper), arxiv (the arXiv metadata), pdf (the paper's text: IEEE or arXiv PDF),
+                   github_search (found by searching GitHub, not named by the paper; since 2026-12-20)
   code_url_detail  the pipeline's own source label (ieee_pdf, arxiv_pdf, arxiv_metadata_website, ...;
                    '_reviewed' when the hand review corrected or picked it)
   evidence         the text around the link or the code statement
@@ -32,6 +33,8 @@ def source(s):
         return 'website'
     if s == 'arxiv_metadata':
         return 'arxiv'
+    if s.startswith('github_search'):
+        return 'github_search'      # found by searching GitHub: the paper does not name it (step 10)
     return 'pdf'
 
 

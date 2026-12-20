@@ -60,3 +60,12 @@ URL_REVIEW.update({
 PICK.update({  # user-attachments/assets stays rejected (line above in the earlier block); the paper's own repository instead:
     '10.1109/TRO.2026.3653854': 'https://github.com/bitcats/DRT-VI-OSTC',  # "We release our code on GitHub", project page bitcats.github.io/DRT-VI-OSTC (IEEE PDF fn 1); repo description is the exact title
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/Xiongtao-Shi/PD-MRAC': '',   # Project page only (index.html, figures, videos); no code.
+    'https://github.com/fengyu1993/DMH': 'https://github.com/fengyu1993/DMH',   # DMH library; README cites this exact T-RO paper.
+    'https://github.com/stack-of-tasks/pinocchio': '',   # doubtful, see review_doubtful.md: Pinocchio library lists this paper among many implemented algorithm papers, but its main paper is the Pinocchio software paper.
+})

@@ -6,15 +6,15 @@
   "q1+abstract": 12,
   "abstract": 1
  },
- "with_repository": 11,
+ "with_repository": 12,
  "by_source": {
-  "none": 96,
-  "arxiv_pdf": 6,
+  "none": 95,
+  "arxiv_pdf": 7,
   "website": 2,
   "arxiv_metadata": 1,
   "arxiv_pdf_website": 1,
   "abstract": 1
  },
- "repository_exists": 11,
- "wanted_pdfs": 74
+ "repository_exists": 12,
+ "wanted_pdfs": 73
 }

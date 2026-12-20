@@ -1,59 +1,77 @@
-== corpus and hits
-ICRA  papers 14,278 hits 3,206 (22.5%) | routes {'xplore': 2753, 'abstract': 310, 'page': 95, 'fulltext': 48} | with link 2,361 (16.5% of papers, 74% of hits) | sources {'abstract': 786, 'website': 736, 'IEEE text': 400, 'arxiv text': 384, 'arxiv metadata': 55}
-IROS  papers 14,461 hits 2,828 (19.6%) | routes {'xplore': 2437, 'abstract': 294, 'page': 53, 'fulltext': 44} | with link 1,984 (13.7% of papers, 70% of hits) | sources {'abstract': 790, 'website': 459, 'IEEE text': 361, 'arxiv text': 318, 'arxiv metadata': 56}
-RAL   papers 11,648 hits 2,517 (21.6%) | routes {'xplore': 2007, 'fulltext': 374, 'abstract': 126, 'page': 10} | with link 1,691 (14.5% of papers, 67% of hits) | sources {'arxiv text': 684, 'IEEE text': 542, 'website': 196, 'abstract': 143, 'arxiv metadata': 126}
-TRO   papers  2,562 hits   562 (21.9%) | routes {'xplore': 494, 'fulltext': 41, 'abstract': 27} | with link   388 (15.1% of papers, 69% of hits) | sources {'IEEE text': 168, 'arxiv text': 137, 'website': 40, 'arxiv metadata': 27, 'abstract': 16}
-RAM   papers  1,328 hits   119 (9.0%) | routes {'xplore': 106, 'abstract': 7, 'page': 6} | with link    48 (3.6% of papers, 40% of hits) | sources {'IEEE text': 31, 'website': 11, 'arxiv text': 2, 'abstract': 2, 'arxiv metadata': 2}
-all   papers 44,277 hits 9,232 (20.9%) | routes {'xplore': 7797, 'abstract': 764, 'fulltext': 507, 'page': 164} | with link 6,472 (14.6% of papers, 70% of hits) | sources {'abstract': 1737, 'arxiv text': 1525, 'IEEE text': 1502, 'website': 1442, 'arxiv metadata': 266}
+== corpus and hits (with link: given by the paper; + GitHub search: found by step 10, counted apart)
+ICRA  papers 14,278 hits 3,206 (22.5%) | routes {'xplore': 2753, 'abstract': 310, 'page': 95, 'fulltext': 48} | with link 2,363 (16.5% of papers, 74% of hits) | sources {'abstract': 786, 'website': 737, 'IEEE text': 400, 'arxiv text': 385, 'arxiv metadata': 55} | + GitHub search   45 (all links 2,408, 16.9% of papers)
+IROS  papers 14,461 hits 2,828 (19.6%) | routes {'xplore': 2437, 'abstract': 294, 'page': 53, 'fulltext': 44} | with link 1,986 (13.7% of papers, 70% of hits) | sources {'abstract': 790, 'website': 461, 'IEEE text': 360, 'arxiv text': 319, 'arxiv metadata': 56} | + GitHub search   99 (all links 2,085, 14.4% of papers)
+RAL   papers 11,648 hits 2,520 (21.6%) | routes {'xplore': 2007, 'fulltext': 374, 'abstract': 126, 'page': 13} | with link 1,698 (14.6% of papers, 67% of hits) | sources {'arxiv text': 685, 'IEEE text': 542, 'website': 199, 'abstract': 143, 'arxiv metadata': 129} | + GitHub search  148 (all links 1,846, 15.8% of papers)
+TRO   papers  2,562 hits   562 (21.9%) | routes {'xplore': 494, 'fulltext': 41, 'abstract': 27} | with link   388 (15.1% of papers, 69% of hits) | sources {'IEEE text': 168, 'arxiv text': 137, 'website': 40, 'arxiv metadata': 27, 'abstract': 16} | + GitHub search   13 (all links 401, 15.7% of papers)
+RAM   papers  1,328 hits   119 (9.0%) | routes {'xplore': 106, 'abstract': 7, 'page': 6} | with link    48 (3.6% of papers, 40% of hits) | sources {'IEEE text': 31, 'website': 11, 'arxiv text': 2, 'abstract': 2, 'arxiv metadata': 2} | + GitHub search    3 (all links 51, 3.8% of papers)
+all   papers 44,277 hits 9,235 (20.9%) | routes {'xplore': 7797, 'abstract': 764, 'fulltext': 507, 'page': 167} | with link 6,483 (14.6% of papers, 70% of hits) | sources {'abstract': 1737, 'arxiv text': 1528, 'IEEE text': 1501, 'website': 1448, 'arxiv metadata': 269} | + GitHub search  308 (all links 6,791, 15.3% of papers)
 
-== link found, by route that found the paper: {'xplore': 5395, 'fulltext': 505, 'abstract': 436, 'page': 136}
-hits without link by route: {'xplore': 2402, 'abstract': 328, 'page': 28, 'fulltext': 2}
+== link given by the paper, by route that found the paper: {'xplore': 5402, 'fulltext': 505, 'abstract': 437, 'page': 139}
+GitHub search links by route: {'xplore': 262, 'abstract': 46}
+GitHub search: papers searched (github_wanted.csv) 1371
+hits without link by route: {'xplore': 2133, 'abstract': 281, 'page': 28, 'fulltext': 2}
 
-== full texts read: arXiv versions found 3277 | IEEE PDFs on disk 2499 | IEEE HTML pages 31
-links from the IEEE text by venue: {'RAL': 542, 'ICRA': 400, 'IROS': 361, 'TRO': 168, 'RAM': 31}
+== full texts read: arXiv versions found 3286 | IEEE PDFs on disk 2499 | IEEE HTML pages 31
+links from the IEEE text by venue: {'RAL': 542, 'ICRA': 400, 'IROS': 360, 'TRO': 168, 'RAM': 31}
 
-== hand review: URL_REVIEW entries 823 (rejections 472 ) PICK 614
-reviewed sources among links: 12
+== hand review: URL_REVIEW entries 1185 (rejections 531 ) PICK 614
+reviewed sources among links: 24
 
 == per year share with link
+given by the paper:
 venue  ICRA  IROS   RAL   RAM   TRO
 year                               
 2015    0.3   1.6   NaN   1.6   1.3
 2016    3.7   2.8   1.2   2.3   0.6
-2017    4.1   2.8   4.0   0.0   3.4
+2017    4.2   2.8   4.0   0.0   3.4
 2018    7.8   5.7   6.3   0.0   3.9
 2019    8.2   6.5   7.5   3.5   7.5
-2020    7.8   7.4  10.4   2.5  11.9
+2020    7.8   7.4  10.8   2.5  11.9
 2021   11.4  10.6  15.0   3.3  13.3
-2022   16.7  18.0  17.0   5.0  15.1
+2022   16.7  18.0  17.1   5.0  15.1
 2023   23.7  20.3  17.5   0.0  19.8
-2024   21.1  20.6  18.3   8.2  21.0
-2025   31.5  23.6  17.1   7.5  27.0
-2026   29.7  21.9  14.8  16.9  24.3
+2024   21.1  20.6  18.4   8.2  21.0
+2025   31.5  23.7  17.1   7.5  27.0
+2026   29.8  21.9  14.9  16.9  24.3
+with the GitHub search:
+venue  ICRA  IROS   RAL   RAM   TRO
+year                               
+2015    1.3   2.3   NaN   1.6   1.3
+2016    4.5   3.8   1.8   2.3   1.3
+2017    5.1   3.6   5.9   0.0   3.4
+2018    8.0   7.3   8.3   0.0   4.5
+2019    8.6   7.7   8.9   3.5   8.2
+2020    7.9   7.6  12.0   2.5  11.9
+2021   11.4  11.1  15.8   3.3  14.4
+2022   17.1  19.2  18.7   5.8  15.5
+2023   23.9  21.2  19.2   0.0  20.1
+2024   21.4  21.2  19.4   9.3  22.1
+2025   31.6  23.9  18.4   9.0  27.5
+2026   29.9  22.1  15.8  16.9  24.6
 
 == repositories (cloned rows; distinct repo_folder)
-ICRA  papers cloned 2,268 distinct 2,258 | README Docker 190 (8%) Docker files 260 (12%) | README ROS 355 (16%) versions {'ROS1': 260, 'ROS2': 69, 'unknown': 15, 'ROS1+ROS2': 11} | optional 68 data 21 | pixi 7
-IROS  papers cloned 1,935 distinct 1,925 | README Docker 161 (8%) Docker files 215 (11%) | README ROS 327 (17%) versions {'ROS1': 259, 'ROS2': 45, 'ROS1+ROS2': 12, 'unknown': 11} | optional 54 data 14 | pixi 9
-RAL   papers cloned 1,654 distinct 1,645 | README Docker 135 (8%) Docker files 175 (11%) | README ROS 361 (22%) versions {'ROS1': 280, 'ROS2': 52, 'ROS1+ROS2': 20, 'unknown': 9} | optional 57 data 20 | pixi 6
-TRO   papers cloned   386 distinct   383 | README Docker 39 (10%) Docker files 51 (13%) | README ROS 92 (24%) versions {'ROS1': 79, 'ROS2': 7, 'ROS1+ROS2': 4, 'unknown': 2} | optional 19 data 3 | pixi 0
-RAM   papers cloned    48 distinct    47 | README Docker 11 (23%) Docker files 14 (30%) | README ROS 12 (26%) versions {'ROS1': 9, 'ROS1+ROS2': 2, 'unknown': 1} | optional 6 data 0 | pixi 0
-all   papers cloned 6,291 distinct 6,195 | README Docker 525 (8%) Docker files 698 (11%) | README ROS 1127 (18%) versions {'ROS1': 871, 'ROS2': 170, 'ROS1+ROS2': 48, 'unknown': 38} | optional 197 data 57 | pixi 22
-not_found 179 invalid 2
+ICRA  papers cloned 2,314 distinct 2,303 | README Docker 197 (9%) Docker files 267 (12%) own 208 (9%) | README ROS 372 (16%) versions {'ROS1': 276, 'ROS2': 69, 'unknown': 15, 'ROS1+ROS2': 12} | optional 68 data 21 | pixi 7
+IROS  papers cloned 2,036 distinct 2,026 | README Docker 171 (8%) Docker files 227 (11%) own 174 (9%) | README ROS 354 (17%) versions {'ROS1': 282, 'ROS2': 46, 'unknown': 13, 'ROS1+ROS2': 13} | optional 60 data 15 | pixi 9
+RAL   papers cloned 1,809 distinct 1,796 | README Docker 154 (9%) Docker files 200 (11%) own 165 (9%) | README ROS 406 (23%) versions {'ROS1': 317, 'ROS2': 58, 'ROS1+ROS2': 22, 'unknown': 9} | optional 64 data 24 | pixi 7
+TRO   papers cloned   399 distinct   396 | README Docker 40 (10%) Docker files 52 (13%) own 41 (10%) | README ROS 96 (24%) versions {'ROS1': 83, 'ROS2': 7, 'ROS1+ROS2': 4, 'unknown': 2} | optional 19 data 3 | pixi 2
+RAM   papers cloned    51 distinct    49 | README Docker 12 (24%) Docker files 15 (31%) own 15 (31%) | README ROS 12 (24%) versions {'ROS1': 9, 'ROS1+ROS2': 2, 'unknown': 1} | optional 6 data 0 | pixi 0
+all   papers cloned 6,609 distinct 6,490 | README Docker 560 (9%) Docker files 741 (11%) own 586 (9%) | README ROS 1210 (19%) versions {'ROS1': 941, 'ROS2': 177, 'ROS1+ROS2': 52, 'unknown': 40} | optional 209 data 62 | pixi 25
+not_found 180 invalid 2
 
 == ROS 2 share of README-ROS repos by year (all venues):
 year
-2015       1/6
-2016      0/11
-2017      0/18
-2018      2/55
-2019      1/47
-2020      1/41
-2021      7/99
-2022     9/144
-2023    17/145
-2024    35/171
-2025    62/221
-2026    83/169
+2015      1/12
+2016      0/15
+2017      1/24
+2018      2/61
+2019      2/54
+2020      1/42
+2021     7/104
+2022    12/157
+2023    18/157
+2024    36/180
+2025    64/231
+2026    85/173
 
-== copies: papers with fork_url 6109 of cloned 6291
-forks.tsv 6726 {'fork': 6679, 'mirror': 46, 'snapshot': 1}
+== copies: papers with fork_url 6419 of cloned 6609
+forks.tsv 6740 {'fork': 6693, 'mirror': 46, 'snapshot': 1}

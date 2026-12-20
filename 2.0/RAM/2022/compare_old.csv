@@ -1,4 +1,5 @@
 doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
+10.1109/MRA.2021.3124154,new only,Benchmarking Torque Control Strategies for a Torsion-Based Series Elastic Actuator,,,,github_search,https://github.com/sinancoruk/CoEx-SEA-Benchmark,exists
 10.1109/MRA.2021.3128367,new only,A RoboStack Tutorial: Using the Robot Operating System Alongside the Conda and Jupyter Data Science Ecosystems,,,,arxiv_pdf_website,https://github.com/RoboStack/ros-noetic,exists
 10.1109/MRA.2021.3129448,old only: not a keyword hit,Learning Fast and Precise Pixel-to-Torque Control: A Platform for Reproducible Research of Learning on Hardware,available,pdf,https://git.rwth-aachen.de/quanser-vision/furuta-pixel-to-torque-control,,,
 10.1109/MRA.2021.3135760,"both, same repository",ARviz: An Augmented Reality-Enabled Visualization Platform for ROS Applications,available,abstract,https://github.com/hri-group/arviz,abstract,https://github.com/hri-group/arviz,exists

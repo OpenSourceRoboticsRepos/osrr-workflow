@@ -57,3 +57,10 @@ URL_REVIEW.update({
     'https://github.com/ZJU-IVI/RT-Less_10parts': '',  # the dataset only, README and licence (rule 4)
     'https://github.com/NXROBO/spark': '',  # the SPARK robot platform the paper uses
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/daeunSong/SSK': 'https://github.com/daeunSong/SSK',   # ROS implementation (partial) of SSK; README cites this paper.
+})

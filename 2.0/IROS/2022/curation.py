@@ -96,3 +96,25 @@ URL_REVIEW.update({
     'https://github.com/yhenon/pytorch-retinanet': '',  # detector implementation by others the paper uses
     'https://github.com/LCAV/pyroomacoustics': '',  # acoustics simulation library the paper uses
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/MasakazuTobeta/AisinE2Pose': 'https://github.com/MasakazuTobeta/AisinE2Pose',   # Repo of first author (Tobeta) titled after the paper, with E2Pose inference code.
+    'https://github.com/quantumbeam/powder_grinding': 'https://github.com/quantumbeam/powder_grinding',   # Homepage is this paper's DOI; authors' org ROS code.
+    'https://github.com/zhixy/multical': 'https://github.com/zhixy/multical',   # README cites this Multical IROS 2022 paper; first author's code.
+    'https://github.com/dfki-ric-underactuated-lab/design_controller_cooptimization_acrobot': 'https://github.com/dfki-ric-underactuated-lab/design_controller_cooptimization_acrobot',   # README says code, data and plots of this IROS 2022 paper; authors' lab.
+    'https://github.com/elegracer/savitzky-golay-filtering-on-so3': 'https://gitlab.tue.nl/robotics-lab-public/savitzky-golay-filtering-on-so3',   # GitHub repo is a third-party copy; it says forked from the authors' TU/e GitLab repo.
+    'https://github.com/ZJU-FAST-Lab/kino_sampling_with_regional_opti': 'https://github.com/ZJU-FAST-Lab/kino_sampling_with_regional_opti',   # README names this paper; ZJU FAST Lab (authors) code.
+    'https://github.com/cihuang123/WFH_locobot': 'https://github.com/cihuang123/WFH_locobot',   # README cites this WFH-VR paper; co-author's code.
+    'https://github.com/fourier-scan-matcher/fsm-lidar-odometry': 'https://github.com/fourier-scan-matcher/fsm-lidar-odometry',   # README is this FSM IROS 2022 paper; authors' org code (archived).
+    'https://github.com/raffmax/GeneratingFamiliesofOptimallyActuatedGaitsfromaLeggedSystemsEnergeticallyConservativeDynamics': 'https://github.com/raffmax/GeneratingFamiliesofOptimallyActuatedGaitsfromaLeggedSystemsEnergeticallyConservativeDynamics',   # README says it provides code for this paper; first author's code.
+    'https://github.com/joaosalvado/DiMOpt': 'https://github.com/joaosalvado/DiMOpt',   # README title is DiMOpt paper; first author's code.
+    'https://github.com/acefusion/acefusion': '',   # Empty repository (profile config, size 0), no code.
+    'https://github.com/lis-epfl/lis-vision-flight': 'https://github.com/lis-epfl/lis-vision-flight',   # README bibtex cites this IROS 2022 paper; EPFL LIS (authors' lab) hardware and software.
+    'https://github.com/chengchi-qy/PUA-MOS': '',   # Placeholder: README only, no code.
+    'https://github.com/shantanusingh16/Indolayout': 'https://github.com/shantanusingh16/Indolayout',   # README cites this IndoLayout paper (DOI); first author's code.
+    'https://github.com/lewisjiang/puma-lio': '',   # Placeholder: README only, no code.
+    'https://github.com/vutran86/DeepCIR': 'https://github.com/vutran86/DeepCIR',   # First author's repo for DeepCIR with code and dataset folders.
+})

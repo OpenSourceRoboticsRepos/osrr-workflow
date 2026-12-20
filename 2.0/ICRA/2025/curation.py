@@ -104,3 +104,11 @@ ROS_VERSION = {**_N['ROS_VERSION'], **ROS_VERSION}
 URL_REVIEW.update({
     'https://github.com/eclipse-sumo/sumo': '',   # SUMO traffic simulator the paper uses (a script cited in a footnote)
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/HyPAIR/CPDOT': 'https://github.com/HyPAIR/CPDOT',   # Description: code for this ICRA 2025 paper; HyPAIR, authors' lab
+    'https://github.com/UNC-Robotics/eos': 'https://github.com/UNC-Robotics/eos',   # README: cite this ICRA 2025 paper; UNC-Robotics, authors' lab
+})

@@ -47,3 +47,12 @@ PICK.update({
     '10.1109/ICRA40945.2020.9196592': 'https://github.com/sportdeath/range_mi',     # "The software is available open-source at" (IEEE PDF)
     '10.1109/ICRA40945.2020.9197052': 'https://github.com/raide-project/ctf_public',  # "CtF Code:" pipeline presented in the paper (IEEE PDF)
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/zhouyong1234/open_vins_GPS': '',   # OpenVINS+GPS fork-like project by non-author citing the paper as reference
+    'https://github.com/gisbi-kim/navtech-radar-slam': '',   # Radar SLAM (ORORA + ScanContext) by author Kim, not the MulRan dataset paper's code
+    'https://github.com/Forrest-Z/LIRS-WCT': 'https://gitlab.com/LIRS_Projects_archives/LIRS-WCT',   # Copy by non-author Forrest-Z; README names this paper and points to authors' LIRS GitLab (moved to LIRS_Projects_archives)
+})

@@ -1,30 +1,21 @@
 doi,venue,year,code_status,title,authors
-10.1109/ICRA.2017.7988691,ICRA,2017,no_link,A reconfigurable hybrid actuator with rigid and soft components,Y. Chen; S. Le; Q. Chu Tan; O. Lau; F. Wan; C. Song
+10.1109/ICRA.2017.7989462,ICRA,2017,no_link,Manipulation planning: Addressing the crossed foliation issue,J. Mirabel; F. Lamiraux
 10.1109/ICRA.2017.7989523,ICRA,2017,no_link,O-POCO: Online point cloud compression mapping for visual odometry and SLAM,L. Contreras; W. Mayol-Cuevas
 10.1109/ICRA.2017.7989309,ICRA,2017,no_link,A cloud service for robotic mental simulations,A. K. Bozcuoğlu; M. Beetz
 10.1109/ICRA.2017.7989602,ICRA,2017,no_link,RRD-SLAM: Radial-distorted rolling-shutter direct SLAM,J. -H. Kim; Y. Latif; I. Reid
-10.1109/ICRA.2017.7989236,ICRA,2017,no_link,DeepVO: Towards end-to-end visual odometry with deep Recurrent Convolutional Neural Networks,S. Wang; R. Clark; H. Wen; N. Trigoni
-10.1109/ICRA.2017.7989417,ICRA,2017,no_link,Deep fruit detection in orchards,S. Bargoti; J. Underwood
 10.1109/ICRA.2017.7989522,ICRA,2017,no_link,PL-SLAM: Real-time monocular visual SLAM with points and lines,A. Pumarola; A. Vakhitov; A. Agudo; A. Sanfeliu; F. Moreno-Noguer
-10.1109/ICRA.2017.7989618,ICRA,2017,no_link,SegMatch: Segment based place recognition in 3D point clouds,R. Dubé; D. Dugas; E. Stumm; J. Nieto; R. Siegwart; C. Cadena
 10.1109/ICRA.2017.7989179,ICRA,2017,no_link,"Duckietown: An open, inexpensive and flexible platform for autonomy education and research",L. Paull; J. Tani; H. Ahn; J. Alonso-Mora; L. Carlone; M. Cap; Y. F. Chen; C. Choi; J. Dusek; Y. Fang; D. Hoehener; S. -Y. Liu; M. Novitzky; I. F. Okuyama; J. Pazis; G. Rosman; V. Varricchio; H. -C. Wang; D. Yershov; H. Zhao; M. Benjamin; C. Carr; M. Zuber; S. Karaman; E. Frazzoli; D. Del Vecchio; D. Rus; J. How; J. Leonard; A. Censi
 10.1109/ICRA.2017.7989531,ICRA,2017,no_link,Uncertainty-aware receding horizon exploration and mapping using aerial robots,C. Papachristos; S. Khattak; K. Alexis
-10.1109/ICRA.2017.7989247,ICRA,2017,no_link,Combining self-supervised learning and imitation for vision-based rope manipulation,A. Nair; D. Chen; P. Agrawal; P. Isola; P. Abbeel; J. Malik; S. Levine
 10.1109/ICRA.2017.7989445,ICRA,2017,no_link,Multi-UAV collaborative monocular SLAM,P. Schmuck; M. Chli
 10.1109/ICRA.2017.7989652,ICRA,2017,no_link,3D printed soft actuators for a legged robot capable of navigating unstructured terrain,D. Drotman; S. Jadhav; M. Karimi; P. de Zonia; M. T. Tolley
 10.1109/ICRA.2017.7989418,ICRA,2017,no_link,The Robotanist: A ground-based agricultural robot for high-throughput crop phenotyping,T. Mueller-Sim; M. Jenkins; J. Abel; G. Kantor
 10.1109/ICRA.2017.7989275,ICRA,2017,no_link,Multilateral surgical pattern cutting in 2D orthotropic gauze with deep reinforcement learning policies for tensioning,B. Thananjeyan; A. Garg; S. Krishnan; C. Chen; L. Miller; K. Goldberg
 10.1109/ICRA.2017.7989459,ICRA,2017,no_link,Fast odometry and scene flow from RGB-D cameras based on geometric clustering,M. Jaimez; C. Kerl; J. Gonzalez-Jimenez; D. Cremers
-10.1109/ICRA.2017.7989447,ICRA,2017,no_link,4D crop monitoring: Spatio-temporal reconstruction for agriculture,J. Dong; J. G. Burnham; B. Boots; G. Rains; F. Dellaert
-10.1109/ICRA.2017.7989230,ICRA,2017,no_link,Combined image- and world-space tracking in traffic scenes,A. Osep; W. Mehner; M. Mathias; B. Leibe
 10.1109/ICRA.2017.7989525,ICRA,2017,no_link,Illumination change robustness in direct visual SLAM,S. Park; T. Schöps; M. Pollefeys
 10.1109/ICRA.2017.7989443,ICRA,2017,no_link,PennCOSYVIO: A challenging Visual Inertial Odometry benchmark,B. Pfrommer; N. Sanket; K. Daniilidis; J. Cleveland
 10.1109/ICRA.2017.7989022,ICRA,2017,no_link,"A comparative analysis of tightly-coupled monocular, binocular, and stereo VINS",M. K. Paul; K. Wu; J. A. Hesch; E. D. Nerurkar; S. I. Roumeliotis
-10.1109/ICRA.2017.7989607,ICRA,2017,no_link,"Deep neural networks for improved, impromptu trajectory tracking of quadrotors",Q. Li; J. Qian; Z. Zhu; X. Bao; M. K. Helwa; A. P. Schoellig
-10.1109/ICRA.2017.7989545,ICRA,2017,no_link,The ACRV picking benchmark: A robotic shelf picking benchmark to foster reproducible research,J. Leitner; A. W. Tow; N. Sünderhauf; J. E. Dean; J. W. Durham; M. Cooper; M. Eich; C. Lehnert; R. Mangels; C. McCool; P. T. Kujala; L. Nicholson; T. Pham; J. Sergeant; L. Wu; F. Zhang; B. Upcroft; P. Corke
 10.1109/ICRA.2017.7989751,ICRA,2017,no_link,Aerial grasping of cylindrical object using visual servoing based on stochastic model predictive control,H. Seo; S. Kim; H. J. Kim
 10.1109/ICRA.2017.7989657,ICRA,2017,no_link,Multi-robot path planning for a swarm of robots that can both fly and drive,B. Araki; J. Strang; S. Pohorecky; C. Qiu; T. Naegeli; D. Rus
-10.1109/ICRA.2017.7989494,ICRA,2017,no_link,Informative planning and online learning with sparse Gaussian processes,K. -C. Ma; L. Liu; G. S. Sukhatme
 10.1109/ICRA.2017.7989348,ICRA,2017,no_link,NimbRo picking: Versatile part handling for warehouse automation,M. Schwarz; A. Milan; C. Lenz; A. Muñoz; A. S. Periyasamy; M. Schreiber; S. Schüller; S. Behnke
 10.1109/ICRA.2017.7989610,ICRA,2017,no_link,Adaptive closed-loop speed control of BLDC motors with applications to multi-rotor aerial vehicles,A. Franchi; A. Mallet
 10.1109/ICRA.2017.7989672,ICRA,2017,no_link,Underwater cave mapping using stereo vision,N. Weidner; S. Rahman; A. Q. Li; I. Rekleitis
@@ -32,25 +23,15 @@ doi,venue,year,code_status,title,authors
 10.1109/ICRA.2017.7989187,ICRA,2017,no_link,A grasping approach based on superquadric models,G. Vezzani; U. Pattacini; L. Natale
 10.1109/ICRA.2017.7989664,ICRA,2017,no_link,Using 2 point+normal sets for fast registration of point clouds with small overlap,C. Raposo; J. P. Barreto
 10.1109/ICRA.2017.7989208,ICRA,2017,no_link,EEG-controlled meal assistance robot with camera-based automatic mouth position tracking and mouth open detection,C. J. Perera; T. D. Lalitharatne; K. Kiguchi
-10.1109/ICRA.2017.7989674,ICRA,2017,no_link,Guidance algorithm for smooth trajectory tracking of a fixed wing UAV flying in wind flows,H. G. de Marina; Y. A. Kapitanyuk; M. Bronz; G. Hattenberger; M. Cao
 10.1109/ICRA.2017.7989390,ICRA,2017,no_link,"Optimal, sampling-based manipulation planning",P. S. Schmitt; W. Neubauer; W. Feiten; K. M. Wurm; G. V. Wichert; W. Burgard
 10.1109/ICRA.2017.7989450,ICRA,2017,no_link,Bringing Mobile Robot Olfaction to the next dimension — UAV-based remote sensing of gas clouds and source localization,P. P. Neumann; H. Kohlhoff; D. Hüllmann; A. J. Lilienthal; M. Kluge
-10.1109/ICRA.2017.7989321,ICRA,2017,no_link,Gesture-based robot control: Design challenges and evaluation with humans,E. Coronado; J. Villalobos; B. Bruno; F. Mastrogiovanni
-10.1109/ICRA.2017.7989362,ICRA,2017,no_link,Visual place recognition with probabilistic voting,M. Gehrig; E. Stumm; T. Hinzmann; R. Siegwart
-10.1109/ICRA.2017.7989594,ICRA,2017,no_link,Pre-touch sensing for sequential manipulation,B. Yang; P. Lancaster; J. R. Smith
 10.1109/ICRA.2017.7989274,ICRA,2017,no_link,Roboscope: A flexible and bendable surgical robot for single portal Minimally Invasive Surgery,J. Rosen; L. N. Sekhar; D. Glozman; M. Miyasaka; J. Dosher; B. Dellon; K. S. Moe; A. Kim; L. J. Kim; T. Lendvay; Y. Li; B. Hannaford
-10.1109/ICRA.2017.7989027,ICRA,2017,no_link,Embedding structured contour and location prior in siamesed fully convolutional networks for road detection,J. Gao; Q. Wang; Y. Yuan
-10.1109/ICRA.2017.7989299,ICRA,2017,no_link,SkiMap: An efficient mapping framework for robot navigation,D. De Gregorio; L. Di Stefano
 10.1109/ICRA.2017.7989692,ICRA,2017,no_link,Robust obstacle avoidance for aerial platforms using adaptive model predictive control,G. Garimella; M. Sheckells; M. Kobilarov
-10.1109/ICRA.2017.7989176,ICRA,2017,no_link,"A portable, 3D-printing enabled multi-vehicle platform for robotics research and education",J. Yu; S. D. Han; W. N. Tang; D. Rus
 10.1109/ICRA.2017.7989547,ICRA,2017,no_link,Overlap-based ICP tuning for robust localization of a humanoid robot,S. Nobili; R. Scona; M. Caravagna; M. Fallon
 10.1109/ICRA.2017.7989319,ICRA,2017,no_link,Short-term UAV path-planning with monocular-inertial SLAM in the loop,I. Alzugaray; L. Teixeira; M. Chli
 10.1109/ICRA.2017.7989655,ICRA,2017,no_link,Autonomous navigation of hexapod robots with vision-based controller adaptation,M. Bjelonic; T. Homberger; N. Kottege; P. Borges; M. Chli; P. Beckerle
 10.1109/ICRA.2017.7989685,ICRA,2017,no_link,Quadrotor collision characterization and recovery control,G. Dicker; F. Chui; I. Sharf
-10.1109/ICRA.2017.7989196,ICRA,2017,no_link,Towards real-time 3D sound sources mapping with linear microphone arrays,D. Su; T. Vidal-Calleja; J. V. Miro
-10.1109/ICRA.2017.7989193,ICRA,2017,no_link,"Show, attend and interact: Perceivable human-robot social interaction through neural attention Q-network",A. H. Qureshi; Y. Nakamura; Y. Yoshikawa; H. Ishiguro
 10.1109/ICRA.2017.7989659,ICRA,2017,no_link,Motion planning with graph-based trajectories and Gaussian process inference,E. Huang; M. Mukadam; Z. Liu; B. Boots
-10.1109/ICRA.2017.7989383,ICRA,2017,no_link,Reset-free guided policy search: Efficient deep reinforcement learning with stochastic initial states,W. Montgomery; A. Ajay; C. Finn; P. Abbeel; S. Levine
 10.1109/ICRA.2017.7989695,ICRA,2017,no_link,Learning task-parametrized assistive strategies for exoskeleton robots by multi-task reinforcement learning,M. Hamaya; T. Matsubara; T. Noda; T. Teramae; J. Morimoto
 10.1109/ICRA.2017.7989340,ICRA,2017,no_link,An intervening ethical governor for a robot mediator in patient-caregiver relationship: Implementation and evaluation,J. Shim; R. Arkin; M. Pettinatti
 10.1109/ICRA.2017.7989293,ICRA,2017,no_link,Dense monocular reconstruction using surface normals,C. S. Weerasekera; Y. Latif; R. Garg; I. Reid
@@ -58,21 +39,12 @@ doi,venue,year,code_status,title,authors
 10.1109/ICRA.2017.7989094,ICRA,2017,no_link,Multi-objective search for optimal multi-robot planning with finite LTL specifications and resource constraints,P. Schillinger; M. Bürger; D. V. Dimarogonas
 10.1109/ICRA.2017.7989633,ICRA,2017,no_link,Goal-predictive robotic teleoperation from noisy sensors,C. Schultz; S. Gaurav; M. Monfort; L. Zhang; B. D. Ziebart
 10.1109/ICRA.2017.7989599,ICRA,2017,no_link,Monocular visual odometry: Sparse joint optimisation or dense alternation?,L. Platinsky; A. J. Davison; S. Leutenegger
-10.1109/ICRA.2017.7989436,ICRA,2017,no_link,Stochastic functional gradient for motion planning in continuous occupancy maps,G. Francis; L. Ott; F. Ramos
 10.1109/ICRA.2017.7989508,ICRA,2017,no_link,Accelerating energy-aware spatiotemporal path planning for the lunar poles,C. Cunningham; J. Amato; H. L. Jones; W. L. Whittaker
 10.1109/ICRA.2017.7989451,ICRA,2017,no_link,Design and experiments for a transformable solar-UAV,R. D'Sa; T. Henderson; D. Jenson; M. Calvert; T. Heller; B. Schulz; J. Kilian; N. Papanikolopoulos
-10.1109/ICRA.2017.7989323,ICRA,2017,no_link,Semantic web-mining and deep vision for lifelong object discovery,J. Young; L. Kunze; V. Basile; E. Cabrio; N. Hawes; B. Caputo
+10.1109/ICRA.2017.7989419,ICRA,2017,no_link,Improving octree-based occupancy maps using environment sparsity with application to aerial robot navigation,J. Chen; S. Shen
 10.1109/ICRA.2017.7989030,ICRA,2017,no_link,An online probabilistic road intersection detector,A. L. Ballardini; D. Cattaneo; S. Fontana; D. G. Sorrenti
-10.1109/ICRA.2017.7989373,ICRA,2017,no_link,Robust sensor fusion for finding HRI partners in a crowd,S. Pourmehr; J. Thomas; J. Bruce; J. Wawerla; R. Vaughan
-10.1109/ICRA.2017.7989743,ICRA,2017,no_link,Gaussian processes online observation classification for RSSI-based low-cost indoor positioning systems,M. G. Jadidi; M. Patel; J. V. Miro
-10.1109/ICRA.2017.7989585,ICRA,2017,no_link,Real-time stochastic kinodynamic motion planning via multiobjective search on GPUs,B. Ichter; E. Schmerling; A. -a. Agha-mohammadi; M. Pavone
-10.1109/ICRA.2017.7989742,ICRA,2017,no_link,Semi-dense visual odometry for RGB-D cameras using approximate nearest neighbour fields,Y. Zhou; L. Kneip; H. Li
-10.1109/ICRA.2017.7989355,ICRA,2017,no_link,AtomMap: A probabilistic amorphous 3D map representation for robotics and surface reconstruction,D. Fridovich-Keil; E. Nelson; A. Zakhor
 10.1109/ICRA.2017.7989195,ICRA,2017,no_link,ModLight: Designing a modular light signaling tool for human-robot interaction,E. Cha; T. Trehon; L. Wathieu; C. Wagner; A. Shukla; M. J. Matarić
-10.1109/ICRA.2017.7989017,ICRA,2017,no_link,A κITE in the wind: Smooth trajectory optimization in a moving reference frame,V. Dugar; S. Choudhury; S. Scherer
 10.1109/ICRA.2017.7989492,ICRA,2017,no_link,What no robot has seen before — Probabilistic interpretation of natural-language object descriptions,D. Nyga; M. Picklum; M. Beetz
-10.1109/ICRA.2017.7989082,ICRA,2017,no_link,Approximately optimal continuous-time motion planning and control via Probabilistic Inference,M. Mukadam; C. -A. Cheng; X. Yan; B. Boots
-10.1109/ICRA.2017.7989244,ICRA,2017,no_link,Active target tracking with self-triggered communications,L. Zhou; P. Tokekar
 10.1109/ICRA.2017.7989144,ICRA,2017,no_link,"PaintPots: Low cost, accurate, highly customizable potentiometers for position sensing",T. Tosun; D. Edgar; C. Liu; T. Tsabedze; M. Yim
 10.1109/ICRA.2017.7989240,ICRA,2017,no_link,Rate impact analysis in robotic systems,N. Sharma; S. Elbaum; C. Detweiler
 10.1109/ICRA.2017.7989071,ICRA,2017,no_link,Planning cuts for mobile robots with bladed tools,J. I. Lipton; Z. Manchester; D. Rus

@@ -10,6 +10,7 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/LRA.2021.3129136,"both, same repository",OCRTOC: A Cloud-Based Competition and Benchmark for Robotic Grasping and Manipulation,available,abstract,https://github.com/OCRTOC/OCRTOC_software_package,abstract,https://github.com/OCRTOC/OCRTOC_software_package,exists
 10.1109/LRA.2021.3129139,new only,Benchmarking Structured Policies and Policy Optimization for Real-World Dexterous Object Manipulation,,,,arxiv_metadata_website,https://github.com/cbschaff/benchmark-rrc,exists
 10.1109/LRA.2021.3129833,new only,Learning Robotic Manipulation Tasks via Task Progress Based Gaussian Reward and Loss Adjusted Exploration,,,,arxiv_metadata,https://github.com/skumra/romannet,exists
+10.1109/LRA.2021.3130368,new only,AcousNet: A Deep Learning Based Approach to Dynamic 3D Holographic Acoustic Field Generation From Phased Transducer Array,,,,github_search,https://github.com/chengxiZhong/AcousNet-code,exists
 10.1109/LRA.2021.3131697,new only,Multi-Agent Active Search: A Reinforcement Learning Approach,,,,ieee_pdf,https://github.com/cvigoe/DRL4MAAS,exists
 10.1109/LRA.2021.3131754,"both, same repository",Information-Driven Fast Marching Autonomous Exploration With Aerial Robots,promised,abstract,https://github.com/BoLeiChen/fastmarching-exploration,abstract,https://github.com/BoLeiChen/fastmarching-exploration,not_found
 10.1109/LRA.2021.3132059,new only,Multi-Scale Interaction for Real-Time LiDAR Data Segmentation on an Embedded Platform,,,,pdf,https://github.com/sj-li/MINet,exists
@@ -31,6 +32,7 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/LRA.2021.3137555,new only,GRAB: GRAdient-Based Shape-Adaptive Locomotion Control,,,,pdf,https://gitlab.com/BRAIN_Lab/public/grab,exists
 10.1109/LRA.2021.3137888,"both, same repository",Fast and Robust Registration of Partially Overlapping Point Clouds,available,abstract,https://github.com/eduardohenriquearnold/fastreg,abstract,https://github.com/eduardohenriquearnold/fastreg,exists
 10.1109/LRA.2021.3137895,new only,Self-Supervised Depth and Ego-Motion Estimation for Monocular Thermal Video Using Multi-Spectral Consistency Loss,,,,arxiv_pdf,https://github.com/UkcheolShin/ThermalSfMLearner-MS,exists
+10.1109/LRA.2021.3138156,new only,DiSCo-SLAM: Distributed Scan Context-Enabled Multi-Robot LiDAR SLAM With Two-Stage Global-Local Graph Optimization,,,,github_search_reviewed,https://github.com/RobustFieldAutonomyLab/DiSCo-SLAM,exists
 10.1109/LRA.2021.3138170,"both, same repository",Deep Weakly Supervised Positioning for Indoor Mobile Robots,available,website,https://github.com/ai4ce/DeepGPS,website,https://github.com/ai4ce/DeepGPS,not_found
 10.1109/LRA.2021.3138527,"both, same repository",M2DGR: A Multi-Sensor and Multi-Scenario SLAM Dataset for Ground Robots,available,abstract,https://github.com/SJTU-ViSYS/M2DGR,abstract,https://github.com/SJTU-ViSYS/M2DGR,exists
 10.1109/LRA.2021.3138539,"both, same repository",A Real-Time Online Learning Framework for Joint 3D Reconstruction and Semantic Segmentation of Indoor Scenes,available,abstract,https://github.com/suryanshkumar/online-joint-depthfusion-and-semantic,abstract,https://github.com/suryanshkumar/online-joint-depthfusion-and-semantic,exists
@@ -41,17 +43,21 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/LRA.2021.3139370,"both, same repository",A Right Invariant Extended Kalman Filter for Object Based SLAM,available,pdf,https://github.com/YangSONG-SLAM/RIEKF_objectSLAM,arxiv_pdf,https://github.com/YangSONG-SLAM/RIEKF_objectSLAM,exists
 10.1109/LRA.2021.3140127,new only,Manipulation Planning From Demonstration Via Goal-Conditioned Prior Action Primitive Decomposition and Alignment,,,,pdf,https://github.com/quintus0505/Lappland-Data-Collection,exists
 10.1109/LRA.2021.3140129,"both, same repository",DM-VIO: Delayed Marginalization Visual-Inertial Odometry,promised,pdf,https://github.com/lukasvst/dm-vio,website,https://github.com/lukasvst/dm-vio,exists
+10.1109/LRA.2021.3140130,new only,K-Closest Points and Maximum Clique Pruning for Efficient and Effective 3-D Laser Scan Matching,,,,github_search,https://github.com/StephLin/KCP,exists
+10.1109/LRA.2022.3140439,new only,Contrastive Instance Association for 4D Panoptic Segmentation Using Sequences of 3D LiDAR Scans,,,,github_search,https://github.com/PRBonn/contrastive_association,exists
 10.1109/LRA.2022.3140449,new only,SCVP: Learning One-Shot View Planning via Set Covering for Unknown Object Reconstruction,,,,ieee_pdf,https://github.com/psc0628/SCVP-Simulation,exists
 10.1109/LRA.2022.3140794,new only,Robust Self-Supervised LiDAR Odometry Via Representative Structure Discovery and 3D Inherent Error Modeling,,,,pdf,https://github.com/SamuelYale/RSLO,exists
 10.1109/LRA.2022.3140816,new only,UV-SLAM: Unconstrained Line-Based SLAM Using Vanishing Points for Structural Mapping,,,,arxiv_pdf,https://github.com/url-kaist/UV-SLAM,exists
 10.1109/LRA.2022.3140817,"both, same repository",Q-Attention: Enabling Efficient Learning for Vision-Based Robotic Manipulation,page_code,project_page,https://github.com/stepjam/ARM,website,https://github.com/stepjam/ARM,exists
 10.1109/LRA.2022.3141221,new only,AirCode: A Robust Object Encoding Method,,,,arxiv_pdf,https://github.com/sair-lab/AirCode,exists
+10.1109/LRA.2022.3141658,new only,ADHERENT: Learning Human-like Trajectory Generators for Whole-body Control of Humanoid Robots,,,,github_search,https://github.com/ami-iit/paper_viceconte_2021_ral_adherent,exists
 10.1109/LRA.2022.3141751,"both, same repository",Quasi-Globally Optimal and Real-Time Visual Compass in Manhattan Structured Environments,available,abstract,https://github.com/PyojinKim/MWMS,abstract,https://github.com/PyojinKim/MWMS,exists
 10.1109/LRA.2022.3141763,new only,Convex Iteration for Distance-Geometric Inverse Kinematics,,,,arxiv_pdf,https://github.com/utiasSTARS/graphIK,exists
 10.1109/LRA.2022.3142401,"both, same repository",REGRAD: A Large-Scale Relational Grasp Dataset for Safe and Object-Specific Robotic Grasping in Clutter,available,pdf,https://github.com/poisonwine/REGRAD,arxiv_metadata,https://github.com/poisonwine/REGRAD,exists
 10.1109/LRA.2022.3142402,"both, same repository",DiNNO: Distributed Neural Network Optimization for Multi-Robot Collaborative Learning,available,website,https://github.com/javieryu/nn_distributed_training,website,https://github.com/javieryu/nn_distributed_training,exists
 10.1109/LRA.2022.3142412,"both, same repository",Taxim: An Example-Based Simulation Model for GelSight Tactile Sensors,available,abstract,https://github.com/CMURoboTouch/Taxim,abstract,https://github.com/CMURoboTouch/Taxim,exists
 10.1109/LRA.2022.3142439,"both, same repository",Anytime 3D Object Reconstruction Using Multi-Modal Variational Autoencoder,available,pdf,https://github.com/bogus2000/anytime-3D-reconstruction,ieee_pdf,https://github.com/bogus2000/anytime-3D-reconstruction,exists
+10.1109/LRA.2022.3142440,new only,SegContrast: 3D Point Cloud Feature Representation Learning Through Self-Supervised Segment Discrimination,,,,github_search,https://github.com/PRBonn/segcontrast,exists
 10.1109/LRA.2022.3142441,new only,iCaps: Iterative Category-Level Object Pose and Shape Estimation,,,,arxiv_fulltext_auto,https://github.com/aerogjy/iCaps,exists
 10.1109/LRA.2022.3142732,"both, same repository",Bodies Uncovered: Learning to Manipulate Real Blankets Around People via Physics Simulations,available,pdf,https://github.com/RCHI-Lab/bodies-uncovered,arxiv_pdf,https://github.com/RCHI-Lab/bodies-uncovered,exists
 10.1109/LRA.2022.3142738,"both, same repository",End-to-End Optimization of LiDAR Beam Configuration for 3D Object Detection and Localization,available,abstract,https://github.com/vniclas/lidar_beam_selection,abstract,https://github.com/vniclas/lidar_beam_selection,exists
@@ -66,6 +72,7 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/LRA.2022.3143299,"both, same repository",Keypoints-Based Deep Feature Fusion for Cooperative Vehicle Detection of Autonomous Driving,available,abstract,https://github.com/YuanYunshuang/FPV_RCNN,abstract,https://github.com/YuanYunshuang/FPV_RCNN,exists
 10.1109/LRA.2022.3143303,"both, same repository",Continuous-Time Vs. Discrete-Time Vision-Based SLAM: A Comparative Study,available,pdf,https://github.com/uzh-rpg/rpg_vision-based_slam,pdf,https://github.com/uzh-rpg/rpg_vision-based_slam,exists
 10.1109/LRA.2022.3143890,new only,Autonomous Source Term Estimation in Unknown Environments: From a Dual Control Concept to UAV Deployment,,,,ieee_pdf,https://github.com/callum-rhodes/GADEN_industrial_env,exists
+10.1109/LRA.2022.3144494,new only,Robust Ungrasping of High Aspect Ratio Objects Through Dexterous Manipulation,,,,github_search,https://github.com/JS-RML/dexterous_ungrasping,exists
 10.1109/LRA.2022.3144501,"both, same repository",GAMMA: A General Agent Motion Model for Autonomous Driving,available,pdf,https://github.com/AdaCompNUS/GAMMA,arxiv_pdf,https://github.com/AdaCompNUS/GAMMA,exists
 10.1109/LRA.2022.3144512,"both, same repository",Look Closer: Bridging Egocentric and Third-Person Views With Transformers for Robotic Manipulation,page_code,project_page,https://github.com/jangirrishabh/look-closer,website,https://github.com/jangirrishabh/look-closer,exists
 10.1109/LRA.2022.3144524,new only,Automatic Radar-Camera Dataset Generation for Sensor-Fusion Applications,,,,ieee_pdf,https://github.com/radar-lab/autolabelling_radar,exists
@@ -94,7 +101,7 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/LRA.2022.3146894,new only,Improving Road Segmentation in Challenging Domains Using Similar Place Priors,,,,arxiv_pdf,https://github.com/CMaloneJupiter/SimilarPlaces,not_found
 10.1109/LRA.2022.3146897,new only,AutoTune: Controller Tuning for High-Speed Flight,,,,arxiv_fulltext_auto,https://github.com/uzh-rpg/mh_autotune,exists
 10.1109/LRA.2022.3146898,"both, same repository",Understanding Bird’s-Eye View of Road Semantics Using an Onboard Camera,available,abstract,https://github.com/ybarancan/BEV_feat_stitch,abstract,https://github.com/ybarancan/BEV_feat_stitch,exists
-10.1109/LRA.2022.3146900,"old only: hit, no link found",Open Simulation Environment for Learning and Practice of Robot-Assisted Surgical Suturing,available,github_search,https://github.com/surgical-robotics-ai/surgical_robotics_challenge,,,
+10.1109/LRA.2022.3146900,"both, same repository",Open Simulation Environment for Learning and Practice of Robot-Assisted Surgical Suturing,available,github_search,https://github.com/surgical-robotics-ai/surgical_robotics_challenge,github_search,https://github.com/surgical-robotics-ai/surgical_robotics_challenge,exists
 10.1109/LRA.2022.3146911,"both, same repository",Tracker Meets Night: A Transformer Enhancer for UAV Tracking,available,abstract,https://github.com/vision4robotics/SCT,abstract,https://github.com/vision4robotics/SCT,exists
 10.1109/LRA.2022.3146915,new only,Soft Tracking Using Contacts for Cluttered Objects to Perform Blind Object Retrieval,,,,arxiv_fulltext_auto,https://github.com/UM-ARM-Lab/stucco,exists
 10.1109/LRA.2022.3146916,"both, same repository",Meta-Residual Policy Learning: Zero-Trial Robot Skill Adaptation via Knowledge Fusion,available,abstract,https://github.com/Bartopt/code4MRPL,abstract,https://github.com/Bartopt/code4MRPL,exists
@@ -116,6 +123,7 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/LRA.2022.3148475,new only,Improving Pedestrian Prediction Models With Self-Supervised Continual Learning,,,,arxiv_pdf,https://github.com/tud-amr/scl,exists
 10.1109/LRA.2022.3148788,new only,DCL: Differential Contrastive Learning for Geometry-Aware Depth Synthesis,,,,arxiv_pdf,https://github.com/Jhonve/DCL-DepthSynthesis,exists
 10.1109/LRA.2022.3149030,new only,Spiking Neural Networks for Visual Place Recognition Via Weighted Neuronal Assignments,,,,arxiv_pdf,https://github.com/QVPR/VPRSNN,exists
+10.1109/LRA.2022.3149043,new only,Probabilistic Gas Leak Rate Estimation Using Submodular Function Maximization With Routing Constraints,,,,github_search,https://github.com/UNCCharlotte-CS-Robotics/Gas-Leak-Estimation,exists
 10.1109/LRA.2022.3149307,new only,T*$\boldsymbol{\varepsilon}$—Bounded-Suboptimal Efficient Motion Planning for Minimum-Time Planar Curvature-Constrained Systems,,,,arxiv_pdf,https://github.com/CRL-Technion/tstar-epsilon,exists
 10.1109/LRA.2022.3150013,new only,Learning Task-Parameterized Skills From Few Demonstrations,,,,arxiv_pdf_website,https://github.com/Jihong-Zhu/learning-tp-skills-from-few-demos,exists
 10.1109/LRA.2022.3150029,"both, same repository",TIDE: Temporally Incremental Disparity Estimation via Pattern Flow in Structured Light System,promised,abstract,https://github.com/CodePointer/TIDENet,abstract,https://github.com/CodePointer/TIDENet,exists
@@ -134,7 +142,9 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/LRA.2022.3152244,new only,Force-Based Simultaneous Mapping and Object Reconstruction for Robotic Manipulation,,,,ieee_pdf,https://github.com/joaobimbo/fsmore,exists
 10.1109/LRA.2022.3152318,"old only: hit, no link found",Constrained Motion Planning of a Cable-Driven Soft Robot With Compressible Curvature Modeling,available,github_search,https://github.com/samlaipolyu/ncc_motion_planning,,,
 10.1109/LRA.2022.3152696,new only,Trajectory Optimization with Optimization-Based Dynamics,,,,arxiv_pdf,https://github.com/thowell/optimization_dynamics,exists
+10.1109/LRA.2022.3152701,new only,Multi-Robot Path Planning With Due Times,,,,github_search,https://github.com/WangHanfu/Multi-Robot-Path-Planning-with-Due-Times,exists
 10.1109/LRA.2022.3152702,new only,Online Distributed Trajectory Planning for Quadrotor Swarm With Feasibility Guarantee Using Linear Safe Corridor,,,,arxiv_pdf,https://github.com/qwerty35/lsc_planner,exists
+10.1109/LRA.2022.3152830,new only,Faster-LIO: Lightweight Tightly Coupled Lidar-Inertial Odometry Using Parallel Sparse Incremental Voxels,,,,github_search,https://github.com/gaoxiang12/faster-lio,exists
 10.1109/LRA.2022.3152975,new only,Active Visuo-Haptic Object Shape Completion,,,,arxiv_pdf,https://github.com/ctu-vras/visuo-haptic-shape-completion,exists
 10.1109/LRA.2022.3153699,new only,A Unified Framework for Large-Scale Occupancy Mapping and Terrain Modeling Using RMM,,,,pdf,https://github.com/LiuXuSIA/RamdomMappingMethod,exists
 10.1109/LRA.2022.3153705,new only,"Stein Particle Filter for Nonlinear, Non-Gaussian State Estimation",,,,arxiv_pdf,https://bitbucket.org/fafz/stein_particle_filter,not_found
@@ -164,45 +174,53 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/LRA.2022.3168329,new only,Homography-Based Loss Function for Camera Pose Regression,,,,arxiv_pdf,https://github.com/clementinboittiaux/homography-loss-function,exists
 10.1109/LRA.2022.3171069,new only,Autonomous Exploration in a Cluttered Environment for a Mobile Robot With 2D-Map Segmentation and Object Detection,,,,ieee_pdf,https://github.com/KimHyung/autonomous_exploration,exists
 10.1109/LRA.2022.3171727,new only,Struct-MDC: Mesh-Refined Unsupervised Depth Completion Leveraging Structural Regularities From Visual SLAM,,,,arxiv_pdf,https://github.com/url-kaist/Struct-MDC,exists
+10.1109/LRA.2022.3173033,new only,A4LidarTag: Depth-Based Fiducial Marker for Extrinsic Calibration of Solid-State Lidar and Camera,,,,github_search,https://github.com/xieyuser/A4LidarTag,exists
 10.1109/LRA.2022.3173039,new only,Automating Reinforcement Learning With Example-Based Resets,,,,arxiv_metadata,https://github.com/jigangkim/autoreset_rl,exists
 10.1109/LRA.2022.3173705,"both, same repository",Continuous-Time Stereo-Inertial Odometry,available,pdf,https://github.com/VIS4ROB-lab/HyperSLAM,ieee_pdf,https://github.com/VIS4ROB-lab/HyperSLAM,exists
 10.1109/LRA.2022.3173733,new only,A Closed-Form Uncertainty Propagation in Non-Rigid Structure From Motion,,,,arxiv_metadata,https://github.com/JingweiSong/NRSfM_uncertainty,exists
+10.1109/LRA.2022.3174346,new only,ros2_tracing: Multipurpose Low-Overhead Framework for Real-Time Tracing of ROS 2,,,,arxiv_metadata_reviewed,https://github.com/ros2/ros2_tracing,exists
 10.1109/LRA.2022.3174971,new only,Intensity Image-Based LiDAR Fiducial Marker System,,,,arxiv_metadata,https://github.com/York-SDCNLab/IILFM,exists
 10.1109/LRA.2022.3176087,new only,On the Coupling of Depth and Egomotion Networks for Self-Supervised Structure from Motion,,,,pdf,https://github.com/utiasSTARS/tightly-coupled-SfM,exists
 10.1109/LRA.2022.3176112,new only,VesNet-RL: Simulation-Based Reinforcement Learning for Real-World US Probe Navigation,,,,arxiv_metadata,https://github.com/yuan-12138/VesNet-RL,exists
 10.1109/LRA.2022.3176453,"both, same repository",Geometric Calibration of Single-Pixel Distance Sensors,available,pdf,https://github.com/uwgraphics/SPD-Geometric-Calibration,ieee_pdf,https://github.com/uwgraphics/SPD-Geometric-Calibration,exists
 10.1109/LRA.2022.3177294,new only,SafeAPT: Safe Simulation-to-Real Robot Learning Using Diverse Policies Learned in Simulation,,,,arxiv_fulltext_auto,https://github.com/riturajkaushik/SafeAPT,exists
 10.1109/LRA.2022.3177852,new only,GPU-Accelerated Incremental Euclidean Distance Transform for Online Motion Planning of Mobile Robots,,,,arxiv_metadata,https://github.com/JINXER000/GIE-mapping,exists
-10.1109/LRA.2022.3180038,"old only: hit, no link found",Linewise Non-Rigid Point Cloud Registration,available,github_search,https://github.com/miguelcastillon/lnrr,,,
+10.1109/LRA.2022.3180038,"both, same repository",Linewise Non-Rigid Point Cloud Registration,available,github_search,https://github.com/miguelcastillon/lnrr,github_search,https://github.com/miguelcastillon/lnrr,exists
 10.1109/LRA.2022.3180108,"both, same repository",CALVIN: A Benchmark for Language-Conditioned Policy Learning for Long-Horizon Robot Manipulation Tasks,available,pdf,https://github.com/mees/calvin,arxiv_metadata_website,https://github.com/mees/calvin,exists
 10.1109/LRA.2022.3180428,new only,Augmented Neural Network for Full Robot Kinematic Modelling in SE(3),,,,ieee_pdf,https://github.com/cursi36/AugNet_RobotKinematics,exists
+10.1109/LRA.2022.3180439,new only,These Maps are Made for Walking: Real-Time Terrain Property Estimation for Mobile Robots,,,,github_search,https://github.com/roahmlab/sel_map,exists
 10.1109/LRA.2022.3180440,new only,Towards Autonomous Atlas-Based Ultrasound Acquisitions in Presence of Articulated Motion,,,,arxiv_metadata,https://github.com/jiang96998/AutoLimbUSscan,exists
 10.1109/LRA.2022.3181356,"both, same repository",Indirect Point Cloud Registration: Aligning Distance Fields Using a Pseudo Third Point Set,available,pdf,https://github.com/Jarrome/IFR,arxiv_metadata,https://github.com/Jarrome/IFR,exists
 10.1109/LRA.2022.3181357,"old only: hit, no link found",LOCUS 2.0: Robust and Computationally Efficient Lidar Odometry for Real-Time 3D Mapping,available,github_search,https://github.com/NeBula-Autonomy/LOCUS,,,
 10.1109/LRA.2022.3181732,new only,A Versatile Affordance Modeling Framework Using Screw Primitives to Increase Autonomy During Manipulation Contact Tasks,,,,ieee_pdf,https://github.com/UTNuclearRobotics/affordance_primitives,exists
 10.1109/LRA.2022.3182096,"both, same repository",TRAVEL: Traversable Ground and Above-Ground Object Segmentation Using Graph Representation of 3D LiDAR Scans,available,abstract,https://github.com/url-kaist/TRAVEL,abstract,https://github.com/url-kaist/TRAVEL,exists
+10.1109/LRA.2022.3182807,new only,Fully-Probabilistic Terrain Modelling and Localization With Stochastic Variational Gaussian Process Maps,,,,github_search,https://github.com/ignaciotb/UWExploration,exists
 10.1109/LRA.2022.3183245,new only,Receding Moving Object Segmentation in 3D LiDAR Data Using Sparse 4D Convolutions,,,,arxiv_pdf,https://github.com/PRBonn/4DMOS,exists
 10.1109/LRA.2022.3183256,"both, same repository",TransCG: A Large-Scale Real-World Dataset for Transparent Object Depth Completion and a Grasping Baseline,page_code,project_page,https://github.com/galaxies99/transcg,website,https://github.com/galaxies99/transcg,exists
 10.1109/LRA.2022.3184003,new only,Learning to Sequence and Blend Robot Skills via Differentiable Optimization,,,,arxiv_metadata,https://github.com/NoemieJaquier/sequencing-blending,exists
+10.1109/LRA.2022.3184014,new only,Predicting Sagittal-Plane Swing Hip Kinematics in Response to Trips,,,,github_search,https://github.com/roahmlab/swing_hip_trip_prediction,exists
 10.1109/LRA.2022.3184797,new only,Leveraging Local Planar Motion Property for Robust Visual Matching and Localization,,,,ieee_pdf,https://github.com/slinkle/Divided-Openloris,exists
 10.1109/LRA.2022.3185382,new only,Maximizing Self-Supervision From Thermal Image for Effective Self-Supervised Learning of Depth and Ego-Motion,,,,arxiv_pdf,https://github.com/UkcheolShin/ThermalMonoDepth,exists
 10.1109/LRA.2022.3185383,"both, same repository",An Algorithm for the SE(3)-Transformation on Neural Implicit Maps for Remapping Functions,available,pdf,https://github.com/Jarrome/IMT_Mapping,arxiv_metadata,https://github.com/Jarrome/IMT_Mapping,exists
-10.1109/LRA.2022.3185768,"both, same repository",Deep Tri-Training for Semi-Supervised Image Segmentation,available,pdf,https://github.com/anshan-ar/DTT,pdf_reviewed,https://github.com/anshan-ar/DTT,exists
+10.1109/LRA.2022.3185768,"both, same repository",Deep Tri-Training for Semi-Supervised Image Segmentation,available,pdf,https://github.com/anshan-ar/DTT,pdf,https://github.com/anshan-ar/DTT,exists
 10.1109/LRA.2022.3185779,new only,A Spanning Tree-Based Multi-Resolution Approach for Pose-Graph Optimization,,,,ieee_pdf,https://github.com/ytazz/mrpgo,exists
 10.1109/LRA.2022.3185782,"both, same repository",Point Cloud Registration Leveraging Structural Regularity in Manhattan World,available,pdf,https://github.com/liu-jc18/StructRegistration,ieee_pdf,https://github.com/liu-jc18/StructRegistration,exists
 10.1109/LRA.2022.3185783,new only,See Eye to Eye: A Lidar-Agnostic 3D Detection Framework for Unsupervised Multi-Target Domain Adaptation,,,,arxiv_fulltext_auto,https://github.com/darrenjkt/SEE-MTDA,exists
 10.1109/LRA.2022.3186494,new only,Efficient Spatiotemporal Transformer for Robotic Reinforcement Learning,,,,ieee_pdf,https://github.com/sachiel321/Efficient-Spatio-Temporal-Transformer,exists
 10.1109/LRA.2022.3186495,new only,Robust Structure Identification and Room Segmentation of Cluttered Indoor Environments From Occupancy Grid Maps,,,,pdf,https://github.com/goldleaf3i/declutter-reconstruct,exists
 10.1109/LRA.2022.3186500,new only,Connecting Gaits in Energetically Conservative Legged Systems,,,,arxiv_pdf,https://github.com/raffmax/ConnectingGaitsinEnergeticallyConservativeLeggedSystems,exists
+10.1109/LRA.2022.3186501,new only,Online Kinematic Calibration for Legged Robots,,,,github_search,https://github.com/ShuoYangRobotics/Cerberus,exists
 10.1109/LRA.2022.3186511,new only,Fast and Compute-Efficient Sampling-Based Local Exploration Planning via Distribution Learning,,,,arxiv_metadata,https://github.com/ethz-asl/cvae_exploration_planning,exists
 10.1109/LRA.2022.3186523,new only,MDOE: A Spatiotemporal Event Representation Considering the Magnitude and Density of Events,,,,ieee_pdf,https://github.com/uisc-cqu/MDOE,exists
 10.1109/LRA.2022.3186768,new only,Unsupervised Appearance Map Abstraction for Indoor Visual Place Recognition With Mobile Robots,,,,ieee_pdf,https://github.com/AlbertoJaenal/MapAbstractionVPR,exists
 10.1109/LRA.2022.3186770,new only,VECtor: A Versatile Event-Centric Benchmark for Multi-Sensor SLAM,,,,arxiv_pdf_website,https://github.com/mgaoling/mpl_dataset_toolbox,exists
 10.1109/LRA.2022.3187248,new only,Self-Supervised Scene Flow Estimation With 4-D Automotive Radar,,,,arxiv_pdf,https://github.com/Toytiny/RaFlow,exists
 10.1109/LRA.2022.3187249,new only,A Simulation Framework for Magnetic Continuum Robots,,,,pdf,https://github.com/ethz-msrl/mCR_simulator,exists
-10.1109/LRA.2022.3187250,"both, same repository",Efficient and Probabilistic Adaptive Voxel Mapping for Accurate Online LiDAR Odometry,available,pdf,https://github.com/hku-mars/VoxelMap,arxiv_pdf,https://github.com/hku-mars/VoxelMap,not_found
+10.1109/LRA.2022.3187250,"both, same repository",Efficient and Probabilistic Adaptive Voxel Mapping for Accurate Online LiDAR Odometry,available,pdf,https://github.com/hku-mars/VoxelMap,arxiv_pdf,https://github.com/hku-mars/VoxelMap,exists
+10.1109/LRA.2022.3187255,new only,Make it Dense: Self-Supervised Geometric Scan Completion of Sparse 3D LiDAR Scans in Large Outdoor Environments,,,,github_search,https://github.com/PRBonn/make_it_dense,exists
 10.1109/LRA.2022.3187261,"both, same repository",When Transformer Meets Robotic Grasping: Exploits Context for Efficient Grasp Detection,available,abstract,https://github.com/WangShaoSUN/grasp-transformer,abstract,https://github.com/WangShaoSUN/grasp-transformer,exists
 10.1109/LRA.2022.3187264,"both, same repository",DeepFusionMOT: A 3D Multi-Object Tracking Framework Based on Camera-LiDAR Fusion With Deep Association,available,pdf,https://github.com/wangxiyang2022/DeepFusionMOT,arxiv_pdf,https://github.com/wangxiyang2022/DeepFusionMOT,exists
+10.1109/LRA.2022.3187265,new only,Prioritized Safe Interval Path Planning for Multi-Agent Pathfinding With Continuous Time on 2D Roadmaps,,,,github_search,https://github.com/omron-sinicx/PSIPP-CTC,exists
 10.1109/LRA.2022.3187270,new only,Multi-Objective Safe-Interval Path Planning With Dynamic Obstacles,,,,pdf,https://github.com/wonderren/public_mosipp,exists
 10.1109/LRA.2022.3187276,new only,Variable Impedance Skill Learning for Contact-Rich Manipulation,,,,ieee_pdf,https://github.com/yquantao/learning_impedance_actions,exists
 10.1109/LRA.2022.3187506,"both, same repository",Lidar With Velocity: Correcting Moving Objects Point Cloud Distortion From Oscillating Scanning Lidars by Fusion With Camera,available,pdf,https://github.com/ISEE-Technology/lidar-with-velocity,arxiv_metadata,https://github.com/ISEE-Technology/lidar-with-velocity,exists
@@ -225,6 +243,7 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/LRA.2022.3189185,"both, same repository",Online Adaptation for Implicit Object Tracking and Shape Reconstruction in the Wild,page_code,project_page,https://github.com/jianglongye/implicit-tracking,website,https://github.com/jianglongye/implicit-tracking,exists
 10.1109/LRA.2022.3189786,new only,Nested Sampling for Non-Gaussian Inference in SLAM Factor Graphs,,,,pdf,https://github.com/MarineRoboticsGroup/nsfg,exists
 10.1109/LRA.2022.3189789,new only,A Data-Driven Method for Metric Extraction to Detect Faults in Robot Swarms,,,,ieee_pdf,https://bitbucket.org/suet_lee/metric_extraction_ddmefd,exists
+10.1109/LRA.2022.3189791,new only,FASTDLO: Fast Deformable Linear Objects Instance Segmentation,,,,github_search,https://github.com/lar-unibo/fastdlo,exists
 10.1109/LRA.2022.3189792,"both, same repository",SDFEst: Categorical Pose and Shape Estimation of Objects From RGB-D Using Signed Distance Fields,available,abstract,https://github.com/roym899/sdfest,abstract,https://github.com/roym899/sdfest,exists
 10.1109/LRA.2022.3189806,new only,Physically Consistent Lie Group Mesh Models for Robot Design and Motion Co-Optimization,,,,ieee_pdf,https://github.com/JaewoonKwon/DifferentialDynamics,exists
 10.1109/LRA.2022.3190076,new only,"SGL: Symbolic Goal Learning in a Hybrid, Modular Framework for Human Instruction Following",,,,pdf,https://github.com/ivalab/mmf,exists
@@ -238,6 +257,7 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/LRA.2022.3191193,"both, same repository",RGB-D Inertial Odometry for a Resource-Restricted Robot in Dynamic Environments,available,abstract,https://github.com/HITSZ-NRSL/Dynamic-VINS,abstract,https://github.com/HITSZ-NRSL/Dynamic-VINS,exists
 10.1109/LRA.2022.3191205,new only,Predicting to Improve: Integrity Measures for Assessing Visual Localization Performance,,,,ieee_pdf,https://github.com/QVPR/predict2improve,exists
 10.1109/LRA.2022.3191208,new only,Sem-Aug: Improving Camera-LiDAR Feature Fusion With Semantic Augmentation for 3D Vehicle Detection,,,,ieee_pdf,https://github.com/MuMuJun97/Sem-Aug,exists
+10.1109/LRA.2022.3191209,new only,Square-Root Robocentric Visual-Inertial Odometry With Online Spatiotemporal Calibration,,,,github_search_reviewed,https://github.com/rpng/R-VIO2,exists
 10.1109/LRA.2022.3191215,new only,Combining Navigation and Manipulation Costs for Time-Efficient Robot Placement in Mobile Manipulation Tasks,,,,ieee_pdf,https://gitlab.com/ArmarX/skills/navigation,exists
 10.1109/LRA.2022.3191234,new only,Infusing Model Predictive Control Into Meta-Reinforcement Learning for Mobile Robots in Dynamic Environments,,,,pdf,https://github.com/CORE-SNU/MPC-PEARL,exists
 10.1109/LRA.2022.3191795,new only,Self-Stabilizing Self-Assembly,,,,pdf,https://gitlab.ciirc.cvut.cz/imr/expro/tiledyn2,exists
@@ -259,6 +279,7 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/LRA.2022.3192885,new only,Are We Ready for Radar to Replace Lidar in All-Weather Mapping and Localization?,,,,arxiv_fulltext_auto,https://github.com/utiasASRL/vtr3,exists
 10.1109/LRA.2022.3192888,new only,3-D Inter-Robot Relative Localization via Semidefinite Optimization,,,,ieee_pdf,https://github.com/lyric12345678/RAL_Derivations_of_Section_IV,exists
 10.1109/LRA.2022.3193228,new only,SonifyIt: Towards Transformative Sound for All Robots,,,,ieee_pdf,https://github.com/shareresearchteam/sonify_it,exists
+10.1109/LRA.2022.3193247,new only,sEMG-Based Minimally Supervised Regression Using Soft-DTW Neural Networks for Robot Hand Grasping Control,,,,github_search,https://github.com/TipeaTapei/sDTW-Neural-Network,exists
 10.1109/LRA.2022.3193254,"both, same repository",DialFRED: Dialogue-Enabled Agents for Embodied Instruction Following,available,abstract,https://github.com/xfgao/DialFRED,abstract,https://github.com/xfgao/DialFRED,exists
 10.1109/LRA.2022.3193464,new only,WayFAST: Navigation With Predictive Traversability in the Field,,,,arxiv_fulltext_auto,https://github.com/matval/WayFAST,exists
 10.1109/LRA.2022.3193633,"both, different repository",A Modular and Portable Black Box Recorder for Increased Transparency of Autonomous Service Robots,available,github_search,https://github.com/tu-darmstadt-ros-pkg/robo_trace,ieee_pdf,https://github.com/ropod-project/black-box,exists
@@ -272,6 +293,7 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/LRA.2022.3196455,new only,Cascade Flight Control of Quadrotors Based on Deep Reinforcement Learning,,,,ieee_pdf,https://github.com/Han-Adam/DRL_UAV_Control,exists
 10.1109/LRA.2022.3196783,neither (old lists it without a link),SEAN 2.0: Formalizing and Generating Social Situations for Robot Navigation,available,,,,,
 10.1109/LRA.2022.3196886,new only,NFOMP: Neural Field for Optimal Motion Planner of Differential Drive Robots With Nonholonomic Constraints,,,,pdf,https://github.com/MisterMap/pytorch-motion-planner,exists
+10.1109/LRA.2022.3197905,new only,Enhanced GPIS Learning Based on Local and Global Focus Areas,,,,github_search,https://github.com/Zuka98/eGPIS,exists
 10.1109/LRA.2022.3201193,new only,CU-Net: LiDAR Depth-Only Completion With Coupled U-Net,,,,arxiv_fulltext_auto,https://github.com/YufeiWang777/CU-Net,exists
 10.1109/LRA.2022.3202349,new only,Ctrl-VIO: Continuous-Time Visual-Inertial Odometry for Rolling Shutter Cameras,,,,arxiv_metadata,https://github.com/APRIL-ZJU/Ctrl-VIO,exists
 10.1109/LRA.2022.3203231,new only,DynaVINS: A Visual-Inertial SLAM for Dynamic Environments,,,,arxiv_fulltext_auto,https://github.com/url-kaist/dynaVINS,exists
@@ -281,14 +303,17 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/LRA.2022.3207555,new only,Efficient Speed Planning for Autonomous Driving in Dynamic Environment With Interaction Point Model,,,,arxiv_pdf,https://github.com/ChenYingbing/IPM-Planner,exists
 10.1109/LRA.2022.3207560,new only,Physically Consistent Preferential Bayesian Optimization for Food Arrangement,,,,arxiv_pdf_website,https://github.com/y-kwon/pcpbo,exists
 10.1109/LRA.2022.3207565,new only,Uncertainty-Aware Manipulation Planning Using Gravity and Environment Geometry,,,,ieee_pdf,https://github.com/omron-sinicx/uncertainty-aware-manipulation-planning,exists
+10.1109/LRA.2022.3208377,new only,S2G2: Semi-Supervised Semantic Bird-Eye-View Grid-Map Generation Using a Monocular Camera for Autonomous Driving,,,,github_search,https://github.com/lab-sun/S2G2,exists
 10.1109/LRA.2022.3208687,new only,Exploiting More Information in Sparse Point Cloud for 3D Single Object Tracking,,,,arxiv_fulltext_auto,https://github.com/3bobo/smat,exists
 10.1109/LRA.2022.3210298,new only,Visual Attention-Based Self-Supervised Absolute Depth Estimation Using Geometric Priors in Autonomous Driving,,,,pdf,https://github.com/xjixzz/vadepth-net,exists
 10.1109/LRA.2022.3210867,new only,Overcoming Bias: Equivariant Filter Design for Biased Attitude Estimation With Online Calibration,,,,arxiv_fulltext_auto,https://github.com/aau-cns/ABC-EqF,exists
 10.1109/LRA.2022.3210877,"both, same repository",Detaching and Boosting: Dual Engine for Scale-Invariant Self-Supervised Monocular Depth Estimation,promised,pdf,https://github.com/AttackonMuggle/DaB_NET0,arxiv_pdf,https://github.com/AttackonMuggle/DaB_NET0,exists
-10.1109/LRA.2022.3214056,new only,Anderson Acceleration for on-Manifold Iterated Error State Kalman Filters,,,,ieee_pdf,https://github.com/gaoxiang12/faster-lio,exists
+10.1109/LRA.2022.3214056,new only,Anderson Acceleration for on-Manifold Iterated Error State Kalman Filters,,,,ieee_pdf_reviewed,https://github.com/gaoxiang12/faster-lio,exists
 10.1109/LRA.2022.3216226,new only,How Many Events Do You Need? Event-Based Visual Place Recognition Using Sparse But Varying Pixels,,,,ieee_pdf,https://github.com/Tobias-Fischer/sparse-event-vpr,exists
+10.1109/LRA.2022.3216234,new only,Vein-Based Coalitions for Multi-Agent Pattern Formation Tasks,,,,github_search,https://github.com/zhangzhehong/VB-MAPF,exists
 10.1109/LRA.2022.3216938,new only,Discrete-Continuous Smoothing and Mapping,,,,arxiv_fulltext_auto,https://github.com/MarineRoboticsGroup/dcsam,exists
 10.1109/LRA.2022.3219018,new only,"Point Cloud Change Detection With Stereo V-SLAM: Dataset, Metrics and Baseline",,,,ieee_pdf,https://github.com/lnexenl/PPCA-VINS,exists
 10.1109/LRA.2022.3219306,new only,Hardware-Accelerated Mars Sample Localization Via Deep Transfer Learning From Photorealistic Simulations,,,,pdf,https://github.com/spaceuma/MarsSampleLocalization,exists
 10.1109/LRA.2022.3220148,"both, same repository",GMF: General Multimodal Fusion Framework for Correspondence Outlier Rejection,available,abstract,https://github.com/XiaoshuiHuang/GMF,abstract,https://github.com/XiaoshuiHuang/GMF,exists
+10.1109/LRA.2022.3220156,new only,Sigma-FP: Robot Mapping of 3D Floor Plans With an RGB-D Camera Under Uncertainty,,,,github_search,https://github.com/MAPIRlab/Sigma-FP,exists
 10.1109/LRA.2022.3221310,new only,Rethinking Feature Extraction: Gradient-Based Localized Feature Extraction for End-To-End Surgical Downstream Tasks,,,,ieee_pdf,https://github.com/PangWinnie0219/GradCAMDownstreamTask,exists

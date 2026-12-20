@@ -89,3 +89,16 @@ ROS_VERSION = {**_N['ROS_VERSION'], **ROS_VERSION}
 URL_REVIEW.update({
     'https://github.com/Zoeric80/Surgical_Thread_PCB': '',  # annotated dataset zip only (rule 4)
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/Kimsure/TCNet': '',   # Code of another paper (TCSVT 2023 video super-resolution TCNet).
+    'https://github.com/abulalarabi/FABRIC': 'https://github.com/abulalarabi/FABRIC',   # README cites this FABRIC paper; first author's design files and firmware.
+    'https://github.com/swanbeck/hyla_slam': 'https://github.com/swanbeck/hyla_slam',   # README links this paper; first author's code.
+    'https://github.com/jacketdembys/miksolver': 'https://github.com/jacketdembys/miksolver',   # README headed by this LBE-DDIK paper; first author's code.
+    'https://github.com/sjtu-mvasl-robotics/AnyBipe': 'https://github.com/sjtu-mvasl-robotics/AnyBipe',   # README names this AnyBipe paper (arXiv preprint); authors' lab code.
+    'https://github.com/9woods123/online_motion_planner': 'https://github.com/9woods123/online_motion_planner',   # README cites this IROS 2025 paper; author's code.
+    'https://github.com/part-grasp/partgrasp': '',   # Project web page source only, no code.
+})

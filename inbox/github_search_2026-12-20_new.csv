@@ -1,0 +1,5 @@
+Index,doi,venue,year,code_status,title,result,repo,similarity,author_match,stars,pushed,candidates
+117,10.1109/ICRA57385.2026.11696482,ICRA,2026,available,BiGraspFormer: End-to-End Bimanual Grasp Transformer,match,https://github.com/dinnno/dinnno,1.00,True,0,2026-12-09,dinnno/dinnno(1.00+a)
+131,10.1109/ICRA57385.2026.11696921,ICRA,2026,promised,VistaBot: View-Robust Robot Manipulation via Spatiotemporal-Aware View Synthesis,title_only,https://github.com/Fernandonar/Vistabot,0.90,False,0,2021-11-18,Fernandonar/Vistabot(0.90) PhoenixNazarov/VistaBot(0.90) SauvageP/VistaBot(0.90) Mkherwees/vistabot(0.90)
+245,10.1109/IROS61738.2026.11777354,IROS,2026,available,PPReg: Prior-Guided Photometric Registration of 3D Gaussian Splats in Low-Overlap Scenes,title_only,https://github.com/ptkhanmanhei96/PPREG,0.90,False,0,2025-03-08,ptkhanmanhei96/PPREG(0.90) atlasvspbody/ppreg(0.90) luohongk/Embodied-AI-Daily(0.38)
+247,10.1109/IROS61738.2026.11776232,IROS,2026,promised,AtomVLA: Scalable Post-Training for Robotic Manipulation via Predictive Latent World Models,title_only,https://github.com/pm1255/AtomVLA,0.90,False,0,2026-11-09,pm1255/AtomVLA(0.90)

@@ -123,3 +123,36 @@ ROS_VERSION = {**_N['ROS_VERSION'], **ROS_VERSION}
 PICK.update({
     '10.1109/LRA.2022.3185768': 'https://github.com/anshan-ar/DTT',   # "[Online]. Available:" (IEEE PDF fn 1), first author's repo, description is the paper title
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/ignaciotb/UWExploration': 'https://github.com/ignaciotb/UWExploration',   # README cites this paper first; first author's ROS packages including GP maps.
+    'https://github.com/lar-unibo/fastdlo': 'https://github.com/lar-unibo/fastdlo',   # Description: implementation of this paper; authors' lab (lar-unibo).
+    'https://github.com/TipeaTapei/sDTW-Neural-Network': 'https://github.com/TipeaTapei/sDTW-Neural-Network',   # README cites this paper; MATLAB code by the authors.
+    'https://github.com/omron-sinicx/PSIPP-CTC': 'https://github.com/omron-sinicx/PSIPP-CTC',   # README: repository for this paper; authors' lab (omron-sinicx).
+    'https://github.com/Zuka98/eGPIS': 'https://github.com/Zuka98/eGPIS',   # README: code for this paper, cites it with DOI; first author.
+    'https://github.com/lab-sun/S2G2': 'https://github.com/lab-sun/S2G2',   # README: official implementation of this paper; authors' lab (lab-sun).
+    'https://github.com/zhangzhehong/VB-MAPF': 'https://github.com/zhangzhehong/VB-MAPF',   # Description is the paper's near-exact title; first author's Python code (paper not cited explicitly).
+    'https://github.com/MAPIRlab/Sigma-FP': 'https://github.com/MAPIRlab/Sigma-FP',   # README has this paper's title and authors; authors' lab (MAPIRlab).
+    'https://github.com/xieyuser/A4LidarTag': 'https://github.com/xieyuser/A4LidarTag',   # A4LidarTag calibration framework named in the title; owner is first author Yusen Xie (paper not cited in README).
+    'https://github.com/ros2/ros2_tracing': 'https://github.com/ros2/ros2_tracing',   # README asks to cite this paper; ros2_tracing maintained by the first author.
+    'https://github.com/miguelcastillon/lnrr': 'https://github.com/miguelcastillon/lnrr',   # README implements the method of this paper with DOI; first author's code.
+    'https://github.com/roahmlab/sel_map': 'https://github.com/roahmlab/sel_map',   # README cites this paper; authors' lab (roahmlab).
+    'https://github.com/ErnestF22/smdd_rimlab': '',   # Co-author's Single Measurement Degeneracy Detection code (2025), a different work that cites this paper as related.
+    'https://github.com/roahmlab/swing_hip_trip_prediction': 'https://github.com/roahmlab/swing_hip_trip_prediction',   # README names this paper; authors' lab (roahmlab) model-fitting code.
+    'https://github.com/ShuoYangRobotics/Cerberus': 'https://github.com/ShuoYangRobotics/Cerberus',   # README lists this paper among the works it implements; first author's Cerberus VILO.
+    'https://github.com/PRBonn/make_it_dense': 'https://github.com/PRBonn/make_it_dense',   # README: implementation of this paper; authors' lab (PRBonn).
+    'https://github.com/chengxiZhong/AcousNet-code': 'https://github.com/chengxiZhong/AcousNet-code',   # README asks to cite this paper; first author's code.
+    'https://github.com/Pf0001/Disco-SLAM': 'https://github.com/RobustFieldAutonomyLab/DiSCo-SLAM',   # Third-party modified LIO-SAM (owner not an author); the official DiSCo-SLAM code is in the authors' lab repository.
+    'https://github.com/StephLin/KCP': 'https://github.com/StephLin/KCP',   # Description: official implementation of this RA-L 2022 paper; first author.
+    'https://github.com/PRBonn/contrastive_association': 'https://github.com/PRBonn/contrastive_association',   # README: implementation of this paper; authors' lab (PRBonn).
+    'https://github.com/PRBonn/segcontrast': 'https://github.com/PRBonn/segcontrast',   # SegContrast code linking this paper (nunes2022ral); authors' lab (PRBonn).
+    'https://github.com/ami-iit/paper_viceconte_2021_ral_adherent': 'https://github.com/ami-iit/paper_viceconte_2021_ral_adherent',   # README cites this paper with DOI; authors' lab (ami-iit).
+    'https://github.com/JS-RML/dexterous_ungrasping': 'https://github.com/JS-RML/dexterous_ungrasping',   # README: Dexterous Ungrasping implementation; authors' lab (JS-RML).
+    'https://github.com/surgical-robotics-ai/surgical_robotics_challenge': 'https://github.com/surgical-robotics-ai/surgical_robotics_challenge',   # README asks to cite this paper; first author's simulation environment.
+    'https://github.com/WangHanfu/Multi-Robot-Path-Planning-with-Due-Times': 'https://github.com/WangHanfu/Multi-Robot-Path-Planning-with-Due-Times',   # Description: MATLAB code for this RA-L paper; first author.
+    'https://github.com/gaoxiang12/faster-lio': 'https://github.com/gaoxiang12/faster-lio',   # README: code repository of FasterLIO by the paper's authors.
+    'https://github.com/UNCCharlotte-CS-Robotics/Gas-Leak-Estimation': 'https://github.com/UNCCharlotte-CS-Robotics/Gas-Leak-Estimation',   # README has this paper's title; authors' lab code and data.
+})

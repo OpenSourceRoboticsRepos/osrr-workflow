@@ -1,21 +1,22 @@
 {
  "papers": 913,
- "hits": 152,
+ "hits": 155,
  "hit_by": {
   "q1": 109,
   "q1+abstract": 36,
-  "abstract": 7
+  "abstract": 7,
+  "page": 3
  },
- "with_repository": 66,
+ "with_repository": 70,
  "by_source": {
-  "none": 86,
+  "none": 85,
   "arxiv_pdf": 23,
   "abstract": 20,
-  "website": 10,
-  "arxiv_metadata": 8,
+  "website": 13,
+  "arxiv_metadata": 9,
   "arxiv_pdf_website": 3,
   "arxiv_metadata_website": 2
  },
- "repository_exists": 56,
- "wanted_pdfs": 57
+ "repository_exists": 60,
+ "wanted_pdfs": 56
 }

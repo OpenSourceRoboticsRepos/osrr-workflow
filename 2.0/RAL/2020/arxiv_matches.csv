@@ -882,3 +882,4 @@ doi,arnumber,title,status,arxiv_id,links,urls,pdf
 10.1109/LRA.2019.2955946,8913630,Towards Variable Assistance for Lower Body Exoskeletons,found,1909.11188v2,,,
 10.1109/LRA.2019.2959361,8939145,IEEE Robotics and Automation Letters Society Information,not_found,,,,
 10.1109/LRA.2019.2959388,8939150,IEEE Robotics and Automation Letters information for authors,not_found,,,,
+10.1109/LRA.2020.3013861,9158399,UFOMap: An Efficient Probabilistic 3D Mapping Framework That Embraces the Unknown,found,2003.04749v1,https://github.com/danielduberg/UFOMap,,

@@ -5,22 +5,22 @@ title: "OSRR workflow: source code in robotics papers (ICRA, IROS, RA-L, T-RO, R
 abstract: >-
   A survey of the source code linked by robotics papers: all 44,277 papers of ICRA, IROS,
   T-RO and the IEEE Robotics & Automation Magazine 2015–2026 and RA-L 2016–2026. Workflow
-  2.0 finds the 9,232 papers that mention code (an IEEE Xplore full-text search, the code
+  2.0 finds the 9,235 papers that mention code (an IEEE Xplore full-text search, the code
   statements of the abstracts, project pages and the arXiv versions of journal papers),
   looks for the link to each paper's own repository in the abstract, project page, arXiv
-  record and arXiv or IEEE full text, with every pick checked by hand (6,472 papers link
-  their code), inspects the repositories for Docker, ROS and pixi, and holds the results of
+  record and arXiv or IEEE full text, with every pick checked by hand (6,483 papers link
+  their code; a GitHub search finds the code of 308 more that give no link), inspects the repositories for Docker, ROS and pixi, and holds the results of
   Docker replications of the repositories.
 authors:
   - family-names: Cervera
     given-names: Enric
     affiliation: Universitat Jaume I
-version: "2.0.0"
-doi: 10.5281/zenodo.25429760
+version: "2.1.0"
+doi: 10.5281/zenodo.25454694
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.25429760
-    description: "Version 2.0.0, archived on Zenodo"
+    value: 10.5281/zenodo.25454694
+    description: "Version 2.1.0, archived on Zenodo"
   - type: doi
     value: 10.5281/zenodo.24945690
     description: "All versions (resolves to the latest)"
@@ -29,7 +29,7 @@ url: "https://opensourceroboticsrepos.github.io/"
 license:
   - MIT
   - CC-BY-4.0
-date-released: "2026-12-19"
+date-released: "2026-12-20"
 keywords:
   - robotics
   - reproducibility

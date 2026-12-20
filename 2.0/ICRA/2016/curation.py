@@ -42,3 +42,17 @@ PICK.update({
     '10.1109/ICRA.2016.7487613': 'https://github.com/team-vigir/vigir_behavior_synthesis',   # "We implemented all aspects of our approach in vigir behavior synthesis" (IEEE PDF footnote 8)
     '10.1109/ICRA.2016.7487632': 'https://github.com/Humhu/calotypes',   # "Source code is available at" (IEEE PDF)
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/GeorgeDu/vision-based-robotic-grasping': '',   # Awesome-style list of grasping papers and codes
+    'https://github.com/ipa320/ipa_coverage_planning': 'https://github.com/ipa320/ipa_coverage_planning',   # README cites this ICRA 2016 paper as its main paper; authors' org ipa320 (room segmentation package)
+    'https://github.com/DAIRLab/dairlib': '',   # doubtful, see review_doubtful.md: Posa lab's large dairlib library has a DIRCON reimplementation citing this paper, 'under construction'; README says the paper's examples are in mposa/drake branch hybrid-merge
+    'https://github.com/yulin-luo/RoboBench': '',   # Different RoboBench (ECCV 2026 MLLM benchmark), unrelated authors
+    'https://github.com/uzh-rpg/rpg_ig_active_reconstruction': 'https://github.com/uzh-rpg/rpg_ig_active_reconstruction',   # README: code presented in this ICRA 2016 paper (Isler et al.); uzh-rpg, authors' lab
+    'https://github.com/MAPIRlab/rf2o_laser_odometry': 'https://github.com/MAPIRlab/rf2o_laser_odometry',   # Description/README: refer to this ICRA 2016 paper; MAPIRlab, authors' lab
+    'https://github.com/robofit/but_velodyne_lib': 'https://github.com/robofit/but_velodyne_lib',   # README: Collar Line Segments algorithm of this ICRA 2016 paper; robofit (authors' group at BUT)
+    'https://github.com/spencer-project/spencer_people_tracking': 'https://github.com/spencer-project/spencer_people_tracking',   # README cites this ICRA 2016 paper and its dataset; authors Linder/Breuers' SPENCER project org
+})

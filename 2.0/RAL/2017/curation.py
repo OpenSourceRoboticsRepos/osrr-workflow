@@ -38,3 +38,14 @@ _N = _jm.load(open(_om.path.join(_om.path.dirname(_om.path.abspath(__file__)), '
 DOCKER_MANUAL = {**_N['DOCKER_MANUAL'], **DOCKER_MANUAL}
 ROS_MANUAL = {**_N['ROS_MANUAL'], **ROS_MANUAL}
 ROS_VERSION = {**_N['ROS_VERSION'], **ROS_VERSION}
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/saimanoj18/3DHoPD': 'https://github.com/saimanoj18/3DHoPD',   # README asks to cite this 3DHoPD paper; first author's code.
+    'https://github.com/DiODeProject/KilobotArena': 'https://github.com/DiODeProject/KilobotArena',   # README asks to cite this ARK RA-L paper; DiODe project (authors) code.
+    'https://github.com/jadarve/spherepix': 'https://github.com/jadarve/spherepix',   # README cites this Spherepix RA-L paper; first author's code.
+    'https://github.com/ori-drs/pronto': 'https://github.com/ori-drs/pronto',   # Pronto README lists this RA-L 2017 paper among the publications to cite; authors' lab code.
+    'https://github.com/OrebroUniversity/LT-Algorithm': 'https://github.com/OrebroUniversity/LT-Algorithm',   # README says implementation of the LT algorithm of this paper; Örebro (authors) code.
+})

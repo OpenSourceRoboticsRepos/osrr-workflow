@@ -44,3 +44,11 @@ ROS_VERSION = {**_N['ROS_VERSION'], **ROS_VERSION}
 URL_REVIEW.update({
     'https://github.com/UTS-CAS/in2laama_datasets': '',  # lidar-inertial datasets only (rule 4)
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/UTS-RI/in2laama_datasets': '',   # Dataset-only repository.
+    'https://github.com/ebarnett2/batotp': 'https://github.com/ebarnett2/batotp',   # BA source code; README cites this T-RO article.
+})

@@ -68,3 +68,11 @@ URL_REVIEW.update({
     'https://github.com/autodiff/autodiff': '',  # automatic differentiation library the paper uses
     'https://github.com/jlaserna/CliReg-Matcher': '',  # the PDF says "the 540 instance dataset is publicly available in GitHub" (rule 4); repo gone
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/Simple-Robotics/aligator': 'https://github.com/Simple-Robotics/aligator',   # Aligator (formerly Simple-Robotics/proxddp) is the ProxDDP implementation; README cites this paper.
+    'https://github.com/stack-of-tasks/pinocchio': '',   # doubtful, see review_doubtful.md: Pinocchio library lists this paper among many implemented algorithm papers, but its main paper is the Pinocchio software paper.
+})

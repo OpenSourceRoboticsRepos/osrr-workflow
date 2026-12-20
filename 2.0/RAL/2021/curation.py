@@ -93,3 +93,20 @@ _N = _jm.load(open(_om.path.join(_om.path.dirname(_om.path.abspath(__file__)), '
 DOCKER_MANUAL = {**_N['DOCKER_MANUAL'], **DOCKER_MANUAL}
 ROS_MANUAL = {**_N['ROS_MANUAL'], **ROS_MANUAL}
 ROS_VERSION = {**_N['ROS_VERSION'], **ROS_VERSION}
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/nubot-nudt/MDGAT-matcher': 'https://github.com/nubot-nudt/MDGAT-matcher',   # README: code for this RA-L 2021 paper; authors' lab code.
+    'https://github.com/Kguo-cs/vr-orca': 'https://github.com/Kguo-cs/vr-orca',   # README cites this paper; first author's code.
+    'https://github.com/robot-motion/bench-mr': 'https://github.com/robot-motion/bench-mr',   # README asks to cite this Bench-MR paper; authors' code.
+    'https://github.com/chstetco/virtualradar': 'https://github.com/chstetco/virtualradar',   # README cites this RA-L paper; first author's ViRa framework.
+    'https://github.com/manishsaroya/GNG': 'https://github.com/manishsaroya/GNG',   # README cites this paper; first author's code.
+    'https://github.com/byu-magicc/vtol': '',   # BYU MAGICC VTOL research index with only a README; paper authors are ETH Zurich, not BYU.
+    'https://github.com/aau-cns/mars_lib': 'https://github.com/aau-cns/mars_lib',   # README links this paper's DOI; authors' lab (aau-cns) MaRS library.
+    'https://github.com/sollynoay/Sonar-simulator-blender': '',   # doubtful, see review_doubtful.md: Authors' sonar simulator cites this paper among several, but it is the simulator, not the elevation estimation method.
+    'https://github.com/ozakiryota/dnn_attitude_estimation': 'https://github.com/ozakiryota/dnn_attitude_estimation',   # README cites this paper; first author's ROS code.
+    'https://github.com/PRBonn/deep-point-map-compression': 'https://github.com/PRBonn/deep-point-map-compression',   # README: implements the algorithms of this paper; authors' lab (PRBonn).
+    'https://github.com/koide3/interactive_slam': 'https://github.com/koide3/interactive_slam',   # README lists this paper with DOI; first author's interactive_slam.
+})

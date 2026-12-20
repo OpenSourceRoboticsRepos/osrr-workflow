@@ -86,3 +86,32 @@ PICK.update({
     '10.1109/LRA.2023.3316072': 'https://github.com/robotics-upo/hunav_sim',   # HuNavSim itself, "available at" (IEEE PDF p. 2), the authors' lab
     '10.1109/LRA.2023.3301272': 'https://github.com/SofaDefrost/SoftRobots.DesignOptimization',   # the paper's open-source toolbox (hyperlink in the IEEE PDF, p. 2), the authors' lab
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/MAPIRlab/GND-LO': 'https://github.com/MAPIRlab/GND-LO',   # README cites this paper with DOI; authors' lab (MAPIRlab).
+    'https://github.com/KeerthiSagarSN/rospygradientpolytope': 'https://github.com/KeerthiSagarSN/rospygradientpolytope',   # README asks to cite this paper; first author's ROS code.
+    'https://github.com/PRBonn/Mask4D': 'https://github.com/PRBonn/Mask4D',   # Official implementation of Mask4D; authors' lab (PRBonn).
+    'https://github.com/Woodenonez/DyObAv-MPCnWTA-Warehouse': 'https://github.com/Woodenonez/DyObAv-MPCnWTA-Warehouse',   # README cites this paper; first author's code (archived).
+    'https://github.com/jianzhang96/CRDN': 'https://github.com/jianzhang96/CRDN',   # Description and README name this RA-L 2023 paper; first author's code.
+    'https://github.com/kevinkang1125/EM-Patroller': 'https://github.com/kevinkang1125/EM-Patroller',   # README: code repository for this paper; co-author's code.
+    'https://github.com/DRL-Navigation/img_env': '',   # doubtful, see review_doubtful.md: Generic navigation simulator from the DRL-Navigation org that never names this paper; may be its environment but not its method code.
+    'https://github.com/PRBonn/plant_pcd_segmenter': 'https://github.com/PRBonn/plant_pcd_segmenter',   # README: code for this publication; authors' lab (PRBonn).
+    'https://github.com/PRBonn/LocNDF': 'https://github.com/PRBonn/LocNDF',   # README has this paper's exact title; authors' lab (PRBonn) code.
+    'https://github.com/PRBonn/StyleGenForLabels': 'https://github.com/PRBonn/StyleGenForLabels',   # README: research code used in this paper; authors' lab (PRBonn).
+    'https://github.com/reso1/LS-MCPP': '',   # LS-MCPP is the code of other papers (T-RO, AAAI'24) by other authors; only contains a reimplementation of TMSTC* as a baseline.
+    'https://github.com/jmunozmendi/CollisionGP': 'https://github.com/jmunozmendi/CollisionGP',   # CollisionGP collision checker named in the title; first author's code (minimal README, paper not cited).
+    'https://github.com/Kivo0/UsMicroMagSet': '',   # Dataset repository (images plus a plotting helper), no deep learning benchmark code.
+    'https://github.com/PRBonn/DG-CWS': 'https://github.com/PRBonn/DG-CWS',   # README links this paper; authors' lab (PRBonn) code.
+    'https://github.com/bashar-elnashef/Axial-underwater-egomotion': '',   # Placeholder: README says the implementation will be uploaded soon; only GIFs.
+    'https://github.com/hku-mars/HBA': 'https://github.com/hku-mars/HBA',   # HBA, RA-L 2023 LiDAR bundle adjustment; authors' lab (hku-mars).
+    'https://github.com/wwenhongich/LIO-FUSION': '',   # Only a README, no code.
+    'https://github.com/SYSU-RoboticsLab/FAEL': 'https://github.com/SYSU-RoboticsLab/FAEL',   # README asks to cite this paper; authors' lab (SYSU-RoboticsLab).
+    'https://github.com/PRBonn/kppr': 'https://github.com/PRBonn/kppr',   # README has this paper's exact title; authors' lab (PRBonn).
+    'https://github.com/LeiXu1999/EPLF-VINS': 'https://github.com/LeiXu1999/EPLF-VINS',   # README has this paper's title and authors; first author's code.
+    'https://github.com/ZJU-FAST-Lab/Auto-Filmer': 'https://github.com/ZJU-FAST-Lab/Auto-Filmer',   # README names this paper; authors' lab (ZJU-FAST-Lab).
+    'https://github.com/i2Nav-WHU/IC-GVINS': 'https://github.com/i2Nav-WHU/IC-GVINS',   # README cites this paper; authors' lab (i2Nav-WHU).
+    'https://github.com/lastflowers/midway': 'https://github.com/lastflowers/midway',   # Description: code for this RA-L 2022 paper; first author's MATLAB code.
+})

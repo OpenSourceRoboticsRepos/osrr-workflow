@@ -66,3 +66,13 @@ _N = _jm.load(open(_om.path.join(_om.path.dirname(_om.path.abspath(__file__)), '
 DOCKER_MANUAL = {**_N['DOCKER_MANUAL'], **DOCKER_MANUAL}
 ROS_MANUAL = {**_N['ROS_MANUAL'], **ROS_MANUAL}
 ROS_VERSION = {**_N['ROS_VERSION'], **ROS_VERSION}
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/StephLin/LIO-SEGMOT': 'https://github.com/StephLin/LIO-SEGMOT',   # README: official implementation of this ICRA 2023 paper; owner is author Lin
+    'https://github.com/divyakraman/DIFFAR2022_DifferentiableFrequencyBasedDisentanglement': 'https://github.com/divyakraman/DIFFAR2022_DifferentiableFrequencyBasedDisentanglement',   # README names this ICRA 2023 paper; owner is author Kothandaraman; code
+    'https://github.com/SensorsINI/Control_Toolkit': 'https://github.com/SensorsINI/Control_Toolkit',   # Toolkit implements RPGD and asks to cite this ICRA 2023 paper; SensorsINI, author Delbruck's lab
+    'https://github.com/zarathustr/CORO': '',   # Code of a later IJRR submission with different author list; does not mention this ICRA 2023 paper
+})

@@ -1,41 +1,17 @@
 doi,venue,year,code_status,title,authors
-10.1109/TRO.2025.3626619,TRO,2025,no_link,Whole-Body Integrated Motion Planning for Aerial Manipulators,W. Deng; H. Chen; B. Ye; H. Chen; Z. Li; X. Lyu
 10.1109/TRO.2025.3626601,TRO,2025,no_link,A Static Modeling and Evaluation Framework for Soft Continuum Robots With Reinforced Chambers,J. Shi; H. Jin; W. Gaozhang; G. Shi; S. -A. Abad; H. A. Wurdemann
-10.1109/TRO.2025.3626607,TRO,2025,no_link,$\sqrt{\mathbf {VINS}}$: Robust and Ultrafast Square-Root Filter-Based 3D Motion Tracking,Y. Peng; C. Chen; K. Wu; G. Huang
-10.1109/TRO.2025.3621418,TRO,2025,no_link,Irrotational Contact Fields,A. M. Castro; X. Han; J. Masterjohn
 10.1109/TRO.2025.3613467,TRO,2025,no_link,GeoVINS: Geographic-Visual-Inertial Navigation System for Large-Scale Drift-Free Aerial State Estimation,C. Li; M. He; C. Chen; J. Liu; X. Lyu; G. Huang; Z. Meng
 10.1109/TRO.2025.3613541,TRO,2025,no_link,Grasp Like Humans: Learning Generalizable Multifingered Grasping From Human Proprioceptive Sensorimotor Integration,C. Guo; X. Chen; Z. Zeng; Z. Guo; Y. Li; H. Xiao; D. Hu; H. Lu
 10.1109/TRO.2025.3608701,TRO,2025,no_link,"Tip-Growing Robots: Design, Theory, Application",S. Al Harthy; S. M. H. Sadati; C. Girerd; S. Kim; A. Mondini; Z. Wu; B. Saldarriaga; C. A. Seneci; B. Mazzolai; T. K. Morimoto; C. Bergeles
-10.1109/TRO.2025.3598145,TRO,2025,no_link,AsynEIO: Asynchronous Monocular Event-Inertial Odometry Using Gaussian Process Regression,Z. Wang; X. Li; Y. Zhang; F. Zhang; P. Huang
-10.1109/TRO.2025.3595674,TRO,2025,no_link,Structure-Exploiting Sequential Quadratic Programming for Model-Predictive Control,A. Jordana; S. Kleff; A. Meduri; J. Carpentier; N. Mansard; L. Righetti
-10.1109/TRO.2025.3588445,TRO,2025,no_link,Sensor Model Identification via Simultaneous Model Selection and State Variable Determination,C. Brommer; A. Fornasier; J. Steinbrener; S. Weiss
-10.1109/TRO.2025.3582816,TRO,2025,no_link,To Lead or to Follow? Adaptive Robot Task Planning in Human–Robot Collaboration,A. Noormohammadi-Asl; S. L. Smith; K. Dautenhahn
-10.1109/TRO.2025.3582836,TRO,2025,no_link,Physics-Informed Multiagent Reinforcement Learning for Distributed Multirobot Problems,E. Sebastián; T. Duong; N. Atanasov; E. Montijano; C. Sagüés
-10.1109/TRO.2025.3582821,TRO,2025,no_link,Generalizable Motion Policies Through Keypoint Parameterization and Transportation Maps,G. Franzese; R. Prakash; C. D. Santina; J. Kober
+10.1109/TRO.2025.3588452,TRO,2025,no_link,Robust Bipedal Walking With Closed-Loop MPC: Adios Stabilizers,A. Dallard; M. Benallegue; N. Scianca; F. Kanehiro; A. Kheddar
 10.1109/TRO.2025.3582817,TRO,2025,no_link,Help Me Through: Imitation Learning Based Active View Planning to Avoid SLAM Tracking Failures,K. Naveed; W. Hussain; I. Hussain; D. Lee; M. L. Anjum
-10.1109/TRO.2025.3582812,TRO,2025,no_link,Leveraging Probabilistic Meshes for Robust LiDAR Mapping,J. Paneque; J. R. M. -d. Dios; A. Ollero
 10.1109/TRO.2025.3577107,TRO,2025,no_link,ProxQP: an Efficient and Versatile Quadratic Programming Solver for Real-Time Robotics Applications and Beyond,A. Bambade; F. Schramm; S. El-Kazdadi; S. Caron; A. Taylor; J. Carpentier
-10.1109/TRO.2025.3577030,TRO,2025,no_link,Seeing Through Uncertainty: Robot Pose Estimation Based on Imperfect Prior Kinematic Knowledge,L. Klüpfel; L. Burkhard; A. E. Reichert; M. Durner; R. Triebel
 10.1109/TRO.2025.3577061,TRO,2025,no_link,A Novel Iterative Solution to the Perspective-$n$-Point Problem via Cost Function Approximation,L. Zhou; Z. Wei; X. Wang
 10.1109/TRO.2025.3577052,TRO,2025,no_link,Goal-Conditioned Model Simplification for 1-D and 2-D Deformable Object Manipulation,S. Wang; M. Leonetti; M. Dogar
-10.1109/TRO.2025.3573667,TRO,2025,no_link,Primitive-Swarm: An Ultra-Lightweight and Scalable Planner for Large-Scale Aerial Swarms,J. Hou; X. Zhou; N. Pan; A. Li; Y. Guan; C. Xu; Z. Gan; F. Gao
-10.1109/TRO.2025.3567477,TRO,2025,no_link,Safe Reinforcement Learning on the Constraint Manifold: Theory and Applications,P. Liu; H. Bou-Ammar; J. Peters; D. Tateo
-10.1109/TRO.2025.3562482,TRO,2025,no_link,Fast Iterative Region Inflation for Computing Large 2-D/3-D Convex Regions of Obstacle-Free Space,Q. Wang; Z. Wang; M. Wang; J. Ji; Z. Han; T. Wu; R. Jin; Y. Gao; C. Xu; F. Gao
-10.1109/TRO.2025.3554396,TRO,2025,no_link,AQUA-SLAM: Tightly Coupled Underwater Acoustic-Visual-Inertial SLAM With Sensor Calibration,S. Xu; K. Zhang; S. Wang
+10.1109/TRO.2025.3554415,TRO,2025,no_link,Sensitivity-Aware Model Predictive Control for Robots With Parametric Uncertainty,T. Belvedere; M. Cognetti; G. Oriolo; P. R. Giordano
 10.1109/TRO.2025.3554437,TRO,2025,no_link,ProxDDP: Proximal Constrained Trajectory Optimization,W. Jallet; A. Bambade; E. Arlaud; S. El-Kazdadi; N. Mansard; J. Carpentier
 10.1109/TRO.2025.3548865,TRO,2025,no_link,Informative Path Planning for Active Regression With Gaussian Processes via Sparse Optimization,S. Dutta; N. Wilde; S. L. Smith
-10.1109/TRO.2025.3548525,TRO,2025,no_link,Autonomous Flights Inside Narrow Tunnels,L. Wang; Y. Ning; H. Chen; P. Liu; Y. Xu; H. Xu; X. Lyu; S. Shen
 10.1109/TRO.2025.3548493,TRO,2025,no_link,Human-Inspired Active Compliant and Passive Shared Control Framework for Robotic Contact-Rich Tasks in Medical Applications,J. Fu; G. Maimone; E. Iovene; J. Zhao; A. Redaelli; G. Ferrigno; E. De Momi
-10.1109/TRO.2025.3548528,TRO,2025,no_link,Inspection Planning Under Execution Uncertainty,S. D. Alpert; K. Solovey; I. Klein; O. Salzman
-10.1109/TRO.2025.3543324,TRO,2025,no_link,Tactile-Reactive Roller Grasper,S. Yuan; S. Wang; R. Patel; M. Tippur; C. L. Yako; M. R. Cutkosky; E. Adelson; J. K. Salisbury
-10.1109/TRO.2025.3539192,TRO,2025,no_link,Simulation-Aided Policy Tuning for Black-Box Robot Learning,S. He; A. von Rohr; D. Baumann; J. Xiang; S. Trimpe
-10.1109/TRO.2025.3526084,TRO,2025,no_link,Particle-Based Instance-Aware Semantic Occupancy Mapping in Dynamic Environments,G. Chen; Z. Wang; W. Dong; J. Alonso-Mora
-10.1109/TRO.2024.3508053,TRO,2025,no_link,Applications of Spiking Neural Networks in Visual Place Recognition,S. Hussaini; M. Milford; T. Fischer
-10.1109/TRO.2024.3508141,TRO,2025,no_link,Achieving Subpixel Platform Accuracy With Pan–Tilt–Zoom Cameras in Uncertain Times,M. V. Larsen; K. Mathiassen
+10.1109/TRO.2025.3542954,TRO,2025,no_link,CliReg: Clique-Based Robust Point Cloud Registration,J. Laserna; P. S. Segundo; D. Álvarez
 10.1109/TRO.2024.3508140,TRO,2025,no_link,"Optical Tactile Sensing for Aerial Multicontact Interaction: Design, Integration, and Evaluation",E. Aucone; C. Sferrazza; M. Gregor; R. D'Andrea; S. Mintchev
-10.1109/TRO.2024.3504132,TRO,2025,no_link,Cafe-Mpc: A Cascaded-Fidelity Model Predictive Control Framework With Tuning-Free Whole-Body Control,H. Li; P. M. Wensing
-10.1109/TRO.2024.3502494,TRO,2025,no_link,On Onboard LiDAR-Based Flying Object Detection,M. Vrba; V. Walter; V. Pritzl; M. Pliska; T. Báča; V. Spurný; D. Heřt; M. Saska
 10.1109/TRO.2024.3502515,TRO,2025,no_link,Constrained Articulated Body Dynamics Algorithms,A. S. Sathya; J. Carpentier
-10.1109/TRO.2024.3498372,TRO,2025,no_link,Unified Incremental Nonlinear Controller for the Transition Control of a Hybrid Dual-Axis Tilting Rotor Quad-Plane,A. Mancinelli; B. D. W. Remes; G. C. H. E. de Croon; E. J. J. Smeur
-10.1109/TRO.2024.3492372,TRO,2025,no_link,"Design, Characterization, and Validation of a Variable Stiffness Prosthetic Elbow",G. Milazzo; S. Lemerle; G. Grioli; A. Bicchi; M. G. Catalano
-10.1109/TRO.2024.3492386,TRO,2025,no_link,"Topo-Geometrically Distinct Path Computation Using Neighborhood-Augmented Graph, and Its Application to Path Planning for a Tethered Robot in 3-D",A. Sahin; S. Bhattacharya

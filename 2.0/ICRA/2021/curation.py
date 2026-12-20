@@ -70,3 +70,12 @@ PICK.update({
     '10.1109/ICRA48506.2021.9561389': 'https://github.com/robotic-vision-lab/Next-Best-View-Via-Topological-Features',  # authors' lab, reference [29] (arXiv; '-' lost in the text)
     '10.1109/ICRA48506.2021.9561929': 'https://github.com/UMich-CURLY/unified_cvo',  # "An open source GPU implementation available at [32]" (arXiv)
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/Yuan-Fangming/ICRA2021-LocalSPED-SoftMP': '',   # Claims code but holds only the paper PDF and a presentation video
+    'https://github.com/Shihao-Feng-98/my_robot': '',   # Owner is author Feng but repo holds only the paper PDF and photos, no code or CAD
+    'https://github.com/robustrobotics/multi_view_stereonet': 'https://github.com/robustrobotics/multi_view_stereonet',   # README cites this ICRA 2021 paper; robustrobotics, authors' lab
+})

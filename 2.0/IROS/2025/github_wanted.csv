@@ -1,148 +1,42 @@
 doi,venue,year,code_status,title,authors
-10.1109/IROS60139.2025.11247631,IROS,2025,no_link,PlaceNet: Obstacle Aware Mobile Manipulator Base Placement through Deep Learning,A. Navarro; M. Pryor
-10.1109/IROS60139.2025.11247186,IROS,2025,no_link,Robots that Suggest Safe Alternatives,H. J. Jeong; R. Chen; A. Bajcsy
-10.1109/IROS60139.2025.11247665,IROS,2025,no_link,Differential-Flatness-Based Tracking Control for Tractor-Trailers in Reversing Maneuvers,B. Yang; Z. Zhuang; Z. Yu; Q. Wang; J. Wei; Y. Mo; W. Yang
 10.1109/IROS60139.2025.11246693,IROS,2025,no_link,Deep Coarse-to-Fine Networks for Robust Segmentation and Pose Estimation of Surgical Suturing Threads,X. Zhou; Y. Liu; M. Zhang; J. Li; Y. Guo; G. -Z. Yang
 10.1109/IROS60139.2025.11246436,IROS,2025,no_link,LR2Depth: Large-Region Aggregation at Low Resolution for Efficient Monocular Depth Estimation,C. Ning; W. Xuan; W. Gan; N. Yokoya
 10.1109/IROS60139.2025.11246514,IROS,2025,no_link,TCNet: A Temporally Consistent Network for Self-supervised Monocular Depth Estimation,Y. Zhu; H. Liu; J. Wu; M. Liu
-10.1109/IROS60139.2025.11247167,IROS,2025,no_link,Annotation-Free Curb Detection Leveraging Altitude Difference Image,F. Ma; P. Hou; Y. Liu; Y. Liu; M. Liu; J. Ma
-10.1109/IROS60139.2025.11247461,IROS,2025,no_link,Learning Distributed End-to-End Hunting Locomotion for Multiple Quadruped Robots,C. Y. Yeung; S. M. Wong; W. N. Tung; S. Xu; C. P. Ho
-10.1109/IROS60139.2025.11245834,IROS,2025,no_link,A Novel Large-Scale Collaborative Mapping Framework with Heterogeneous Point Clouds for Aerial-Ground Robots,S. Luan; G. He; H. Peng; F. Yan; Y. Zhuang
 10.1109/IROS60139.2025.11246419,IROS,2025,no_link,Towards Extrinsic Dexterity Grasping in Unrestricted Environments,C. Ma; H. Yang; H. Zhang; Z. Liu; C. Zhao; J. Tang; X. Lan; N. Zheng
 10.1109/IROS60139.2025.11247443,IROS,2025,no_link,FABRIC: FAbricating Bodily-Expressive Robots for Inclusive and Low-Cost Design,A. A. Arabi; J. Kim
-10.1109/IROS60139.2025.11246555,IROS,2025,no_link,Budget-optimal multi-robot layout design for box sorting,P. Zeng; Y. Huang; S. Huber; S. Coros
-10.1109/IROS60139.2025.11246369,IROS,2025,no_link,What Really Matters for Robust Multi-Sensor HD Map Construction?,X. Hao; Y. Zhao; Y. Ji; L. Dai; P. Hao; D. Li; S. Cheng; R. Yin
-10.1109/IROS60139.2025.11246437,IROS,2025,no_link,QBIT: Quality-Aware Cloud-Based Benchmarking for Robotic Insertion Tasks,C. Schempp; Y. Zhang; C. Friedrich; B. Hein
 10.1109/IROS60139.2025.11245864,IROS,2025,no_link,Target Handling Modalities with Obstacle Avoidance for Planar Soft Growing Manipulator Design,O. Nurcan; A. Astar; O. Kalafatlar; F. Stroppa
 10.1109/IROS60139.2025.11247133,IROS,2025,no_link,Hyla-SLAM: Toward Maximally Scalable 3D LiDAR-Based SLAM Using Dynamic Memory Management and Behavior Trees,S. Swanbeck; M. Pryor
 10.1109/IROS60139.2025.11247732,IROS,2025,no_link,RSSS: Robust Structural Semantic Segmentation for Autonomous Drone Delivery to Door,S. Xia; J. Du; C. Peng
-10.1109/IROS60139.2025.11247474,IROS,2025,no_link,Botany-Bot: Digital Twin Monitoring of Occluded and Underleaf Plant Structures with Gaussian Splats,S. Adebola; C. M. Kim; J. Kerr; S. Xie; P. Akella; J. L. Susa Rincon; E. Solowjow; K. Goldberg
-10.1109/IROS60139.2025.11246875,IROS,2025,no_link,Any-shape Real-time Replanning via Swept Volume SDF,Y. Wang; T. Zhang; M. Zhang; S. Ji; X. Li; F. Gao
-10.1109/IROS60139.2025.11247515,IROS,2025,no_link,Plane detection and ranking via model information optimisation,D. Zhong; J. Li; M. Y. M. Chuah
-10.1109/IROS60139.2025.11246833,IROS,2025,no_link,Multi-UAV Deployment in Obstacle-Cluttered Environments with LOS Connectivity,Y. Chen; S. Wang; J. Li; M. Guo
-10.1109/IROS60139.2025.11247252,IROS,2025,no_link,Transformer-Based Spatio-Temporal Association of Apple Fruitlets,H. Freeman; G. Kantor
 10.1109/IROS60139.2025.11247306,IROS,2025,no_link,Robot-Mediated gesture-based memory game for older adult psychophysical stimulation,L. Pozzi; F. Braghin; M. Gandolla
 10.1109/IROS60139.2025.11247437,IROS,2025,no_link,Enhancing Navigational Scene Understanding using Integrated Language Models in Maritime Environments,Y. Shin; J. Kim
 10.1109/IROS60139.2025.11246510,IROS,2025,no_link,LI-SLAM: Lightweight and Incremental Semantic Visual Localization and Mapping for Autonomous Valet Parking,H. Wu; T. Yang; S. Zhao
 10.1109/IROS60139.2025.11246014,IROS,2025,no_link,Fusion Scene Context: Robust and Efficient LiDAR Place Recognition Across Season,F. Cao; Y. Jia; T. Wang; H. Wang; X. Chen
-10.1109/IROS60139.2025.11246321,IROS,2025,no_link,Perception-aware Planning for Quadrotor Flight in Unknown and Feature-limited Environments,C. Yu; Z. Lu; J. Mei; B. Zhou
-10.1109/IROS60139.2025.11247088,IROS,2025,no_link,AgiBot World Colosseo: A Large-Scale Manipulation Platform for Scalable and Intelligent Embodied Systems,
-10.1109/IROS60139.2025.11246278,IROS,2025,no_link,DiFuse-Net: RGB and Dual-Pixel Depth Estimation using Window Bi-directional Parallax Attention and Cross-modal Transfer Learning,K. Swami; D. Gupta; A. K. Muduli; C. Jaiswal; P. K. Bajpai
-10.1109/IROS60139.2025.11247156,IROS,2025,no_link,Reservoir Computing for Torque-Restricted Pendulum Control,F. Ye; T. Bonner; A. Abdulali; K. -F. Chu; F. Iida
-10.1109/IROS60139.2025.11247342,IROS,2025,no_link,Collision-Free Trajectory Planning in Cluttered Environments for Efficient Bin Picking,X. Xu; A. Bashir; J. Bhagiya; R. Müller
-10.1109/IROS60139.2025.11246030,IROS,2025,no_link,RoboNurse-VLA: Robotic Scrub Nurse System based on Vision-Language-Action Model,S. Li; J. Wang; R. Dai; W. Ma; W. Y. Ng; Y. Hu; Z. Li
 10.1109/IROS60139.2025.11246355,IROS,2025,no_link,Learning Upright and Forward-Facing Object Poses using Category-level Canonical Representations,B. Han; R. Pan; X. Zhang; C. Wang; Z. Zhai; Z. Zhao; X. Chen
-10.1109/IROS60139.2025.11246663,IROS,2025,no_link,Imagine-2-Drive: Leveraging High-Fidelity World Models via Multi-Modal Diffusion Policies,A. Garg; K. M. Krishna
-10.1109/IROS60139.2025.11247667,IROS,2025,no_link,PAVLM: Advancing Point Cloud based Affordance Understanding Via Vision-Language Model,S. -C. Liu; V. N. Tran; W. Chen; W. -L. Cheng; Y. -L. Huang; I. -B. Liao; Y. -H. Li; J. Zhang
-10.1109/IROS60139.2025.11246265,IROS,2025,no_link,Learning Appearance and Motion Cues for Panoptic Tracking,J. V. Hurtado; S. Marvi; R. Mohan; A. Valada
 10.1109/IROS60139.2025.11247608,IROS,2025,no_link,Multi-PrefDrive: Optimizing Large Language Models for Autonomous Driving Through Multi-Preference Tuning,Y. Li; E. Javanmardi; S. Thompson; K. Katsumata; A. Orsholits; M. Tsukada
-10.1109/IROS60139.2025.11247021,IROS,2025,no_link,Uncertain-aware Informative Task Planning and Assignment for Multiple-UUVs Cooperative Underwater Exploration,C. Jia; F. Liu; Y. Lu; N. Zhang; R. Su
-10.1109/IROS60139.2025.11246596,IROS,2025,no_link,Human-Robot Collaborative SLAM-XR,K. Yassine; M. Sayour; A. Manasfi; M. Hachach; N. Dib; I. H. Elhajj; B. Asmar; E. Khoury; D. Asmar
 10.1109/IROS60139.2025.11245851,IROS,2025,no_link,HiTail: Hierarchical Neural Planner for Adaptive and Flexible Long-Tail Trajectory Planning,S. Zhang; X. Zhou; X. Li
-10.1109/IROS60139.2025.11246060,IROS,2025,no_link,Humanoid Whole-Body Locomotion on Narrow Terrain via Dynamic Balance and Reinforcement Learning,W. Xie; C. Bai; J. Shi; J. Yang; Y. Ge; W. Zhang; X. Li
-10.1109/IROS60139.2025.11247590,IROS,2025,no_link,"RAVES-Calib: Robust, Accurate and Versatile Extrinsic Self Calibration Using Optimal Geometric Features",H. Zhang; S. Li; X. Zhu; X. Zhang; H. Chen; W. Yao
-10.1109/IROS60139.2025.11247286,IROS,2025,no_link,Safe Corridor-Based MPC for Follow-Ahead and Obstacle Avoidance of Mobile Robot in Cluttered Environments,Y. Zhang; X. Chen; J. Huang
-10.1109/IROS60139.2025.11247179,IROS,2025,no_link,Design and Development of the MeCO Open-Source Autonomous Underwater Vehicle,D. Widhalm; C. Ohnsted; C. Knutson; D. Kutzke; S. Singh; R. Mukherjee; G. Schwidder; Y. -K. Wu; J. Sattar
 10.1109/IROS60139.2025.11246063,IROS,2025,no_link,MeGS-SLAM:Memory Efficient Gaussian Splatting SLAM with Graph Signal Processing,S. Zhang; Z. Zhang
-10.1109/IROS60139.2025.11246227,IROS,2025,no_link,Zero-Shot Semantic Segmentation for Robots in Agriculture,Y. L. Chong; L. Nunes; F. Magistri; X. Zhong; J. Behley; C. Stachniss
-10.1109/IROS60139.2025.11246798,IROS,2025,no_link,MMCD: Multi-Modal Collaborative Decision-Making for Connected Autonomy with Knowledge Distillation,R. Liu; Z. Wang; P. Gao; Y. Shen; P. Tokekar; M. Lin
-10.1109/IROS60139.2025.11247463,IROS,2025,no_link,Memory-Efficient Real Time Many-Class 3D Metric-Semantic Mapping,V. Nadgir; J. M. Correia Marques; K. Hauser
-10.1109/IROS60139.2025.11247208,IROS,2025,no_link,Visual Loop Closure Detection Through Deep Graph Consensus,M. Büchner; L. Dahiya; S. Dorer; V. Ramtekkar; K. Nishimiya; D. Cattaneo; A. Valada
-10.1109/IROS60139.2025.11247239,IROS,2025,no_link,STACKGEN: Generating Stable Structures from Silhouettes via Diffusion,L. Sun; T. Yoneda; S. W. Wheeler; T. Jiang; M. R. Walter
 10.1109/IROS60139.2025.11246277,IROS,2025,no_link,Deep Learning-based Proactive Hazard Prediction for Human-Robot Collaboration with Sensor Malfunctions,Y. Ma; Z. Jin; Q. Liu; I. Mamaev; A. Morozov
-10.1109/IROS60139.2025.11245855,IROS,2025,no_link,On learning racing policies with reinforcement learning,G. Czechmanowski; J. Węgrzynowski; P. Kicki; K. Walas
-10.1109/IROS60139.2025.11247150,IROS,2025,no_link,TetraGrip: Sensor-Driven Multi-Suction Reactive Object Manipulation in Cluttered Scenes,P. Torrado; J. Levin; M. Grotz; J. Smith
-10.1109/IROS60139.2025.11246828,IROS,2025,no_link,The Duke Humanoid: Design and Control for Energy-Efficient Bipedal Locomotion Using Passive Dynamics,B. Xia; B. Li; J. Lee; M. Scutari; B. Chen
 10.1109/IROS60139.2025.11246824,IROS,2025,no_link,Efficient Navigation for Quadruped Robots in Post-Disaster Scenarios,C. C. Ulloa; J. Tolón; J. Del Cerro; A. Barrientos
 10.1109/IROS60139.2025.11246610,IROS,2025,no_link,Building Hybrid Omnidirectional Visual-Lidar Map for Visual-Only Localization,J. Huang; H. Wei; C. Li; T. Qin; F. Gao; M. Yang
-10.1109/IROS60139.2025.11246519,IROS,2025,no_link,SFExplorer: A Surface-Frontier-based Efficient UAV Exploration Method for Large-Scale Unknown Environments,P. Duan; X. Zhang; L. Zheng; J. Huang; J. Liang; H. Cheng
-10.1109/IROS60139.2025.11246941,IROS,2025,no_link,Seamless Transition Control in Spring-Legged Quadrotors: A Hybrid Dynamics Perspective with Guaranteed Feasibility,H. Li; B. Zhang; R. Mao; T. Wang; H. Cheng
 10.1109/IROS60139.2025.11247508,IROS,2025,no_link,LBE-DDIK: Is One Model Good Enough to Learn-By-Example the Inverse Kinematics of Multiple Serial Robots?,J. Demby’s; R. Farag; S. M. A. Tousi; G. Omotara; G. N. DeSouza
-10.1109/IROS60139.2025.11246182,IROS,2025,no_link,Fast-Revisit Coverage Path Planning for Autonomous Mobile Patrol Robots Using Long-Range Sensor Information,S. Kachavarapu; T. Doernbach; R. Gerndt
 10.1109/IROS60139.2025.11245949,IROS,2025,no_link,A Multi-Task Learning System for Composites Defect Segmentation and Classification with TacRoller,X. Li; T. Li; Z. Lu; C. Zeng; G. Cheng; C. Yang
-10.1109/IROS60139.2025.11246136,IROS,2025,no_link,Beacon: A Naturalistic Driving Dataset During Blackouts for Benchmarking Traffic Reconstruction and Control,S. Sarker; I. Islam; B. Poudel; W. Li
-10.1109/IROS60139.2025.11246681,IROS,2025,no_link,"ORCA: An Open-Source, Reliable, Cost-Effective, Anthropomorphic Robotic Hand for Uninterrupted Dexterous Task Learning",C. C. Christoph; M. Eberlein; F. Katsimalis; A. Roberti; A. Sympetheros; M. R. Vogt; D. Liconti; C. Yang; B. G. Cangan; R. J. Hinchet; R. K. Katzschmann
-10.1109/IROS60139.2025.11246486,IROS,2025,no_link,Learning Force Distribution Estimation for the GelSight Mini Optical Tactile Sensor Based on Finite Element Analysis,E. Helmut; L. Dziarski; N. Funk; B. Belousov; J. Peters
-10.1109/IROS60139.2025.11246193,IROS,2025,no_link,SuperMag: Vision-based Tactile Data Guided High-resolution Tactile Shape Reconstruction for Magnetic Tactile Sensors,P. Hou; D. Sun; M. Wang; Y. Huang; Z. Zhang; H. Liu; W. Li; Z. Jiao
-10.1109/IROS60139.2025.11246674,IROS,2025,no_link,Self-Assembly Planning for Modular Robots via Multi-Agent Path Finding on Time-Expanded Networks,Z. Huang; Y. Cheng; L. Shi; M. Shan
-10.1109/IROS60139.2025.11245880,IROS,2025,no_link,Playful DoggyBot: Learning Agile and Precise Quadrupedal Locomotion,X. Duan; Z. Zhuang; H. Zhao; S. Schwertfeger
-10.1109/IROS60139.2025.11247507,IROS,2025,no_link,Towards Robust Sensor-Fusion Ground SLAM: A Comprehensive Benchmark and A Resilient Framework,D. Zhang; J. Zhang; Y. Sun; T. Li; H. Yin; H. Xie; J. Yin
-10.1109/IROS60139.2025.11247589,IROS,2025,no_link,Design of a Six-Bar Linkage-Inspired Reversible Wing for Stopped-Rotor Vehicles,K. Hilby; M. Hughes; I. Hunter
-10.1109/IROS60139.2025.11246302,IROS,2025,no_link,LHMM: A Tightly-Coupled LiDAR-Inertial Hybrid-Map Matching Approach for Robust and Efficient Global Localization,J. Lu; Q. Wu; Y. Zhang
-10.1109/IROS60139.2025.11247190,IROS,2025,no_link,Real-Time Initialization of Unknown Anchors for UWB-aided Navigation,G. Delama; I. Borowski; R. Jung; S. Weiss
-10.1109/IROS60139.2025.11247695,IROS,2025,no_link,AutoMisty: A Multi-Agent LLM Framework for Automated Code Generation in the Misty Social Robot,X. Wang; L. Dong; S. Rangasrinivasan; I. Nwogu; S. Setlur; V. Govindaraju
-10.1109/IROS60139.2025.11246882,IROS,2025,no_link,Building Knowledge from Interactions: An LLM-Based Architecture for Adaptive Tutoring and Social Reasoning,L. Garello; G. Belgiovine; G. Russo; F. Rea; A. Sciutti
-10.1109/IROS60139.2025.11245995,IROS,2025,no_link,AffordGrasp: In-Context Affordance Reasoning for Open-Vocabulary Task-Oriented Grasping in Clutter,Y. Tang; S. Zhang; X. Hao; P. Wang; J. Wu; Z. Wang; S. Zhang
-10.1109/IROS60139.2025.11247358,IROS,2025,no_link,DNAct: Diffusion Guided Multi-Task 3D Policy Learning,G. Yan; Y. -H. Wu; X. Wang
-10.1109/IROS60139.2025.11246806,IROS,2025,no_link,BEVPointNet3D: Fusing Bird’s Eye View and Point Cloud Features for Robust 3D Lane Detection,X. Yuan; Y. Zhai; Z. Jing
-10.1109/IROS60139.2025.11247146,IROS,2025,no_link,Mastering the Labyrinth Game: Efficient Multimodal Reinforcement Learning with Selective Reconstruction,T. Bi; E. Marot; A. Ramachandran; R. D’Andrea
-10.1109/IROS60139.2025.11246989,IROS,2025,no_link,Leveraging Text-Driven Semantic Variation for Robust OOD Segmentation,S. Song; J. Lee
 10.1109/IROS60139.2025.11246906,IROS,2025,no_link,LAMPS: A Novel Robot Generalization Framework for Learning Adaptive Multi-Periodic Skills,Z. Liu; H. Luo; X. Liang; Y. Fang
 10.1109/IROS60139.2025.11247103,IROS,2025,no_link,CoDifFu: Diffusion-Based Collaborative Perception with Efficient Heterogeneous Feature Fusion,Z. Meng; Y. Song; Y. Zhang; Z. Bai; J. Duan
-10.1109/IROS60139.2025.11247081,IROS,2025,no_link,Topology-Driven Trajectory Optimization for Modelling Controllable Interactions Within Multi-Vehicle Scenario,C. Ma; Y. Zhao; Z. Gan; B. Gao; W. Ding
-10.1109/IROS60139.2025.11246501,IROS,2025,no_link,Bio-Skin: A Cost-Effective Thermostatic Tactile Sensor with Multi-Modal Force and Temperature Detection,H. Guo; H. Wang; Z. Li; L. Tao
-10.1109/IROS60139.2025.11247538,IROS,2025,no_link,Mixed Integer Conic Programming for Multi-Agent Motion Planning in Continuous Space,S. Zhao; Y. Liu; H. Choset; Z. Ren
-10.1109/IROS60139.2025.11247064,IROS,2025,no_link,SF-TIM: A Simple Framework for Enhancing Quadrupedal Robot Jumping Agility by Combining Terrain Imagination and Measurement,Z. Wang; Y. Li; L. Xu; H. Shi; Z. Ma; Z. Chu; C. Li; F. Gao; K. Yang; K. Wang
 10.1109/IROS60139.2025.11246099,IROS,2025,no_link,A Multi-Modal Benchmark for Long-Range Depth Evaluation in Adverse Weather Conditions,S. Walz; A. Ramazzina; D. Scheuble; S. Brucker; A. Zuber; W. Ritter; M. Bijelic; F. Heide
-10.1109/IROS60139.2025.11247578,IROS,2025,no_link,TRACE: A Self-Improving Framework for Robot Behavior Forecasting with Vision-Language Models,G. Puthumanaillam; P. Padrao; J. Fuentes; P. Thangeda; W. E. Schafer; J. Hyuk Song; K. Jagdale; L. Bobadilla; M. Ornik
-10.1109/IROS60139.2025.11247124,IROS,2025,no_link,Physics-informed Neural Motion Planning via Domain Decomposition in Large Environments,Y. Liu; A. Buynitsky; R. Ni; A. H. Qureshi
 10.1109/IROS60139.2025.11247390,IROS,2025,no_link,3DWSNet: A Novel 3D Wavelet Spiking Neural Network for Event-based Action Recognition,J. Fang; Y. Dang; W. Zhao; B. Yu; Z. Wang; J. Yin
-10.1109/IROS60139.2025.11247281,IROS,2025,no_link,TAR: Teacher-Aligned Representations via Contrastive Learning for Quadrupedal Locomotion,A. Mousa; N. Karavis; M. Caprio; W. Pan; R. Allmendinger
-10.1109/IROS60139.2025.11246902,IROS,2025,no_link,Policy Learning from Large Vision-Language Model Feedback Without Reward Modeling,T. M. Luu; D. Lee; Y. Lee; C. D. Yoo
-10.1109/IROS60139.2025.11247718,IROS,2025,no_link,NuExo: A Wearable Exoskeleton Covering all Upper Limb ROM for Outdoor Data Collection and Teleoperation of Humanoid Robots,R. Zhong; C. Cheng; J. Xu; Y. Wei; C. Guo; D. Zhang; W. Dai; H. Lu
 10.1109/IROS60139.2025.11246897,IROS,2025,no_link,Modular Decision-Making and Drivable Areas for Multi-Agent Autonomous Racing,A. Toschi; F. Prignoli; M. Bertogna
-10.1109/IROS60139.2025.11247728,IROS,2025,no_link,An Adaptive ROS2 Node Deployment Framework in Mobile Edge-Robot Systems,X. Yang; B. Hu
-10.1109/IROS60139.2025.11246170,IROS,2025,no_link,Ultra-Wideband assisted Visual-Inertial Localization Correction System with Position-Unknown UWB Anchors,Y. Xing; W. Li; F. Pan; X. Feng
-10.1109/IROS60139.2025.11247533,IROS,2025,no_link,An Open-Source Snake Hole-Digging Inspired Safety-Critical Insertion Planning and Replanning Framework for Continuum Robots,G. Ji; Z. Sun
 10.1109/IROS60139.2025.11246771,IROS,2025,no_link,Adaptive Visual Servoing Control Barrier Function of Robotic Manipulators with Uncalibrated Camera,J. Zhao; M. Feng; Y. Zhang; S. Wang; X. Yin
 10.1109/IROS60139.2025.11246384,IROS,2025,no_link,Fully Autonomous Dual Arm Aerial Delivery Robot for Intralogistics: the euROBIN Nancy Competition Flight Dataset,A. Suarez; J. Pozas-Guerra; R. Tapia; A. Ollero
-10.1109/IROS60139.2025.11246749,IROS,2025,no_link,GRASPLAT: Enabling dexterous grasping through novel view synthesis,M. Bortolon; N. F. Duarte; P. Moreno; F. Poiesi; J. Santos-Victor; A. Del Bue
-10.1109/IROS60139.2025.11247703,IROS,2025,no_link,LensDFF: Language-enhanced Sparse Feature Distillation for Efficient Few-Shot Dexterous Manipulation,Q. Feng; A. Knoll; D. S. Martinez Lema; Z. Chen; J. Feng
 10.1109/IROS60139.2025.11247491,IROS,2025,no_link,Real-Time Optimization-Based Quadrotor Trajectory Generation with Kinodynamic Constraints in Unknown Environments,P. Zhao; D. Li; M. Wu; Y. Zhou; Y. He
 10.1109/IROS60139.2025.11247098,IROS,2025,no_link,Heterogeneous Multi-Agent Learning in Isaac Lab: Scalable Simulation for Robotic Collaboration,J. Haight; I. Peterson; C. Allred; M. Harper
 10.1109/IROS60139.2025.11246186,IROS,2025,no_link,SAC(λ): Efficient Reinforcement Learning for Sparse-Reward Autonomous Car Racing using Imperfect Demonstrations,H. Lee; S. Sagong; M. Lee; J. Lee; D. Lee
-10.1109/IROS60139.2025.11246192,IROS,2025,no_link,RwoR: Generating Robot Demonstrations from Human Hand Collection for Policy Learning without Robot,L. Heng; X. Li; S. Mao; J. Liu; R. Liu; J. Wei; Y. -K. Wang; Y. Jia; C. Gu; R. Zhao; S. Zhang; H. Dong
-10.1109/IROS60139.2025.11247469,IROS,2025,no_link,Global Optimization of Stochastic Black-Box Functions with Arbitrary Noise Distributions using Wilson Score Kernel Density Estimation,T. M. Iversen; L. Carøe Sørensen; S. F. Mathiesen; H. Gordon Petersen
-10.1109/IROS60139.2025.11246734,IROS,2025,no_link,STAGE: A Stream-Centric Generative World Model for Long-Horizon Driving-Scene Simulation,J. Wang; Y. Yao; X. Feng; H. Wu; Y. Wang; Q. Huang; Y. Ma; X. Zhu
 10.1109/IROS60139.2025.11247711,IROS,2025,no_link,Online Iterative Learning with Forward Simulation for Sub-minimum End-effector Displacement Positioning,Q. Weiming; L. Tianlin; D. Jiawei; W. Xihong; L. Dingsheng
-10.1109/IROS60139.2025.11246492,IROS,2025,no_link,AnyBipe: An Automated End-to-End Framework for Training and Deploying Bipedal Robots Powered by Large Language Models,Y. Yao; W. He; C. Gu; J. Du; F. Tan; Z. Zhu; J. -G. Lu
-10.1109/IROS60139.2025.11246020,IROS,2025,no_link,FlowPlan: Zero-Shot Task Planning with LLM Flow Engineering for Robotic Instruction Following,Z. Lin; C. Tang; H. Ye; H. Zhang
-10.1109/IROS60139.2025.11247043,IROS,2025,no_link,Robotic Programmer: Video Instructed Policy Code Generation for Robotic Manipulation,S. Xie; H. Wang; Z. Xiao; R. Wang; X. Chen
-10.1109/IROS60139.2025.11246633,IROS,2025,no_link,The Sampling-Gaussian for Stereo Matching,B. Pan; B. Yao; J. Jiao; J. Pang; J. Cheng
-10.1109/IROS60139.2025.11246334,IROS,2025,no_link,TerraX: Visual Terrain Classification Enhanced by Vision-Language Models,H. Li; X. Huang; X. Chang; J. Zhou; H. Zhao
-10.1109/IROS60139.2025.11247668,IROS,2025,no_link,Legged Robot State Estimation Using Invariant Neural-Augmented Kalman Filter with a Neural Compensator,S. Lee; H. -B. Kim; K. -S. Kim
 10.1109/IROS60139.2025.11247104,IROS,2025,no_link,An Online Motion Planning Framework for Navigating Torpedo-shaped Autonomous Underwater Vehicles in Unknown Underwater Environments,T. Yu; Z. Dong; Y. Wu; X. Fu
-10.1109/IROS60139.2025.11247350,IROS,2025,no_link,3D Gaussian Splatting for Fine-Detailed Surface Reconstruction in Large-Scale Scene,S. Chen; Z. Li; Z. Chen; Q. Yan; G. Shen; R. Duan
-10.1109/IROS60139.2025.11247028,IROS,2025,no_link,DL-Clip: Online D-Learning with Clipping Operation for Fast Model-Free Stabilizing Control,J. Liu; C. Wang; Z. Shen; Q. Quan
-10.1109/IROS60139.2025.11246933,IROS,2025,no_link,Preference Aligned Diffusion Planner for Quadrupedal Locomotion Control,X. Yuan; Z. Shang; Z. Wang; C. Wang; Z. Shan; M. Zhu; C. Bai; W. Wan; K. Harada; X. Li
-10.1109/IROS60139.2025.11247535,IROS,2025,no_link,Local Path Optimization in The Latent Space Using Learned Distance Gradient,J. Zhang; C. Bai; W. Pan; T. Liu; J. Guo
-10.1109/IROS60139.2025.11247619,IROS,2025,no_link,16 Ways to Gallop: Energetics and Body Dynamics of High-Speed Quadrupedal Gaits,Y. G. Alqaham; J. Cheng; Z. Gan
-10.1109/IROS60139.2025.11245882,IROS,2025,no_link,OptiGrasp: Optimized Grasp Pose Detection Using RGB Images for Warehouse Picking Robots,S. Atar; Y. Li; M. Grotz; M. Wolf; D. Fox; J. Smith
 10.1109/IROS60139.2025.11246188,IROS,2025,no_link,Towards an Extremely Robust Baby Robot With Rich Interaction Ability for Advanced Machine Learning Algorithms,M. Alhakami; D. R. Ashley; J. Dunham; Y. Dai; F. Faccio; E. Feron; J. Schmidhuber
-10.1109/IROS60139.2025.11247355,IROS,2025,no_link,Code Generation and Monitoring for Deliberation Components in Autonomous Robots,S. Bernagozzi; S. Faraci; E. Ghiorzi; K. Pedemonte; L. Natale; A. Tacchella
 10.1109/IROS60139.2025.11247624,IROS,2025,no_link,Lifelong Morphology Learning for Deformable Embodied Agents,Y. Wang; J. Zhao; Y. Yang; S. Zhang; H. Liu
 10.1109/IROS60139.2025.11246050,IROS,2025,no_link,TacCap: A Wearable FBG-Based Tactile Sensor for Efficient Human-to-Robot Skill Transfer,C. Xing; H. Li; Y. -L. Wei; T. -A. Ren; T. Tu; Y. Lin; E. Schumann; W. -S. Zheng; M. R. Cutkosky
-10.1109/IROS60139.2025.11247264,IROS,2025,no_link,GLIC-Calib: Targetless and One-Shot Spatial-Temporal Calibration of LiDAR-IMU-Camera for Ground Vehicles,H. Zhao; X. Ji; D. Wei
-10.1109/IROS60139.2025.11245907,IROS,2025,no_link,A Cooperative Contactless Object Transport with Acoustic Robots,N. Kemsaram; A. Delibasi; J. Hardwick; B. Gautam; D. M. Plasencia; S. Subramanian
-10.1109/IROS60139.2025.11247632,IROS,2025,no_link,HAPI: A Model for Learning Robot Facial Expressions from Human Preferences,D. Yang; Q. Liu; W. Sato; T. Minato; C. Liu; S. Nishida
-10.1109/IROS60139.2025.11247434,IROS,2025,no_link,Learning Object Compliance via Young’s Modulus from Single Grasps using Camera-Based Tactile Sensors,M. Burgess; J. Zhao; L. Willemet
 10.1109/IROS60139.2025.11246370,IROS,2025,no_link,Low-effort Iterative Dataset Generation Pipeline for Unknown Object Instance Segmentation,F. Jordan; J. Lindermayr; R. Bormann; M. F. Huber
-10.1109/IROS60139.2025.11247339,IROS,2025,no_link,Safe Probabilistic Planning for Human-Robot Interaction using Conformal Risk Control,J. Gonzales; K. Mizuta; K. Leung; L. J. Ratliff
-10.1109/IROS60139.2025.11247312,IROS,2025,no_link,ICCO: Learning an Instruction-conditioned Coordinator for Language-guided Task-aligned Multi-robot Control,Y. Yano; K. Shibata; M. Kokshoorn; T. Matsubara
-10.1109/IROS60139.2025.11246287,IROS,2025,no_link,Exo-ViHa: A Cross-Platform Exoskeleton System with Visual and Haptic Feedback for Efficient Dexterous Skill Learning,X. Chao; S. Mu; Y. Liu; S. Li; C. Lyu; X. -P. Zhang; W. Ding
-10.1109/IROS60139.2025.11246443,IROS,2025,no_link,PEACE: Prompt Engineering Automation for CLIPSeg Enhancement for Safe-Landing Zone Segmentation,H. M. Bong; R. Zhang; A. Robillard; G. Beltrame
-10.1109/IROS60139.2025.11246786,IROS,2025,no_link,USVTrack: USV-Based 4D Radar-Camera Tracking Dataset for Autonomous Driving in Inland Waterways,S. Yao; R. Guan; Y. Ni; S. Xu; Y. Yue; X. Zhu; R. W. Liu
-10.1109/IROS60139.2025.11246114,IROS,2025,no_link,Human-in-the-loop Learning for Adaptive Robot Manipulation using Large Language Models and Behavior Trees,H. Zhou; Y. Lin; L. Yan; H. Min
 10.1109/IROS60139.2025.11246094,IROS,2025,no_link,Generalizable and Actionable Part Detection and Manipulation with SAM-rectified Segmentation and Iterative Pose Refinement,S. Qian; L. Zhang; Y. Wei; L. Liu; C. Lu
 10.1109/IROS60139.2025.11247659,IROS,2025,no_link,"Data-Bootstrapped, Physics-Informed Framework for Object Rearrangement",A. Wong; Z. Dong
-10.1109/IROS60139.2025.11246991,IROS,2025,no_link,Find Everything: A General Vision Language Model Approach to Multi-Object Search,D. Choi; A. Fung; H. Wang; A. H. Tan
-10.1109/IROS60139.2025.11247413,IROS,2025,no_link,OpenObject-NAV: Open-Vocabulary Object-Oriented Navigation Based on Dynamic Carrier-Relationship Scene Graph,Y. Tang; M. Wang; Y. Deng; Z. Zheng; J. Zhong; T. Liu; C. Zhao; Y. Yue
-10.1109/IROS60139.2025.11246285,IROS,2025,no_link,Multi-Robot Assembly of Deformable Linear Objects Using Multi-Modal Perception,K. Chen; C. Dettmering; F. Pachler; Z. Liu; Y. Zhang; T. Cheng; J. Dirr; Z. Bing; A. Knoll; R. Daub
 10.1109/IROS60139.2025.11246264,IROS,2025,no_link,SILM: A Subjective Intent Based Low-Latency Framework for Multiple Traffic Participants Joint Trajectory Prediction,W. Qu; J. Wang; J. Du; Y. Zhu; J. Yu; R. Xia; S. Cao; X. Wu; D. Luo
-10.1109/IROS60139.2025.11247237,IROS,2025,no_link,BEVDriver: Leveraging BEV Maps in LLMs for Robust Closed-Loop Driving,K. Winter; M. Azer; F. B. Flohr
-10.1109/IROS60139.2025.11246374,IROS,2025,no_link,ManipGPT: Is Affordance Segmentation by Large Vision Models Enough for Articulated Object Manipulation?,T. Kim; H. Bae; Z. Li; X. Li; I. Ponomarenko; R. Wu; H. Dong
-10.1109/IROS60139.2025.11246638,IROS,2025,no_link,CLEA: Closed-Loop Embodied Agent for Enhancing Task Execution in Dynamic Environments,M. Lei; G. Wang; Y. Zhao; Z. Mai; Q. Zhao; Y. Guo; Z. Li; S. Cui; Y. Han; J. Ren
-10.1109/IROS60139.2025.11247570,IROS,2025,no_link,Uni-Zipper: A Multi-modal Perception Framework of Deformable Objects with Unpaired Data,Q. Xie; Y. Zhou; W. Wang; Y. Jin; Z. Wang; R. Jiang; X. Li; H. Sang; B. He
 10.1109/IROS60139.2025.11246282,IROS,2025,no_link,PartGrasp: Generalizable Part-level Grasping via Semantic-Geometric Alignment,H. Lu; C. Yang; G. Chen; Y. Yue
-10.1109/IROS60139.2025.11246930,IROS,2025,no_link,Radar-Based NLoS Pedestrian Localization for Darting-Out Scenarios Near Parked Vehicles with Camera-Assisted Point Cloud Interpretation,H. -Y. Kim; B. Park; B. Choi; H. Cho; B. Kim; S. Lee; M. Jeon; S. -W. Seo; S. -W. Kim
-10.1109/IROS60139.2025.11246470,IROS,2025,no_link,Efficient and Real-Time Motion Planning for Robotics Using Projection-Based Optimization,X. Chi; H. Girgin; T. Löw; Y. Xie; T. Xue; J. Huang; C. Hu; Z. Liu; S. Calinon

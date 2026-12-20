@@ -105,3 +105,6 @@ doi,arnumber,title,status,arxiv_id,links,urls,pdf
 10.1109/IROS40897.2019.8967849,8967849,Policy Distillation and Value Matching in Multiagent Reinforcement Learning,found,1903.06592v1,,,
 10.1109/IROS40897.2019.8968035,8968035,Collaborative Mapping with Pose Uncertainties using different Radio Frequencies and Communication Modules,not_found,,,,
 10.1109/IROS40897.2019.8967567,8967567,Learning by Demonstration and Robust Control of Dexterous In-Hand Robotic Manipulation Skills,not_found,,,,
+10.1109/IROS40897.2019.8967960,8967960,ContactGrasp: Functional Multi-finger Grasp Synthesis from Contact,found,1904.03754v3,,https://contactdb.cc.gatech.edu/contactgrasp.html,
+10.1109/IROS40897.2019.8968554,8968554,A Benchmark for Visual-Inertial Odometry Systems Employing Onboard Illumination,not_found,,,,
+10.1109/IROS40897.2019.8968093,8968093,Detecting layered structures of partially occluded objects for bin picking,not_found,,,,

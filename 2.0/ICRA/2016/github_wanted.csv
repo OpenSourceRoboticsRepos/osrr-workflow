@@ -1,45 +1,23 @@
 doi,venue,year,code_status,title,authors
-10.1109/ICRA.2016.7487138,ICRA,2016,no_link,Stream-based Active Learning for efficient and adaptive classification of 3D objects,A. Narr; R. Triebel; D. Cremers
-10.1109/ICRA.2016.7487167,ICRA,2016,no_link,SHIV: Reducing supervisor burden in DAgger using support vectors for efficient learning from demonstrations in high dimensional state spaces,M. Laskey; S. Staszak; W. Y. -S. Hsieh; J. Mahler; F. T. Pokorny; A. D. Dragan; K. Goldberg
-10.1109/ICRA.2016.7487177,ICRA,2016,no_link,Incremental semiparametric inverse dynamics learning,R. Camoriano; S. Traversaro; L. Rosasco; G. Metta; F. Nori
 10.1109/ICRA.2016.7487185,ICRA,2016,no_link,Robot arm pose estimation by pixel-wise regression of joint angles,F. Widmaier; D. Kappler; S. Schaal; J. Bohg
-10.1109/ICRA.2016.7487210,ICRA,2016,no_link,Benefit of large field-of-view cameras for visual odometry,Zichao Zhang; H. Rebecq; C. Forster; D. Scaramuzza
 10.1109/ICRA.2016.7487213,ICRA,2016,no_link,Multi-level mapping: Real-time dense monocular SLAM,W. N. Greene; K. Ok; P. Lommel; N. Roy
 10.1109/ICRA.2016.7487234,ICRA,2016,no_link,"Room segmentation: Survey, implementation, and analysis",R. Bormann; F. Jordan; W. Li; J. Hampp; M. Hägele
-10.1109/ICRA.2016.7487247,ICRA,2016,no_link,Fast image mosaicing using incremental bags of binary words,E. Garcia-Fidalgo; A. Ortiz; F. Bonnin-Pascual; J. P. Company
 10.1109/ICRA.2016.7487251,ICRA,2016,no_link,Collaborative localization and formation flying using distributed stereo-vision,N. Piasco; J. Marzat; M. Sanfourche
-10.1109/ICRA.2016.7487259,ICRA,2016,no_link,Improving accuracy of feature-based RGB-D SLAM by modeling spatial uncertainty of point features,D. Belter; M. Nowicki; P. Skrzypczyński
 10.1109/ICRA.2016.7487270,ICRA,2016,no_link,Optimization and stabilization of trajectories for constrained dynamical systems,M. Posa; S. Kuindersma; R. Tedrake
 10.1109/ICRA.2016.7487271,ICRA,2016,no_link,Simultaneous optimization of gait and design parameters for bipedal robots,U. J. Römer; C. Kuhs; M. J. Krause; A. Fidlin
-10.1109/ICRA.2016.7487280,ICRA,2016,no_link,Optimized and trusted collision avoidance for unmanned aerial vehicles using approximate dynamic programming,Z. N. Sunberg; M. J. Kochenderfer; M. Pavone
-10.1109/ICRA.2016.7487282,ICRA,2016,no_link,Aggressive quadrotor flight through cluttered environments using mixed integer programming,B. Landry; R. Deits; P. R. Florence; R. Tedrake
-10.1109/ICRA.2016.7487286,ICRA,2016,no_link,Aggressive quadrotor flight using dense visual-inertial fusion,Yonggen Ling; Tianbo Liu; Shaojie Shen
 10.1109/ICRA.2016.7487293,ICRA,2016,no_link,Work those arms: Toward dynamic and stable humanoid walking that optimizes full-body motion,C. M. Hubicki; A. Hereid; M. X. Grey; A. L. Thomaz; A. D. Ames
-10.1109/ICRA.2016.7487297,ICRA,2016,no_link,Focused online visual-motor coordination for a dual-arm robot manipulator,Seongyong Koo; S. Behnke
-10.1109/ICRA.2016.7487305,ICRA,2016,no_link,Learning convolutional action primitives for fine-grained action recognition,C. Lea; R. Vidal; G. D. Hager
 10.1109/ICRA.2016.7487326,ICRA,2016,no_link,Learning the odometry on a small humanoid robot,Q. Rouxel; G. Passault; L. Hofer; S. N'Guyen; O. Ly
 10.1109/ICRA.2016.7487378,ICRA,2016,no_link,"When 2.5D is not enough: Simultaneous reconstruction, segmentation and recognition on dense SLAM",K. Tateno; F. Tombari; N. Navab
-10.1109/ICRA.2016.7487382,ICRA,2016,no_link,Detection of pedestrians at far distance,R. Bunel; F. Davoine; Philippe Xu
-10.1109/ICRA.2016.7487383,ICRA,2016,no_link,Integrated on-line robot-camera calibration and object pose estimation,K. Pauwels; D. Kragic
 10.1109/ICRA.2016.7487394,ICRA,2016,no_link,Sweet pepper pose detection and grasping for automated crop harvesting,C. Lehnert; I. Sa; C. McCool; B. Upcroft; T. Perez
-10.1109/ICRA.2016.7487399,ICRA,2016,no_link,Recognising the clothing categories from free-configuration using Gaussian-Process-based interactive perception,L. Sun; S. Rogers; G. Aragon-Camarasa; J. P. Siebert
 10.1109/ICRA.2016.7487428,ICRA,2016,no_link,Unsupervised feature learning for classifying dynamic tactile events using sparse coding,J. -P. Roberge; S. Rispal; T. Wong; V. Duchaine
-10.1109/ICRA.2016.7487442,ICRA,2016,no_link,Human-robot collaborative high-level control with application to rescue robotics,P. Schillinger; S. Kohlbrecher; O. von Stryk
 10.1109/ICRA.2016.7487452,ICRA,2016,no_link,Learning socially normative robot navigation behaviors with Bayesian inverse reinforcement learning,B. Okal; K. O. Arras
 10.1109/ICRA.2016.7487511,ICRA,2016,no_link,An architectural approach to safety of component-based robotic systems,M. Y. Jung; P. Kazanzides
 10.1109/ICRA.2016.7487514,ICRA,2016,no_link,RoboBench: Towards sustainable robotics system benchmarking,J. Weisz; Y. Huang; F. Lier; S. Sethumadhavan; P. Allen
 10.1109/ICRA.2016.7487527,ICRA,2016,no_link,An information gain formulation for active volumetric 3D reconstruction,S. Isler; R. Sabzevari; J. Delmerico; D. Scaramuzza
 10.1109/ICRA.2016.7487538,ICRA,2016,no_link,A versatile and efficient pattern generator for generalized legged locomotion,J. Carpentier; S. Tonneau; M. Naveau; O. Stasse; N. Mansard
-10.1109/ICRA.2016.7487613,ICRA,2016,no_link,Reactive high-level behavior synthesis for an Atlas humanoid robot,S. Maniatopoulos; P. Schillinger; V. Pong; D. C. Conner; H. Kress-Gazit
-10.1109/ICRA.2016.7487628,ICRA,2016,no_link,Extending kalibr: Calibrating the extrinsics of multiple IMUs and of individual axes,J. Rehder; J. Nikolic; T. Schneider; T. Hinzmann; R. Siegwart
-10.1109/ICRA.2016.7487632,ICRA,2016,no_link,Instance selection for efficient and reliable camera calibration,H. Hu; G. Kantor
 10.1109/ICRA.2016.7487647,ICRA,2016,no_link,Planar odometry from a radial laser scanner. A range flow-based approach,M. Jaimez; J. G. Monroy; J. Gonzalez-Jimenez
 10.1109/ICRA.2016.7487648,ICRA,2016,no_link,Collar Line Segments for fast odometry estimation from Velodyne point clouds,M. Velas; M. Spanel; A. Herout
 10.1109/ICRA.2016.7487653,ICRA,2016,no_link,Real-time high-accuracy 2D localization with structured patterns,L. Hostettler; A. Özgür; S. Lemaignan; P. Dillenbourg; F. Mondada
-10.1109/ICRA.2016.7487678,ICRA,2016,no_link,Absolute pose estimation using multiple forms of correspondences from RGB-D frames,S. Li; A. Calway
-10.1109/ICRA.2016.7487691,ICRA,2016,no_link,Denoising auto-encoders for learning of objects and tools affordances in continuous space,A. Dehban; L. Jamone; A. R. Kampff; J. Santos-Victor
 10.1109/ICRA.2016.7487712,ICRA,2016,no_link,Hierarchical semantic parsing for object pose estimation in densely cluttered scenes,Chi Li; J. Bohren; E. Carlson; G. D. Hager
-10.1109/ICRA.2016.7487757,ICRA,2016,no_link,"From human instructions to robot actions: Formulation of goals, affordances and probabilistic planning",A. Antunes; L. Jamone; G. Saponaro; A. Bernardino; R. Ventura
 10.1109/ICRA.2016.7487766,ICRA,2016,no_link,On multi-modal people tracking from mobile platforms in very crowded and dynamic environments,T. Linder; S. Breuers; B. Leibe; K. O. Arras
 10.1109/ICRA.2016.7487790,ICRA,2016,no_link,Robust and adaptive whole-body controller for humanoids with multiple tasks under uncertain disturbances,J. Lee; H. Dallali; M. Jin; D. Caldwell; N. Tsagarakis
-10.1109/ICRA.2016.7487797,ICRA,2016,no_link,SceneNet: An annotated model generator for indoor scene understanding,A. Handa; V. Pătrăucean; S. Stent; R. Cipolla

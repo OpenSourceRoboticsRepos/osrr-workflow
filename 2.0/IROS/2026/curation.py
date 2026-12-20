@@ -76,3 +76,13 @@ ROS_VERSION = {**_N['ROS_VERSION'], **ROS_VERSION}
 URL_REVIEW.update({
     'https://github.com/hustvl/VAD': '',  # VAD, other authors' baseline
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/Multi-Agent-Robotics-and-Autonomy-Lab/DM3_Nav': 'https://github.com/Multi-Agent-Robotics-and-Autonomy-Lab/DM3_Nav',   # README: IROS2026 branch reproducing this paper; authors' lab code.
+    'https://github.com/ZhehuYuan/RobotFD': 'https://github.com/ZhehuYuan/RobotFD',   # README describes this RobotFD system; first author's CUDA code.
+    'https://github.com/TeleHuman/MoRE': 'https://github.com/TeleHuman/MoRE',   # Official code of MoRE by the same authors (arXiv 2506.08840, retitled preprint of this paper).
+    'https://github.com/ZuoSibo/EPANav': '',   # Empty placeholder (size 0, README only).
+})

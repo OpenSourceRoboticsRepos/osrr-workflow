@@ -63,3 +63,22 @@ _N = _jm.load(open(_om.path.join(_om.path.dirname(_om.path.abspath(__file__)), '
 DOCKER_MANUAL = {**_N['DOCKER_MANUAL'], **DOCKER_MANUAL}
 ROS_MANUAL = {**_N['ROS_MANUAL'], **ROS_MANUAL}
 ROS_VERSION = {**_N['ROS_VERSION'], **ROS_VERSION}
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/sollynoay/Sonar-simulator-blender': '',   # doubtful, see review_doubtful.md: Authors' sonar simulator cites ACMarker among several papers, but it is a simulation tool, not the marker system itself.
+    'https://github.com/leggedrobotics/perceptive_mpc': 'https://github.com/leggedrobotics/perceptive_mpc',   # README gives this paper with DOI; authors' lab code.
+    'https://github.com/leggedrobotics/vitruvio': 'https://github.com/leggedrobotics/vitruvio',   # Repository is the Vitruvio leg design toolbox named in the title; authors' lab (leggedrobotics), MATLAB code (paper not cited in README).
+    'https://github.com/UnknownFreeOccupied/ufomap': 'https://github.com/UnknownFreeOccupied/ufomap',   # README cites this paper with DOI; authors' code.
+    'https://github.com/ahandsomeperson/LiPMatch': 'https://github.com/ahandsomeperson/LiPMatch',   # README cites this paper; first author's code.
+    'https://github.com/jsvacha/observability_analysis': 'https://github.com/jsvacha/observability_analysis',   # README lists this paper for ObsAnalysis2.nb; author's Mathematica notebook.
+    'https://github.com/paul007pl/ECG': 'https://github.com/paul007pl/ECG',   # README says it is based on this paper; sole author's code.
+    'https://github.com/menandro/vfs': 'https://github.com/menandro/vfs',   # README: implementation of this RA-L paper; first author's code.
+    'https://github.com/BoomFan/PPLP': 'https://github.com/BoomFan/PPLP',   # README cites this paper with DOI; first author's code.
+    'https://github.com/CORSMAL/Benchmark': 'https://github.com/CORSMAL/Benchmark',   # Benchmark repository linking this paper's DOI; authors' project (CORSMAL) with protocol and baseline code.
+    'https://github.com/MubarizZaffar/CoHOG_Results_RAL2019': 'https://github.com/MubarizZaffar/CoHOG_Results_RAL2019',   # README cites this paper; first author's results plus Python implementation.
+    'https://github.com/GreamDesu/VibeRo-Unity3D': 'https://github.com/GreamDesu/VibeRo-Unity3D',   # README has this paper's title; Unity project by co-authors Yelenov and Adilkhanov.
+    'https://github.com/ori-arg/gaitmesh': 'https://github.com/ori-arg/gaitmesh',   # README asks to cite this paper; authors' lab (Oxford ORI) code.
+})

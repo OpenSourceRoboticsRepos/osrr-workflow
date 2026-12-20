@@ -49,3 +49,22 @@ _N = _jm.load(open(_om.path.join(_om.path.dirname(_om.path.abspath(__file__)), '
 DOCKER_MANUAL = {**_N['DOCKER_MANUAL'], **DOCKER_MANUAL}
 ROS_MANUAL = {**_N['ROS_MANUAL'], **ROS_MANUAL}
 ROS_VERSION = {**_N['ROS_VERSION'], **ROS_VERSION}
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/v4rl-ucy/vi_rpe': 'https://github.com/v4rl-ucy/vi_rpe',   # README says code of this VI-RPE RA-L 2018 paper; authors' lab code.
+    'https://github.com/avishais/CKCplanning': 'https://github.com/avishais/CKCplanning',   # README names this paper; first author's code.
+    'https://github.com/ANYbotics/elevation_mapping': 'https://github.com/ANYbotics/elevation_mapping',   # README cites this RA-L paper as the main paper; authors' code.
+    'https://github.com/MRDLab/mis-tool-characterization': 'https://github.com/MRDLab/mis-tool-characterization',   # Dataset plus the full code used for this RA-L paper; authors' lab.
+    'https://github.com/ialzugaray/arc_star_ros': 'https://github.com/ialzugaray/arc_star_ros',   # Description and README: reference implementation of this paper; first author.
+    'https://github.com/ivalab/grasp_multiObject_multiGrasp': 'https://github.com/ivalab/grasp_multiObject_multiGrasp',   # README says implementation of this RA-L work; authors' lab code.
+    'https://github.com/ethz-adrl/towr': 'https://github.com/ethz-adrl/towr',   # README cites this RA-L paper; authors' TOWR library.
+    'https://github.com/Enri2077/realtime-manifold-mesh-reconstructor': 'https://github.com/Enri2077/realtime-manifold-mesh-reconstructor',   # README says it implements this paper (Piazza et al. RA-L 2018) and cites it; author's code.
+    'https://github.com/SunggooJung/ADR_TX1': 'https://github.com/SunggooJung/ADR_TX1',   # README cites this paper; first author's ROS code.
+    'https://github.com/kanezaki/goselo_caffe': 'https://github.com/kanezaki/goselo_caffe',   # README names this paper with DOI; first author's demo code and models.
+    'https://github.com/KavehFathian/QuEst': 'https://github.com/KavehFathian/QuEst',   # Description and README name QuEst paper; first author's C++ code.
+    'https://github.com/seunghyunhan/deep-characterization-soft-sensor': 'https://github.com/seunghyunhan/deep-characterization-soft-sensor',   # Description: implementation of this paper; first author's code.
+    'https://github.com/uzh-rpg/rpg_public_dronet': 'https://github.com/uzh-rpg/rpg_public_dronet',   # Code for DroNet, cites this paper's DOI; authors' lab (uzh-rpg).
+})

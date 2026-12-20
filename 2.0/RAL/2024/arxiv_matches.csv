@@ -288,3 +288,5 @@ doi,arnumber,title,status,arxiv_id,links,urls,pdf
 10.1109/LRA.2023.3337695,10333979,A Robust Deformable Linear Object Perception Pipeline in 3D: From Segmentation to Reconstruction,not_found,,,,
 10.1109/LRA.2023.3339400,10342749,Sketch RL: Interactive Sketch Generation for Long-Horizon Tasks via Vision-Based Skill Predictor,not_found,,,,
 10.1109/LRA.2023.3311358,10238764,Integrated Planning and Control for Quadrotor Navigation in Presence of Suddenly Appearing Objects and Disturbances,not_found,,,,
+10.1109/LRA.2024.3364834,10432949,Astrobee ISS Free-Flyer Datasets for Space Intra-Vehicular Robot Navigation Research,not_found,,,,
+10.1109/LRA.2024.3360811,10417132,MotionPerceiver: Real-Time Occupancy Forecasting for Embedded Systems,found,2306.08879v2,,,

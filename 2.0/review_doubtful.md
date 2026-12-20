@@ -179,3 +179,29 @@ Each line: folder, article/DOI, repository, what the reviewer did, and why it is
 - T-RO 2026, 10.1109/TRO.2026.3677912: `NAIL-HNU/eAP_dataset` holds README, assets and visualisation scripts; rejected (rule 4).
 - T-RO 2025, 10.1109/TRO.2025.3542954: `jlaserna/CliReg-Matcher` (gone) named for the dataset; rejected (rule 4).
 - IROS 2018, 10.1109/IROS.2018.8593587 (XBotCloud): XBotCore is the authors' framework but the paper does not say its code is there; no link (rule 2).
+
+## GitHub search matches left out as doubtful (2026-12-20)
+
+Step 10 is back: papers with no link and no arXiv version were searched on GitHub and every match was checked by hand.
+These matches were left out (mapped to '' in URL_REVIEW); decide whether to keep them.
+
+- ICRA/2016, 10.1109/ICRA.2016.7487270: https://github.com/DAIRLab/dairlib — Posa lab's large dairlib library has a DIRCON reimplementation citing this paper, 'under construction'; README says the paper's examples are in mposa/drake branch hybrid-merge
+- ICRA/2017, 10.1109/ICRA.2017.7989022: https://github.com/MARSLab-UMN/MARS-VINS — README cites this paper, authors' lab MARSLab, but it is a binary release (prebuilt libs + example), no estimator source
+- ICRA/2024, 10.1109/ICRA57147.2024.10610037: https://github.com/NaivPhys4RP/naivphys4rp — NaivPhys4RP system repo (first author's project org) lists this paper among several publications; main cited paper is Humanoids 2022
+- ICRA/2026, 10.1109/ICRA57385.2026.11696998: https://github.com/yugao2011/UniUncer — README says official implementation of this paper and owner GaoY may be first author Yu Gao, but the description says 'unofficial code repo'
+- IROS/2015, 10.1109/IROS.2015.7353971: https://github.com/OntoBREP/ontobrep — README cites this paper and org is authors' (OntoBREP), but holds only OWL ontology files, no code
+- IROS/2016, 10.1109/IROS.2016.7759345: https://github.com/robotology/event-driven — Authors' event-driven library lists this paper among many references; main citation is the Frontiers 2018 library paper
+- IROS/2017, 10.1109/IROS.2017.8206226: https://github.com/robotology/event-driven — Authors' event-driven library lists this paper among many references; main citation is the Frontiers 2018 library paper
+- RAL/2020, 10.1109/LRA.2020.3005375: https://github.com/sollynoay/Sonar-simulator-blender — Authors' sonar simulator cites ACMarker among several papers, but it is a simulation tool, not the marker system itself.
+- RAL/2021, 10.1109/LRA.2021.3058911: https://github.com/sollynoay/Sonar-simulator-blender — Authors' sonar simulator cites this paper among several, but it is the simulator, not the elevation estimation method.
+- RAL/2023, 10.1109/LRA.2023.3284379: https://github.com/DRL-Navigation/img_env — Generic navigation simulator from the DRL-Navigation org that never names this paper; may be its environment but not its method code.
+- RAL/2026, 10.1109/LRA.2026.3701549: https://github.com/stack-of-tasks/pinocchio — Pinocchio library lists this paper among many implemented algorithm papers, but its main paper is the Pinocchio software paper.
+- TRO/2025, 10.1109/TRO.2024.3502515: https://github.com/stack-of-tasks/pinocchio — Pinocchio library lists this paper among many implemented algorithm papers, but its main paper is the Pinocchio software paper.
+- TRO/2026, 10.1109/TRO.2026.3651683: https://github.com/stack-of-tasks/pinocchio — Pinocchio library lists this paper among many implemented algorithm papers, but its main paper is the Pinocchio software paper.
+
+Papers whose matched repository's README links an arXiv version of the paper (missed by the title lookup; recorded
+in arxiv_matches.csv so the arXiv step reads them instead of the search): RA-L 2018 grasp_multiObject_multiGrasp, RA-L 2020
+UFOMap, RA-L 2022 ros2_tracing, RA-L 2024 MotionPerceiver, IROS 2025 AnyBipe, ICRA 2017 SegMatch, IROS 2026 MoRE,
+RA-L 2026 VertiFormer, ICRA 2026 UniUncer.
+
+- RAM 2023, 10.1109/MRA.2023.3238213 (RAS Summer School report, ctu-mrs/summer-school-2022): the user decided on 2026-12-20 to give it no link (RAM 2023 stays at zero papers with code; LTVS and InstancesIBAD are data only).

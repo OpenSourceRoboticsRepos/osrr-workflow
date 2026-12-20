@@ -74,3 +74,12 @@ URL_REVIEW.update({
     # organisation, whose README names the paper and its four authors, with DHKing7 as its contributor
     'https://github.com/DHKing7/stream-to-act': 'https://github.com/aveeslab/stream-to-act',
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/zhaoyiming/SRCF-UAV': 'https://github.com/zhaoyiming/SRCF-UAV',   # README names this ICRA 2026 paper; owner is author Yiming Zhao; dataset plus training/eval code
+    'https://github.com/yugao2011/UniUncer': '',   # doubtful, see review_doubtful.md: README says official implementation of this paper and owner GaoY may be first author Yu Gao, but the description says 'unofficial code repo'
+    'https://github.com/FORTH-ICS-CVRL-HCCV/Y-MAP-Net': 'https://github.com/FORTH-ICS-CVRL-HCCV/Y-MAP-Net',   # README/description: this ICRA 2026 paper; FORTH CVRL, authors' lab
+})

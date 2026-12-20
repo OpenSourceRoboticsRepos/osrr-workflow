@@ -2,6 +2,7 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/ICRA.2018.8460184,"both, same repository",Sparse-to-Dense: Depth Prediction from Sparse Depth Samples and a Single Image,available,abstract,https://github.com/fangchangma/sparse-to-dense,abstract,https://github.com/fangchangma/sparse-to-dense,exists
 10.1109/ICRA.2018.8460220,new only,Optimization Beyond the Convolution: Generalizing Spatial Relations with End-to-End Metric Learning,,,,arxiv_metadata_website,https://github.com/PhilJd/generalize_spatial_relations,exists
 10.1109/ICRA.2018.8460487,new only,End-to-End Driving Via Conditional Imitation Learning,,,,arxiv_pdf,https://github.com/carla-simulator/imitation-learning,exists
+10.1109/ICRA.2018.8460499,new only,DeepVP: Deep Learning for Vanishing Point Detection on 1 Million Street View Images,,,,github_search,https://github.com/mezl/deepvp,exists
 10.1109/ICRA.2018.8460537,"both, same repository",On Time Optimization of Centroidal Momentum Dynamics,available,abstract,https://git-amd.tuebingen.mpg.de/bponton/timeoptimization,abstract,https://git-amd.tuebingen.mpg.de/bponton/timeoptimization,not_found
 10.1109/ICRA.2018.8460552,new only,Enhancing Underwater Imagery Using Generative Adversarial Networks,,,,arxiv_pdf,https://github.com/cameronfabbri/Underwater-Color-Correction,exists
 10.1109/ICRA.2018.8460558,"both, same repository",SLAMBench2: Multi-Objective Head-to-Head Benchmarking for Visual SLAM,available,pdf,https://github.com/pamela-project/slambench2,arxiv_pdf,https://github.com/pamela-project/slambench2,exists
@@ -14,6 +15,7 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/ICRA.2018.8460689,new only,Neural Task Programming: Learning to Generalize Across Hierarchical Tasks,,,,arxiv_pdf_website,https://github.com/StanfordVL/ntp,exists
 10.1109/ICRA.2018.8460721,new only,Feature-constrained Active Visual SLAM for Mobile Robot Navigation,,,,ieee_pdf,https://github.com/XinkeAE/Active-ORB-SLAM2,exists
 10.1109/ICRA.2018.8460730,new only,Learning Sampling Distributions for Robot Motion Planning,,,,pdf,https://github.com/StanfordASL/LearnedSamplingDistributions,exists
+10.1109/ICRA.2018.8460742,new only,Cooperative Object Transport in 3D with Multiple Quadrotors Using No Peer Communication,,,,github_search,https://github.com/StanfordMSL/QuadsManip,exists
 10.1109/ICRA.2018.8460743,new only,CDDT: Fast Approximate 2D Ray Casting for Accelerated Localization,,,,arxiv_pdf,https://github.com/kctess5/range_libc,exists
 10.1109/ICRA.2018.8460756,new only,Composable Deep Reinforcement Learning for Robotic Manipulation,,,,arxiv_metadata_website,https://github.com/haarnoja/softqlearning,exists
 10.1109/ICRA.2018.8460766,new only,Multimodal Probabilistic Model-Based Planning for Human-Robot Interaction,,,,pdf,https://github.com/StanfordASL/TrafficWeavingCVAE,exists

@@ -6,6 +6,7 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/TRO.2019.2899783,"both, same repository",PL-SLAM: A Stereo SLAM System Through the Combination of Points and Line Segments,available,pdf,https://github.com/rubengooj/pl-slam,arxiv_pdf,https://github.com/rubengooj/pl-slam,exists
 10.1109/TRO.2019.2906558,new only,Optimizing the Execution of Dynamic Robot Movements With Learning Control,,,,ieee_pdf,https://gitlab.tuebingen.mpg.de/okoc/learning-control,exists
 10.1109/TRO.2019.2909168,new only,CubeSLAM: Monocular 3-D Object SLAM,,,,arxiv_pdf,https://github.com/shichaoy/cube_slam,exists
+10.1109/TRO.2019.2912487,new only,Learning-Aided 3-D Occupancy Mapping With Bayesian Generalized Kernel Inference,,,,github_search,https://github.com/RobustFieldAutonomyLab/la3dm,exists
 10.1109/TRO.2019.2914350,new only,Human-Humanoid Collaborative Carrying,,,,pdf,https://github.com/bip-team/humoto-module-wpg03-collaboration,exists
 10.1109/TRO.2019.2915140,new only,StructVIO: Visual-Inertial Odometry With Structural Regularity of Man-Made Environments,,,,arxiv_pdf,https://github.com/danping/structvio,exists
 10.1109/TRO.2019.2922493,new only,Distributed Learning of Decentralized Control Policies for Articulated Mobile Robots,,,,arxiv_pdf,https://github.com/gsartoretti/Deep-SEA-Snake,exists

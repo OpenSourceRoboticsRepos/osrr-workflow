@@ -1,7 +1,4 @@
 doi,venue,year,code_status,title,authors
-10.1109/TRO.2018.2865891,TRO,2018,no_link,Information-Theoretic Model Predictive Control: Theory and Applications to Autonomous Driving,G. Williams; P. Drews; B. Goldfain; J. M. Rehg; E. A. Theodorou
 10.1109/TRO.2018.2861911,TRO,2018,no_link,Robust Planar Odometry Based on Symmetric Range Flow and Multiscan Alignment,M. Jaimez; J. Monroy; M. Lopez-Antequera; J. Gonzalez-Jimenez
 10.1109/TRO.2018.2819658,TRO,2018,no_link,An Efficient Acyclic Contact Planner for Multiped Robots,S. Tonneau; A. Del Prete; J. Pettré; C. Park; D. Manocha; N. Mansard
-10.1109/TRO.2017.2786683,TRO,2018,no_link,3-D Robust Stability Polyhedron in Multicontact,H. Audren; A. Kheddar
 10.1109/TRO.2017.2769094,TRO,2018,no_link,Steering a Swarm of Particles Using Global Inputs and Swarm Statistics,S. Shahrokhi; L. Lin; C. Ertel; M. Wan; A. T. Becker
-10.1109/TRO.2017.2766265,TRO,2018,no_link,Real-Time Area Coverage and Target Localization Using Receding-Horizon Ergodic Exploration,A. Mavrommati; E. Tzorakoleftherakis; I. Abraham; T. D. Murphey

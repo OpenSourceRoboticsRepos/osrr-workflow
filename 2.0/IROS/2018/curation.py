@@ -70,3 +70,25 @@ URL_REVIEW.update({
     'https://github.com/larsimmisch/pyalsaaudio': '',  # audio library the paper uses
     'https://github.com/introlab/find-object': '',  # object detection tool the paper uses (XBotCore, also cited, is the base framework, not said to hold XBotCloud: rule 2)
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/lagadic/visp': 'https://github.com/lagadic/visp',   # ViSP README: cite this IROS'18 paper for the model-based tracker; lagadic, authors' team
+    'https://github.com/iago-suarez/FSG': 'https://github.com/iago-suarez/FSG',   # README: source code of this IROS 2018 paper; owner is author Suárez
+    'https://github.com/yuriautsumi/CultureNet-Autism': 'https://github.com/yuriautsumi/CultureNet-Autism',   # README cites this IROS 2018 paper; owner is author Utsumi; code
+    'https://github.com/DrGabor/MiNoM': 'https://github.com/DrGabor/MiNoM',   # README: MiNoM toolbox based on this IROS 2018 paper [1]; owner DrGabor is author Di Wang
+    'https://github.com/cogsys-tuebingen/cslibs_ndt': 'https://github.com/cogsys-tuebingen/cslibs_ndt',   # README cites this IROS 2018 paper (bibtex); authors' lab repo with code.
+    'https://github.com/NaokiAkai/als_ros': 'https://github.com/NaokiAkai/als_ros',   # README lists this paper as ref [2] for the robust localization component; first author's repo with code.
+    'https://github.com/HKUST-Aerial-Robotics/Pinhole-Fisheye-Mapping': 'https://github.com/HKUST-Aerial-Robotics/Pinhole-Fisheye-Mapping',   # README names this IROS 2018 paper by Wang and Shen; code in the pinhole_mapping/fisheye_mapping branches.
+    'https://github.com/zhudelong/elevator_button_recognition': 'https://github.com/zhudelong/elevator_button_recognition',   # README title and bibtex match the paper; first author's repo with code.
+    'https://github.com/jacoban/rdcm': 'https://github.com/jacoban/rdcm',   # README says it is the code accompanying this IROS 2018 paper; author's repo.
+    'https://github.com/HKUST-Aerial-Robotics/TimeOptimizer': 'https://github.com/HKUST-Aerial-Robotics/TimeOptimizer',   # README cites this IROS 2018 paper; HKUST Aerial Robotics (authors' lab) code.
+    'https://github.com/laas/fire-rs-saop': 'https://github.com/laas/fire-rs-saop',   # README lists this IROS 2018 paper with its DOI; LAAS authors' code.
+    'https://github.com/RobustFieldAutonomyLab/LeGO-LOAM': 'https://github.com/RobustFieldAutonomyLab/LeGO-LOAM',   # Official LeGO-LOAM code by the authors; includes the IROS 2018 preprint.
+    'https://github.com/uzh-rpg/rpg_trajectory_evaluation': 'https://github.com/uzh-rpg/rpg_trajectory_evaluation',   # README asks to cite this IROS 2018 paper; UZH RPG code.
+    'https://github.com/qcr/openseqslam2': 'https://github.com/qcr/openseqslam2',   # README bibtex cites OpenSeqSLAM2.0 paper; QCR (authors' lab) toolbox code.
+    'https://github.com/ANRGUSC/iris-testbed': 'https://github.com/ANRGUSC/iris-testbed',   # Official IRIS testbed repo of the authors' lab with PCB designs and links to its code repositories.
+    'https://github.com/humanoid-path-planner/hpp-bezier-com-traj': 'https://github.com/humanoid-path-planner/hpp-bezier-com-traj',   # README cites the CROC preprint (Fernbach et al.); LAAS authors' library implementing it.
+})

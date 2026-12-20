@@ -1,55 +1,16 @@
 doi,venue,year,code_status,title,authors
-10.1109/IROS45743.2020.9341790,IROS,2020,no_link,UAV-AdNet: Unsupervised Anomaly Detection using Deep Neural Networks for Aerial Surveillance,I. Bozcan; E. Kayacan
-10.1109/IROS45743.2020.9341653,IROS,2020,no_link,ROSflight: A Lean Open-Source Research Autopilot,J. Jackson; D. Koch; T. Henrichsen; T. McLain
-10.1109/IROS45743.2020.9341595,IROS,2020,no_link,Augmented Memory for Correlation Filters in Real-Time UAV Tracking,Y. Li; C. Fu; F. Ding; Z. Huang; J. Pan
-10.1109/IROS45743.2020.9341784,IROS,2020,no_link,Towards Robust Visual Tracking for Unmanned Aerial Vehicle with Tri-Attentional Correlation Filters,Y. He; C. Fu; F. Lin; Y. Li; P. Lu
-10.1109/IROS45743.2020.9341761,IROS,2020,no_link,DR2Track: Towards Real-Time Visual Tracking for UAV via Distractor Repressed Dynamic Regression,C. Fu; F. Ding; Y. Li; J. Jin; C. Feng
-10.1109/IROS45743.2020.9341479,IROS,2020,no_link,Reconstruction of 3D flight trajectories from ad-hoc camera networks,J. Li; J. Murray; D. Ismaili; K. Schindler; C. Albl
-10.1109/IROS45743.2020.9341051,IROS,2020,no_link,"Towards Micro Robot Hydrobatics: Vision-based Guidance, Navigation, and Control for Agile Underwater Vehicles in Confined Environments",D. A. Duecker; N. Bauschmann; T. Hansen; E. Kreuzer; R. Seifried
-10.1109/IROS45743.2020.9341020,IROS,2020,no_link,End-to-end Autonomous Driving Perception with Sequential Latent Representation Learning,J. Chen; Z. Xu; M. Tomizuka
-10.1109/IROS45743.2020.9341735,IROS,2020,no_link,Frontier Detection and Reachability Analysis for Efficient 2D Graph-SLAM Based Active Exploration,Z. Sun; B. Wu; C. -Z. Xu; S. E. Sarma; J. Yang; H. Kong
-10.1109/IROS45743.2020.9341615,IROS,2020,no_link,LAVAPilot: Lightweight UAV Trajectory Planner with Situational Awareness for Embedded Autonomy to Track and Locate Radio-tags,H. V. Nguyen; F. Chen; J. Chesser; H. Rezatofighi; D. Ranasinghe
 10.1109/IROS45743.2020.9341094,IROS,2020,no_link,Joints-Space Metrics for Automatic Robotic Surgical Gestures Classification,M. Bombieri; D. Dall'Alba; S. Ramesh; G. Menegozzo; C. Schneider; P. Fiorini
-10.1109/IROS45743.2020.9341710,IROS,2020,no_link,Soft Tissue Simulation Environment to Learn Manipulation Tasks in Autonomous Robotic Surgery,E. Tagliabue; A. Pore; D. Dall’Alba; E. Magnabosco; M. Piccinelli; P. Fiorini
 10.1109/IROS45743.2020.9341586,IROS,2020,no_link,Rapid Bipedal Gait Optimization in CasADi,M. Fevre; P. M. Wensing; J. P. Schmiedeler
-10.1109/IROS45743.2020.9341042,IROS,2020,no_link,UWB-based System for UAV Localization in GNSS-Denied Environments: Characterization and Dataset,J. P. Queralta; C. Martínez Almansa; F. Schiano; D. Floreano; T. Westerlund
-10.1109/IROS45743.2020.9340642,IROS,2020,no_link,Global Localization Over 2D Floor Plans with Free-Space Density Based on Depth Information,R. Maffei; D. Pittol; M. Mantelli; E. Prestes; M. Kolberg
 10.1109/IROS45743.2020.9341000,IROS,2020,no_link,Detecting Usable Planar Regions for Legged Robot Locomotion,S. Bertrand; I. Lee; B. Mishra; D. Calvert; J. Pratt; R. Griffin
 10.1109/IROS45743.2020.9341798,IROS,2020,no_link,π-Map: A Decision-Based Sensor Fusion with Global Optimization for Indoor Mapping,Z. Yang; B. Yu; W. Hu; J. Tang; S. Liu; C. Liu
-10.1109/IROS45743.2020.9341552,IROS,2020,no_link,Robust Ego and Object 6-DoF Motion Estimation and Tracking,J. Zhang; M. Henein; R. Mahony; V. Ila
 10.1109/IROS45743.2020.9341299,IROS,2020,no_link,GOSMatch: Graph-of-Semantics Matching for Detecting Loop Closures in 3D LiDAR data,Y. Zhu; Y. Ma; L. Chen; C. Liu; M. Ye; L. Li
-10.1109/IROS45743.2020.9341559,IROS,2020,no_link,Proximal Deterministic Policy Gradient,M. Maggipinto; G. A. Susto; P. Chaudhari
-10.1109/IROS45743.2020.9341714,IROS,2020,no_link,Deep Reinforcement Learning for Industrial Insertion Tasks with Visual Inputs and Natural Rewards,G. Schoettler; A. Nair; J. Luo; S. Bahl; J. Aparicio Ojea; E. Solowjow; S. Levine
 10.1109/IROS45743.2020.9341304,IROS,2020,no_link,Autonomous Robot Navigation Based on Multi-Camera Perception,K. Zhu; W. Chen; W. Zhang; R. Song; Y. Li
 10.1109/IROS45743.2020.9341782,IROS,2020,no_link,DGAZE: Driver Gaze Mapping on Road,I. Dua; T. A. John; R. Gupta; C. V. Jawahar
-10.1109/IROS45743.2020.9341783,IROS,2020,no_link,Learning Local Planners for Human-aware Navigation in Indoor Environments,R. Guldenring; M. Görner; N. Hendrich; N. J. Jacobsen; J. Zhang
-10.1109/IROS45743.2020.9341657,IROS,2020,no_link,Autonomous Exploration Under Uncertainty via Deep Reinforcement Learning on Graphs,F. Chen; J. D. Martin; Y. Huang; J. Wang; B. Englot
-10.1109/IROS45743.2020.9341222,IROS,2020,no_link,BARK: Open Behavior Benchmarking in Multi-Agent Environments,J. Bernhard; K. Esterle; P. Hart; T. Kessler
-10.1109/IROS45743.2020.9341713,IROS,2020,no_link,The VCU-RVI Benchmark: Evaluating Visual Inertial Odometry for Indoor Navigation Applications with an RGB-D Camera,H. Zhang; L. Jin; C. Ye
-10.1109/IROS45743.2020.9341286,IROS,2020,no_link,A Framework for Human-Robot Interaction User Studies,V. Rajendran; P. Carreno-Medrano; W. Fisher; A. Werner; D. Kulić
 10.1109/IROS45743.2020.9341202,IROS,2020,no_link,Continuous Tension Validation for Cable-Driven Parallel Robots,D. Bury; J. -B. Izard; M. Gouttefarde; F. Lamiraux
-10.1109/IROS45743.2020.9341033,IROS,2020,no_link,Improving Disturbance Rejection and Dynamics of Cable Driven Parallel Robots with On-board Propellers,I. Khayour; L. Cuvillon; C. Butin; A. Yiğit; S. Durand; J. Gangloff
-10.1109/IROS45743.2020.9340806,IROS,2020,no_link,Relevant Region Exploration On General Cost-maps For Sampling-Based Motion Planning,S. S. Joshi; P. Tsiotras
-10.1109/IROS45743.2020.9341440,IROS,2020,no_link,Intent-driven Strategic Tactical Planning for Autonomous Site Inspection using Cooperative Drones,D. Buksz; A. Mujumdar; M. Orlić; S. Mohalik; M. Daoutis; R. Badrinath; D. Magazzeni; M. Cashmore; A. Vulgarakis Feljan
 10.1109/IROS45743.2020.9340912,IROS,2020,no_link,Improving Autonomous Rover Guidance in Round-Trip Missions Using a Dynamic Cost Map,G. J. Paz-Delgado; M. Azkarate; J. R. Sánchez-Ibáñez; C. J. Pérez-del-Pulgar; L. Gerdes; A. J. García-Cerezo
 10.1109/IROS45743.2020.9340698,IROS,2020,no_link,Formalization of Robot Skills with Descriptive and Operational Models,C. Lesire; D. Doose; C. Grand
-10.1109/IROS45743.2020.9341085,IROS,2020,no_link,Verification of system-wide safety properties of ROS applications,R. Carvalho; A. Cunha; N. Macedo; A. Santos
 10.1109/IROS45743.2020.9340883,IROS,2020,no_link,Squash-Box Feasibility Driven Differential Dynamic Programming,J. Marti-Saumell; J. Solà; C. Mastalli; A. Santamaria-Navarro
-10.1109/IROS45743.2020.9341268,IROS,2020,no_link,A Bio-Inspired Framework for Joint Angle Estimation from Non-Collocated Sensors in Tendon-driven Systems,D. A. Hagen; A. Marjaninejad; F. J. Valero-Cuevas
-10.1109/IROS45743.2020.9341376,IROS,2020,no_link,Cooperative Control of Mobile Robots with Stackelberg Learning,J. J. Koh; G. Ding; C. Heckman; L. Chen; A. Roncone
 10.1109/IROS45743.2020.9341452,IROS,2020,no_link,QSRNet: Estimating Qualitative Spatial Representations from RGB-D Images,S. U. Lee; S. Hong; A. Hofmann; B. Williams
-10.1109/IROS45743.2020.9341724,IROS,2020,no_link,AutoLay: Benchmarking amodal layout estimation for autonomous driving,K. Mani; N. Sai Shankar; K. Murthy Jatavallabhula; K. Madhava Krishna
-10.1109/IROS45743.2020.9340954,IROS,2020,no_link,Learning Consistency Pursued Correlation Filters for Real-Time UAV Tracking,C. Fu; X. Yang; F. Li; J. Xu; C. Liu; P. Lu
 10.1109/IROS45743.2020.9340837,IROS,2020,no_link,LiDAR Panoptic Segmentation for Autonomous Driving,A. Milioto; J. Behley; C. McCool; C. Stachniss
-10.1109/IROS45743.2020.9341465,IROS,2020,no_link,LiDAR guided Small obstacle Segmentation,A. Singh; A. Kamireddypalli; V. Gandhi; K. M. Krishna
-10.1109/IROS45743.2020.9341151,IROS,2020,no_link,BIT-VO: Visual Odometry at 300 FPS using Binary Features from the Focal Plane,R. Murai; S. Saeedi; P. H. J. Kelly
-10.1109/IROS45743.2020.9341698,IROS,2020,no_link,Shape reconstruction of CCD camera-based soft tactile sensors,G. Soter; H. Hauser; A. Conn; J. Rossiter; K. Nakajima
 10.1109/IROS45743.2020.9340946,IROS,2020,no_link,Unified Calibration for Multi-camera Multi-LiDAR Systems using a Single Checkerboard,W. Lee; C. Won; J. Lim
-10.1109/IROS45743.2020.9340848,IROS,2020,no_link,Meta-Reinforcement Learning for Robotic Industrial Insertion Tasks,G. Schoettler; A. Nair; J. A. Ojea; S. Levine; E. Solowjow
 10.1109/IROS45743.2020.9340693,IROS,2020,no_link,Fast Texture Classification Using Tactile Neural Coding and Spiking Neural Network,T. Taunyazov; Y. Chua; R. Gao; H. Soh; Y. Wu
-10.1109/IROS45743.2020.9340881,IROS,2020,no_link,GelTip: A Finger-shaped Optical Tactile Sensor for Robotic Manipulation,D. F. Gomes; Z. Lin; S. Luo
-10.1109/IROS45743.2020.9341689,IROS,2020,no_link,DR-SPAAM: A Spatial-Attention and Auto-regressive Model for Person Detection in 2D Range Data,D. Jia; A. Hermans; B. Leibe
-10.1109/IROS45743.2020.9341791,IROS,2020,no_link,CLOCs: Camera-LiDAR Object Candidates Fusion for 3D Object Detection,S. Pang; D. Morris; H. Radha
-10.1109/IROS45743.2020.9341254,IROS,2020,no_link,MLOD: Awareness of Extrinsic Perturbation in Multi-LiDAR 3D Object Detection for Autonomous Driving,J. Jiao; P. Yun; L. Tai; M. Liu
-10.1109/IROS45743.2020.9341214,IROS,2020,no_link,Traffic Control Gesture Recognition for Autonomous Vehicles,J. Wiederer; A. Bouazizi; U. Kressel; V. Belagiannis
-10.1109/IROS45743.2020.9340865,IROS,2020,no_link,Learning Human-Aware Robot Navigation from Physical Interaction via Inverse Reinforcement Learning,M. Kollmitz; T. Koller; J. Boedecker; W. Burgard

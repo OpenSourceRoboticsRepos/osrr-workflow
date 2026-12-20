@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A data-only folder (no code, no build, no tests, not a git repo) holding `code_available_2015_2026.csv`: since 2026-12-19 the output of **workflow 2.0** (`../2.0/`), 9,232 robotics papers (ICRA 3,206, IROS 2,828, RA-L 2,517, T-RO 562, RAM 119; 2015–2026, RA-L from 2016) that mention code, of the 44,277 papers of the five venues. 6,472 of them (`available`) link their own repository; the other 2,760 (`no_link`) mention code or a code host but no link to their own code was found. Each row also says what was found in the linked repository (Docker, ROS, pixi). One row per paper; `DOI` is unique and is the record key. The earlier workflow's export (4,761 rows, code statuses `available`, `promised`, `data_only`, `page_code`, `paper_code`, `fulltext_code`, and GitHub-search links) was replaced on 2026-12-19; it can be rebuilt with `python3 pipeline/export_all.py` from the old folders.
+A data-only folder (no code, no build, no tests, not a git repo) holding `code_available_2015_2026.csv`: since 2026-12-19 the output of **workflow 2.0** (`../2.0/`), 9,235 robotics papers (ICRA 3,206, IROS 2,828, RA-L 2,520, T-RO 562, RAM 119; 2015–2026, RA-L from 2016) that mention code, of the 44,277 papers of the five venues. 6,791 of them (`available`) have a repository: 6,483 link it themselves and 308 were found by a GitHub search (`code_url_source` `github_search`, since 2026-12-20); the other 2,444 (`no_link`) mention code or a code host but no repository was found. Each row also says what was found in the linked repository (Docker, ROS, pixi). One row per paper; `DOI` is unique and is the record key. The earlier workflow's export (4,761 rows, code statuses `available`, `promised`, `data_only`, `page_code`, `paper_code`, `fulltext_code`, and GitHub-search links) was replaced on 2026-12-19; it can be rebuilt with `python3 pipeline/export_all.py` from the old folders.
 
 ## Provenance: do not edit the CSV by hand
 
@@ -29,7 +29,7 @@ See `../2.0/workflow.md` for the steps, `../2.0/pipeline/REVIEW_RULES_2.md` for 
 |---|---|
 | `code_status` | `available` (a link to the paper's own repository was found) or `no_link` |
 | `hit_by` | the searches that found the paper, joined by `+`: `q1`, `q2` (the two IEEE Xplore full-text searches), `abstract` (the code statements of the abstract), `page` (the abstract links a project page that links a repository), `fulltext` (the arXiv versions of RA-L, T-RO, and ICRA and IROS 2026 papers the search missed) |
-| `code_url`, `code_url_source` | repository URL; where it was found: `abstract`, `website` (the project page), `arxiv` (the arXiv record: abstract or comments), `pdf` (the paper's full text, IEEE or arXiv). Links are only those named by the paper, its arXiv version or its project page (no GitHub search); a link to the paper's own code in a repository that no longer exists is kept |
+| `code_url`, `code_url_source` | repository URL; where it was found: `abstract`, `website` (the project page), `arxiv` (the arXiv record: abstract or comments), `pdf` (the paper's full text, IEEE or arXiv), `github_search` (found by searching GitHub for a paper with no link and no arXiv version: not named by the paper, count it apart). The other links are those named by the paper, its arXiv version or its project page; a link to the paper's own code in a repository that no longer exists is kept |
 | `code_url_detail` | the pipeline's own source label (`ieee_pdf`, `arxiv_pdf`, `ieee_html`, `arxiv_metadata_website`, …) |
 | `evidence` | the text around the link (or the code statement) |
 | `arxiv_id`, `website` | the arXiv version found (title ≥ 0.9 similar and a shared author surname); the project page |
@@ -41,7 +41,7 @@ See `../2.0/workflow.md` for the steps, `../2.0/pipeline/REVIEW_RULES_2.md` for 
 | `readme_pixi`, `pixi_files`, `pixi_text` | README mentions pixi; `pixi.toml`/`pixi.lock`/`pyproject.toml` with `[tool.pixi]`; other text files that mention pixi |
 | `fork_url` | the copy of the repository in the GitHub organization OpenSourceRoboticsRepos (`../forks.tsv`, filled by `../2.0/pipeline/add_forks_2_0.py`); empty for empty repositories, other hosts without an open licence and the repositories still in doubt (`../2.0/fork_2_0_doubtful.txt`) |
 
-- The repository columns are filled only for cloned repositories, so use cloned rows as the denominator for Docker/ROS/pixi shares, and dedupe on `repo_folder` when counting repositories rather than papers (6,291 cloned rows, 6,195 distinct repositories on 2026-12-19).
+- The repository columns are filled only for cloned repositories, so use cloned rows as the denominator for Docker/ROS/pixi shares, and dedupe on `repo_folder` when counting repositories rather than papers (6,609 cloned rows, 6,490 distinct repositories on 2026-12-20).
 - Every Docker and ROS keyword match was reviewed (the earlier workflow's hand overrides carry over, `../2.0/old_manual.json`; the new repositories' in `../2.0/new_manual.json`).
 
 ## Layout on this machine (since 2026-11-30)

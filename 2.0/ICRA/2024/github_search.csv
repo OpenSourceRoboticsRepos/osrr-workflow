@@ -113,3 +113,4 @@ doi,venue,year,code_status,title,result,repo,similarity,author_match,stars,pushe
 10.1109/ICRA57147.2024.10610120,ICRA,2024,no_link,Pluck and Play: Self-supervised Exploration of Chordophones for Robotic Playing,match,https://github.com/TAMS-Group/chordophone_exploration,1.00,True,5,2024-09-09,TAMS-Group/chordophone_exploration(1.00+a) samsamema/Snakes-and-Ladderss(0.41)
 10.1109/ICRA57147.2024.10610272,ICRA,2024,no_link,Uncertainty-aware Reinforcement Learning for Autonomous Driving with Multimodal Digital Driver Guidance,none,,,,,,
 10.1109/ICRA57147.2024.10610715,ICRA,2024,no_link,Design and Implementation of a Robotic Testbench for Analyzing Pincer Grip Execution in Human Specimen Hands,title_only,https://github.com/NikonPic/PhoenixHand,0.95,False,0,2024-03-06,NikonPic/PhoenixHand(0.95)
+10.1109/ICRA57147.2024.10610480,ICRA,2024,no_link,WayIL: Image-based Indoor Localization with Wayfinding Maps,none,,,,,,

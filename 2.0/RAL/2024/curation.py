@@ -112,3 +112,27 @@ ROS_VERSION = {**_N['ROS_VERSION'], **ROS_VERSION}
 URL_REVIEW.update({
     'https://github.com/radarsimx/radarsimpy': 'https://github.com/Kshitizbansal/shenron-radar-simulator',   # RadarSimPy is the simulator compared with; "SHENRON is open-source and available at" its project page, which links the first author's repo (description = paper title)
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/hku-mars/iBTC': 'https://github.com/hku-mars/iBTC',   # README names this RA-L 2024 paper with link; authors' lab (hku-mars).
+    'https://github.com/adasfag/TICMapNet': 'https://github.com/adasfag/TICMapNet',   # README names the paper (RA-L), lists the authors; holds code.
+    'https://github.com/qymao/NavTr': 'https://github.com/qymao/NavTr',   # README names this paper with DOI; owner is first author Q. Mao; holds code (created 2026).
+    'https://github.com/TIMClab-CAMI/Modeling-and-Control-of-Concentric-Tube-Continuum-Robots': 'https://github.com/TIMClab-CAMI/Modeling-and-Control-of-Concentric-Tube-Continuum-Robots',   # Description and README cite this exact paper with DOI; code by the authors.
+    'https://github.com/lab-sun/iMCB-PGO': 'https://github.com/lab-sun/iMCB-PGO',   # Official implementation; README cites this paper (DOI); authors' lab.
+    'https://github.com/RoboFeng/ITD': 'https://github.com/RoboFeng/ITD',   # README gives the exact title [RAL-2024]; ROS code.
+    'https://github.com/lacduong/TacLeg': 'https://github.com/lacduong/TacLeg',   # Hardware paper: STEP design files; README cites this letter; owner is the sole author.
+    'https://github.com/vsislab/RoboTamer4Qmini': '',   # Lab's Qmini bipedal RL framework; main citation is a TASE 2025 paper, MCLER only listed among related works.
+    'https://github.com/nriaziat/EMI-Hardened-Force-Sensor-PCB': 'https://github.com/nriaziat/EMI-Hardened-Force-Sensor-PCB',   # Hardware (KiCad PCB, case CAD) by first author; README refers to this paper for the design.
+    'https://github.com/arclab-hku/MorAL_Quadruped_Robots': '',   # Project webpage only (HTML, figures, supplementary PDF); no code.
+    'https://github.com/RobotFormAndFunction/BuffaloBytes': 'https://github.com/RobotFormAndFunction/BuffaloBytes',   # Hardware and code of Buffalo Byte; README cites this RA-L paper.
+    'https://github.com/884992491X/RMSC-VIO': '',   # Dataset description only (README, config, images); no code.
+    'https://github.com/NathanCrombez/DHPVS': 'https://github.com/NathanCrombez/DHPVS',   # DHPVS ROS code by first author N. Crombez; same title.
+    'https://github.com/Weixin-Ma/Triplet-Graph': 'https://github.com/Weixin-Ma/Triplet-Graph',   # README cites this exact paper; code by first author.
+    'https://github.com/5had3z/motion-perceiver': 'https://github.com/5had3z/motion-perceiver',   # Official implementation; README cites this paper with DOI.
+    'https://github.com/dcmlr/groundgrid': 'https://github.com/dcmlr/groundgrid',   # Source code for this article (DOI given).
+    'https://github.com/thibnoel/skel_disk_graph_roadmap': 'https://github.com/thibnoel/skel_disk_graph_roadmap',   # Implementation of this paper (cited as under review) by first author T. Noël.
+    'https://github.com/SJWang2015/MixSF-3DNet': 'https://github.com/SJWang2015/MixSF-3DNet',   # Code for this work (renamed MixSF-3DNet) by first author S. Wang.
+})

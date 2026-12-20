@@ -58,3 +58,12 @@ URL_REVIEW.update({
     'https://github.com/srl-freiburg/pedsim_ros': '',  # pedestrian simulator the paper uses
     'https://github.com/google/draco': '',  # compression library found via a website, not this paper's code
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/rpng/R-VIO2': 'https://github.com/rpng/R-VIO2',   # R-VIO2 SLAM mode is the frontend of this TRO2024 paper; README cites it.
+    'https://github.com/callmeray/ManiSkill-ViTac2024': 'https://github.com/callmeray/ManiSkill-ViTac2024',   # ManiSkill-ViTac code; README cites this exact T-RO paper as its reference; author R. Chen.
+    'https://github.com/Feifan-Yan/2D-vs-3D-LiDAR-in-a-Featureless-Corridor': '',   # Slides about 2D vs 3D LiDAR by a third party; cites the paper only as a reference.
+})

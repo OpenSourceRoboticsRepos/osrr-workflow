@@ -61,3 +61,19 @@ URL_REVIEW.update({
     'https://github.com/IoT-LabMinden/pepper-handover-pose-dataset': '',  # collected handover data only (rule 4); repo gone
     'https://github.com/cogsys-tuebingen/muse_mcl_2d': '',  # the lab's localization package used in the experiments, not this paper's code (rule 2)
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/mrsp/serow': 'https://github.com/mrsp/serow',   # SEROW by first author lists this IROS 2019 paper among its relevant papers; code.
+    'https://github.com/joao-borrego/tf-shape-detection': 'https://github.com/joao-borrego/tf-shape-detection',   # README bibtex cites this exact paper (IROS); co-author's code.
+    'https://github.com/caslabuiowa/BeBOT': 'https://github.com/caslabuiowa/BeBOT',   # README points to this IROS 2019 paper (DOI); authors' lab toolkit.
+    'https://github.com/binbli/Virtual-Lane-Boundary-Generation': 'https://github.com/binbli/Virtual-Lane-Boundary-Generation',   # README bibtex cites this IROS 2019 paper; first author's code.
+    'https://github.com/tuw-robotics/tuw_multi_robot': 'https://github.com/tuw-robotics/tuw_multi_robot',   # README cites this MRRP paper as ref [1]; TU Wien authors' lab code.
+    'https://github.com/rpng/calc2.0': 'https://github.com/rpng/calc2.0',   # README bibtex cites this paper; first author's code.
+    'https://github.com/azaganidis/se_ndt': 'https://github.com/azaganidis/se_ndt',   # README cites this paper (bibtex); first author's se_ndt code.
+    'https://github.com/manuellange/DLD': 'https://github.com/manuellange/DLD',   # README says it implements this DLD paper; first author's code.
+    'https://github.com/zju3dv/vig-init': 'https://github.com/zju3dv/vig-init',   # README says it implements this paper; ZJU authors' lab code.
+    'https://github.com/cogsys-tuebingen/muse_armcl': 'https://github.com/cogsys-tuebingen/muse_armcl',   # README bibtex cites ARMCL IROS 2019; authors' lab code.
+})

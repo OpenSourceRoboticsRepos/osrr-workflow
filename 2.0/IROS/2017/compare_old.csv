@@ -3,10 +3,13 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/IROS.2017.8202229,new only,Dimensional inconsistencies in code and ROS messages: A study of 5.9M lines of code,,,,ieee_pdf,https://github.com/unl-nimbus-lab/phriky-units,exists
 10.1109/IROS.2017.8202230,new only,FROST*: Fast robot optimization and simulation toolkit,,,,ieee_pdf_website,https://github.com/ayonga/frost-dev,exists
 10.1109/IROS.2017.8202233,neither (old lists it without a link),The Pi-puck extension board: A raspberry Pi interface for the e-puck robot platform,available,,,,,
+10.1109/IROS.2017.8202247,new only,Online learning for human classification in 3D LiDAR-based tracking,,,,github_search,https://github.com/yzrobot/online_learning,exists
 10.1109/IROS.2017.8202268,"both, same repository",An online multi-robot SLAM system for 3D LiDARs,available,pdf,https://github.com/ethz-asl/segmatch,ieee_pdf,https://github.com/ethz-asl/segmatch,exists
+10.1109/IROS.2017.8202271,new only,Joint perception and planning for efficient obstacle avoidance using stereo vision,,,,github_search,https://github.com/ut-amrl/jpp,exists
 10.1109/IROS.2017.8202311,new only,Real-time pose estimation on elevation maps for wheeled vehicles,,,,pdf,https://github.com/cogsys-tuebingen/gerona,exists
 10.1109/IROS.2017.8202315,"old only: hit, no link found",Voxblox: Incremental 3D Euclidean Signed Distance Fields for on-board MAV planning,available,github_search,https://github.com/ethz-asl/voxblox,,,
 10.1109/IROS.2017.8202316,neither (old lists it without a link),Building maps for autonomous navigation using sparse visual SLAM features,available,,,,,
+10.1109/IROS.2017.8205949,new only,Simultaneous hand-eye calibration and reconstruction,,,,github_search,https://github.com/STAR-Center/shecar,exists
 10.1109/IROS.2017.8205970,new only,Exploring the effect of meta-structural information on the global consistency of SLAM,,,,ieee_pdf,https://github.com/MinaHenein/Entity-SLAM,exists
 10.1109/IROS.2017.8206042,new only,"A low-cost system for high-rate, high-accuracy temporal calibration for LIDARs and cameras",,,,pdf,https://github.com/ethz-asl/cuckoo_time_translator,exists
 10.1109/IROS.2017.8206081,neither (old lists it without a link),A preliminary study of an intent-recognition-based traded control architecture for high latency telemanipulation,available,,,,,
@@ -14,13 +17,15 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/IROS.2017.8206112,new only,Applicability analysis of generalized inverse kinematics algorithms with respect to manipulator geometric uncertainties,,,,pdf,https://github.com/wyqsnddd/singularityAnalysis,exists
 10.1109/IROS.2017.8206119,new only,Search-based motion planning for quadrotors using linear quadratic minimum time control,,,,arxiv_pdf,https://github.com/sikang/motion_primitive_library,exists
 10.1109/IROS.2017.8206140,new only,Periodic trajectories of mobile robots,,,,pdf,https://github.com/alexandroid000/bounce,exists
+10.1109/IROS.2017.8206150,new only,Learning manipulability ellipsoids for task compatibility in robot manipulation,,,,github_search,https://github.com/NoemieJaquier/Manipulability,exists
 10.1109/IROS.2017.8206182,new only,Outdoor person following at higher speeds using a skid-steered mobile robot,,,,ieee_pdf,https://github.com/cogsys-tuebingen/gerona,exists
 10.1109/IROS.2017.8206192,neither (old lists it without a link),Autonomous meta-classifier for surface hardness classification from UAV landings,available,,,,,
 10.1109/IROS.2017.8206227,neither (old lists it without a link),Modular tracking framework: A fast library for high precision tracking,available,,,,,
 10.1109/IROS.2017.8206237,new only,Mining the usage patterns of ROS primitives,,,,ieee_pdf,https://github.com/git-afsantos/haros,exists
 10.1109/IROS.2017.8206245,"both, same repository",Adversarially Robust Policy Learning: Active construction of physically-plausible perturbations,available,website,https://github.com/StanfordVL/ARPL,abstract,https://github.com/StanfordVL/ARPL,exists
-10.1109/IROS.2017.8206263,"old only: hit, no link found",RGBD-based robot localization in sewer networks,available,github_search,https://github.com/robotics-upo/siar_packages,,,
-10.1109/IROS.2017.8206284,"old only: hit, no link found",Robust initialization of monocular visual-inertial estimation on aerial robots,available,github_search,https://github.com/HKUST-Aerial-Robotics/VINS-Mobile,,,
+10.1109/IROS.2017.8206263,"both, same repository",RGBD-based robot localization in sewer networks,available,github_search,https://github.com/robotics-upo/siar_packages,github_search,https://github.com/robotics-upo/siar_packages,exists
+10.1109/IROS.2017.8206284,"both, same repository",Robust initialization of monocular visual-inertial estimation on aerial robots,available,github_search,https://github.com/HKUST-Aerial-Robotics/VINS-Mobile,github_search,https://github.com/HKUST-Aerial-Robotics/VINS-Mobile,exists
+10.1109/IROS.2017.8206313,new only,A mixed-integer convex optimization framework for robust multilegged robot locomotion planning over challenging terrain,,,,github_search,https://github.com/baceituno/LittleDog,exists
 10.1109/IROS.2017.8206318,new only,Gradient based path optimization method for autonomous driving,,,,ieee_pdf,https://github.com/jenniferdavid/cargo-ants-ros,exists
 10.1109/IROS.2017.8206385,new only,Dynamic walking over rough terrains by nonlinear predictive control of the floating-base inverted pendulum,,,,arxiv_pdf,https://github.com/stephane-caron/dynamic-walking,exists
 10.1109/IROS.2017.8206410,new only,Ergodic coverage in constrained environments using stochastic trajectory optimization,,,,arxiv_pdf,https://github.com/biorobotics/stoec,exists

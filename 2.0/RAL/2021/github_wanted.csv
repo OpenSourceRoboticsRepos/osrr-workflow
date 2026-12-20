@@ -1,138 +1,47 @@
 doi,venue,year,code_status,title,authors
-10.1109/LRA.2021.3092750,RAL,2021,no_link,Human Trajectory Prediction Model and Its Coupling With a Walking Pattern Generator of a Humanoid Robot,I. Maroger; N. Ramuzat; O. Stasse; B. Watier
-10.1109/LRA.2021.3093896,RAL,2021,no_link,Scooping Manipulation Via Motion Control With a Two-Fingered Gripper and Its Application to Bin Picking,T. He; S. Aslam; Z. Tong; J. Seo
-10.1109/LRA.2021.3093652,RAL,2021,no_link,MS-UDA: Multi-Spectral Unsupervised Domain Adaptation for Thermal Image Semantic Segmentation,Y. -H. Kim; U. Shin; J. Park; I. S. Kweon
-10.1109/LRA.2021.3093567,RAL,2021,no_link,Moving Object Segmentation in 3D LiDAR Data: A Learning-Based Approach Exploiting Sequential Data,X. Chen; S. Li; B. Mersch; L. Wiesmann; J. Gall; J. Behley; C. Stachniss
 10.1109/LRA.2021.3093869,RAL,2021,no_link,Adversarial Training on Point Clouds for Sim-to-Real 3D Object Detection,R. DeBortoli; L. Fuxin; A. Kapoor; G. A. Hollinger
-10.1109/LRA.2021.3095519,RAL,2021,no_link,A Computationally Efficient Moving Horizon Estimator for Ultra-Wideband Localization on Small Quadrotors,S. Pfeiffer; C. d. Wagter; G. C. H. E. d. Croon
-10.1109/LRA.2021.3094491,RAL,2021,no_link,A Kinematic Model for Trajectory Prediction in General Highway Scenarios,C. Anderson; R. Vasudevan; M. Johnson-Roberson
-10.1109/LRA.2021.3092265,RAL,2021,no_link,A Framework for Dyadic Physical Interaction Studies During Ankle Motor Tasks,S. J. Kim; Y. Wen; E. B. Küçüktabak; S. Zhan; K. Lynch; L. Hargrove; E. J. Perreault; J. L. Pons
-10.1109/LRA.2021.3096745,RAL,2021,no_link,Probabilistic Appearance-Invariant Topometric Localization With New Place Awareness,M. Xu; T. Fischer; N. Sünderhauf; M. Milford
 10.1109/LRA.2021.3096253,RAL,2021,no_link,Sparse-PointNet: See Further in Autonomous Vehicles,L. Wang; B. Goldluecke
-10.1109/LRA.2021.3097345,RAL,2021,no_link,Vision-Based Autonomous Car Racing Using Deep Imitative Reinforcement Learning,P. Cai; H. Wang; H. Huang; Y. Liu; M. Liu
 10.1109/LRA.2021.3097060,RAL,2021,no_link,"Low-Drift Odometry, Mapping and Ground Segmentation Using a Backpack LiDAR System",P. Chen; W. Shi; S. Bao; M. Wang; W. Fan; H. Xiang
-10.1109/LRA.2021.3095513,RAL,2021,no_link,Probabilistic Decision Model for Adaptive Task Planning in Human-Robot Collaborative Assembly Based on Designer and Operator Intents,M. Cramer; K. Kellens; E. Demeester
 10.1109/LRA.2021.3098950,RAL,2021,no_link,Reconfigurable Constraint-Based Reactive Framework for Assistive Robotics With Adaptable Levels of Autonomy,S. Iregui; J. De Schutter; E. Aertbeliën
 10.1109/LRA.2021.3095515,RAL,2021,no_link,"R $^2$ LIVE: A Robust, Real-Time, LiDAR-Inertial-Visual Tightly-Coupled State Estimator and Mapping",J. Lin; C. Zheng; W. Xu; F. Zhang
-10.1109/LRA.2021.3095925,RAL,2021,no_link,Visual-Tactile Cross-Modal Data Generation Using Residue-Fusion GAN With Feature-Matching and Perceptual Losses,S. Cai; K. Zhu; Y. Ban; T. Narumi
 10.1109/LRA.2021.3100176,RAL,2021,no_link,Radar Ghost Target Detection via Multimodal Transformers,L. Wang; S. Giebenhain; C. Anklam; B. Goldluecke
-10.1109/LRA.2021.3100938,RAL,2021,no_link,Globally Optimal Fetoscopic Mosaicking Based on Pose Graph Optimisation With Affine Constraints,L. Li; S. Bano; J. Deprest; A. L. David; D. Stoyanov; F. Vasconcelos
-10.1109/LRA.2021.3101544,RAL,2021,no_link,Modular Deep Reinforcement Learning for Continuous Motion Planning With Temporal Logic,M. Cai; M. Hasanbeig; S. Xiao; A. Abate; Z. Kan
 10.1109/LRA.2021.3101879,RAL,2021,no_link,ESPADA: Extended Synthetic and Photogrammetric Aerial-Image Dataset,R. Lopez-Campos; J. Martinez-Carranza
-10.1109/LRA.2021.3104880,RAL,2021,no_link,Unsupervised Identification of Surgical Robotic Actions From Small Non-Homogeneous Datasets,D. Meli; P. Fiorini
 10.1109/LRA.2021.3097275,RAL,2021,no_link,Keypoint Matching for Point Cloud Registration Using Multiplex Dynamic Graph Attention Networks,C. Shi; X. Chen; K. Huang; J. Xiao; H. Lu; C. Stachniss
-10.1109/LRA.2021.3105996,RAL,2021,no_link,Adaptive CPG-Based Gait Planning With Learning-Based Torque Estimation and Control for Exoskeletons,M. Sharifi; J. K. Mehr; V. K. Mushahwar; M. Tavakoli
 10.1109/LRA.2021.3105686,RAL,2021,no_link,On Bundle Adjustment for Multiview Point Cloud Registration,H. Huang; Y. Sun; J. Wu; J. Jiao; X. Hu; L. Zheng; L. Wang; M. Liu
-10.1109/LRA.2021.3107024,RAL,2021,no_link,Revisiting Binary Local Image Description for Resource Limited Devices,I. Suárez; J. M. Buenaposada; L. Baumela
-10.1109/LRA.2021.3102324,RAL,2021,no_link,Personalized Human-Swarm Interaction Through Hand Motion,M. Macchini; L. De Matteïs; F. Schiano; D. Floreano
-10.1109/LRA.2021.3102636,RAL,2021,no_link,Decentralized Multi-Robot Collision Avoidance in Complex Scenarios With Selective Communication,Y. Zhai; B. Ding; X. Liu; H. Jia; Y. Zhao; J. Luo
-10.1109/LRA.2021.3110372,RAL,2021,no_link,Efficient LiDAR Odometry for Autonomous Driving,X. Zheng; J. Zhu
 10.1109/LRA.2021.3109348,RAL,2021,no_link,Multi-View Merging for Robot Teleoperation With Virtual Reality,D. Wei; B. Huang; Q. Li
-10.1109/LRA.2021.3076955,RAL,2021,no_link,On the Emergence of Whole-Body Strategies From Humanoid Robot Push-Recovery Learning,D. Ferigo; R. Camoriano; P. M. Viceconte; D. Calandriello; S. Traversaro; L. Rosasco; D. Pucci
-10.1109/LRA.2021.3113043,RAL,2021,no_link,Globally Consistent 3D LiDAR Mapping With GPU-Accelerated GICP Matching Cost Factors,K. Koide; M. Yokozuka; S. Oishi; A. Banno
 10.1109/LRA.2021.3114429,RAL,2021,no_link,PI-Net: An End-to-End Deep Neural Network for Bidirectionally and Directly Fusing Point Clouds With Images,Q. Wang; J. Chen; J. Deng; X. Zhang
-10.1109/LRA.2021.3067589,RAL,2021,no_link,Modeling of Visco-Elastic Environments for Humanoid Robot Motion Control,G. Romualdi; S. Dafarra; D. Pucci
-10.1109/LRA.2021.3067848,RAL,2021,no_link,FoV-Net: Field-of-View Extrapolation Using Self-Attention and Uncertainty,L. Ma; S. Georgoulis; X. Jia; L. Van Gool
-10.1109/LRA.2021.3068117,RAL,2021,no_link,Advantages of Bilinear Koopman Realizations for the Modeling and Control of Systems With Unknown Dynamics,D. Bruder; X. Fu; R. Vasudevan
 10.1109/LRA.2021.3067851,RAL,2021,no_link,VR-ORCA: Variable Responsibility Optimal Reciprocal Collision Avoidance,K. Guo; D. Wang; T. Fan; J. Pan
 10.1109/LRA.2021.3068913,RAL,2021,no_link,Bench-MR: A Motion Planning Benchmark for Wheeled Mobile Robots,E. Heiden; L. Palmieri; L. Bruns; K. O. Arras; G. S. Sukhatme; S. Koenig
 10.1109/LRA.2021.3068709,RAL,2021,no_link,Bearing-Only Active Sensing Under Merged Measurements,L. Calkins; P. Baldoni; J. McMahon; C. Wilhelmi; M. M. Zavlanos
-10.1109/LRA.2021.3068682,RAL,2021,no_link,Single-query Path Planning Using Sample-Efficient Probability Informed Trees,D. Rakita; B. Mutlu; M. Gleicher
 10.1109/LRA.2021.3068916,RAL,2021,no_link,Virtual Radar: Real-Time Millimeter-Wave Radar Sensor Simulation for Perception-Driven Robotics,C. Schöffmann; B. Ubezio; C. Böhm; S. Mühlbacher-Karrer; H. Zangl
 10.1109/LRA.2021.3068660,RAL,2021,no_link,Reactive Navigation in Crowds for Non-Holonomic Robots With Convex Bounding Shape,D. J. Gonon; D. Paez-Granados; A. Billard
-10.1109/LRA.2021.3068951,RAL,2021,no_link,Impedance Optimization for Uncertain Contact Interactions Through Risk Sensitive Optimal Control,B. Hammoud; M. Khadiv; L. Righetti
 10.1109/LRA.2021.3068886,RAL,2021,no_link,Roadmap Learning for Probabilistic Occupancy Maps With Topology-Informed Growing Neural Gas,M. Saroya; G. Best; G. A. Hollinger
 10.1109/LRA.2021.3064461,RAL,2021,no_link,Towards Multi-Modal Perception-Based Navigation: A Deep Reinforcement Learning Method,X. Huang; H. Deng; W. Zhang; R. Song; Y. Li
-10.1109/LRA.2021.3068708,RAL,2021,no_link,"Hey Robot, Which Way Are You Going? Nonverbal Motion Legibility Cues for Human-Robot Spatial Interaction",N. J. Hetherington; E. A. Croft; H. F. M. Van der Loos
 10.1109/LRA.2021.3068676,RAL,2021,no_link,MAMMOBOT: A Miniature Steerable Soft Growing Robot for Early Breast Cancer Detection,P. Berthet-Rayne; S. M. H. Sadati; G. Petrou; N. Patel; S. Giannarou; D. R. Leff; C. Bergeles
 10.1109/LRA.2021.3061393,RAL,2021,no_link,CHORD: Distributed Data-Sharing via Hybrid ROS 1 and 2 for Multi-Robot Exploration of Large-Scale Complex Environments,M. F. Ginting; K. Otsu; J. A. Edlund; J. Gao; A. -A. Agha-Mohammadi
 10.1109/LRA.2021.3070253,RAL,2021,no_link,Joint Iterative Color Correction and Dehazing for Underwater Image Enhancement,K. Wang; L. Shen; Y. Lin; M. Li; Q. Zhao
 10.1109/LRA.2021.3068941,RAL,2021,no_link,Exploratory Hand: Leveraging Safe Contact to Facilitate Manipulation in Cluttered Spaces,M. A. Lin; R. Thomasson; G. Uribe; H. Choi; M. R. Cutkosky
-10.1109/LRA.2021.3075141,RAL,2021,no_link,Run Your Visual-Inertial Odometry on NVIDIA Jetson: Benchmark Tests on a Micro Aerial Vehicle,J. Jeon; S. Jung; E. Lee; D. Choi; H. Myung
 10.1109/LRA.2021.3076968,RAL,2021,no_link,Fast and Safe Trajectory Planning: Solving the Cobot Performance/Safety Trade-Off in Human-Robot Shared Environments,A. Palleschi; M. Hamad; S. Abdolshah; M. Garabini; S. Haddadin; L. Pallottino
-10.1109/LRA.2021.3076957,RAL,2021,no_link,Pose Consistency KKT-Loss for Weakly Supervised Learning of Robot-Terrain Interaction Model,V. Šalanský; K. Zimmermann; T. Petříček; T. Svoboda
-10.1109/LRA.2021.3078658,RAL,2021,no_link,Exploiting In-Hand Knowledge in Hybrid Joint-Cartesian Mapping for Anthropomorphic Robotic Hands,R. Meattini; D. Chiaravalli; G. Palli; C. Melchiorri
-10.1109/LRA.2021.3077863,RAL,2021,no_link,Message-Aware Graph Attention Networks for Large-Scale Multi-Robot Path Planning,Q. Li; W. Lin; Z. Liu; A. Prorok
-10.1109/LRA.2021.3076962,RAL,2021,no_link,Distributed Data Storage and Fusion for Collective Perception in Resource-Limited Mobile Robot Swarms,N. Majcherczyk; D. J. Nallathambi; T. Antonelli; C. Pinciroli
-10.1109/LRA.2021.3082016,RAL,2021,no_link,Robust Locomotion Control of a Self-Balancing and Underactuated Bipedal Exoskeleton: Task Prioritization and Feedback Control,A. F. Soliman; B. Ugurlu
-10.1109/LRA.2021.3052431,RAL,2021,no_link,Planning With Attitude,B. E. Jackson; K. Tracy; Z. Manchester
 10.1109/LRA.2021.3083581,RAL,2021,no_link,Safety-Aware Nonlinear Model Predictive Control for Physical Human-Robot Interaction,A. Oleinikov; S. Kusdavletov; A. Shintemirov; M. Rubagotti
 10.1109/LRA.2021.3084888,RAL,2021,no_link,Nonlinear Model Predictive Velocity Control of a VTOL Tiltwing UAV,D. Rohr; M. Studiger; T. Stastny; N. R. J. Lawrance; R. Siegwart
-10.1109/LRA.2021.3085167,RAL,2021,no_link,Invariant Extended Kalman Filtering for Underwater Navigation,E. R. Potokar; K. Norman; J. G. Mangelson
-10.1109/LRA.2021.3085166,RAL,2021,no_link,Deep Episodic Memory for Verbalization of Robot Experience,L. Bärmann; F. Peller-Konrad; S. Constantin; T. Asfour; A. Waibel
-10.1109/LRA.2021.3087080,RAL,2021,no_link,Globally Optimal Consensus Maximization for Relative Pose Estimation With Known Gravity Direction,Y. Liu; G. Chen; R. Gu; A. Knoll
-10.1109/LRA.2021.3088076,RAL,2021,no_link,Cross-View Matching for Vehicle Localization by Learning Geographically Local Representations,Z. Xia; O. Booij; M. Manfredi; J. F. P. Kooij
-10.1109/LRA.2021.3084877,RAL,2021,no_link,Compliant Fins for Locomotion in Granular Media,D. Li; S. Huang; Y. Tang; H. Marvi; J. Tao; D. M. Aukes
-10.1109/LRA.2021.3088793,RAL,2021,no_link,Real-Time Rotational Motion Estimation With Contrast Maximization Over Globally Aligned Events,H. Kim; H. J. Kim
 10.1109/LRA.2021.3086666,RAL,2021,no_link,Human Posture Prediction During Physical Human-Robot Interaction,L. Vianello; J. -B. Mouret; E. Dalin; A. Aubry; S. Ivaldi
-10.1109/LRA.2021.3091016,RAL,2021,no_link,Priority-Based Distributed Coordination for Heterogeneous Multi-Robot Systems With Realistic Assumptions,M. Cecchi; M. Paiano; A. Mannucci; A. Palleschi; F. Pecora; L. Pallottino
-10.1109/LRA.2020.3040134,RAL,2021,no_link,Probabilistic Visual Place Recognition for Hierarchical Localization,M. Xu; N. Snderhauf; M. Milford
-10.1109/LRA.2020.3043172,RAL,2021,no_link,Sequential Depth Completion With Confidence Estimation for 3D Model Reconstruction,K. Truong Giang; S. Song; D. Kim; S. Choi
 10.1109/LRA.2020.3043195,RAL,2021,no_link,MaRS: A Modular and Robust Sensor-Fusion Framework,C. Brommer; R. Jung; J. Steinbrener; S. Weiss
 10.1109/LRA.2020.3043167,RAL,2021,no_link,MoGaze: A Dataset of Full-Body Motions that Includes Workspace Geometry and Eye-Gaze,P. Kratzer; S. Bihlmaier; N. B. Midlagajni; R. Prakash; M. Toussaint; J. Mainprice
-10.1109/LRA.2020.3045646,RAL,2021,no_link,A Real-Time-Capable Closed-Form Multi-Objective Redundancy Resolution Scheme for Seven-DoF Serial Manipulators,W. Wiedmeyer; P. Altoé; J. Auberle; C. Ledermann; T. Kröger
-10.1109/LRA.2020.3045925,RAL,2021,no_link,Autonomous Driving Trajectory Optimization With Dual-Loop Iterative Anchoring Path Smoothing and Piecewise-Jerk Speed Optimization,J. Zhou; R. He; Y. Wang; S. Jiang; Z. Zhu; J. Hu; J. Miao; Q. Luo
-10.1109/LRA.2020.3047728,RAL,2021,no_link,EGO-Planner: An ESDF-Free Gradient-Based Local Planner for Quadrotors,X. Zhou; Z. Wang; H. Ye; C. Xu; F. Gao
-10.1109/LRA.2020.3047775,RAL,2021,no_link,An Efficient Iterated EKF-Based Direct Visual-Inertial Odometry for MAVs Using a Single Plane Primitive,S. Zhong; P. Chirarattananon
 10.1109/LRA.2020.3045654,RAL,2021,no_link,Motor and Perception Constrained NMPC for Torque-Controlled Generic Aerial Vehicles,M. Jacquet; A. Franchi
 10.1109/LRA.2020.3047788,RAL,2021,no_link,Multi-Agent Intermittent Interaction Planning via Sequential Greedy Selections Over Position Samples,L. Heintzman; R. K. Williams
-10.1109/LRA.2020.3047730,RAL,2021,no_link,Human-Centered Collaborative Robots With Deep Reinforcement Learning,A. Ghadirzadeh; X. Chen; W. Yin; Z. Yi; M. Björkman; D. Kragic
-10.1109/LRA.2020.3048880,RAL,2021,no_link,Novel Omnidirectional Aerial Manipulator With Elastic Suspension: Dynamic Control and Experimental Performance Assessment,A. Yiğit; M. A. Perozo; L. Cuvillon; S. Durand; J. Gangloff
-10.1109/LRA.2021.3056348,RAL,2021,no_link,The GRIFFIN Perception Dataset: Bridging the Gap Between Flapping-Wing Flight and Robotic Perception,J. P. Rodríguez-Gómez; R. Tapia; J. L. Paneque; P. Grau; A. Gómez Eguíluz; J. R. Martínez-de Dios; A. Ollero
-10.1109/LRA.2021.3056378,RAL,2021,no_link,State-Consistency Loss for Learning Spatial Perception Tasks From Partial Labels,M. Nava; L. M. Gambardella; A. Giusti
-10.1109/LRA.2021.3056347,RAL,2021,no_link,ROS-NetSim: A Framework for the Integration of Robotic and Network Simulators,M. Calvo-Fullana; D. Mox; A. Pyattaev; J. Fink; V. Kumar; A. Ribeiro
-10.1109/LRA.2021.3057024,RAL,2021,no_link,Real-Time Self-Collision Avoidance in Joint Space for Humanoid Robots,M. Koptev; N. Figueroa; A. Billard
-10.1109/LRA.2021.3056371,RAL,2021,no_link,Learning Optimal Impedance Control During Complex 3D Arm Movements,A. Naceri; T. Schumacher; Q. Li; S. Calinon; H. Ritter
-10.1109/LRA.2021.3056069,RAL,2021,no_link,Human–Robot Task Allocation and Scheduling: Boeing 777 Case Study,A. Ham; M. -J. Park
-10.1109/LRA.2021.3057290,RAL,2021,no_link,Information-Driven Gas Source Localization Exploiting Gas and Wind Local Measurements for Autonomous Mobile Robots,P. Ojeda; J. Monroy; J. Gonzalez-Jimenez
-10.1109/LRA.2021.3057046,RAL,2021,no_link,Model-Based Meta-Reinforcement Learning for Flight With Suspended Payloads,S. Belkhale; R. Li; G. Kahn; R. McAllister; R. Calandra; S. Levine
 10.1109/LRA.2021.3058911,RAL,2021,no_link,Elevation Angle Estimation in 2D Acoustic Images Using Pseudo Front View,Y. Wang; Y. Ji; D. Liu; H. Tsuchiya; A. Yamashita; H. Asama
-10.1109/LRA.2021.3058873,RAL,2021,no_link,Multimodal Safety-Critical Scenarios Generation for Decision-Making Algorithms Evaluation,W. Ding; B. Chen; B. Li; K. J. Eun; D. Zhao
 10.1109/LRA.2021.3057003,RAL,2021,no_link,GridNet: Image-Agnostic Conditional Anomaly Detection for Indoor Surveillance,I. Bozcan; J. Le Fevre; H. X. Pham; E. Kayacan
 10.1109/LRA.2021.3060442,RAL,2021,no_link,EKF-Based Real-Time Self-Attitude Estimation With Camera DNN Learning Landscape Regularities,R. Ozaki; Y. Kuroda
 10.1109/LRA.2021.3061397,RAL,2021,no_link,Adversarial Inverse Reinforcement Learning With Self-Attention Dynamics Model,J. Sun; L. Yu; P. Dong; B. Lu; B. Zhou
-10.1109/LRA.2021.3060672,RAL,2021,no_link,Online Range-Based SLAM Using B-Spline Surfaces,R. T. Rodrigues; N. Tsiogkas; A. Pascoal; A. P. Aguiar
 10.1109/LRA.2021.3059633,RAL,2021,no_link,Deep Compression for Dense Point Cloud Maps,L. Wiesmann; A. Milioto; X. Chen; C. Stachniss; J. Behley
 10.1109/LRA.2021.3060413,RAL,2021,no_link,R-LOAM: Improving LiDAR Odometry and Mapping With Point-to-Mesh Features of a Known 3D Reference Object,M. Oelsch; M. Karimi; E. Steinbach
 10.1109/LRA.2021.3060729,RAL,2021,no_link,Resolving Place Recognition Inconsistencies Using Intra-Set Similarities,P. Neubert; S. Schubert; P. Protzel
-10.1109/LRA.2021.3061304,RAL,2021,no_link,A Queue-Stabilizing Framework for Networked Multi-Robot Exploration,L. Clark; J. Galante; B. Krishnamachari; K. Psounis
 10.1109/LRA.2021.3060407,RAL,2021,no_link,Unsupervised Learning of Lidar Features for Use ina Probabilistic Trajectory Estimator,D. J. Yoon; H. Zhang; M. Gridseth; H. Thomas; T. D. Barfoot
-10.1109/LRA.2021.3061361,RAL,2021,no_link,Inverse Optimal Robust Adaptive Controller for Upper Limb Rehabilitation Exoskeletons With Inertia and Load Uncertainties,J. Wang; O. R. Barry
-10.1109/LRA.2021.3061380,RAL,2021,no_link,Vision-Based Self-Assembly for Modular Multirotor Structures,Y. Litman; N. Gandhi; L. T. X. Phan; D. Saldaña
-10.1109/LRA.2021.3058874,RAL,2021,no_link,Temporal Coupling of Dynamical Movement Primitives for Constrained Velocities and Accelerations,A. Dahlin; Y. Karayiannidis
-10.1109/LRA.2021.3061073,RAL,2021,no_link,Learning Interaction-Aware Trajectory Predictions for Decentralized Multi-Robot Motion Planning in Dynamic Environments,H. Zhu; F. M. Claramunt; B. Brito; J. Alonso-Mora
 10.1109/LRA.2021.3061375,RAL,2021,no_link,FusionVLAD: A Multi-View Deep Fusion Networks for Viewpoint-Free 3D Place Recognition,P. Yin; L. Xu; J. Zhang; H. Choset
-10.1109/LRA.2021.3061382,RAL,2021,no_link,Visualization of Stable Heteroclinic Channel-Based Movement Primitives,N. A. Rouse; K. A. Daltorio
-10.1109/LRA.2021.3061332,RAL,2021,no_link,Any Way You Look at It: Semantic Crossview Localization and Mapping With LiDAR,I. D. Miller; A. Cowley; R. Konkimalla; S. S. Shivakumar; T. Nguyen; T. Smith; C. J. Taylor; V. Kumar
-10.1109/LRA.2021.3058918,RAL,2021,no_link,Range-Visual-Inertial Odometry: Scale Observability Without Excitation,J. Delaune; D. S. Bayard; R. Brockers
 10.1109/LRA.2021.3061994,RAL,2021,no_link,PreSim: A 3D Photo-Realistic Environment Simulator for Visual AI,H. Yuan; R. C. Veltkamp
-10.1109/LRA.2021.3062319,RAL,2021,no_link,Edge Computing in 5G for Drone Navigation: What to Offload?,S. Hayat; R. Jung; H. Hellwagner; C. Bettstetter; D. Emini; D. Schnieders
-10.1109/LRA.2021.3061377,RAL,2021,no_link,"Mobile Manipulator for Autonomous Localization, Grasping and Precise Placement of Construction Material in a Semi-Structured Environment",P. Štibinger; G. Broughton; F. Majer; Z. Rozsypálek; A. Wang; K. Jindal; A. Zhou; D. Thakur; G. Loianno; T. Krajník; M. Saska
-10.1109/LRA.2021.3061996,RAL,2021,no_link,Conversation-Based Medication Management System for Older Adults Using a Companion Robot and Cloud,Z. Su; F. Liang; H. M. Do; A. Bishop; B. Carlson; W. Sheng
-10.1109/LRA.2021.3062607,RAL,2021,no_link,LRGNet: Learnable Region Growing for Class-Agnostic Point Cloud Segmentation,J. Chen; Z. Kira; Y. K. Cho
-10.1109/LRA.2021.3062586,RAL,2021,no_link,Deep Regression Versus Detection for Counting in Robotic Phenotyping,A. S. Gomez; E. Aptoula; S. Parsons; P. Bosilj
-10.1109/LRA.2021.3062315,RAL,2021,no_link,kPAM 2.0: Feedback Control for Category-Level Robotic Manipulation,W. Gao; R. Tedrake
-10.1109/LRA.2021.3062597,RAL,2021,no_link,A Minimally Supervised Approach Based on Variational Autoencoders for Anomaly Detection in Autonomous Robots,D. Azzalini; L. Bonali; F. Amigoni
-10.1109/LRA.2021.3063026,RAL,2021,no_link,A Weighted Method for Fast Resolution of Strictly Hierarchical Robot Task Specifications Using Exact Penalty Functions,A. S. Sathya; G. Pipeleers; W. Decré; J. Swevers
-10.1109/LRA.2021.3063695,RAL,2021,no_link,Depth Estimation Under Motion With Single Pair Rolling Shutter Stereo Images,K. Wang; C. Liu; K. Wang; S. Shen
-10.1109/LRA.2021.3062604,RAL,2021,no_link,A Framework for Customizable Multi-User Teleoperated Control,A. Munawar; J. Y. Wu; R. H. Taylor; P. Kazanzides; G. S. Fischer
-10.1109/LRA.2021.3062816,RAL,2021,no_link,"WhiskSight: A Reconfigurable, Vision-Based, Optical Whisker Sensing Array for Simultaneous Contact, Airflow, and Inertia Stimulus Detection",T. A. Kent; S. Kim; G. Kornilowicz; W. Yuan; M. J. Z. Hartmann; S. Bergbreiter
-10.1109/LRA.2021.3062332,RAL,2021,no_link,Computationally Efficient Trajectory Planning for High Speed Obstacle Avoidance of a Quadrotor With Active Sensing,G. Chen; D. Sun; W. Dong; X. Sheng; X. Zhu; H. Ding
-10.1109/LRA.2021.3062323,RAL,2021,no_link,Differentiable Simulation for Physical System Identification,Q. Le Lidec; I. Kalevatykh; I. Laptev; C. Schmid; J. Carpentier
-10.1109/LRA.2021.3060411,RAL,2021,no_link,General-Sum Multi-Agent Continuous Inverse Optimal Control,C. Neumeyer; F. A. Oliehoek; D. M. Gavrila
 10.1109/LRA.2021.3063961,RAL,2021,no_link,Reconfigurable Curved Beams for Selectable Swimming Gaits in an Underwater Robot,M. Sharifzadeh; Y. Jiang; D. M. Aukes
-10.1109/LRA.2021.3056355,RAL,2021,no_link,Synthetic Biological Signals Machine-Generated by GPT-2 Improve the Classification of EEG and EMG Through Data Augmentation,J. J. Bird; M. Pritchard; A. Fratini; A. Ekárt; D. R. Faria
 10.1109/LRA.2021.3064298,RAL,2021,no_link,A Probabilistic Next Best View Planner for Depth Cameras Based on Deep Learning,R. Monica; J. Aleotti
-10.1109/LRA.2021.3064255,RAL,2021,no_link,TIE: Time-Informed Exploration for Robot Motion Planning,S. S. Joshi; S. Hutchinson; P. Tsiotras
-10.1109/LRA.2021.3061307,RAL,2021,no_link,Data-Driven MPC for Quadrotors,G. Torrente; E. Kaufmann; P. Föhn; D. Scaramuzza
 10.1109/LRA.2021.3066956,RAL,2021,no_link,Lightweight Deep Neural Network for Real-Time Instrument Semantic Segmentation in Robot Assisted Minimally Invasive Surgery,Y. Sun; B. Pan; Y. Fu
-10.1109/LRA.2021.3067307,RAL,2021,no_link,Advancing Mixture Models for Least Squares Optimization,T. Pfeifer; S. Lange; P. Protzel
-10.1109/LRA.2021.3067229,RAL,2021,no_link,Optimal Tuning of the Lateral-Dynamics Parameters for Aerial Vehicles With Bounded Lateral Force,D. Horla; M. Hamandi; W. Giernacki; A. Franchi
-10.1109/LRA.2021.3067182,RAL,2021,no_link,A Novel Robust Hexarotor Capable of Static Hovering in Presence of Propeller Failure,E. Baskaya; M. Hamandi; M. Bronz; A. Franchi
-10.1109/LRA.2021.3066965,RAL,2021,no_link,Humanoid Control Under Interchangeable Fixed and Sliding Unilateral Contacts,S. Samadi; J. Roux; A. Tanguy; S. Caron; A. Kheddar
 10.1109/LRA.2021.3062300,RAL,2021,no_link,Learning Multi-Object Dense Descriptor for Autonomous Goal-Conditioned Grasping,S. Yang; W. Zhang; R. Song; J. Cheng; Y. Li
 10.1109/LRA.2021.3062295,RAL,2021,no_link,Total Singulation With Modular Reinforcement Learning,I. Sarantopoulos; M. Kiatos; Z. Doulgeri; S. Malassiotis
-10.1109/LRA.2021.3068679,RAL,2021,no_link,Multi-Goal Path Planning Using Multiple Random Trees,J. Janoš; V. Vonásek; R. Pěnička
 10.1109/LRA.2020.3028828,RAL,2021,no_link,Interactive 3D Graph SLAM for Map Correction,K. Koide; J. Miura; M. Yokozuka; S. Oishi; A. Banno
-10.1109/LRA.2020.3033258,RAL,2021,no_link,Dynamic Inchworm Crawling: Performance Analysis and Optimization of a Three-Link Robot,B. Gamus; A. D. Gat; Y. Or
-10.1109/LRA.2020.3036597,RAL,2021,no_link,Towards Target-Driven Visual Navigation in Indoor Scenes via Generative Imitation Learning,Q. Wu; X. Gong; K. Xu; D. Manocha; J. Dong; J. Wang

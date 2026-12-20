@@ -103,3 +103,4 @@ doi,arnumber,title,status,arxiv_id,links,urls,pdf
 10.1109/ICRA.2017.7989170,7989170,Accurate stereo visual odometry with gamma distributions,not_found,,,,
 10.1109/ICRA.2017.7989456,7989456,Joint pose and principal curvature refinement using quadrics,found,1707.00381v2,,,
 10.1109/ICRA.2017.7988682,7988682,Special sessions on emerging robotics technology,not_found,,,,
+10.1109/ICRA.2017.7989618,7989618,SegMatch: Segment based place recognition in 3D point clouds,found,1609.07720v2,,,

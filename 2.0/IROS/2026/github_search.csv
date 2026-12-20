@@ -129,3 +129,4 @@ doi,venue,year,code_status,title,result,repo,similarity,author_match,stars,pushe
 10.1109/IROS61738.2026.11776914,IROS,2026,no_link,IndoorR2X: Indoor Robot-to-Everything Coordination with LLM-Driven Planning,title_only,https://github.com/fandulu/IndoorR2X_project_page,1.00,False,0,2026-09-01,fandulu/IndoorR2X_project_page(1.00)
 10.1109/IROS61738.2026.11776369,IROS,2026,no_link,LLaDA-VLA: Vision Language Diffusion Action Models,match,https://github.com/wenyuqing/llada-vla,0.90,True,2,2026-08-07,wenyuqing/llada-vla(0.90+a) NVlabs/Fast-dLLM(0.46+a)
 10.1109/IROS61738.2026.11776744,IROS,2026,no_link,ReMAP-DP: Reprojected Multi-view Aligned PointMaps for Diffusion Policy,title_only,https://github.com/ICR-Lab/ReMAP-DP,0.90,False,5,2026-07-09,ICR-Lab/ReMAP-DP(0.90)
+10.1109/IROS61738.2026.11776847,IROS,2026,no_link,Online Class-Aware Bayesian Terrain Parameter Estimation for Off-Road Vehicles,none,,,,,,

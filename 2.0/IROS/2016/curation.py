@@ -49,3 +49,19 @@ URL_REVIEW.update({
     'https://github.com/chiliepfl/attention-tracker': '',  # CHILI lab's attention tracker the paper uses (other authors)
     'https://github.com/dartsim/dart': '',  # DART library the paper uses
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/PRBonn/depth_clustering': 'https://github.com/PRBonn/depth_clustering',   # README cites this IROS 2016 paper; PRBonn, authors' lab
+    'https://github.com/LiHeUA/M2DP': 'https://github.com/LiHeUA/M2DP',   # README: algorithm published in this IROS 2016 paper; owner is author Li He
+    'https://github.com/kylewray/epic': 'https://github.com/kylewray/epic',   # README: cite our IROS 2016 paper; owner is author Wray
+    'https://github.com/robotology/event-driven': '',   # doubtful, see review_doubtful.md: Authors' event-driven library lists this paper among many references; main citation is the Frontiers 2018 library paper
+    'https://github.com/darwinlau/CASPR': 'https://github.com/darwinlau/CASPR',   # README: cite the 2016 IROS paper (this one); owner is author Lau
+    'https://github.com/MarkusEich/cpf_segmentation': 'https://github.com/MarkusEich/cpf_segmentation',   # README cites this IROS 2016 paper; owner is author Eich
+    'https://github.com/taketwo/radical': 'https://github.com/taketwo/radical',   # README: cite this IROS'16 paper; owner taketwo is author Alexandrov
+    'https://github.com/alberto-rota/Active-Constraints-in-robot-assisted-minimally-invasive-surgery': '',   # Student reimplementation by non-authors (Rota et al.)
+    'https://github.com/OpenSwarm/OpenSwarm': 'https://github.com/OpenSwarm/OpenSwarm',   # OpenSwarm OS repo; owner is author Trenkwalder (Sheffield PhD); README does not cite the paper explicitly
+    'https://github.com/zdzhaoyong/Map2DFusion': 'https://github.com/zdzhaoyong/Map2DFusion',   # README: implementation of this IROS 2016 paper; owner is author Yong Zhao
+})

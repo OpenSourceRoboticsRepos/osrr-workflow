@@ -151,3 +151,6 @@ doi,arnumber,title,status,arxiv_id,links,urls,pdf
 10.1109/ICRA46639.2022.9812340,9812340,Single User WiFi Structure from Motion in the Wild,not_found,,,,
 10.1109/ICRA46639.2022.9812353,9812353,HoloOcean: An Underwater Robotics Simulator,not_found,,,,
 10.1109/ICRA46639.2022.9811794,9811794,ComOpT: Combination and Optimization for Testing Autonomous Driving Systems,found,2110.00761v1,,,
+10.1109/ICRA46639.2022.9811973,9811973,Learning Insertion Primitives with Discrete-Continuous Hybrid Action Space for Robotic Assembly Tasks,found,2110.12618v1,,https://msc.berkeley.edu/research/insertion-primitives.html,
+10.1109/ICRA46639.2022.9811724,9811724,Traffic Context Aware Data Augmentation for Rare Object Detection in Autonomous Driving,found,2205.00376v2,,https://nullmax-vision.github.io,
+10.1109/ICRA46639.2022.9812349,9812349,Understanding Xacro Misunderstandings,found,2109.09694v2,,http://answers.ros.org,

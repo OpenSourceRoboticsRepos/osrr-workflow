@@ -1,50 +1,29 @@
 doi,venue,year,code_status,title,authors
-10.1109/IROS.2016.7758087,IROS,2016,no_link,Probabilistic multi-class segmentation for the Amazon Picking Challenge,R. Jonschkowski; C. Eppner; S. Höfer; R. Martín-Martín; O. Brock
-10.1109/IROS.2016.7759042,IROS,2016,no_link,Development of a low-cost ultra-tiny line laser range sensor,X. Chen; M. Zhao; L. Xiang; F. Sugai; H. Yaguchi; K. Okada; M. Inaba
 10.1109/IROS.2016.7759043,IROS,2016,no_link,Precise and efficient model-based vehicle tracking method using Rao-Blackwellized and scaling series particle filters,M. He; E. Takeuchi; Y. Ninomiya; S. Kato
 10.1109/IROS.2016.7759050,IROS,2016,no_link,Fast range image-based segmentation of sparse 3D laser scans for online operation,I. Bogoslavskyi; C. Stachniss
-10.1109/IROS.2016.7759054,IROS,2016,no_link,Omni-directional person tracking on a flying robot using occlusion-robust ultra-wideband signals,B. Hepp; T. Nägeli; O. Hilliges
 10.1109/IROS.2016.7759060,IROS,2016,no_link,M2DP: A novel 3D point cloud descriptor and its application in loop closure detection,L. He; X. Wang; H. Zhang
-10.1109/IROS.2016.7759083,IROS,2016,no_link,HPP: A new software for constrained motion planning,J. Mirabel; S. Tonneau; P. Fernbach; A. -K. Seppälä; M. Campana; N. Mansard; F. Lamiraux
 10.1109/IROS.2016.7759101,IROS,2016,no_link,Automatic force-compliant robotic ultrasound screening of abdominal aortic aneurysms,S. Virga; O. Zettinig; M. Esposito; K. Pfister; B. Frisch; T. Neff; N. Navab; C. Hennersperger
 10.1109/IROS.2016.7759116,IROS,2016,no_link,A reservoir computing approach for learning forward dynamics of industrial manipulators,A. S. Polydoros; L. Nalpantidis
 10.1109/IROS.2016.7759230,IROS,2016,no_link,Ballistic motion planning,M. Campana; J. -P. Laumond
 10.1109/IROS.2016.7759235,IROS,2016,no_link,Trust-based human-robot interaction for multi-robot symbolic motion planning,D. A. Spencer; Y. Wang; L. R. Humphrey
 10.1109/IROS.2016.7759245,IROS,2016,no_link,Log-space harmonic function path planning,K. H. Wray; D. Ruiken; R. A. Grupen; S. Zilberstein
-10.1109/IROS.2016.7759280,IROS,2016,no_link,Performance level profiles: A formal language for describing the expected performance of functional modules,R. I. Brafman; M. Bar-Sinai; M. Ashkenazi
-10.1109/IROS.2016.7759297,IROS,2016,no_link,Dynamic multi-target coverage with robotic cameras,W. Hönig; N. Ayanian
-10.1109/IROS.2016.7759298,IROS,2016,no_link,"Multi-robot search for a moving target: Integrating world modeling, task assignment and context",F. Riccio; E. Borzi; G. Gemignani; D. Nardi
 10.1109/IROS.2016.7759331,IROS,2016,no_link,mROBerTO: A modular millirobot for swarm-behavior studies,J. Y. Kim; T. Colaco; Z. Kashino; G. Nejat; B. Benhabib
 10.1109/IROS.2016.7759345,IROS,2016,no_link,Event-driven ball detection and gaze fixation in clutter,A. Glover; C. Bartolozzi
-10.1109/IROS.2016.7759347,IROS,2016,no_link,Automatic configuration of ROS applications for near-optimal performance,J. Cano; A. Bordallo; V. Nagarajan; S. Ramamoorthy; S. Vijayakumar
 10.1109/IROS.2016.7759388,IROS,2016,no_link,Stereo vision-based localization for hexapod walking robots operating in rough terrains,T. Fischer; T. Pire; P. Čížek; P. De Cristóforis; J. Faigl
 10.1109/IROS.2016.7759423,IROS,2016,no_link,Integrating realistic simulation engines within the MORSE framework,A. Degroote; P. Koch; S. Lacroix
 10.1109/IROS.2016.7759428,IROS,2016,no_link,A deep-network solution towards model-less obstacle avoidance,L. Tai; S. Li; M. Liu
-10.1109/IROS.2016.7759454,IROS,2016,no_link,Co-diagnosing configuration failures in co-robotic systems,A. Taylor; S. Elbaum; C. Detweiler
 10.1109/IROS.2016.7759465,IROS,2016,no_link,CASPR: A comprehensive cable-robot analysis and simulation platform for the research of cable-driven parallel robots,D. Lau; J. Eden; Y. Tan; D. Oetomo
-10.1109/IROS.2016.7759501,IROS,2016,no_link,Large-scale 3D scene reconstruction with Hilbert Maps,V. Guizilini; F. Ramos
 10.1109/IROS.2016.7759535,IROS,2016,no_link,Robust constraint-based control of robot manipulators: An application to a visual aided grasping task,A. M. Zanchettin; P. Rocco
-10.1109/IROS.2016.7759547,IROS,2016,no_link,BI2RRT*: An efficient sampling-based path planning framework for task-constrained mobile manipulation,F. Burget; M. Bennewitz; W. Burgard
-10.1109/IROS.2016.7759549,IROS,2016,no_link,Particle filter framework for 6D seam tracking under large external forces using 2D laser sensors,F. B. Carlson; M. Karlsson; A. Robertsson; R. Johansson
-10.1109/IROS.2016.7759552,IROS,2016,no_link,A new trajectory generation framework in robotic table tennis,O. Koç; G. Maeda; J. Peters
 10.1109/IROS.2016.7759560,IROS,2016,no_link,Kilogrid: A modular virtualization environment for the Kilobot robot,A. Antoun; G. Valentini; E. Hocquard; B. Wiandt; V. Trianni; M. Dorigo
-10.1109/IROS.2016.7759561,IROS,2016,no_link,The MPFA: A multiple-place foraging algorithm for biologically-inspired robot swarms,Q. Lu; J. P. Hecker; M. E. Moses
 10.1109/IROS.2016.7759584,IROS,2016,no_link,Modular active curiosity-driven discovery of tool use,S. Forestier; P. -Y. Oudeyer
-10.1109/IROS.2016.7759601,IROS,2016,no_link,Recoverable recommended keypoint-aware visual tracking using coupled-layer appearance modelling,R. Duan; C. Fu; E. Kayacan
 10.1109/IROS.2016.7759618,IROS,2016,no_link,Geometrically consistent plane extraction for dense indoor 3D maps segmentation,T. T. Pham; M. Eich; I. Reid; G. Wyeth
 10.1109/IROS.2016.7759621,IROS,2016,no_link,Calibration and correction of vignetting effects with an application to 3D mapping,S. V. Alexandrov; J. Prankl; M. Zillich; M. Vincze
 10.1109/IROS.2016.7759634,IROS,2016,no_link,A dynamic non-energy-storing guidance constraint with motion redirection for robot-assisted surgery,N. Enayati; E. C. Alves Costa; G. Ferrigno; E. De Momi
 10.1109/IROS.2016.7759646,IROS,2016,no_link,Considering human's non-deterministic behavior and his availability state when designing a collaborative human-robots system,T. Gateau; C. P. C. Chanel; M. -H. Le; F. Dehais
-10.1109/IROS.2016.7759652,IROS,2016,no_link,A distributed deterministic spiral search algorithm for swarms,G. M. Fricke; J. P. Hecker; A. D. Griego; L. T. Tran; M. E. Moses
 10.1109/IROS.2016.7759660,IROS,2016,no_link,OpenSwarm: An event-driven embedded operating system for miniature robots,S. M. Trenkwalder; Y. Kaszubowski Lopes; A. Kolling; A. L. Christensen; R. Prodan; R. Groß
-10.1109/IROS.2016.7759661,IROS,2016,no_link,A framework for quality assessment of ROS repositories,A. Santos; A. Cunha; N. Macedo; C. Lourenço
 10.1109/IROS.2016.7759672,IROS,2016,no_link,Map2DFusion: Real-time incremental UAV image mosaicing based on monocular SLAM,S. Bu; Y. Zhao; G. Wan; Z. Liu
-10.1109/IROS.2016.7759679,IROS,2016,no_link,Visual localization and loop closing using decision trees and binary features,D. Schlegel; G. Grisetti
 10.1109/IROS.2016.7759682,IROS,2016,no_link,Calibration of a dynamic camera cluster for multi-camera visual SLAM,A. Das; S. L. Waslander
 10.1109/IROS.2016.7759694,IROS,2016,no_link,Whole-body motion planning for humanoid robots with heuristic search,A. Athar; A. M. Zafar; R. Asif; A. A. Khan; F. Islam; Yasar; O. Hasan
 10.1109/IROS.2016.7759720,IROS,2016,no_link,Object identification from few examples by improving the invariance of a Deep Convolutional Neural Network,G. Pasquale; C. Ciliberto; L. Rosasco; L. Natale
 10.1109/IROS.2016.7759745,IROS,2016,no_link,Optimal robot selection by gaze direction in multi-human multi-robot interaction,L. Zhang; R. Vaughan
-10.1109/IROS.2016.7759783,IROS,2016,no_link,A reactive stepping algorithm based on preview controller with observer for biped robots,O. Urbann; M. Hofmann
 10.1109/IROS.2016.7759804,IROS,2016,no_link,Humanoid manipulation planning using backward-forward search,M. X. Grey; C. R. Garrett; C. K. Liu; A. D. Ames; A. L. Thomaz
-10.1109/IROS.2016.7759827,IROS,2016,no_link,Gust disturbance alleviation with Incremental Nonlinear Dynamic Inversion,E. J. J. Smeur; G. C. H. E. de Croon; Q. Chu
-10.1109/IROS.2016.7759842,IROS,2016,no_link,Managing environment models in multi-robot teams,P. Koch; S. Lacroix

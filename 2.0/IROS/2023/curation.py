@@ -105,3 +105,19 @@ URL_REVIEW.update({
 PICK.update({
     '10.1109/IROS55552.2023.10341885': 'https://bitbucket.org/frostlab/actag',  # "an open-source library ... tag generation and tag detection, found at" (IEEE PDF p. 1)
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/ShuoYangRobotics/Multi-IMU-Proprioceptive-Odometry': 'https://github.com/ShuoYangRobotics/Multi-IMU-Proprioceptive-Odometry',   # README says example code of this IROS 2023 paper; first author's repo.
+    'https://github.com/daniel-perezb/Sparse-to-Dense': 'https://github.com/daniel-perezb/Sparse-to-Dense',   # README says opensource code for this IROS 2023 paper; first author.
+    'https://github.com/HIRO-group/cat-rrt': 'https://github.com/HIRO-group/cat-rrt',   # README bibtex cites CAT-RRT IROS 2023; HIRO group (authors' lab) code.
+    'https://github.com/LanrenzzzZ/DMCL': 'https://github.com/LanrenzzzZ/DMCL',   # README has the paper abstract and bibtex; code.
+    'https://github.com/secorolab/FloorPlan-DSL': 'https://github.com/secorolab/FloorPlan-DSL',   # README asks to cite this IROS 2023 paper; SECORO lab (authors) code.
+    'https://github.com/SIRGLab/bronchoscopy-dataset-and-benchmark': 'https://github.com/SIRGLab/bronchoscopy-dataset-and-benchmark',   # README says code of this IROS 2023 paper (plus a later JMRR paper); SIRG lab code.
+    'https://github.com/shatsss/Competitive-Ants': 'https://github.com/shatsss/Competitive-Ants',   # README is this paper's title; first author's (Shats) code.
+    'https://github.com/v4rl-ucy/dmce': 'https://github.com/v4rl-ucy/dmce',   # README says implementation of this IROS 2023 paper; code.
+    'https://github.com/introlab/t-top': 'https://github.com/introlab/t-top',   # README lists this IROS 2023 paper; IntRoLab (authors) code, CAD and PCB.
+    'https://github.com/thibaultbarbie/itirrt': 'https://github.com/thibaultbarbie/itirrt',   # First author's (Barbie, OMRON) repo with the ITIRRT planner code; README does not cite the paper.
+})

@@ -1,25 +1,12 @@
 doi,venue,year,code_status,title,authors
-10.1109/LRA.2017.2708134,RAL,2017,no_link,Closed-Chain Manipulation of Large Objects by Multi-Arm Robotic Systems,Z. Xian; P. Lertkultanon; Q. -C. Pham
-10.1109/LRA.2017.2714142,RAL,2017,no_link,Design and Adaptive Depth Control of a Micro Diving Agent,W. M. Bessa; E. Kreuzer; J. Lange; M. -A. Pick; E. Solowjow
-10.1109/LRA.2017.2719762,RAL,2017,no_link,Real-Time Certified Probabilistic Pedestrian Forecasting,H. O. Jacobs; O. K. Hughes; M. Johnson-Roberson; R. Vasudevan
 10.1109/LRA.2017.2714150,RAL,2017,no_link,Evaluation of Keypoint Detectors and Descriptors in Arthroscopic Images for Feature-Based Matching Applications,A. Marmol; T. Peynot; A. Eriksson; A. Jaiprakash; J. Roberts; R. Crawford
 10.1109/LRA.2017.2723470,RAL,2017,no_link,An Analytic Approach to Converting POE Parameters Into D–H Parameters for Serial-Link Robots,L. Wu; R. Crawford; J. Roberts
 10.1109/LRA.2017.2667721,RAL,2017,no_link,3DHoPD: A Fast Low-Dimensional 3-D Descriptor,S. M. Prakhya; J. Lin; V. Chandrasekhar; W. Lin; B. Liu
-10.1109/LRA.2017.2665685,RAL,2017,no_link,Trajectory Optimization Through Contacts and Automatic Gait Discovery for Quadrupeds,M. Neunert; F. Farshidian; A. W. Winkler; J. Buchli
-10.1109/LRA.2017.2676355,RAL,2017,no_link,Motion Optimization and Parameter Identification for a Human and Lower Back Exoskeleton Model,P. Manns; M. Sreenivasa; M. Millard; K. Mombaur
 10.1109/LRA.2017.2663526,RAL,2017,no_link,Planning Dynamically Feasible Trajectories for Quadrotors Using Safe Flight Corridors in 3-D Complex Environments,S. Liu; M. Watterson; K. Mohta; K. Sun; S. Bhattacharya; C. J. Taylor; V. Kumar
 10.1109/LRA.2017.2700059,RAL,2017,no_link,ARK: Augmented Reality for Kilobots,A. Reina; A. J. Cope; E. Nikolaidis; J. A. R. Marshall; C. Sabo
-10.1109/LRA.2016.2635686,RAL,2017,no_link,Direct Visual Odometry in Low Light Using Binary Descriptors,H. Alismail; M. Kaess; B. Browning; S. Lucey
 10.1109/LRA.2016.2637444,RAL,2017,no_link,Learning Depth-Aware Deep Representations for Robotic Perception,L. Porzi; S. R. Buló; A. Penate-Sanchez; E. Ricci; F. Moreno-Noguer
 10.1109/LRA.2016.2645119,RAL,2017,no_link,Spherepix: A Data Structure for Spherical Image Processing,J. D. Adarve; R. Mahony
-10.1109/LRA.2016.2645131,RAL,2017,no_link,DROW: Real-Time Deep Learning-Based Wheelchair Detection in 2-D Range Data,L. Beyer; A. Hermans; B. Leibe
 10.1109/LRA.2017.2652491,RAL,2017,no_link,Probabilistic Contact Estimation and Impact Detection for State Estimation of Quadruped Robots,M. Camurri; M. Fallon; S. Bazeille; A. Radulescu; V. Barasuol; D. G. Caldwell; C. Semini
-10.1109/LRA.2017.2657004,RAL,2017,no_link,VAM: Hypocycloid Mechanism for Efficient Bioinspired Robotic Gaits,E. Knoop; A. Conn; J. Rossiter
-10.1109/LRA.2017.2658940,RAL,2017,no_link,Efficient Optical Flow and Stereo Vision for Velocity Estimation and Obstacle Avoidance on an Autonomous Pocket Drone,K. McGuire; G. de Croon; C. De Wagter; K. Tuyls; H. Kappen
 10.1109/LRA.2017.2661803,RAL,2017,no_link,Probabilistic Air Flow Modelling Using Turbulent and Laminar Characteristics for Ground and Aerial Robots,V. H. Bennetts; T. P. Kucner; E. Schaffernicht; P. P. Neumann; H. Fan; A. J. Lilienthal
-10.1109/LRA.2017.2661801,RAL,2017,no_link,The Energetic Benefit of Robotic Gait Selection—A Case Study on the Robot RAMone,N. Smit-Anseeuw; R. Gleason; R. Vasudevan; C. D. Remy
-10.1109/LRA.2017.2665694,RAL,2017,no_link,Shakey 2016—How Much Does it Take to Redo Shakey the Robot?,D. Speck; C. Dornhege; W. Burgard
 10.1109/LRA.2016.2522086,RAL,2017,no_link,Autonomous Learning of Object Models on a Mobile Robot,T. Fäulhammer; R. Ambruş; C. Burbridge; M. Zillich; J. Folkesson; N. Hawes; P. Jensfelt; M. Vincze
-10.1109/LRA.2016.2602240,RAL,2017,no_link,A Fast Random Walk Approach to Find Diverse Paths for Robot Navigation,L. Palmieri; A. Rudenko; K. O. Arras
 10.1109/LRA.2016.2617206,RAL,2017,no_link,Highly Maneuverable Low-Cost Underwater Glider: Design and Development,B. R. Page; S. Ziaeefard; A. J. Pinar; N. Mahmoudian
-10.1109/LRA.2016.2626520,RAL,2017,no_link,Human-Comfortable Collision-Free Navigation for Personal Aerial Vehicles,N. Dousse; G. Heitz; F. Schill; D. Floreano

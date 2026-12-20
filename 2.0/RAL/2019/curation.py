@@ -55,3 +55,18 @@ _N = _jm.load(open(_om.path.join(_om.path.dirname(_om.path.abspath(__file__)), '
 DOCKER_MANUAL = {**_N['DOCKER_MANUAL'], **DOCKER_MANUAL}
 ROS_MANUAL = {**_N['ROS_MANUAL'], **ROS_MANUAL}
 ROS_VERSION = {**_N['ROS_VERSION'], **ROS_VERSION}
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/HamlynRobotics/WSRender_V0.0': 'https://github.com/HamlynRobotics/WSRender_V0.0',   # README gives this paper's exact title and abstract; authors' MATLAB toolbox.
+    'https://github.com/NaokiAkai/als_ros': 'https://github.com/NaokiAkai/als_ros',   # Author's als_ros implements the misalignment recognition method and cites this paper as ref [4] (main citation is a later JFR paper).
+    'https://github.com/marcocognetti/FrankaEmikaPandaDynModel': 'https://github.com/marcocognetti/FrankaEmikaPandaDynModel',   # README says it holds the code of this paper; authors' code.
+    'https://github.com/uzh-rpg/vimo': 'https://github.com/uzh-rpg/vimo',   # README cites this VIMO paper; authors' lab (uzh-rpg) code.
+    'https://github.com/JS-RML/dexterous_ungrasping': 'https://github.com/JS-RML/dexterous_ungrasping',   # README says the package also implements Shallow-Depth Insertion; authors' lab (JS-RML).
+    'https://github.com/yang3kui/triangulation_IRMP': 'https://github.com/yang3kui/triangulation_IRMP',   # README cites this paper with DOI; first author's C++ code.
+    'https://github.com/jsvacha/observability_analysis': 'https://github.com/jsvacha/observability_analysis',   # Description names this paper; author's Mathematica observability notebooks (ObsAnalysis1).
+    'https://github.com/HKUST-Aerial-Robotics/Teach-Repeat-Replan': 'https://github.com/HKUST-Aerial-Robotics/Teach-Repeat-Replan',   # README lists this RA-L paper; authors' lab system containing its global spatial-temporal planner.
+    'https://github.com/d-vo/collab_orb_slam2': 'https://github.com/d-vo/collab_orb_slam2',   # Description and README cite this paper; first author's code.
+})

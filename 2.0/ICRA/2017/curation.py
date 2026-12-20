@@ -55,3 +55,18 @@ _N = _jm.load(open(_om.path.join(_om.path.dirname(_om.path.abspath(__file__)), '
 DOCKER_MANUAL = {**_N['DOCKER_MANUAL'], **DOCKER_MANUAL}
 ROS_MANUAL = {**_N['ROS_MANUAL'], **ROS_MANUAL}
 ROS_VERSION = {**_N['ROS_VERSION'], **ROS_VERSION}
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/jaehak/rrd_slam': 'https://github.com/jaehak/rrd_slam',   # README: RRD-SLAM program (this paper's method, extension of RSD-SLAM); owner is author Jae-Hak Kim
+    'https://github.com/MarianoJT88/Joint-VO-SF': 'https://github.com/MarianoJT88/Joint-VO-SF',   # README: cite this ICRA 2017 paper; owner is author Jaimez; full code
+    'https://github.com/ethz-asl/segmap': 'https://github.com/ethz-asl/segmap',   # SegMap repo lists this SegMatch ICRA 2017 paper and contains segmatch module; ethz-asl, authors' lab
+    'https://github.com/daniilidis-group/penncosyvio': 'https://github.com/daniilidis-group/penncosyvio',   # PennCOSYVIO benchmark repo with data tools (cpp, matlab, calibration); daniilidis-group, authors' lab; benchmark paper
+    'https://github.com/ntnu-arl/rhem_planner': 'https://github.com/ntnu-arl/rhem_planner',   # README: cite this ICRA 2017 paper; ntnu-arl, author Alexis' lab
+    'https://github.com/v4rl-ucy/ccm_slam': 'https://github.com/v4rl-ucy/ccm_slam',   # README cites this ICRA 2017 paper as [1]; Chli's lab (v4rl-ucy, ex VIS4ROB-lab)
+    'https://github.com/MARSLab-UMN/MARS-VINS': '',   # doubtful, see review_doubtful.md: README cites this paper, authors' lab MARSLab, but it is a binary release (prebuilt libs + example), no estimator source
+    'https://github.com/warehouse-picking-automation-challenges/nimbro_picking': 'https://github.com/warehouse-picking-automation-challenges/nimbro_picking',   # README: NimbRo APC 2016 code, cites this ICRA 2017 paper; code by the authors (archived org)
+    'https://github.com/robotology/superquadric-model': 'https://github.com/robotology/superquadric-model',   # README: 'our ICRA paper [1]' = this paper; robotology, authors' (IIT) org
+})

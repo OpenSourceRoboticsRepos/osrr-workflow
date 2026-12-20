@@ -159,3 +159,6 @@ doi,arnumber,title,status,arxiv_id,links,urls,pdf
 10.1109/IROS58592.2024.10802683,10802683,Continual Learning for Autonomous Robots: A Prototype-based Approach,found,2404.00418v1,,,
 10.1109/IROS58592.2024.10801927,10801927,DRIFT: Deep Reinforcement Learning for Intelligent Floating Platforms Trajectories,found,2310.04266v2,,,
 10.1109/IROS58592.2024.10801613,10801613,Fast and Communication-Efficient Multi-UAV Exploration Via Voronoi Partition on Dynamic Topological Graph,found,2408.05808v1,https://github.com/NKU-MobFly-Robotics/GVP-MREP,https://github.com/NKU-MobFly-Robotics/GVP-MREP,
+10.1109/IROS58592.2024.10802420,10802420,Learning Concept-Based Causal Transition and Symbolic Reasoning for Visual Planning,found,2310.03325v2,,https://fqyqc.github.io/ConTranPlan/,
+10.1109/IROS58592.2024.10802421,10802421,Sim-to-Real Domain Shift in Online Action Detection,not_found,,,,
+10.1109/IROS58592.2024.10801467,10801467,Nerve Block Target Localization and Needle Guidance for Autonomous Robotic Ultrasound Guided Regional Anesthesia,found,2308.03717v2,,https://github.com/Regional-US/,

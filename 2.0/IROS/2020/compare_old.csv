@@ -63,12 +63,14 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/IROS45743.2020.9341421,new only,TactileSGNet: A Spiking Graph Neural Network for Event-based Tactile Object Recognition,,,,arxiv_pdf,https://github.com/clear-nus/TactileSGNet,exists
 10.1109/IROS45743.2020.9341440,new only,Intent-driven Strategic Tactical Planning for Autonomous Site Inspection using Cooperative Drones,,,,ieee_pdf,https://github.com/EricssonResearch/scott-eu,exists
 10.1109/IROS45743.2020.9341448,new only,Deep Depth Estimation from Visual-Inertial SLAM,,,,arxiv_pdf,https://github.com/MARSLab-UMN/vi_depth_completion,exists
+10.1109/IROS45743.2020.9341452,new only,QSRNet: Estimating Qualitative Spatial Representations from RGB-D Images,,,,github_search,https://github.com/sangukbo/qsrnet,exists
 10.1109/IROS45743.2020.9341479,"both, same repository",Reconstruction of 3D flight trajectories from ad-hoc camera networks,available,pdf,https://github.com/CenekAlbl/mvus,pdf,https://github.com/CenekAlbl/mvus,exists
 10.1109/IROS45743.2020.9341491,"both, same repository",Hindsight for Foresight: Unsupervised Structured Dynamics Models from Physical Interaction,available,website,https://github.com/nematoli/hind4sight,website,https://github.com/nematoli/hind4sight,exists
 10.1109/IROS45743.2020.9341552,"both, same repository",Robust Ego and Object 6-DoF Motion Estimation and Tracking,available,pdf,https://github.com/halajun/multimot_track,pdf,https://github.com/halajun/multimot_track,exists
 10.1109/IROS45743.2020.9341574,"both, same repository",Tidying Deep Saliency Prediction Architectures,available,abstract,https://github.com/samyak0210/saliency,abstract,https://github.com/samyak0210/saliency,exists
 10.1109/IROS45743.2020.9341579,"both, same repository",Multimodal Sensor Fusion with Differentiable Filters,available,website,https://github.com/brentyi/multimodalfilter,website,https://github.com/brentyi/multimodalfilter,exists
 10.1109/IROS45743.2020.9341585,"both, same repository","SynChrono: A Scalable, Physics-Based Simulation Platform For Testing Groups of Autonomous Vehicles and/or Robots",available,abstract,https://github.com/uwsbel/publications-data,abstract,https://github.com/uwsbel/publications-data,exists
+10.1109/IROS45743.2020.9341586,new only,Rapid Bipedal Gait Optimization in CasADi,,,,github_search,https://github.com/fevrem/TROPIC,exists
 10.1109/IROS45743.2020.9341590,"both, same repository",Anatomical Mesh-Based Virtual Fixtures for Surgical Robots,available,abstract,https://github.com/mli0603/PolygonMeshVirtualFixture,abstract,https://github.com/mli0603/PolygonMeshVirtualFixture,exists
 10.1109/IROS45743.2020.9341595,new only,Augmented Memory for Correlation Filters in Real-Time UAV Tracking,,,,pdf,https://github.com/vision4robotics/AMCF-tracker,exists
 10.1109/IROS45743.2020.9341608,"both, same repository",Deep Imitation Learning of Sequential Fabric Smoothing From an Algorithmic Supervisor,page_code,project_page,https://github.com/DanielTakeshi/gym-cloth,website,https://github.com/DanielTakeshi/gym-cloth,exists
@@ -87,6 +89,7 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/IROS45743.2020.9341757,"both, same repository",EAO-SLAM: Monocular Semi-Dense Object SLAM Based on Ensemble Data Association,available,abstract,https://github.com/yanmin-wu/EAO-SLAM,abstract,https://github.com/yanmin-wu/EAO-SLAM,exists
 10.1109/IROS45743.2020.9341761,new only,DR2Track: Towards Real-Time Visual Tracking for UAV via Distractor Repressed Dynamic Regression,,,,ieee_pdf,https://github.com/vision4robotics/DR2Track,exists
 10.1109/IROS45743.2020.9341767,new only,Monocular Depth Prediction through Continuous 3D Loss,,,,arxiv_pdf,https://github.com/minghanz/c3d,exists
+10.1109/IROS45743.2020.9341782,new only,DGAZE: Driver Gaze Mapping on Road,,,,github_search,https://github.com/duaisha/DGAZE,exists
 10.1109/IROS45743.2020.9341783,new only,Learning Local Planners for Human-aware Navigation in Indoor Environments,,,,pdf,https://github.com/RGring/drl_local_planner_ros_stable_baselines,exists
 10.1109/IROS45743.2020.9341784,new only,Towards Robust Visual Tracking for Unmanned Aerial Vehicle with Tri-Attentional Correlation Filters,,,,pdf,https://github.com/vision4robotics/TACF-Tracker,exists
 10.1109/IROS45743.2020.9341790,"old only: hit, no link found",UAV-AdNet: Unsupervised Anomaly Detection using Deep Neural Networks for Aerial Surveillance,promised,github_search,https://github.com/bozcani/UAV-AdNet,,,

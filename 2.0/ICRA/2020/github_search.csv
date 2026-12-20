@@ -1,0 +1,19 @@
+doi,venue,year,code_status,title,result,repo,similarity,author_match,stars,pushed,candidates
+10.1109/ICRA40945.2020.9196576,ICRA,2020,no_link,Aerial Regrasping: Pivoting with Transformable Multilink Aerial Robot,none,,,,,,
+10.1109/ICRA40945.2020.9197564,ICRA,2020,no_link,Privacy-Aware UAV Flights through Self-Configuring Motion Planning,weak,https://github.com/mikeroyal/Neuromorphic-Computing-Guide,0.43,True,610,2024-01-04,mikeroyal/Neuromorphic-Computing-Guide(0.43+a)
+10.1109/ICRA40945.2020.9197144,ICRA,2020,no_link,The OmniScape Dataset,match,https://github.com/ARSekkat/OmniScape,1.00,True,52,2020-10-23,ARSekkat/OmniScape(1.00+a) emilio-berti/enerscape(0.67)
+10.1109/ICRA40945.2020.9197508,ICRA,2020,no_link,Grasp for Stacking via Deep Reinforcement Learning,weak,https://github.com/GeorgeDu/vision-based-robotic-grasping,0.61,True,1478,2023-06-22,GeorgeDu/vision-based-robotic-grasping(0.61+a)
+10.1109/ICRA40945.2020.9197292,ICRA,2020,no_link,Line Coverage with Multiple Robots,weak,https://github.com/sudrag/line_follower_turtlebot,0.60,False,79,2021-04-16,sudrag/line_follower_turtlebot(0.60) halfrost/LeetCode-Go(0.56) D4Vinci/Scrapling(0.53) NVIDIA-ISAAC-ROS/isaac_ros_visual_slam(0.40) gazebosim/gz-sim(0.39)
+10.1109/ICRA40945.2020.9196967,ICRA,2020,no_link,Highly Robust Visual Place Recognition Through Spatial Matching of CNN Features,weak,https://github.com/zhulf0804/3D-PointCloud,0.47,False,2952,2024-08-30,zhulf0804/3D-PointCloud(0.47) GeorgeDu/vision-based-robotic-grasping(0.44)
+10.1109/ICRA40945.2020.9196942,ICRA,2020,no_link,Preliminary Study of an Aerial Manipulator with Elastic Suspension,none,,,,,,
+10.1109/ICRA40945.2020.9196868,ICRA,2020,no_link,Cross-context Visual Imitation Learning from Demonstrations,none,,,,,,
+10.1109/ICRA40945.2020.9197029,ICRA,2020,no_link,Intermittent GPS-aided VIO: Online Initialization and Calibration,match,https://github.com/zhouyong1234/open_vins_GPS,1.00,True,54,2022-06-24,zhouyong1234/open_vins_GPS(1.00+a)
+10.1109/ICRA40945.2020.9197165,ICRA,2020,no_link,Slip-Based Nonlinear Recursive Backstepping Path Following Controller for Autonomous Ground Vehicles,none,,,,,,
+10.1109/ICRA40945.2020.9197298,ICRA,2020,no_link,MulRan: Multimodal Range Dataset for Urban Place Recognition,match,https://github.com/gisbi-kim/navtech-radar-slam,1.00,True,265,2024-05-16,gisbi-kim/navtech-radar-slam(1.00+a) csiro-robotics/InCloud(1.00) csiro-robotics/Uncertainty-LPR(1.00)
+10.1109/ICRA40945.2020.9197573,ICRA,2020,no_link,An Open-Source Framework for Rapid Development of Interactive Soft-Body Simulations for Real-Time Training,weak,https://github.com/erleben/OpenTissue,0.51,False,105,2022-08-14,erleben/OpenTissue(0.51) rabbibotton/clog(0.43)
+10.1109/ICRA40945.2020.9196621,ICRA,2020,no_link,Automatic tool for Gazebo world construction: from a grayscale image to a 3D solid model,match,https://github.com/Forrest-Z/LIRS-WCT,1.00,True,19,2020-12-01,Forrest-Z/LIRS-WCT(1.00+a) luohongk/Embodied-AI-Daily(0.20)
+10.1109/ICRA40945.2020.9196913,ICRA,2020,no_link,Practical Persistence Reasoning in Visual SLAM,weak,https://github.com/luohongk/Embodied-AI-Daily,0.25,False,528,2026-12-19,luohongk/Embodied-AI-Daily(0.25)
+10.1109/ICRA40945.2020.9196564,ICRA,2020,no_link,Motion Planning with Competency-Aware Transition Models for Underactuated Adaptive Hands,none,,,,,,
+10.1109/ICRA40945.2020.9196680,ICRA,2020,no_link,A Feature-Based Underwater Path Planning Approach using Multiple Perspective Prior Maps,none,,,,,,
+10.1109/ICRA40945.2020.9197514,ICRA,2020,no_link,Multispectral Domain Invariant Image for Retrieval-based Place Recognition,none,,,,,,
+10.1109/ICRA40945.2020.9197482,ICRA,2020,no_link,Generation of Object Candidates Through Simply Looking Around,weak,https://github.com/yannlabb/cosypose,0.51,False,352,2022-09-19,yannlabb/cosypose(0.51) aarondl/sqlboiler(0.48) keirp/automatic_prompt_engineer(0.47) om-ai-lab/VLX-Seek(0.42) karpathy/nanochat(0.40)

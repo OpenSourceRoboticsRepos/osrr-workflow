@@ -84,3 +84,5 @@ doi,venue,year,code_status,title,result,repo,similarity,author_match,stars,pushe
 10.1109/IROS40897.2019.8967849,IROS,2019,no_link,Policy Distillation and Value Matching in Multiagent Reinforcement Learning,weak,https://github.com/emliang/RL-for-Transportation,0.61,False,110,2021-10-28,emliang/RL-for-Transportation(0.61)
 10.1109/IROS40897.2019.8968035,IROS,2019,no_link,Collaborative Mapping with Pose Uncertainties using different Radio Frequencies and Communication Modules,none,,,,,,
 10.1109/IROS40897.2019.8967567,IROS,2019,no_link,Learning by Demonstration and Robust Control of Dexterous In-Hand Robotic Manipulation Skills,none,,,,,,
+10.1109/IROS40897.2019.8968554,IROS,2019,no_link,A Benchmark for Visual-Inertial Odometry Systems Employing Onboard Illumination,weak,https://github.com/luohongk/Embodied-AI-Daily,0.28,False,528,2026-12-19,luohongk/Embodied-AI-Daily(0.28)
+10.1109/IROS40897.2019.8968093,IROS,2019,no_link,Detecting layered structures of partially occluded objects for bin picking,weak,https://github.com/GeorgeDu/vision-based-robotic-grasping,0.42,False,1478,2023-06-22,GeorgeDu/vision-based-robotic-grasping(0.42)

@@ -104,3 +104,4 @@ doi,venue,year,code_status,title,result,repo,similarity,author_match,stars,pushe
 10.1109/IROS58592.2024.10801544,IROS,2024,no_link,Learning Generalizable Manipulation Policy with Adapter-Based Parameter Fine-Tuning,none,,,,,,
 10.1109/IROS58592.2024.10802618,IROS,2024,no_link,Malicious Path Manipulations via Exploitation of Representation Vulnerabilities of Vision-Language Navigation Systems,weak,https://github.com/yogsec/Hacking-Tools,0.48,False,2992,2026-12-16,yogsec/Hacking-Tools(0.48) nomi-sec/PoC-in-GitHub(0.00)
 10.1109/IROS58592.2024.10802683,IROS,2024,no_link,Continual Learning for Autonomous Robots: A Prototype-based Approach,none,,,,,,
+10.1109/IROS58592.2024.10802421,IROS,2024,no_link,Sim-to-Real Domain Shift in Online Action Detection,weak,https://github.com/foolwood/benchmark_results,0.41,False,3938,2020-07-20,foolwood/benchmark_results(0.41)

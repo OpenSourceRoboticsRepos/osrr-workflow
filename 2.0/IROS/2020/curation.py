@@ -53,3 +53,12 @@ ROS_VERSION = {**_N['ROS_VERSION'], **ROS_VERSION}
 URL_REVIEW.update({
     'https://github.com/camel-clarkson/Indoor': '',  # "our dataset" (real name Indoor_Mapping) holds only the LiDAR-sonar dataset (rule 4)
 })
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/fevrem/TROPIC': 'https://github.com/fevrem/TROPIC',   # TROPIC repo by first author includes the IROS 2020 paper PDF; MATLAB code.
+    'https://github.com/duaisha/DGAZE': 'https://github.com/duaisha/DGAZE',   # DGAZE repo by first author links this paper; holds code (Codes folder) and dataset links.
+    'https://github.com/sangukbo/qsrnet': 'https://github.com/sangukbo/qsrnet',   # README names this QSRNet IROS 2020 paper; first author's code.
+})

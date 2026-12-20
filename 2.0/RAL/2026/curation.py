@@ -80,3 +80,34 @@ _N = _jm.load(open(_om.path.join(_om.path.dirname(_om.path.abspath(__file__)), '
 DOCKER_MANUAL = {**_N['DOCKER_MANUAL'], **DOCKER_MANUAL}
 ROS_MANUAL = {**_N['ROS_MANUAL'], **ROS_MANUAL}
 ROS_VERSION = {**_N['ROS_VERSION'], **ROS_VERSION}
+
+
+# Hand review of the GitHub search's matches (step 10, back since 2026-12-20): papers without a link
+# or an arXiv version. A kept match maps to itself (reviewed); '' rejects it.
+URL_REVIEW.update({
+    'https://github.com/RIL-HRI/hri-grounding': 'https://github.com/RIL-HRI/hri-grounding',   # Companion repository with plan-generation code; README names the paper.
+    'https://github.com/jmorris-harvard/fwmav-em-codesign': 'https://github.com/jmorris-harvard/fwmav-em-codesign',   # Research artifacts and code mapped to the paper sections; exact title; first author.
+    'https://github.com/QingyangZhou0928/RGA6D': 'https://github.com/QingyangZhou0928/RGA6D',   # Implementation of RGA6D (RAL 2026, exact title).
+    'https://github.com/Ashore2025LS/PARMACode': '',   # Code coming soon; only README and pictures.
+    'https://github.com/JunWeiaa/underwater_ros2_control': 'https://github.com/JunWeiaa/underwater_ros2_control',   # SubCat ROS 2 control framework; README cites this paper (hardware in subcat-hw).
+    'https://github.com/gaoyuxiang-seu/PACE': '',   # README and figures only; no code.
+    'https://github.com/weiyitao1995/DRGC_PRO': '',   # Appendix PDF only; no code.
+    'https://github.com/stack-of-tasks/pinocchio': '',   # doubtful, see review_doubtful.md: Pinocchio library lists this paper among many implemented algorithm papers, but its main paper is the Pinocchio software paper.
+    'https://github.com/SuhBoGyeong/U-DiffPlan': 'https://github.com/SuhBoGyeong/U-DiffPlan',   # Source code of U-DiffPlan (RA-L 2026) by first author.
+    'https://github.com/paaraujo/quasittudenet': 'https://github.com/paaraujo/quasittudenet',   # Official repository of this paper (exact title, DOI).
+    'https://github.com/gbionics/jaxsim': 'https://github.com/gbionics/jaxsim',   # JaxSim README asks to cite this exact paper as its reference paper.
+    'https://github.com/iismn/LSV-Loc': 'https://github.com/iismn/LSV-Loc',   # Official implementation, cites this paper.
+    'https://github.com/tolstoys19/Multi-Joint_FEM': 'https://github.com/tolstoys19/Multi-Joint_FEM',   # FEM models and data for this paper (exact title); first author.
+    'https://github.com/Y1bo-Zhao/Bidirectional': 'https://github.com/Y1bo-Zhao/Bidirectional',   # Companion code (MATLAB, PX4) for this paper with exact title.
+    'https://github.com/SerkanErgunAAU/CapTac': '',   # Supplementary text only (README, gitDoc.md); no code.
+    'https://github.com/StevenRice99/LLM-IK': 'https://github.com/StevenRice99/LLM-IK',   # LLM-IK code and results by first author S. Rice.
+    'https://github.com/NKU-MobFly-Robotics/DOGL-SLAM': '',   # README, assets and a reference Dockerfile only; code not released.
+    'https://github.com/marmotlab/P3GASUS': 'https://github.com/marmotlab/P3GASUS',   # P3GASUS framework code (marmotlab); cites this paper.
+    'https://github.com/JT2106/Hyperdimensional-computing-tactile-sensing': 'https://github.com/JT2106/Hyperdimensional-computing-tactile-sensing',   # TactileHD code; README cites this exact paper.
+    'https://github.com/chongchongjjj/clothmate': 'https://github.com/chongchongjjj/clothmate',   # ClothMate code with exact title.
+    'https://github.com/TIERS/multi_modal_lidar_dataset': 'https://github.com/TIERS/multi_modal_lidar_dataset',   # Dataset paper's repository with baseline code and scripts; cites this paper.
+    'https://github.com/LIO-Benchmark/LIO-Benchmark': 'https://github.com/LIO-Benchmark/LIO-Benchmark',   # Benchmark Docker-generation code; README cites this exact paper.
+    'https://github.com/ethz-asl/granular-pushing': 'https://github.com/ethz-asl/granular-pushing',   # Code for this paper (exact title, authors).
+    'https://github.com/yxzhang0322/GeoBridge-LIO': 'https://github.com/yxzhang0322/GeoBridge-LIO',   # GeoBridge-LIO code by first author Y. Zhang; exact subtitle.
+    'https://github.com/mhnazeri/VertiFormer': 'https://github.com/mhnazeri/VertiFormer',   # VertiFormer code by the authors (README cites the arXiv preprint under the earlier title of the same work).
+})

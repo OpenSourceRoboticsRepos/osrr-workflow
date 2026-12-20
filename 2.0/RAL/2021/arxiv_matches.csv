@@ -1082,3 +1082,5 @@ doi,arnumber,title,status,arxiv_id,links,urls,pdf
 10.1109/LRA.2020.3039744,9265219,Real-Time Semantic Segmentation With Fast Attention,found,2007.03815v2,,https://cs-people.bu.edu/pinghu/FANet.html,
 10.1109/LRA.2020.3042401,9299451,IEEE Robotics and Automation Society,not_found,,,,
 10.1109/LRA.2020.3042403,9299443,Information for Authors,not_found,,,,
+10.1109/LRA.2021.3068706,9385963,Probabilistic Multi-View Fusion of Active Stereo Depth Maps for Robotic Bin-Picking,found,2103.10968v1,,https://www.trailab.utias.utoronto.ca/robi,
+10.1109/LRA.2021.3061374,9361101,Learning Variable Impedance Control via Inverse Reinforcement Learning for Force-Related Tasks,found,2102.06838v1,,https://msc.berkeley.edu/research/impedance-irl.html,

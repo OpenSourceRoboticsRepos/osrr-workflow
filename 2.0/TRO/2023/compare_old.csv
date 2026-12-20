@@ -36,6 +36,7 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/TRO.2023.3266993,new only,CBSS: A New Approach for Multiagent Combinatorial Path Finding,,,,ieee_pdf,https://github.com/wonderren/public_pymcpf,exists
 10.1109/TRO.2023.3266995,new only,Safe Data-Driven Model Predictive Control of Systems With Complex Dynamics,,,,ieee_pdf,https://github.com/imitsioni/SafeDDC,exists
 10.1109/TRO.2023.3267694,new only,Structure-to-Shape Aortic 3-D Deformation Reconstruction for Endovascular Interventions,,,,ieee_pdf,https://github.com/YanhaoZhang/MNT_And_SDF_cuda,exists
+10.1109/TRO.2023.3268585,new only,"SSK: Robotic Pen-Art System for Large, Nonplanar Canvas",,,,github_search,https://github.com/daeunSong/SSK,exists
 10.1109/TRO.2023.3271568,new only,"Certifiable Object Pose Estimation: Foundations, Learning Models, and Self-Training",,,,arxiv_pdf,https://github.com/MIT-SPARK/C-3PO,exists
 10.1109/TRO.2023.3272847,new only,Toward Consistent and Efficient Map-Based Visual-Inertial Localization: Theory Framework and Filter Design,,,,arxiv_pdf,https://github.com/zhuqingzhang/MSOC-S-IKF,exists
 10.1109/TRO.2023.3277273,"both, same repository",Optimal and Robust Category-Level Perception: Object Pose and Shape Estimation From 2-D and 3-D Semantic Keypoints,available,abstract,https://github.com/MIT-SPARK/PACE,abstract,https://github.com/MIT-SPARK/PACE,exists

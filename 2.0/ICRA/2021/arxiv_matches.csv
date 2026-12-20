@@ -147,3 +147,7 @@ doi,arnumber,title,status,arxiv_id,links,urls,pdf
 10.1109/ICRA48506.2021.9561018,9561018,A Legged Soft Robot Platform for Dynamic Locomotion,found,2011.06749v2,,,
 10.1109/ICRA48506.2021.9561136,9561136,Fusing RGBD Tracking and Segmentation Tree Sampling for Multi-Hypothesis Volumetric Segmentation,found,2104.00205v1,,,
 10.1109/ICRA48506.2021.9561566,9561566,Decentralized Nested Gaussian Processes for Multi-Robot Systems,not_found,,,,
+10.1109/ICRA48506.2021.9560742,9560742,Whole Body Model Predictive Control with a Memory of Motion: Experiments on a Torque-Controlled Talos,not_found,,,,
+10.1109/ICRA48506.2021.9561481,9561481,Asynchronous Multi-View SLAM,found,2101.06562v3,,https://www.cs.toronto.edu/~ajyang/amv-slam,
+10.1109/ICRA48506.2021.9561409,9561409,RGB Matters: Learning 7-DoF Grasp Poses on Monocular RGBD Images,found,2103.02184v1,,,
+10.1109/ICRA48506.2021.9561157,9561157,RetinaGAN: An Object-aware Approach to Sim-to-Real Transfer,found,2011.03148v2,,https://retinagan.github.io/,

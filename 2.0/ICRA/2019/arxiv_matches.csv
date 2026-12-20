@@ -120,3 +120,4 @@ doi,arnumber,title,status,arxiv_id,links,urls,pdf
 10.1109/ICRA.2019.8794341,8794341,IceVisionSet: lossless video dataset collected on Russian winter roads with traffic sign annotations,not_found,,,,
 10.1109/ICRA.2019.8794474,8794474,Egocentric Vision-based Future Vehicle Localization for Intelligent Driving Assistance Systems,found,1809.07408v2,,,
 10.1109/ICRA.2019.8793982,8793982,Memory Efficient Experience Replay for Streaming Learning,found,1809.05922v2,,,
+10.1109/ICRA.2019.8794293,8794293,Risk Averse Robust Adversarial Reinforcement Learning,found,1904.00511v1,,,

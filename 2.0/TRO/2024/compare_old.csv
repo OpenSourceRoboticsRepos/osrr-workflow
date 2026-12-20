@@ -14,7 +14,7 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/TRO.2023.3347130,new only,Online Camera–LiDAR Calibration Monitoring and Rotational Drift Tracking,,,,ieee_pdf,https://github.com/moravecj/OCaMo,exists
 10.1109/TRO.2023.3347136,new only,Singularity-Free Lagrange-Poincaré Equations on Lie Groups for Vehicle-Manipulator Systems,,,,ieee_pdf,https://github.com/HavijB/TRO-paper,exists
 10.1109/TRO.2023.3348305,new only,GMMap: Memory-Efficient Continuous Occupancy Map Using Gaussian Mixture Model,,,,arxiv_pdf,https://github.com/mit-lean/GMMap,exists
-10.1109/TRO.2024.3352969,"old only: hit, no link found",General-Purpose Sim2Real Protocol for Learning Contact-Rich Manipulation With Marker-Based Visuotactile Sensors,promised,github_search,https://github.com/callmeray/ManiSkill-ViTac2024,,,
+10.1109/TRO.2024.3352969,"both, same repository",General-Purpose Sim2Real Protocol for Learning Contact-Rich Manipulation With Marker-Based Visuotactile Sensors,promised,github_search,https://github.com/callmeray/ManiSkill-ViTac2024,github_search,https://github.com/callmeray/ManiSkill-ViTac2024,exists
 10.1109/TRO.2024.3353076,new only,BTC: A Binary and Triangle Combined Descriptor for 3-D Place Recognition,,,,ieee_pdf,https://github.com/hku-mars/btc_descriptor,exists
 10.1109/TRO.2024.3353081,new only,Continuous-Time Control Synthesis Under Nested Signal Temporal Logic Specifications,,,,arxiv_metadata,https://github.com/xiaotan-git/sTLT,exists
 10.1109/TRO.2024.3353550,"both, same repository","CineMPC: A Fully Autonomous Drone Cinematography System Incorporating Zoom, Focus, Pose, and Scene Composition",available,pdf,https://github.com/ppueyor/CineMPC_ros,arxiv_pdf,https://github.com/ppueyor/CineMPC_ros,exists
@@ -27,6 +27,7 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/TRO.2024.3371885,new only,Design of an Adaptive Lightweight LiDAR to Decouple Robot–Camera Geometry,,,,ieee_pdf,https://github.com/yuyangch/Motion_Compensated_LIO-SAM,exists
 10.1109/TRO.2024.3378443,"both, same repository",CMax-SLAM: Event-Based Rotational-Motion Bundle Adjustment and SLAM System Using Contrast Maximization,available,pdf,https://github.com/tub-rip/cmax_slam,arxiv_metadata,https://github.com/tub-rip/cmax_slam,exists
 10.1109/TRO.2024.3381555,new only,Impact-Aware Planning and Control for Aerial Robots With Suspended Payloads,,,,ieee_pdf,https://github.com/HKUST-Aerial-Robotics/IMPACTOR,exists
+10.1109/TRO.2024.3386370,new only,GJK++: Leveraging Acceleration Methods for Faster Collision Detection,,,,github_search_reviewed,https://github.com/humanoid-path-planner/hpp-fcl,exists
 10.1109/TRO.2024.3386390,new only,Beyond Inverted Pendulums: Task-Optimal Simple Models of Legged Locomotion,,,,arxiv_metadata_website,https://github.com/DAIRLab/dairlib,exists
 10.1109/TRO.2024.3386394,new only,CATNIPS: Collision Avoidance Through Neural Implicit Probabilistic Scenes,,,,arxiv_metadata,https://github.com/chengine/catnips,exists
 10.1109/TRO.2024.3392077,new only,Complete and Near-Optimal Robotic Crack Coverage and Filling in Civil Infrastructure,,,,arxiv_pdf,https://github.com/Binghamton-ACSR-Lab/Crack-Filling-Robot,exists
@@ -44,6 +45,7 @@ doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/TRO.2024.3426368,new only,Robotic Gas Source Localization With Probabilistic Mapping and Online Dispersion Simulation,,,,pdf,https://github.com/MAPIRlab/Gas-Source-Localization,exists
 10.1109/TRO.2024.3429193,new only,High-Speed Motion Planning for Aerial Swarms in Unknown and Cluttered Environments,,,,arxiv_fulltext_auto,https://github.com/lis-epfl/multi_agent_pkgs,exists
 10.1109/TRO.2024.3431829,new only,Heterogeneous Policy Networks for Composite Robot Team Communication and Coordination,,,,arxiv_pdf,https://github.com/CORE-Robotics-Lab/HetNet,exists
+10.1109/TRO.2024.3433868,new only,A Consistent Parallel Estimation Framework for Visual-Inertial SLAM,,,,github_search,https://github.com/rpng/R-VIO2,exists
 10.1109/TRO.2024.3434168,"both, same repository",Fast Path Planning Through Large Collections of Safe Boxes,available,pdf,https://github.com/cvxgrp/fastpathplanning,arxiv_pdf,https://github.com/cvxgrp/fastpathplanning,exists
 10.1109/TRO.2024.3434169,new only,An Adaptive Graduated Nonconvexity Loss Function for Robust Nonlinear Least-Squares Solutions,,,,arxiv_fulltext_auto,https://github.com/decargroup/gnc-adapt,exists
 10.1109/TRO.2024.3434208,"both, same repository",Contact Models in Robotics: A Comparative Analysis,available,pdf,https://github.com/Simple-Robotics/contactbench,arxiv_pdf,https://github.com/Simple-Robotics/contactbench,exists

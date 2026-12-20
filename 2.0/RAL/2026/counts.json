@@ -7,16 +7,16 @@
   "abstract": 25,
   "page": 1
  },
- "with_repository": 111,
+ "with_repository": 112,
  "by_source": {
-  "none": 208,
+  "none": 207,
   "arxiv_pdf": 40,
-  "arxiv_metadata": 20,
-  "arxiv_metadata_website": 19,
-  "arxiv_pdf_website": 12,
+  "arxiv_metadata": 21,
+  "arxiv_metadata_website": 20,
   "abstract": 12,
+  "arxiv_pdf_website": 11,
   "website": 8
  },
- "repository_exists": 102,
- "wanted_pdfs": 135
+ "repository_exists": 103,
+ "wanted_pdfs": 134
 }

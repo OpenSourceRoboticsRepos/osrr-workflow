@@ -24,22 +24,27 @@ papers = a.groupby(['venue', 'year']).papers_folder.first().groupby('venue').sum
 
 def src(s):
     s = s.replace('_reviewed', '')
-    return ('' if not s else 'abstract' if s == 'abstract' else 'website' if s == 'website' or s.endswith('_website')
+    return ('' if not s else 'GitHub search' if s.startswith('github_search') else 'abstract' if s == 'abstract' else 'website' if s == 'website' or s.endswith('_website')
             else 'arxiv metadata' if s == 'arxiv_metadata' else 'arxiv text' if s.startswith('arxiv') else 'IEEE text')
 
 
 a['src'] = a.code_url_source.map(src)
 a['route'] = a.hit_by.map(lambda h: 'xplore' if re.search(r'q\d', h) else h.split('+')[0])
+a['gh'] = a.src == 'GitHub search'      # step 10: found by searching GitHub, not named by the paper (counted apart)
 L = a[a.code_url != '']
-print('== corpus and hits')
+print('== corpus and hits (with link: given by the paper; + GitHub search: found by step 10, counted apart)')
 for v in V + ['all']:
     s = a if v == 'all' else a[a.venue == v]
     p = papers.sum() if v == 'all' else papers[v]
-    l = s[s.code_url != '']
+    l = s[(s.code_url != '') & ~s.gh]
+    g = s[(s.code_url != '') & s.gh]
     print(f'{v:5} papers {p:6,} hits {len(s):5,} ({100*len(s)/p:.1f}%) | routes {s.route.value_counts().to_dict()} | '
           f'with link {len(l):5,} ({100*len(l)/p:.1f}% of papers, {100*len(l)/len(s):.0f}% of hits) | '
-          f'sources {l.src.value_counts().to_dict()}')
-print('\n== link found, by route that found the paper:', L.route.value_counts().to_dict())
+          f'sources {l.src.value_counts().to_dict()} | + GitHub search {len(g):4,} (all links {len(l)+len(g):,}, '
+          f'{100*(len(l)+len(g))/p:.1f}% of papers)')
+print('\n== link given by the paper, by route that found the paper:', L[~L.gh].route.value_counts().to_dict())
+print('GitHub search links by route:', L[L.gh].route.value_counts().to_dict())
+print('GitHub search: papers searched (github_wanted.csv)', sum(len(pd.read_csv(w)) for w in glob.glob('*/20*/github_wanted.csv')))
 print('hits without link by route:', a[a.code_url == ''].route.value_counts().to_dict())
 print('\n== full texts read: arXiv versions found', (a.arxiv_id != '').sum(), '| IEEE PDFs on disk', a.ieee_pdf.sum(),
       '| IEEE HTML pages', a.ieee_html.sum())
@@ -48,9 +53,13 @@ print('\n== hand review: URL_REVIEW entries', sum(len(u) for u, p in cur.values(
       sum(sum(1 for x in u.values() if not x) for u, p in cur.values()), ') PICK', sum(len(p) for u, p in cur.values()))
 print('reviewed sources among links:', L.code_url_source.str.endswith('_reviewed').sum())
 print('\n== per year share with link')
-t = a.groupby(['venue', 'year']).agg(papers=('papers_folder', 'first'), hits=('DOI', 'size'), links=('code_url', lambda x: (x != '').sum()))
+a['plink'] = (a.code_url != '') & ~a.gh
+t = a.groupby(['venue', 'year']).agg(papers=('papers_folder', 'first'), hits=('DOI', 'size'), links=('plink', 'sum'),
+                                     all_links=('code_url', lambda x: (x != '').sum()))
 t['share'] = (100 * t.links / t.papers).round(1)
-print(t.share.unstack(0).to_string())
+t['share_all'] = (100 * t.all_links / t.papers).round(1)
+print('given by the paper:'); print(t.share.unstack(0).to_string())
+print('with the GitHub search:'); print(t.share_all.unstack(0).to_string())
 print('\n== repositories (cloned rows; distinct repo_folder)')
 c = a[a.clone_status == 'cloned']
 for v in V + ['all']:
@@ -59,7 +68,7 @@ for v in V + ['all']:
     dock = (dd.readme_docker == 'yes'); files = dock | (dd.own_docker == 'True')
     ros = dd.readme_ros == 'yes'
     print(f'{v:5} papers cloned {len(s):5,} distinct {len(dd):5,} | README Docker {dock.sum()} ({100*dock.mean():.0f}%) '
-          f'Docker files {files.sum()} ({100*files.mean():.0f}%) | README ROS {ros.sum()} ({100*ros.mean():.0f}%) '
+          f'Docker files {files.sum()} ({100*files.mean():.0f}%) own {(dd.own_docker == "True").sum()} ({100*(dd.own_docker == "True").mean():.0f}%) | README ROS {ros.sum()} ({100*ros.mean():.0f}%) '
           f'versions {dd[ros].ros_version.value_counts().to_dict()} | optional {(dd.readme_ros=="optional").sum()} '
           f'data {(dd.readme_ros=="data").sum()} | pixi {(dd.readme_pixi=="yes").sum()}')
 print('not_found', (a.clone_status == 'not_found').sum(), 'invalid', (a.clone_status == 'invalid_url').sum())

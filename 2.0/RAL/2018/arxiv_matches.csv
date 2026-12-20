@@ -585,3 +585,4 @@ doi,arnumber,title,status,arxiv_id,links,urls,pdf
 10.1109/LRA.2017.2778020,8120159,Automatic Tool Landmark Detection for Stereo Vision in Robot-Assisted Retinal Surgery,found,1709.05665v2,,http://www.vision.ee.ethz.ch/~kmaninis/keypoints2stereo/index.html,
 10.1109/LRA.2017.2783585,8233483,IEEE Robotics and Automation Letters Society Information,not_found,,,,
 10.1109/LRA.2017.2783587,8233435,IEEE Robotics and Automation Letters information for authors,not_found,,,,
+10.1109/LRA.2018.2852777,8403246,"Real-World Multiobject, Multigrasp Detection",found,1802.00520v3,,,

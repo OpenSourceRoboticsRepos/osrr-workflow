@@ -298,3 +298,4 @@ doi,arnumber,title,status,arxiv_id,links,urls,pdf
 10.1109/LRA.2026.3762843,11841674,V-Dreamer: Automating Robotic Simulation and Trajectory Synthesis Via Video Generation Priors,found,2603.18811v1,,,
 10.1109/LRA.2026.3761655,11831635,Language-Guided Open-World Anomaly Segmentation,found,2512.01427v1,,,
 10.1109/LRA.2026.3762816,11843927,SWAP: Symmetric Equivariant World-Model for Agile Robot Parkour,found,2606.19928v1,,,
+10.1109/LRA.2026.3761295,11829809,"VERTIFORMER: A Multitask, Multimodal Transformer for Vertically Challenging Terrain",found,2502.00543v1,https://github.com/mhnazeri/VertiFormer,,

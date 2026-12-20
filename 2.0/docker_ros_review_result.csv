@@ -631,3 +631,90 @@ TRO/2025,sair-lab__AirSLAM,https://github.com/sair-lab/AirSLAM,yes,yes,ROS1,AirS
 TRO/2025,tud-amr__mpc_planner,https://github.com/tud-amr/mpc_planner,yes,yes,ROS1+ROS2,Topology-Driven Parallel Trajectory Optimization in Dynamic Environments,/home/ecervera/Desktop/OSRR/2.0/TRO/2025/repos/tud-amr__mpc_planner,yes,yes,ROS1+ROS2,
 TRO/2025,ctu-mrs__catora,https://github.com/ctu-mrs/catora,no,yes,ROS1,CAT-ORA: Collision-Aware Time-Optimal Formation Reshaping for Efficient Robot Coordination in 3-D Environments,/home/ecervera/Desktop/OSRR/2.0/TRO/2025/repos/ctu-mrs__catora,no,yes,ROS1,
 TRO/2026,zhutianqi2006__dual_arm_gpu_mpc,https://github.com/zhutianqi2006/dual_arm_gpu_mpc,no,yes,ROS2,Real-Time Dual-Arm Cooperative Manipulation Under Multiple Constraints: A Two-Stage Sampling MPC Approach,/home/ecervera/Desktop/OSRR/2.0/TRO/2026/repos/zhutianqi2006__dual_arm_gpu_mpc,no,optional,ROS2,ROS 2 needed only for online controllers
+RAL/2025,huashu996__Onion-LO,https://github.com/huashu996/Onion-LO,no,yes,ROS1,,,no,yes,ROS1,
+RAL/2025,Zhu-YQ__DB-SMF-UWB,https://github.com/Zhu-YQ/DB-SMF-UWB,no,yes,ROS1,,,no,yes,ROS1,
+RAL/2025,anthonytec2__EV-TTC,https://github.com/anthonytec2/EV-TTC,no,yes,ROS2,,,no,yes,ROS2,
+RAL/2025,CupcakeCalibou__PLACE-LIO,https://github.com/CupcakeCalibou/PLACE-LIO,no,yes,ROS1,,,no,yes,ROS1,
+RAL/2025,ZikangYuan__voxel_svio,https://github.com/ZikangYuan/voxel_svio,no,yes,ROS1,,,no,yes,ROS1,
+RAL/2025,NeSC-IV__DEFORM,https://github.com/NeSC-IV/DEFORM,yes,yes,ROS1,,,yes,yes,ROS1,
+RAL/2025,DUTRobot__CLID-SLAM,https://github.com/DUTRobot/CLID-SLAM,no,yes,ROS1,,,no,data,ROS1,ROS (robostack) only to convert rosbags into sequences; SLAM runs in Python
+RAL/2025,Weixin-Ma__tripletloc,https://github.com/Weixin-Ma/tripletloc,no,yes,ROS1,,,no,yes,ROS1,
+RAL/2024,hku-mars__iBTC,https://github.com/hku-mars/iBTC,no,yes,ROS1,,,no,yes,ROS1,
+RAL/2024,RoboFeng__ITD,https://github.com/RoboFeng/ITD,no,yes,ROS1,,,no,yes,ROS1,
+RAL/2024,Ikhyeon-Cho__LeSTA,https://github.com/Ikhyeon-Cho/LeSTA,yes,yes,ROS1+ROS2,,,planned,yes,ROS1,"Docker section says ""To be updated""; ROS2 only ""coming soon"", catkin/Noetic"
+RAL/2024,NathanCrombez__DHPVS,https://github.com/NathanCrombez/DHPVS,no,yes,ROS1,,,no,yes,ROS1,
+RAL/2024,Weixin-Ma__Triplet-Graph,https://github.com/Weixin-Ma/Triplet-Graph,no,yes,ROS1,,,no,yes,ROS1,
+RAL/2024,dcmlr__groundgrid,https://github.com/dcmlr/groundgrid,no,yes,ROS1+ROS2,,,no,yes,ROS1+ROS2,
+RAL/2024,thibnoel__skel_disk_graph_roadmap,https://github.com/thibnoel/skel_disk_graph_roadmap,no,yes,unknown,,,no,optional,ROS1,"catkin/rospy packages, but README says core is a ROS-agnostic python module"
+RAL/2020,ori-arg__gaitmesh,https://github.com/ori-arg/gaitmesh,no,yes,ROS1,,,no,yes,ROS1,
+RAL/2017,sikang__DecompUtil,https://github.com/sikang/DecompUtil,no,yes,ROS1,,,no,optional,ROS1,"header-only lib built with plain cmake; catkin optional, ROS wrapper in another repo"
+RAL/2017,ori-drs__pronto,https://github.com/ori-drs/pronto,no,yes,ROS1+ROS2,,,no,yes,ROS1+ROS2,
+RAL/2026,RIL-HRI__hri-grounding,https://github.com/RIL-HRI/hri-grounding,no,yes,unknown,,,no,no,,ROS only described conceptually (message types in prompts); no ROS code
+RAL/2026,JunWeiaa__underwater_ros2_control,https://github.com/JunWeiaa/underwater_ros2_control,no,yes,ROS2,,,no,yes,ROS2,
+RAL/2026,iismn__LSV-Loc,https://github.com/iismn/LSV-Loc,yes,no,,,,yes,no,,
+RAL/2026,Y1bo-Zhao__Bidirectional,https://github.com/Y1bo-Zhao/Bidirectional,no,yes,ROS2,,,no,yes,ROS2,
+RAL/2026,marmotlab__P3GASUS,https://github.com/marmotlab/P3GASUS,no,yes,ROS1,,,no,yes,ROS1,
+RAL/2026,chongchongjjj__clothmate,https://github.com/chongchongjjj/clothmate,yes,no,,,,yes,no,,
+RAL/2026,TIERS__multi_modal_lidar_dataset,https://github.com/TIERS/multi_modal_lidar_dataset,no,yes,ROS1,,,no,data,ROS1,dataset repo: ROS1 .bag sequences plus scripts
+RAL/2026,ethz-asl__granular-pushing,https://github.com/ethz-asl/granular-pushing,yes,no,,,,yes,no,,
+RAL/2026,yxzhang0322__GeoBridge-LIO,https://github.com/yxzhang0322/GeoBridge-LIO,no,yes,ROS1,,,no,yes,ROS1,
+RAL/2018,ANYbotics__elevation_mapping,https://github.com/ANYbotics/elevation_mapping,no,yes,ROS1,,,no,yes,ROS1,
+RAL/2018,ialzugaray__arc_star_ros,https://github.com/ialzugaray/arc_star_ros,no,yes,ROS1,,,no,optional,ROS1,stand-alone arc_star subfolder plus ROS wrapper
+RAL/2018,SunggooJung__ADR_TX1,https://github.com/SunggooJung/ADR_TX1,no,yes,unknown,,,no,yes,ROS1,"catkin packages, format 2"
+RAL/2019,NaokiAkai__als_ros,https://github.com/NaokiAkai/als_ros,no,yes,ROS1,,,no,yes,ROS1,
+RAL/2019,JS-RML__dexterous_ungrasping,https://github.com/JS-RML/dexterous_ungrasping,no,yes,ROS1,,,no,yes,ROS1,
+RAL/2022,rpng__R-VIO2,https://github.com/rpng/R-VIO2,no,yes,ROS1,,,no,yes,ROS1,
+RAL/2022,omron-sinicx__PSIPP-CTC,https://github.com/omron-sinicx/PSIPP-CTC,yes,no,,,,yes,no,,
+RAL/2022,lab-sun__S2G2,https://github.com/lab-sun/S2G2,yes,no,,,,yes,no,,
+RAL/2022,MAPIRlab__Sigma-FP,https://github.com/MAPIRlab/Sigma-FP,no,yes,ROS1,,,no,yes,ROS1,
+RAL/2022,roahmlab__sel_map,https://github.com/roahmlab/sel_map,no,yes,ROS1,,,no,yes,ROS1,
+RAL/2022,RobustFieldAutonomyLab__DiSCo-SLAM,https://github.com/RobustFieldAutonomyLab/DiSCo-SLAM,no,yes,ROS1,,,no,yes,ROS1,
+RAL/2022,PRBonn__segcontrast,https://github.com/PRBonn/segcontrast,yes,no,,,,yes,no,,
+RAL/2022,gaoxiang12__faster-lio,https://github.com/gaoxiang12/faster-lio,yes,yes,ROS1,,,yes,yes,ROS1,
+RAL/2021,hku-mars__r2live,https://github.com/hku-mars/r2live,yes,yes,ROS1,,,yes,yes,ROS1,
+RAL/2021,ozakiryota__dnn_attitude_estimation,https://github.com/ozakiryota/dnn_attitude_estimation,yes,yes,ROS1,,,yes,yes,ROS1,
+RAL/2021,PRBonn__deep-point-map-compression,https://github.com/PRBonn/deep-point-map-compression,yes,no,,,,yes,no,,
+RAL/2021,koide3__interactive_slam,https://github.com/koide3/interactive_slam,no,yes,ROS1,,,no,yes,ROS1,
+RAL/2023,MAPIRlab__GND-LO,https://github.com/MAPIRlab/GND-LO,no,yes,ROS2,,,no,yes,ROS2,
+RAL/2023,KeerthiSagarSN__rospygradientpolytope,https://github.com/KeerthiSagarSN/rospygradientpolytope,no,yes,ROS1,,,no,yes,ROS1,
+RAL/2023,Woodenonez__DyObAv-MPCnWTA-Warehouse,https://github.com/Woodenonez/DyObAv-MPCnWTA-Warehouse,no,yes,ROS1+ROS2,,,no,optional,ROS1,core is plain Python; ROS Noetic sim in a separate repo (rospy commented out); no ROS2
+RAL/2023,PRBonn__plant_pcd_segmenter,https://github.com/PRBonn/plant_pcd_segmenter,yes,no,,,,yes,no,,
+RAL/2023,lab-sun__InconSeg,https://github.com/lab-sun/InconSeg,yes,no,,,,yes,no,,
+RAL/2023,hku-mars__HBA,https://github.com/hku-mars/HBA,no,yes,ROS1,,,no,yes,ROS1,
+RAL/2023,SYSU-RoboticsLab__FAEL,https://github.com/SYSU-RoboticsLab/FAEL,no,yes,ROS1,,,no,yes,ROS1,
+RAL/2023,LeiXu1999__EPLF-VINS,https://github.com/LeiXu1999/EPLF-VINS,no,yes,ROS1,,,no,yes,ROS1,
+RAL/2023,ZJU-FAST-Lab__Auto-Filmer,https://github.com/ZJU-FAST-Lab/Auto-Filmer,no,yes,ROS1,,,no,yes,ROS1,
+RAL/2023,i2Nav-WHU__IC-GVINS,https://github.com/i2Nav-WHU/IC-GVINS,no,yes,ROS1,,,no,yes,ROS1,
+TRO/2024,humanoid-path-planner__hpp-fcl,https://github.com/humanoid-path-planner/hpp-fcl,yes,yes,unknown,,,yes,no,,ROS mentioned only in credits; plain CMake library (package.xml only for distro packaging)
+TRO/2022,adrianomcr__vectorfield_stack,https://github.com/adrianomcr/vectorfield_stack,no,yes,unknown,,,no,yes,ROS1,"catkin package.xml format 2, .launch files"
+TRO/2023,daeunSong__SSK,https://github.com/daeunSong/SSK,no,yes,ROS1,,,no,yes,ROS1,
+IROS/2024,skywoodsz__qm_control,https://github.com/skywoodsz/qm_control,no,yes,ROS1,,,no,yes,ROS1,
+IROS/2015,kanezaki__selective_search_3d,https://github.com/kanezaki/selective_search_3d,no,yes,ROS1,,,no,yes,ROS1,
+IROS/2015,lrse__sptam,https://github.com/lrse/sptam,no,yes,ROS1,,,no,yes,ROS1,
+IROS/2020,sangukbo__qsrnet,https://github.com/sangukbo/qsrnet,yes,no,,,,yes,no,,
+IROS/2017,yzrobot__online_learning,https://github.com/yzrobot/online_learning,no,yes,ROS1,,,no,yes,ROS1,
+IROS/2017,ut-amrl__jpp,https://github.com/ut-amrl/jpp,no,yes,ROS1,,,no,optional,ROS1,core C++ library; ROS (rosbuild) wrapper in ROS/
+IROS/2018,cogsys-tuebingen__cslibs_ndt,https://github.com/cogsys-tuebingen/cslibs_ndt,no,yes,ROS1,,,no,yes,ROS1,
+IROS/2018,laas__fire-rs-saop,https://github.com/laas/fire-rs-saop,yes,yes,unknown,,,yes,optional,ROS1,core libsaop C++/Python; catkin ROS package supersaop for real-time execution (Ubuntu 18.04)
+IROS/2018,RobustFieldAutonomyLab__LeGO-LOAM,https://github.com/RobustFieldAutonomyLab/LeGO-LOAM,no,yes,ROS1,,,no,yes,ROS1,
+IROS/2019,cogsys-tuebingen__muse_armcl,https://github.com/cogsys-tuebingen/muse_armcl,no,yes,ROS1,,,no,yes,ROS1,
+IROS/2022,MasakazuTobeta__AisinE2Pose,https://github.com/MasakazuTobeta/AisinE2Pose,yes,no,,,,yes,no,,
+IROS/2022,quantumbeam__powder_grinding,https://github.com/quantumbeam/powder_grinding,yes,yes,ROS1,,,yes,yes,ROS1,
+IROS/2022,ZJU-FAST-Lab__kino_sampling_with_regional_opti,https://github.com/ZJU-FAST-Lab/kino_sampling_with_regional_opti,no,yes,ROS1,,,no,yes,ROS1,
+IROS/2022,cihuang123__WFH_locobot,https://github.com/cihuang123/WFH_locobot,no,yes,ROS1,,,no,yes,ROS1,
+IROS/2022,byu-holoocean__HoloOcean,https://github.com/byu-holoocean/HoloOcean,yes,yes,ROS2,,,yes,optional,ROS2,simulator runs from Python; ROS 2 integration is an add-on
+IROS/2021,arindamrc__DDPFF,https://github.com/arindamrc/DDPFF,yes,no,,,,yes,no,,
+IROS/2023,ShuoYangRobotics__Multi-IMU-Proprioceptive-Odometry,https://github.com/ShuoYangRobotics/Multi-IMU-Proprioceptive-Odometry,no,yes,unknown,,,no,data,,MATLAB code; ROS only for reading the rosbag dataset
+IROS/2023,v4rl-ucy__dmce,https://github.com/v4rl-ucy/dmce,yes,yes,ROS1,,,yes,yes,ROS1,
+ICRA/2025,HyPAIR__CPDOT,https://github.com/HyPAIR/CPDOT,no,yes,ROS1,,,no,yes,ROS1,
+ICRA/2024,AdityaNG__TrajNet,https://github.com/AdityaNG/TrajNet,yes,no,,,,yes,no,,
+ICRA/2015,dangut__RGBiD-SLAM,https://github.com/dangut/RGBiD-SLAM,no,yes,ROS1,,,no,yes,ROS1,
+ICRA/2015,angusleigh__leg_tracker,https://github.com/angusleigh/leg_tracker,yes,yes,ROS1,,,yes,yes,ROS1,
+ICRA/2015,ADVRHumanoids__OpenSoT,https://github.com/ADVRHumanoids/OpenSoT,yes,no,,,,yes,no,,kept: README links the authors' own Docker repo (repo also has docker/); README does not mention ROS though a catkin package.xml exists
+ICRA/2017,ntnu-arl__rhem_planner,https://github.com/ntnu-arl/rhem_planner,no,yes,ROS1,,,no,yes,ROS1,
+ICRA/2017,v4rl-ucy__ccm_slam,https://github.com/v4rl-ucy/ccm_slam,no,yes,ROS1,,,no,yes,ROS1,
+ICRA/2017,warehouse-picking-automation-challenges__nimbro_picking,https://github.com/warehouse-picking-automation-challenges/nimbro_picking,no,yes,ROS1,,,no,yes,ROS1,
+ICRA/2016,spencer-project__spencer_people_tracking,https://github.com/spencer-project/spencer_people_tracking,yes,yes,ROS1,,,yes,yes,ROS1,kept: README points to its own .docker/ Dockerfiles
+ICRA/2019,philip-long__constrained_manipulability,https://github.com/philip-long/constrained_manipulability,yes,yes,ROS1+ROS2,,,yes,yes,ROS1+ROS2,
+ICRA/2022,prisma-lab__legged-nonprehensile-manip,https://github.com/prisma-lab/legged-nonprehensile-manip,no,yes,ROS1,,,no,yes,ROS1,
+ICRA/2023,StephLin__LIO-SEGMOT,https://github.com/StephLin/LIO-SEGMOT,no,yes,ROS1,,,no,yes,ROS1,

@@ -1,14 +1,21 @@
 doi,category,title,old_status,old_source,old_url,new_source,new_url,new_check
 10.1109/ICRA.2015.7138978,new only,Efficient mixed-integer planning for UAVs in cluttered environments,,,,ieee_html,https://github.com/RobotLocomotion/drake,exists
+10.1109/ICRA.2015.7138984,new only,Inverse depth for accurate photometric and geometric error minimisation in RGB-D dense visual odometry,,,,github_search,https://github.com/dangut/RGBiD-SLAM,exists
 10.1109/ICRA.2015.7139223,"both, same repository",Location utility-based map reduction,available,pdf,https://github.com/tedsteiner/PoseGraphSimulation.jl,ieee_pdf,https://github.com/tedsteiner/PoseGraphSimulation.jl,exists
-10.1109/ICRA.2015.7139395,"old only: hit, no link found",RoboSherlock: Unstructured information processing for robot perception,available,github_search,https://github.com/RoboSherlock/robosherlock,,,
+10.1109/ICRA.2015.7139259,new only,Person tracking and following with 2D laser scanners,,,,github_search,https://github.com/angusleigh/leg_tracker,exists
+10.1109/ICRA.2015.7139315,new only,Now or later? Predicting and maximising success of navigation actions from long-term experience,,,,github_search,https://github.com/gestom/long-term_topological_navigation,exists
+10.1109/ICRA.2015.7139395,"both, same repository",RoboSherlock: Unstructured information processing for robot perception,available,github_search,https://github.com/RoboSherlock/robosherlock,github_search,https://github.com/RoboSherlock/robosherlock,exists
 10.1109/ICRA.2015.7139526,neither (old lists it without a link),Tracking benchmark and evaluation for manipulation tasks,available,,,,,
 10.1109/ICRA.2015.7139554,neither (old lists it without a link),Dense visual-inertial navigation system for mobile robots,available,,,,,
 10.1109/ICRA.2015.7139701,neither (old lists it without a link),Range sensor and silhouette fusion for high-quality 3D Scanning,promised,,,,,
+10.1109/ICRA.2015.7139702,new only,Efficient radius neighbor search in three-dimensional point clouds,,,,github_search,https://github.com/jbehley/octree,exists
 10.1109/ICRA.2015.7139882,"both, same repository",GP-GPIS-OPT: Grasp planning with shape uncertainty using Gaussian process implicit surfaces and Sequential Convex Programming,available,website,https://github.com/jeffmahler/GPIS,website,https://github.com/jeffmahler/GPIS,exists
 10.1109/ICRA.2015.7139992,neither (old lists it without a link),Whole-body self-calibration via graph-optimization and automatic configuration selection,available,,,,,
 10.1109/ICRA.2015.7140009,"old only: hit, no link found","Introducing SLAMBench, a performance and accuracy benchmarking methodology for SLAM",available,github_search,https://github.com/pamela-project/slambench,,,
 10.1109/ICRA.2015.7140056,neither (old lists it without a link),AERobot: An affordable one-robot-per-student system for early robotics education,available,,,,,
 10.1109/ICRA.2015.7140072,neither (old lists it without a link),TriggerSync: A time synchronisation tool,promised,,,,,
 10.1109/ICRA.2015.7140074,neither (old lists it without a link),PX4: A node-based multithreaded open source robotics framework for deeply embedded platforms,available,,,,,
-10.1109/ICRA.2015.7140101,"old only: hit, no link found",Structural inspection path planning via iterative viewpoint resampling with application to aerial robotics,available,github_search,https://github.com/ethz-asl/StructuralInspectionPlanner,,,
+10.1109/ICRA.2015.7140076,new only,OpenSoT: A whole-body control library for the compliant humanoid robot COMAN,,,,github_search,https://github.com/ADVRHumanoids/OpenSoT,exists
+10.1109/ICRA.2015.7140077,new only,SELECTSCRIPT: A query language for robotic world models and simulations,,,,github_search,https://github.com/andre-dietrich/SelectScript,exists
+10.1109/ICRA.2015.7140101,"both, same repository",Structural inspection path planning via iterative viewpoint resampling with application to aerial robotics,available,github_search,https://github.com/ethz-asl/StructuralInspectionPlanner,github_search,https://github.com/ethz-asl/StructuralInspectionPlanner,exists
+10.1109/ICRA.2015.7140105,new only,"Tact: Design and performance of an open-source, affordable, myoelectric prosthetic hand",,,,github_search,https://github.com/pslade2/TactHand,exists
