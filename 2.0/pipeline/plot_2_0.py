@@ -104,10 +104,10 @@ def main():
     ax.spines['bottom'].set_color('#aaa')
     ax.tick_params(colors='#555', length=0)
     if not PDF:
-        fig.text(0.035, 0.955, f'Code repositories found for {total_p:,} papers ({len(total_r):,} distinct repositories)',
+        cand = sum(len(pd.read_csv(c, keep_default_na=False, dtype=str)) for c in glob.glob('*/20*/*_code_available.csv'))   # every search hit
+        fig.text(0.035, 0.955, f'Code repositories found for {total_p:,} of {cand:,} candidate papers',
                  fontsize=12.5, color='#222')
-        fig.text(0.035, 0.915, "Share of each year's papers with a link to their code (workflow 2.0: IEEE Xplore full-text "
-                 'search, project pages, arXiv and IEEE full texts)', color='#666')
+        fig.text(0.035, 0.915, "Share of each year's papers that link their own code repository (workflow 2.0)", color='#666')
         fig.text(0.035, 0.045, 'ICRA and IROS 2026 are early snapshots (in IEEE Xplore since Sep. and Nov. 2026): '
                  'some code was not yet released when checked.', color='#666', fontsize=9)
         fig.text(0.035, 0.012, 'RAM (dotted, open dots) has 67 to 141 articles a year, so its shares jump.', color='#666', fontsize=9)
