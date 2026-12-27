@@ -294,6 +294,8 @@ Rejections are recorded in `../inbox/github_search_rejected.csv` (repo, date, re
 skip them. First rerun, 2026-12-20: of 323 papers, 29 `match` and 34 `title_only`; 4 were new and
 all 4 were rejected (a co-author's profile page, a 2021 namesake, a spam repository, and another
 paper with the same system name), so no link was added.
+Second rerun, 2026-12-27: 29 `match` and 34 `title_only` again; 1 was new and was rejected (a C#
+namesake of TriggerSync), so no link was added.
 Kept ones are appended to `../inbox/github_search_accepted.csv` and to the folder's
 `search_links.csv`; then `python3 pipeline/scan_pdfs.py --run` reruns steps 2b-8 in the changed
 folders and regenerates the database. Run it about once a week, and after `wanted.csv` changes.
