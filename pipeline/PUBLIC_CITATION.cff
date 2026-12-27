@@ -15,12 +15,12 @@ authors:
   - family-names: Cervera
     given-names: Enric
     affiliation: Universitat Jaume I
-version: "2.1.0"
-doi: 10.5281/zenodo.25454694
+version: "2.2.0"
+doi: 10.5281/zenodo.25692946
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.25454694
-    description: "Version 2.1.0, archived on Zenodo"
+    value: 10.5281/zenodo.25692946
+    description: "Version 2.2.0, archived on Zenodo"
   - type: doi
     value: 10.5281/zenodo.24945690
     description: "All versions (resolves to the latest)"
@@ -29,7 +29,7 @@ url: "https://opensourceroboticsrepos.github.io/"
 license:
   - MIT
   - CC-BY-4.0
-date-released: "2026-12-20"
+date-released: "2026-12-27"
 keywords:
   - robotics
   - reproducibility
