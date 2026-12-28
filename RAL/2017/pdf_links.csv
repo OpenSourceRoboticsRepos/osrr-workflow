@@ -1,4 +1,0 @@
-doi,code_url,candidates,websites,context,pdf,matched_by
-10.1109/LRA.2016.2617206,,,,,pdfs/7589105.pdf,DOI
-10.1109/LRA.2016.2645124,,,,,pdfs/7797255.pdf,DOI
-10.1109/LRA.2017.2714142,https://github.com/JohannLange/ADA_AFFL,https://github.com/JohannLange/ADA_AFFL,,e. B. Firmware Design The firmware is customized for the Teensy microcontroller board and is written in C++. The firmware is open source and can be obtained at https://github.com/JohannLange/ADA_AFFL. The control law is implemented following a procedural progr,pdfs/7945484.pdf,DOI

@@ -1,0 +1,517 @@
+{
+ "papers": 42495,
+ "candidates": 8002,
+ "linked": 5824,
+ "code": 5233,
+ "venue": {
+  "ICRA": {
+   "papers": 13304,
+   "candidates": 2827,
+   "linked": 2124,
+   "code": 1887,
+   "gone": 65
+  },
+  "IROS": {
+   "papers": 13453,
+   "candidates": 2536,
+   "linked": 1873,
+   "code": 1673,
+   "gone": 47
+  },
+  "RAL": {
+   "papers": 11866,
+   "candidates": 2045,
+   "linked": 1440,
+   "code": 1312,
+   "gone": 30
+  },
+  "TRO": {
+   "papers": 2437,
+   "candidates": 483,
+   "linked": 339,
+   "code": 316,
+   "gone": 3
+  },
+  "RAM": {
+   "papers": 1435,
+   "candidates": 111,
+   "linked": 48,
+   "code": 45,
+   "gone": 0
+  }
+ },
+ "year": {
+  "2016": {
+   "papers": 1974,
+   "candidates": 111,
+   "linked": 67,
+   "code": 55,
+   "gone": 7
+  },
+  "2017": {
+   "papers": 2282,
+   "candidates": 165,
+   "linked": 90,
+   "code": 77,
+   "gone": 6
+  },
+  "2018": {
+   "papers": 2767,
+   "candidates": 299,
+   "linked": 185,
+   "code": 170,
+   "gone": 7
+  },
+  "2019": {
+   "papers": 2835,
+   "candidates": 355,
+   "linked": 215,
+   "code": 199,
+   "gone": 7
+  },
+  "2020": {
+   "papers": 3385,
+   "candidates": 390,
+   "linked": 270,
+   "code": 257,
+   "gone": 4
+  },
+  "2021": {
+   "papers": 3864,
+   "candidates": 563,
+   "linked": 429,
+   "code": 406,
+   "gone": 9
+  },
+  "2022": {
+   "papers": 4166,
+   "candidates": 975,
+   "linked": 706,
+   "code": 646,
+   "gone": 16
+  },
+  "2023": {
+   "papers": 4127,
+   "candidates": 1057,
+   "linked": 783,
+   "code": 718,
+   "gone": 15
+  },
+  "2024": {
+   "papers": 5310,
+   "candidates": 1158,
+   "linked": 893,
+   "code": 790,
+   "gone": 23
+  },
+  "2025": {
+   "papers": 5839,
+   "candidates": 1563,
+   "linked": 1198,
+   "code": 1063,
+   "gone": 21
+  },
+  "2026": {
+   "papers": 5946,
+   "candidates": 1366,
+   "linked": 988,
+   "code": 852,
+   "gone": 30
+  }
+ },
+ "cell": {
+  "ICRA 2016": {
+   "papers": 693,
+   "linked": 28
+  },
+  "ICRA 2017": {
+   "papers": 795,
+   "linked": 32
+  },
+  "ICRA 2018": {
+   "papers": 815,
+   "linked": 61
+  },
+  "ICRA 2019": {
+   "papers": 1024,
+   "linked": 77
+  },
+  "ICRA 2020": {
+   "papers": 1073,
+   "linked": 67
+  },
+  "ICRA 2021": {
+   "papers": 1392,
+   "linked": 126
+  },
+  "ICRA 2022": {
+   "papers": 931,
+   "linked": 164
+  },
+  "ICRA 2023": {
+   "papers": 1341,
+   "linked": 321
+  },
+  "ICRA 2024": {
+   "papers": 1760,
+   "linked": 329
+  },
+  "ICRA 2025": {
+   "papers": 1604,
+   "linked": 460
+  },
+  "ICRA 2026": {
+   "papers": 1876,
+   "linked": 459
+  },
+  "IROS 2016": {
+   "papers": 830,
+   "linked": 32
+  },
+  "IROS 2017": {
+   "papers": 878,
+   "linked": 34
+  },
+  "IROS 2018": {
+   "papers": 1086,
+   "linked": 75
+  },
+  "IROS 2019": {
+   "papers": 934,
+   "linked": 70
+  },
+  "IROS 2020": {
+   "papers": 1129,
+   "linked": 77
+  },
+  "IROS 2021": {
+   "papers": 1034,
+   "linked": 100
+  },
+  "IROS 2022": {
+   "papers": 1214,
+   "linked": 229
+  },
+  "IROS 2023": {
+   "papers": 1195,
+   "linked": 246
+  },
+  "IROS 2024": {
+   "papers": 1581,
+   "linked": 302
+  },
+  "IROS 2025": {
+   "papers": 1986,
+   "linked": 435
+  },
+  "IROS 2026": {
+   "papers": 1586,
+   "linked": 273
+  },
+  "RAL 2016": {
+   "papers": 167,
+   "linked": 3
+  },
+  "RAL 2017": {
+   "papers": 322,
+   "linked": 18
+  },
+  "RAL 2018": {
+   "papers": 590,
+   "linked": 43
+  },
+  "RAL 2019": {
+   "papers": 616,
+   "linked": 53
+  },
+  "RAL 2020": {
+   "papers": 913,
+   "linked": 107
+  },
+  "RAL 2021": {
+   "papers": 1138,
+   "linked": 176
+  },
+  "RAL 2022": {
+   "papers": 1629,
+   "linked": 267
+  },
+  "RAL 2023": {
+   "papers": 1135,
+   "linked": 165
+  },
+  "RAL 2024": {
+   "papers": 1549,
+   "linked": 205
+  },
+  "RAL 2025": {
+   "papers": 1735,
+   "linked": 218
+  },
+  "RAL 2026": {
+   "papers": 2072,
+   "linked": 185
+  },
+  "RAM 2016": {
+   "papers": 128,
+   "linked": 3
+  },
+  "RAM 2017": {
+   "papers": 141,
+   "linked": 1
+  },
+  "RAM 2018": {
+   "papers": 122,
+   "linked": 0
+  },
+  "RAM 2019": {
+   "papers": 115,
+   "linked": 4
+  },
+  "RAM 2020": {
+   "papers": 119,
+   "linked": 3
+  },
+  "RAM 2021": {
+   "papers": 120,
+   "linked": 4
+  },
+  "RAM 2022": {
+   "papers": 121,
+   "linked": 7
+  },
+  "RAM 2023": {
+   "papers": 139,
+   "linked": 0
+  },
+  "RAM 2024": {
+   "papers": 145,
+   "linked": 8
+  },
+  "RAM 2025": {
+   "papers": 142,
+   "linked": 4
+  },
+  "RAM 2026": {
+   "papers": 143,
+   "linked": 14
+  },
+  "TRO 2016": {
+   "papers": 156,
+   "linked": 1
+  },
+  "TRO 2017": {
+   "papers": 146,
+   "linked": 5
+  },
+  "TRO 2018": {
+   "papers": 154,
+   "linked": 6
+  },
+  "TRO 2019": {
+   "papers": 146,
+   "linked": 11
+  },
+  "TRO 2020": {
+   "papers": 151,
+   "linked": 16
+  },
+  "TRO 2021": {
+   "papers": 180,
+   "linked": 23
+  },
+  "TRO 2022": {
+   "papers": 271,
+   "linked": 39
+  },
+  "TRO 2023": {
+   "papers": 317,
+   "linked": 51
+  },
+  "TRO 2024": {
+   "papers": 275,
+   "linked": 49
+  },
+  "TRO 2025": {
+   "papers": 372,
+   "linked": 81
+  },
+  "TRO 2026": {
+   "papers": 269,
+   "linked": 57
+  }
+ },
+ "found_by": {
+  "bitbucket": 79,
+  "github": 7253,
+  "gitlab": 128,
+  "google_sites": 624,
+  "sourceforge": 30
+ },
+ "found_only_by": {
+  "github": 7146,
+  "google_sites": 572,
+  "gitlab": 103,
+  "bitbucket": 58,
+  "sourceforge": 15
+ },
+ "linked_only_by": {
+  "github": 5421,
+  "google_sites": 225,
+  "gitlab": 66,
+  "bitbucket": 36,
+  "sourceforge": 1
+ },
+ "source": {
+  "abstract": {
+   "total": 1728,
+   "ICRA": 785,
+   "IROS": 784,
+   "RAL": 141,
+   "TRO": 16,
+   "RAM": 2
+  },
+  "project_page": {
+   "total": 1236,
+   "ICRA": 615,
+   "IROS": 396,
+   "RAL": 184,
+   "TRO": 34,
+   "RAM": 7
+  },
+  "arxiv_record": {
+   "total": 221,
+   "ICRA": 37,
+   "IROS": 38,
+   "RAL": 118,
+   "TRO": 26,
+   "RAM": 2
+  },
+  "arxiv_pdf": {
+   "total": 1291,
+   "ICRA": 397,
+   "IROS": 337,
+   "RAL": 433,
+   "TRO": 121,
+   "RAM": 3
+  },
+  "ieee_pdf": {
+   "total": 1348,
+   "ICRA": 290,
+   "IROS": 318,
+   "RAL": 564,
+   "TRO": 142,
+   "RAM": 34
+  }
+ },
+ "repos": 5725,
+ "state": {
+  "code": 5140,
+  "no_code": 343,
+  "gone": 143,
+  "data": 42,
+  "design": 17,
+  "web_page": 15,
+  "empty": 15,
+  "error": 7,
+  "archive": 3
+ },
+ "paper_state": {
+  "code": 5233,
+  "no_code": 345,
+  "gone": 145,
+  "data": 42,
+  "design": 18,
+  "web_page": 15,
+  "empty": 15,
+  "error": 8,
+  "archive": 3
+ },
+ "host": {
+  "github.com": 5613,
+  "gitlab": 74,
+  "bitbucket.org": 35,
+  "other": 3
+ },
+ "github_code": {
+  "repos": 5054,
+  "no_licence": 2483,
+  "licences": {
+   "MIT": 1396,
+   "GPL-3.0": 384,
+   "Apache-2.0": 342,
+   "BSD-3-Clause": 251,
+   "GPL-2.0": 57,
+   "BSD-2-Clause": 51
+  },
+  "archived": 61,
+  "fork": 136,
+  "pushed_1y": 1371,
+  "not_3y": 1881,
+  "release": 388,
+  "stars_median": 14.0,
+  "stars_100": 788,
+  "languages": {
+   "Python": 3108,
+   "C++": 1059,
+   "Jupyter Notebook": 324,
+   "MATLAB": 184,
+   "C": 73,
+   "": 51
+  }
+ },
+ "renamed": 271,
+ "soon": 118,
+ "auto": {
+  "links": 5679,
+  "right": 5285,
+  "precision": 0.931,
+  "recall": 0.907,
+  "corrections": 840,
+  "rejected": 300,
+  "changed": 94,
+  "added": 445
+ },
+ "read": {
+  "arxiv_found": 3909,
+  "arxiv_pdf": 3278,
+  "ieee_pdf": 2353,
+  "none": 60
+ },
+ "inspected": {
+  "papers": 5433,
+  "repos": 5339,
+  "docker": 448,
+  "own_docker": 472,
+  "ros": 966,
+  "ros_versions": {
+   "ROS1": 762,
+   "ROS2": 126,
+   "ROS1+ROS2": 43,
+   "unknown": 35
+  },
+  "pixi": 16
+ },
+ "forked": {
+  "papers": 5349,
+  "repos": 5271,
+  "all": 6740
+ },
+ "replication": {
+  "papers": 833,
+  "repos": 826,
+  "all": 1119,
+  "result": {
+   "partial": 544,
+   "success": 222,
+   "not_replicable": 56,
+   "skipped_nn": 9,
+   "failed": 2
+  },
+  "venue": {
+   "ICRA": 352,
+   "IROS": 315,
+   "RAL": 166
+  }
+ }
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Convert ../code_available_2015_2026.csv into papers.json for the browser.
+"""Convert ../code_available_2016_2026.csv (workflow 3.0, made by ../3.0/pipeline/export.py) into papers.json for the browser.
 
 Output: a JSON array with one compact record per line. Keys are short to keep
 the file small; index.html documents what each key means.
@@ -12,31 +12,16 @@ import re
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-SRC = HERE.parent / 'code_available_2015_2026.csv'
+SRC = HERE.parent / 'code_available_2016_2026.csv'
 OUT = HERE / 'papers.json'
 # Docker replications (copied from the private Replication project, ~/Desktop/Replication/replications.csv):
-# one row per replicated repository and paper, matched to the papers by venue, year and repo_folder.
+# one row per replicated repository and paper, matched to the papers by venue, year and the CSV's replication_repo.
 REPL = HERE.parent.parent / 'inbox' / 'replications.csv'
 
 csv.field_size_limit(10**9)
 
-# Fork log of pipeline/fork_new.py (private, next to the workspace): GitHub repositories that could
-# not be forked because they are empty. Their papers get 'fe' (shown as "Empty repository").
-FORK_LOG = HERE.parent.parent.parent / 'OSRR_fork_work' / 'fork_log.tsv'
 
-
-def norm_url(u):
-    return re.sub(r'(\.git)?/*$', '', u.strip()).lower()
-
-
-def load_empty_repos():
-    if not FORK_LOG.exists():
-        return set()
-    with open(FORK_LOG, encoding='utf-8') as f:
-        return {norm_url(line.split('\t')[0]) for line in f if 'contains no Git content' in line}
-
-
-EMPTY_REPOS = load_empty_repos()
+HOSTS = ['github', 'gitlab', 'bitbucket', 'sourceforge', 'google_sites']   # the searches; a paper returned by several is shown under the first
 
 
 def load_replications():
@@ -100,14 +85,18 @@ def record(r):
         'u': r['code_url'],
         'ev': r['evidence'],
         'us': r['code_url_source'],
-        'ud': r.get('code_url_detail', ''),
-        # the main search that found the paper: the Xplore full-text searches (q1, q2) first, then the abstract
-        # filter, the project page, the arXiv scan of the journals' other papers
-        'hb': 'xplore' if re.search(r'q\d', r.get('hit_by', '')) else r.get('hit_by', '').split('+')[0],
+        'hb': next(h for h in HOSTS if h in r['found_by'].split('+')),
         'rf': r['repo_folder'],
-        'cs': r['clone_status'],
-        'fk': r.get('fork_url', ''),
-        'fe': not r.get('fork_url') and norm_url(r['code_url']) in EMPTY_REPOS,
+        # the repository's health on repo_checked (GitHub API): state, licence ('yes' or 'none', only for GitHub repositories
+        # with code), its name, stars, last push, archived
+        'hs': r['repo_state'],
+        'lk': '' if r['repo_state'] != 'code' or not r['repo_stars'] else 'none' if r['repo_license'] in ('', 'NOASSERTION') else 'yes',
+        'li': r['repo_license'].replace('NOASSERTION', 'not recognised'),
+        'st': num(r['repo_stars']),
+        'pu': r['repo_pushed'],
+        'ax': r['repo_archived'] == 'True',
+        'hd': r['repo_checked'],
+        'fk': r['fork_url'],
         'rd': r['readme_docker'],
         'df': split(r['docker_files']),
         'od': r['own_docker'] == 'True',
@@ -118,8 +107,8 @@ def record(r):
         'pf': split(r['pixi_files']),
         'pt': split(r['pixi_text']),
     }
-    if r['repo_folder']:
-        rec.update(REPLICATIONS.get((r['venue'], r['year'], r['repo_folder']), {}))
+    if r['replication_repo']:
+        rec.update(REPLICATIONS[(r['venue'], r['year'], r['replication_repo'])])
     # Drop empty values; the page treats a missing key as empty.
     return {k: v for k, v in rec.items() if v not in ('', None, [], False)}
 
@@ -133,7 +122,7 @@ def main():
         f.write('\n]\n')
     print(f'{len(rows)} papers -> {OUT} ({OUT.stat().st_size / 1e6:.1f} MB)')
     n = sum(1 for r in rows if 'xr' in r)
-    print(f'{n} papers with a replication (of {len(REPLICATIONS)} in {REPL.name}; the rest name repositories no longer linked)')
+    print(f'{n} papers with a replication (of {len(REPLICATIONS)} in {REPL.name}; the rest name repositories that no paper of the database links)')
 
 
 if __name__ == '__main__':

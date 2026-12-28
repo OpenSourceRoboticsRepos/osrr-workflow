@@ -244,7 +244,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     <circle cx="382" cy="374" r="10"/><circle cx="426" cy="374" r="10"/><circle cx="404" cy="434" r="10"/>
   </g></svg></a>
     <h1>Open Source Robotics<br>Research Papers</h1></div>
-    <p class="lede" id="lede">Robotics papers from ICRA, IROS, RA-L, T-RO and RAM whose authors say their source code is, or will be, available, with what was found in each repository.</p>
+    <p class="lede" id="lede">Robotics papers from ICRA, IROS, RA-L, T-RO and RAM that link their source code, with the state of each repository today.</p>
   </div>
 </header>
 
@@ -304,8 +304,8 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
 
 <footer>
   <div class="wrap">
-    <p>Data: IEEE Xplore records of ICRA, IROS, T-RO and RAM (2015–2026) and RA-L (2016–2026), with citation counts as exported. Papers are those found by an IEEE Xplore full-text search for code hosts and code-release phrases, by the code statements of their abstracts, by abstracts that link a project page with code, and, for RA-L, T-RO and the 2026 conferences, by their arXiv full texts (workflow 2.0, December 2026). Links are taken from the paper itself: its abstract, project page, arXiv record or full text, or IEEE full text; for papers that give no link and have no arXiv version, a GitHub search by title and author found more, shown as found by a GitHub search. Every automatic pick and search match was checked by hand. Workflow, data and reports: <a href="https://github.com/OpenSourceRoboticsRepos/osrr-workflow" target="_blank" rel="noopener">osrr-workflow</a>, DOI <a href="https://doi.org/10.5281/zenodo.24945690" target="_blank" rel="noopener">10.5281/zenodo.24945690</a> (code MIT, data CC BY 4.0), described in <a href="https://arxiv.org/abs/2612.13548" target="_blank" rel="noopener">arXiv:2612.13548</a>.</p>
-    <p>Forks are copies in <a href="https://github.com/OpenSourceRoboticsRepos" target="_blank" rel="noopener">OpenSourceRoboticsRepos</a>, made from 2026-11-30 and not kept in sync. Replications (since 2026-12-04, so far without neural-network training) build a Docker image and run a headless demo; the log, Dockerfile and demo are on the fork's <span class="repo">osrr-replication</span> branch.</p>
+    <p>Data: IEEE Xplore records of ICRA, IROS, RA-L, T-RO and RAM, 2016–2026, with citation counts as exported. Papers are those that IEEE Xplore returns when its full text and metadata are searched for github, gitlab, bitbucket, sourceforge or sites.google.com. Links are taken from the paper itself: its abstract, project page, arXiv version or IEEE full text; scripts pick them and hand corrections are recorded with their reason. The state, licence and activity of each repository were read on 28 December 2026. Docker, ROS and pixi were read from copies of the repositories made in December 2026; repositories linked since then are shown as not inspected. Workflow, data and reports: <a href="https://github.com/OpenSourceRoboticsRepos/osrr-workflow" target="_blank" rel="noopener">osrr-workflow</a>, DOI <a href="https://doi.org/10.5281/zenodo.24945690" target="_blank" rel="noopener">10.5281/zenodo.24945690</a> (code MIT, data CC BY 4.0), described in <a href="https://arxiv.org/abs/2612.13548" target="_blank" rel="noopener">arXiv:2612.13548</a>.</p>
+    <p>Forks are copies in <a href="https://github.com/OpenSourceRoboticsRepos" target="_blank" rel="noopener">OpenSourceRoboticsRepos</a>, made from 2026-11-30 and not kept in sync. Replications (since 2026-12-04) build a Docker image and run a headless demo; the log, Dockerfile and demo are on the fork's <span class="repo">osrr-replication</span> branch.</p>
     <p>Page by Claude Opus 5.5 (Anthropic), following instructions from Enric Cervera · November 2026.</p>
   </div>
 </footer>
@@ -316,7 +316,8 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
 
   // Record keys (see build_data.py): v venue, y year, s code_status, t title, a authors, af affiliations,
   // ab abstract, doi, ar arnumber, pg pages, vol, iss, kw author keywords, it IEEE terms, fu funding,
-  // c citations, rc references, u code_url, ev evidence, us code_url_source, ud its detailed label, hb hit_by (the searches that found the paper), rf repo_folder, cs clone_status, fk fork_url, fe empty repository (GitHub refused to fork it),
+  // c citations, rc references, u code_url, ev evidence, us code_url_source, hb the full-text search that found the paper, rf repo_folder, fk fork_url,
+  // hs repository state, lk licence recognised (yes/none), li licence, st stars, pu last push, ax archived, hd date of the check,
   // rd readme_docker, df docker_files, od own_docker, rr readme_ros, rv ros_version, rp ros_packages,
   // rx readme_pixi, pf pixi_files, pt pixi_text,
   // xr replication result, xd result detail, xt replication date, xb fork branch with the Docker files, xl replication log, xc commit replicated.
@@ -327,17 +328,17 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
   const FACETS = [
     { key: 'v', title: 'Venue', vals: VENUES.map(v => [v[0], v[1]]) },
     { key: 's', title: 'Code link', vals: [['available', 'Link found'], ['no_link', 'No link found']] },
-    { key: 'us', title: 'Link found in', vals: [['abstract', 'The abstract'], ['website', 'The project page'], ['pdf', 'The paper (IEEE or arXiv full text)'], ['arxiv', 'The arXiv record'], ['github_search', 'A GitHub search (not named by the paper)'], ['', 'No link found']] },
-    { key: 'hb', title: 'Paper found by', vals: [['xplore', 'IEEE Xplore full-text search'], ['abstract', 'Code statement in the abstract'], ['page', 'Project page linking code'], ['fulltext', 'arXiv full text (journals)']] },
-    // fs is derived in load(): forked if a fork exists; a cloned repository without one is empty (fe: GitHub cannot fork an
-    // empty repository), on another host without an open licence, or not forked (left for review);
-    // otherwise the clone status.
-    { key: 'fs', title: 'Fork', vals: [['forked', 'Forked'], ['empty', 'Empty repository'], ['no_licence', 'Other host, no open licence'], ['not_forked', 'Not forked (left for review)'], ['not_found', 'Repository not found'], ['invalid_url', 'Invalid URL'], ['', 'No URL']] },
-    { key: 'rd', title: 'Docker in README', vals: [['yes', 'Yes'], ['dependency', 'Only for a dependency'], ['planned', 'Planned'], ['no', 'No'], ['no_readme', 'No README'], ['', 'No repository to inspect']],
+    { key: 'hs', title: 'Repository today', vals: [['code', 'Holds code'], ['no_code', 'README or pictures only'], ['design', 'Design files only'], ['data', 'Data only'], ['archive', 'Compressed files only'], ['web_page', 'Web page only'], ['empty', 'Empty'], ['gone', 'Not found (deleted, private or wrong address)'], ['error', 'Server did not answer'], ['', 'No link found']] },
+    { key: 'lk', title: 'Licence', vals: [['yes', 'Recognised by GitHub'], ['none', 'None recognised'], ['', 'Not checked (no code, or another host)']] },
+    { key: 'us', title: 'Link found in', vals: [['abstract', 'The abstract'], ['project_page', 'The project page'], ['arxiv_record', 'The arXiv record'], ['arxiv_pdf', 'The arXiv full text'], ['ieee_pdf', 'The IEEE full text'], ['', 'No link found']] },
+    { key: 'hb', title: 'Paper found by searching', vals: [['github', 'github'], ['gitlab', 'gitlab'], ['bitbucket', 'bitbucket'], ['sourceforge', 'sourceforge'], ['google_sites', 'sites.google.com']] },
+    // fs is derived in load(): forked if a copy exists, otherwise why there is none.
+    { key: 'fs', title: 'Fork', vals: [['forked', 'Forked'], ['not_forked', 'No copy'], ['gone', 'No copy, repository not found'], ['', 'No link found']] },
+    { key: 'rd', title: 'Docker in README', vals: [['yes', 'Yes'], ['dependency', 'Only for a dependency'], ['planned', 'Planned'], ['no', 'No'], ['no_readme', 'No README'], ['', 'Not inspected']],
       toggle: { key: 'od', label: 'Own Docker files in repo' } },
-    { key: 'rr', title: 'ROS in README', vals: [['yes', 'Required'], ['optional', 'Optional'], ['data', 'Only for data'], ['no', 'No'], ['no_readme', 'No README'], ['', 'No repository to inspect']] },
+    { key: 'rr', title: 'ROS in README', vals: [['yes', 'Required'], ['optional', 'Optional'], ['data', 'Only for data'], ['no', 'No'], ['no_readme', 'No README'], ['', 'Not inspected']] },
     { key: 'rv', title: 'ROS version', vals: [['ROS1', 'ROS 1'], ['ROS2', 'ROS 2'], ['ROS1+ROS2', 'ROS 1 + ROS 2'], ['unknown', 'Unknown'], ['', 'None']] },
-    { key: 'rx', title: 'pixi', vals: [['yes', 'Mentioned in README'], ['no', 'No'], ['no_readme', 'No README'], ['', 'No repository to inspect']],
+    { key: 'rx', title: 'pixi', vals: [['yes', 'Mentioned in README'], ['no', 'No'], ['no_readme', 'No README'], ['', 'Not inspected']],
       toggle: { key: 'pf', label: 'Has a pixi manifest' } },
     { key: 'xr', title: 'Replication', vals: [['success', 'Replicated'], ['partial', 'Partly replicated'], ['not_replicable', 'Not replicable'], ['skipped_nn', 'Skipped (neural-network training)'], ['', 'Not yet attempted']] },
   ];
@@ -452,6 +453,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
   function renderSummary() {
     const n = filtered.length;
     const linked = filtered.filter(r => r.u).length;
+    const code = filtered.filter(r => r.hs === 'code').length;
     const forked = filtered.filter(r => r.fk).length;
     const inspected = filtered.filter(r => r.rd !== undefined).length; // denominator for Docker/ROS shares
     const docker = filtered.filter(r => r.rd === 'yes').length;
@@ -462,6 +464,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     $('summary').innerHTML =
       `<span class="big">${fmt(n)}<small>${n === 1 ? 'candidate paper' : 'candidate papers'}</small></span>` +
       `<span class="stat"><b>${fmt(linked)}</b> with a repository link</span>` +
+      `<span class="stat"><b>${fmt(code)}</b> with code today</span>` +
       `<span class="stat"><b>${fmt(forked)}</b> forked</span>` +
       `<span class="stat"><b>${fmt(ros)}</b> need ROS${pct(ros, inspected)}</span>` +
       `<span class="brk"></span>` +
@@ -597,11 +600,11 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
   function badges(r) {
     const out = [];
     const s = r.s;
-    if (r.u) out.push(badge('good', `Code: ${r.us === 'website' ? 'project page' : r.us === 'pdf' ? 'paper full text' : r.us === 'arxiv' ? 'arXiv record' : r.us === 'github_search' ? 'GitHub search' : 'abstract'}`, 'Where the link to the authors\' code was found'));
-    else out.push(badge('', 'No link found', 'A search hit (the paper mentions code or a code host), but no link to its own code was found'));
-    if (r.cs === 'not_found') out.push(badge('bad', 'Repo not found', 'Deleted, private, or a wrong URL'));
-    else if (r.cs === 'invalid_url') out.push(badge('bad', 'Invalid URL'));
-    else if (r.fk && safeUrl(r.fk)) out.push(`<a class="b" href="${esc(r.fk)}" target="_blank" rel="noopener" title="Copy in the OpenSourceRoboticsRepos organization">Forked</a>`);
+    if (r.u) out.push(badge('good', `Code: ${{ abstract: 'abstract', project_page: 'project page', arxiv_record: 'arXiv record' }[r.us] || 'paper full text'}`, 'Where the link to the authors\' code was found'));
+    else out.push(badge('', 'No link found', 'The paper names a code host, but no link to its own code was found'));
+    if (r.hs === 'gone') out.push(badge('bad', 'Repo not found', `Deleted, private or a wrong address on ${r.hd}`));
+    else if (r.u && r.hs !== 'code') out.push(badge('warn', esc(LABEL.hs[r.hs]), `State of the repository on ${r.hd}`));
+    if (r.fk && safeUrl(r.fk)) out.push(`<a class="b" href="${esc(r.fk)}" target="_blank" rel="noopener" title="Copy in the OpenSourceRoboticsRepos organization">Forked</a>`);
     if (r.rd === 'yes') out.push(badge('acc', 'Docker'));
     else if (r.rd === 'dependency') out.push(badge('', 'Docker (dependency)'));
     else if (r.rd === 'planned') out.push(badge('', 'Docker planned'));
@@ -643,7 +646,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
 
     const evInAbs = r.ev && (r.ab || '').includes(r.ev.trim());
     const evidence = r.ev && !evInAbs
-      ? `<section><h4 class="label">Evidence${r.us === 'website' ? ' (project website)' : ''}</h4><blockquote>${hl(r.ev)}</blockquote></section>` : '';
+      ? `<section><h4 class="label">Evidence</h4><blockquote>${hl(r.ev)}</blockquote></section>` : '';
 
     const affs = [...new Set((r.af || '').split(';').map(s => s.trim()).filter(s => s && s !== 'NA'))];
     const terms = (r.it || '').split(';').map(s => s.trim()).filter(Boolean);
@@ -653,8 +656,11 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     const L = (k, v) => v ? esc(LABEL[k][v] || v) : dash;
     const repo = `
       <dl class="kv">
-        <dt>Paper found by</dt><dd>${L('hb', r.hb)}</dd>
-        <dt>Link found in</dt><dd>${r.us ? L('us', r.us) : dash}${r.ud ? ` <span class="repo">(${esc(r.ud)})</span>` : ''}</dd>
+        <dt>Found by searching</dt><dd>${L('hb', r.hb)}</dd>
+        <dt>Link found in</dt><dd>${L('us', r.us)}</dd>
+        ${r.hs ? `<dt>Repository</dt><dd>${L('hs', r.hs)}${r.ax ? ' · archived' : ''} <span class="repo">(${esc(r.hd)})</span></dd>` : ''}
+        ${r.lk ? `<dt>Licence</dt><dd>${esc(r.li || 'none')}</dd>` : ''}
+        ${r.pu ? `<dt>Last push</dt><dd>${esc(r.pu)}${r.st !== undefined ? ` · ${fmt(r.st)} stars` : ''}</dd>` : ''}
       </dl>`;
     const inspected = r.rd !== undefined || r.rr !== undefined || r.rx !== undefined;
     const insp = inspected ? `
@@ -662,7 +668,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
         <dt>Docker</dt><dd>${L('rd', r.rd)}${r.od ? ' · own files' : ''}${r.df ? `<div class="files">${r.df.map(esc).join('<br>')}</div>` : ''}</dd>
         <dt>ROS</dt><dd>${L('rr', r.rr)}${r.rv ? ' · ' + esc(LABEL.rv[r.rv] || r.rv) : ''}${r.rp ? ` · ${r.rp} package.xml` : ''}</dd>
         <dt>pixi</dt><dd>${L('rx', r.rx)}${r.pf ? `<div class="files">${r.pf.map(esc).join('<br>')}</div>` : ''}${r.pt ? `<div class="files">Mentioned in: ${r.pt.map(esc).join(', ')}</div>` : ''}</dd>
-      </dl>` : `<p class="hint" style="margin:0">No repository to inspect.</p>`;
+      </dl>` : `<p class="hint" style="margin:0">Not inspected.</p>`;
 
     const repl = r.xr ? `
       <dl class="kv">
@@ -881,9 +887,7 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     DATA.forEach((r, i) => {
       r._i = i;
       if (r.xr === 'failed') r.xr = 'not_replicable';   // shown together: the code could not be made to run
-      r.fs = r.fk ? 'forked' : (r.cs === 'cloned' || r.cs === 'not_cloned')
-        ? (r.fe ? 'empty' : !/^https?:\/\/(www\.)?github\.com\//i.test(r.u || '') ? 'no_licence' : 'not_forked')
-        : (r.cs || '');
+      r.fs = r.fk ? 'forked' : !r.u ? '' : r.hs === 'gone' ? 'gone' : 'not_forked';
       r._h = [r.t, r.a, r.af, r.ab, r.it, r.kw, r.u, r.doi, r.rf].filter(Boolean).join(' \u0001 ').toLowerCase();
     });
     YEARS = [...new Set(DATA.map(r => r.y))].sort((a, b) => a - b);
@@ -891,9 +895,8 @@ footer p { margin: 0 0 4px; max-width: 90ch; }
     const opts = YEARS.map(y => `<option value="${y}">${y}</option>`).join('');
     $('yFrom').innerHTML = opts; $('yTo').innerHTML = opts;
     syncYears();
-    const nl = DATA.filter(r => r.u && r.us !== 'github_search').length;
-    const ng = DATA.filter(r => r.us === 'github_search').length;
-    $('lede').innerHTML = `<b>${fmt(DATA.length)}</b> robotics papers from ICRA, IROS, RA-L, T-RO and RAM (${YEARS[0]}–${YEARS[YEARS.length - 1]}) that mention code or a code host in their full text or metadata, <b>${fmt(nl)}</b> of them with a link to their own code (found in the abstract, on the project page or in the paper's IEEE or arXiv full text and checked by hand) and <b>${fmt(ng)}</b> more whose code a GitHub search found, with what was found in each repository: Docker, ROS and pixi.`;
+    const nl = DATA.filter(r => r.u).length;
+    $('lede').innerHTML = `<b>${fmt(DATA.length)}</b> robotics papers from ICRA, IROS, RA-L, T-RO and RAM (${YEARS[0]}–${YEARS[YEARS.length - 1]}) whose full text names a code host or a Google Sites page, <b>${fmt(nl)}</b> of them with a link to their own code (in the abstract, on the project page, in the arXiv record or in the full text), with the state of each repository today.`;
     computeQMatch();
     bind();
     update();

@@ -1,0 +1,841 @@
+doi,code_url,reason
+10.1109/ICRA.2016.7487185,,rejected in the 2.0 review
+10.1109/ICRA.2016.7487210,https://github.com/uzh-rpg/rpg_blender_omni_camera,not found automatically; link of the 2.0 review
+10.1109/ICRA.2016.7487247,https://github.com/emiliofidalgo/bimos,not found automatically; link of the 2.0 review
+10.1109/ICRA.2016.7487293,,rejected in the 2.0 review
+10.1109/ICRA.2016.7487305,https://github.com/colincsl/LCTM,not found automatically; link of the 2.0 review
+10.1109/ICRA.2016.7487342,https://github.com/BerkeleyAutomation/dex-net,the paper's own is the one in 2.0
+10.1109/ICRA.2016.7487399,https://bitbucket.org/kevinlisun/multi-class-gpc,not found automatically; link of the 2.0 review
+10.1109/ICRA.2016.7487613,https://github.com/team-vigir/vigir_behavior_synthesis,not found automatically; link of the 2.0 review
+10.1109/ICRA.2016.7487678,https://github.com/Mavericklsd/rgbd_pose_estimation,not found automatically; link of the 2.0 review
+10.1109/ICRA.2016.7487691,https://github.com/atabakd/Continuousaffordances,not found automatically; link of the 2.0 review
+10.1109/ICRA.2016.7487757,https://github.com/robotology/poeticon,not found automatically; link of the 2.0 review
+10.1109/ICRA.2016.7487797,https://github.com/ankurhanda/blender_scripts,not found automatically; link of the 2.0 review
+10.1109/ICRA.2017.7989538,,rejected in the 2.0 review
+10.1109/ICRA.2017.7989321,https://github.com/EmaroLab/smartwatches_apps,not found automatically; link of the 2.0 review
+10.1109/ICRA.2017.7989046,https://github.com/BerkeleyAutomation/lfd_icra2017,not found automatically; link of the 2.0 review
+10.1109/ICRA.2017.7989594,https://bitbucket.org/planc509/optical-distance,not found automatically; link of the 2.0 review
+10.1109/ICRA.2017.7989419,,rejected in the 2.0 review
+10.1109/ICRA.2017.7989323,https://github.com/jayyoung/lwAnn,not found automatically; link of the 2.0 review
+10.1109/ICRA.2017.7989373,https://github.com/AutonomyLab/autonomy_hri,not found automatically; link of the 2.0 review
+10.1109/ICRA.2017.7989355,https://github.com/ucberkeley-vip/atom_mapping,not found automatically; link of the 2.0 review
+10.1109/ICRA.2017.7989749,https://github.com/dehann/Caesar.jl,changed in the 2.0 review
+10.1109/ICRA.2018.8460863,https://github.com/HJReachability/meta_fastrack,not found automatically; link of the 2.0 review
+10.1109/ICRA.2018.8460968,https://github.com/onlytailei/gym_ped_sim,not found automatically; link of the 2.0 review
+10.1109/ICRA.2018.8462837,https://github.com/xiaozhuchacha/AOG_AR,not found automatically; link of the 2.0 review
+10.1109/ICRA.2018.8460844,,rejected in the 2.0 review
+10.1109/ICRA.2018.8462914,https://github.com/robotology/visual-tracking-control,not found automatically; link of the 2.0 review
+10.1109/ICRA.2018.8460743,https://github.com/kctess5/range_libc,not found automatically; link of the 2.0 review
+10.1109/ICRA.2018.8461083,https://github.com/resibots/blackdrops,not found automatically; link of the 2.0 review
+10.1109/ICRA.2018.8460887,https://github.com/BerkeleyAutomation/gqcnn,the paper's own is the one in 2.0
+10.1109/ICRA.2018.8461113,,rejected in the 2.0 review
+10.1109/ICRA.2018.8461019,https://github.com/Photogrammetry-Robotics-Bonn/fast_change_detection,changed in the 2.0 review
+10.1109/ICRA.2018.8461077,https://github.com/gtrll/gpslam,not found automatically; link of the 2.0 review
+10.1109/ICRA.2018.8460650,https://github.com/blackecho/LoAd-Network,not found automatically; link of the 2.0 review
+10.1109/ICRA.2018.8463197,https://github.com/resibots/pautrat_2018_mlei,changed in the 2.0 review
+10.1109/ICRA.2019.8794207,,rejected in the 2.0 review
+10.1109/ICRA.2019.8794277,https://github.com/TAMS-Group/TeachNet_Teleoperation,not found automatically; link of the 2.0 review
+10.1109/ICRA.2019.8794061,,rejected in the 2.0 review
+10.1109/ICRA.2019.8793569,,rejected in the 2.0 review
+10.1109/ICRA.2019.8793590,https://github.com/pauloabelha/enzymes,not found automatically; link of the 2.0 review
+10.1109/ICRA.2019.8794081,https://github.com/hungpham2511/rapid-transport,changed in the 2.0 review
+10.1109/ICRA.2019.8793522,,rejected in the 2.0 review
+10.1109/ICRA.2019.8793641,https://github.com/ropod-project/osm_bridge,not found automatically; link of the 2.0 review
+10.1109/ICRA.2019.8793753,https://gitlab.com/srrg-software/srrg_bench,not found automatically; link of the 2.0 review
+10.1109/ICRA.2019.8794057,https://github.com/robotics-upo/OCELLIMAV-Project,not found automatically; link of the 2.0 review
+10.1109/ICRA.2019.8794290,https://github.com/xiaxx244/diver_detection,not found automatically; link of the 2.0 review
+10.1109/ICRA.2019.8794315,https://github.com/DrawZeroPoint/dgn-pytorch,not found automatically; link of the 2.0 review
+10.1109/ICRA.2019.8793515,https://github.com/hiwonjoon/ICRA2019-Activity-Localize,not found automatically; link of the 2.0 review
+10.1109/ICRA.2019.8794235,https://github.com/ProfFan/UnrealOpticalFlowDemo,not found automatically; link of the 2.0 review
+10.1109/ICRA.2019.8794410,,rejected in the 2.0 review
+10.1109/ICRA.2019.8794240,https://github.com/BCLab-UNM/CPFA-ROS,not found automatically; link of the 2.0 review
+10.1109/ICRA40945.2020.9196915,https://github.com/HaonanPeng/RAVEN_Neural_Network_Estimator,changed in the 2.0 review
+10.1109/ICRA40945.2020.9197213,https://github.com/xahidbuffon/srdrm,not found automatically; link of the 2.0 review
+10.1109/ICRA40945.2020.9196703,https://github.com/icsl-Jeon/traj_gen_vis,the paper's own is the one in 2.0
+10.1109/ICRA40945.2020.9197144,,rejected in the 2.0 review
+10.1109/ICRA40945.2020.9196638,,rejected in the 2.0 review
+10.1109/ICRA40945.2020.9197292,,rejected in the 2.0 review
+10.1109/ICRA40945.2020.9196802,https://github.com/wualbert/r3t,not found automatically; link of the 2.0 review
+10.1109/ICRA40945.2020.9196681,https://github.com/caelan/SS-Replan,not found automatically; link of the 2.0 review
+10.1109/ICRA40945.2020.9196928,https://github.com/iitkcpslab/TStar,not found automatically; link of the 2.0 review
+10.1109/ICRA48506.2021.9561268,https://github.com/bsadr/oyster-detection,not found automatically; link of the 2.0 review
+10.1109/ICRA48506.2021.9561144,https://github.com/kchanda2/SUGAR2,not found automatically; link of the 2.0 review
+10.1109/ICRA48506.2021.9561258,https://github.com/coco66/ttenv,not found automatically; link of the 2.0 review
+10.1109/ICRA48506.2021.9561920,https://github.com/zhaobinglei/REGNet_for_3D_Grasping,changed in the 2.0 review
+10.1109/ICRA48506.2021.9561906,,rejected in the 2.0 review
+10.1109/ICRA48506.2021.9561092,,rejected in the 2.0 review
+10.1109/ICRA48506.2021.9561366,https://github.com/petercorke/robotics-toolbox-python,not found automatically; link of the 2.0 review
+10.1109/ICRA48506.2021.9561758,https://github.com/robotology/online-detection,not found automatically; link of the 2.0 review
+10.1109/ICRA48506.2021.9561157,,rejected in the 2.0 review
+10.1109/ICRA48506.2021.9561412,https://github.com/verlab/2021-icra-grf-swarm,not found automatically; link of the 2.0 review
+10.1109/ICRA48506.2021.9561733,https://github.com/husha1993/FWBO,not found automatically; link of the 2.0 review
+10.1109/ICRA48506.2021.9561614,https://github.com/bachirelkhadir/PathPlanningSOS.jl,not found automatically; link of the 2.0 review
+10.1109/ICRA48506.2021.9561929,https://github.com/UMich-CURLY/unified_cvo,not found automatically; link of the 2.0 review
+10.1109/ICRA48506.2021.9561018,https://github.com/boxiXia/FlexipodHardware,not found automatically; link of the 2.0 review
+10.1109/ICRA46639.2022.9811935,https://github.com/hku-mars/r3live,changed in the 2.0 review
+10.1109/ICRA46639.2022.9812330,https://github.com/HongbiaoZ/autonomous_exploration_development_environment,changed in the 2.0 review
+10.1109/ICRA46639.2022.9812233,https://github.com/TheEngineRoom-UniGe/MixedRealityHRC,not found automatically; link of the 2.0 review
+10.1109/ICRA46639.2022.9812155,https://github.com/tier4/AutowareArchitectureProposal.proj,not found automatically; link of the 2.0 review
+10.1109/ICRA46639.2022.9811820,https://gitlab.com/altairLab/tissue_retraction,not found automatically; link of the 2.0 review
+10.1109/ICRA46639.2022.9811724,,rejected in the 2.0 review
+10.1109/ICRA46639.2022.9811771,https://github.com/YufengYuan/ur5_async_rl,changed in the 2.0 review
+10.1109/ICRA46639.2022.9812293,https://github.com/google-research/tiny-differentiable-simulator,the paper's own is the one in 2.0
+10.1109/ICRA46639.2022.9811919,https://github.com/nasa/astrobee,not found automatically; link of the 2.0 review
+10.1109/ICRA46639.2022.9811941,https://github.com/danneengelson/urbanroadsweeper,not found automatically; link of the 2.0 review
+10.1109/ICRA46639.2022.9811956,,rejected in the 2.0 review
+10.1109/ICRA46639.2022.9811944,https://github.com/matteosaveriano/ilvs,not found automatically; link of the 2.0 review
+10.1109/ICRA46639.2022.9812349,,rejected in the 2.0 review
+10.1109/ICRA46639.2022.9812141,,rejected in the 2.0 review
+10.1109/ICRA46639.2022.9811936,https://github.com/KodlabPenn/semnav,not found automatically; link of the 2.0 review
+10.1109/ICRA46639.2022.9812265,https://github.com/RAISE-Lab/roboethics,not found automatically; link of the 2.0 review
+10.1109/ICRA46639.2022.9812206,https://github.com/Nader-Merai/cspace3d_subtree_overlap,not found automatically; link of the 2.0 review
+10.1109/ICRA46639.2022.9811758,,rejected in the 2.0 review
+10.1109/ICRA48891.2023.10160263,https://github.com/HKUST-RML/ddh_driver,not found automatically; link of the 2.0 review
+10.1109/ICRA48891.2023.10160693,https://github.com/ami-iit/paper_pasandi_2023_icra-joint-limit-avoidance,not found automatically; link of the 2.0 review
+10.1109/ICRA48891.2023.10160972,https://github.com/ethz-asl/bt_fsm_comparison,not found automatically; link of the 2.0 review
+10.1109/ICRA48891.2023.10160800,,rejected in the 2.0 review
+10.1109/ICRA48891.2023.10160264,https://github.com/Mingrui-Yu/DLO_planning,the paper's own is the one in 2.0
+10.1109/ICRA48891.2023.10160330,https://github.com/ZJU-FAST-Lab/3D2M-planner,not found automatically; link of the 2.0 review
+10.1109/ICRA48891.2023.10160359,https://github.com/hsp-iit/multi-tactile-6d-estimation,not found automatically; link of the 2.0 review
+10.1109/ICRA48891.2023.10161220,https://github.com/kev-in-ta/l2e,changed in the 2.0 review
+10.1109/ICRA48891.2023.10161203,,rejected in the 2.0 review
+10.1109/ICRA48891.2023.10160699,https://github.com/robotic-vision-lab/Virtual-Reality-Robotic-Workspace,not found automatically; link of the 2.0 review
+10.1109/ICRA48891.2023.10160768,https://github.com/UTS-CAS/gp_comet,not found automatically; link of the 2.0 review
+10.1109/ICRA48891.2023.10161166,,rejected in the 2.0 review
+10.1109/ICRA48891.2023.10160340,https://github.com/dmn-sjk/signal_transformer,not found automatically; link of the 2.0 review
+10.1109/ICRA48891.2023.10160957,https://github.com/fmrico/mh,not found automatically; link of the 2.0 review
+10.1109/ICRA48891.2023.10160427,,rejected in the 2.0 review
+10.1109/ICRA48891.2023.10160868,,rejected in the 2.0 review
+10.1109/ICRA48891.2023.10161301,https://github.com/mohshahab/Tetra_Simulink,not found automatically; link of the 2.0 review
+10.1109/ICRA48891.2023.10160474,https://github.com/comp-rob2b/modelling-tools,not found automatically; link of the 2.0 review
+10.1109/ICRA48891.2023.10160559,https://github.com/CommonRoad/crgeo-learning,the paper's own is the one in 2.0
+10.1109/ICRA48891.2023.10160639,https://github.com/NaokiAkai/als_ros,not found automatically; link of the 2.0 review
+10.1109/ICRA57147.2024.10611489,,rejected in the 2.0 review
+10.1109/ICRA57147.2024.10611143,https://gitlab.com/rahm-lab/robogrind-surfacetreatment,not found automatically; link of the 2.0 review
+10.1109/ICRA57147.2024.10611413,https://github.com/unl-nimbus-lab/phys,not found automatically; link of the 2.0 review
+10.1109/ICRA57147.2024.10611218,,rejected in the 2.0 review
+10.1109/ICRA57147.2024.10610480,,rejected in the 2.0 review
+10.1109/ICRA57147.2024.10610643,,rejected in the 2.0 review
+10.1109/ICRA57147.2024.10610666,,rejected in the 2.0 review
+10.1109/ICRA57147.2024.10610778,,rejected in the 2.0 review
+10.1109/ICRA57147.2024.10611277,https://github.com/andvg3/Grasp-Anything,not found automatically; link of the 2.0 review
+10.1109/ICRA57147.2024.10610805,https://github.com/wearable-motion-capture/.github,not found automatically; link of the 2.0 review
+10.1109/ICRA55743.2025.11127424,https://github.com/LehighBlimpGroup/BlimpSwarm,not found automatically; link of the 2.0 review
+10.1109/ICRA55743.2025.11128837,https://github.com/Bob-Eric/rmus2024_solution_ZeroBug,not found automatically; link of the 2.0 review
+10.1109/ICRA55743.2025.11127942,https://github.com/jstyrud/BETR-XP-LLM,not found automatically; link of the 2.0 review
+10.1109/ICRA55743.2025.11128020,https://github.com/wheelbot/mini-wheelbot,not found automatically; link of the 2.0 review
+10.1109/ICRA55743.2025.11127558,https://github.com/enunezs/DiegeticGazeControl,not found automatically; link of the 2.0 review
+10.1109/ICRA55743.2025.11127350,,rejected in the 2.0 review
+10.1109/ICRA55743.2025.11128146,,rejected in the 2.0 review
+10.1109/ICRA55743.2025.11127732,,rejected in the 2.0 review
+10.1109/ICRA55743.2025.11127228,,rejected in the 2.0 review
+10.1109/ICRA55743.2025.11127832,https://github.com/PaoloForte95/athena,changed in the 2.0 review
+10.1109/ICRA55743.2025.11127224,,rejected in the 2.0 review
+10.1109/ICRA55743.2025.11128680,https://github.com/despargy/maestro_mujoco,not found automatically; link of the 2.0 review
+10.1109/ICRA55743.2025.11127448,,rejected in the 2.0 review
+10.1109/ICRA55743.2025.11128790,https://github.com/tudelft/optimal_quad_control_RL,not found automatically; link of the 2.0 review
+10.1109/ICRA55743.2025.11128465,https://github.com/rst-tu-dortmund/mhp4hri,not found automatically; link of the 2.0 review
+10.1109/ICRA55743.2025.11127371,https://github.com/SophieHsu/3d-plan-eval,not found automatically; link of the 2.0 review
+10.1109/ICRA55743.2025.11128682,https://github.com/raptor-ethz/raptor_setup,changed in the 2.0 review
+10.1109/ICRA55743.2025.11128287,https://github.com/HeartLab-McMaster/MagnetOptimization,not found automatically; link of the 2.0 review
+10.1109/ICRA55743.2025.11127635,https://github.com/Arena-Rosnav/arena-rosnav,not found automatically; link of the 2.0 review
+10.1109/ICRA55743.2025.11128836,,rejected in the 2.0 review
+10.1109/ICRA55743.2025.11127745,https://github.com/cognitive-robots/gce_vbai_lrp_paper_resources,not found automatically; link of the 2.0 review
+10.1109/ICRA55743.2025.11128019,,rejected in the 2.0 review
+10.1109/ICRA55743.2025.11128457,,rejected in the 2.0 review
+10.1109/ICRA55743.2025.11127718,,rejected in the 2.0 review
+10.1109/ICRA55743.2025.11128799,https://github.com/CLAIR-LAB-TECHNION/ICRA25_OWR,not found automatically; link of the 2.0 review
+10.1109/ICRA55743.2025.11127856,https://github.com/dynamicmobility/mat-hopper,not found automatically; link of the 2.0 review
+10.1109/ICRA55743.2025.11128649,,rejected in the 2.0 review
+10.1109/ICRA55743.2025.11128428,,rejected in the 2.0 review
+10.1109/ICRA55743.2025.11128256,https://github.com/leggedrobotics/marladona-isaac-lab,not found automatically; link of the 2.0 review
+10.1109/ICRA55743.2025.11127821,https://github.com/ihuicatl/rmw_wasm,the paper's own is the one in 2.0
+10.1109/ICRA55743.2025.11128714,https://github.com/peterso/robotlearningblock,not found automatically; link of the 2.0 review
+10.1109/ICRA55743.2025.11128495,,rejected in the 2.0 review
+10.1109/ICRA55743.2025.11127886,https://github.com/Suke0811/magpie_sim,not found automatically; link of the 2.0 review
+10.1109/ICRA55743.2025.11127289,https://github.com/AutonomousRoboticEvolution/AREFramework,not found automatically; link of the 2.0 review
+10.1109/ICRA55743.2025.11128718,,rejected in the 2.0 review
+10.1109/ICRA55743.2025.11127439,,rejected in the 2.0 review
+10.1109/ICRA57385.2026.11696521,,rejected in the 2.0 review
+10.1109/ICRA57385.2026.11696989,https://github.com/TSummersLab/gcspy-precedence-specifications,changed in the 2.0 review
+10.1109/ICRA57385.2026.11697364,,rejected in the 2.0 review
+10.1109/ICRA57385.2026.11697140,https://github.com/smartslab/Sparse-Color-Code-Net,not found automatically; link of the 2.0 review
+10.1109/ICRA57385.2026.11697448,,rejected in the 2.0 review
+10.1109/ICRA57385.2026.11696794,https://github.com/middleflames/VIGOR,not found automatically; link of the 2.0 review
+10.1109/ICRA57385.2026.11696302,,rejected in the 2.0 review
+10.1109/ICRA57385.2026.11696510,,rejected in the 2.0 review
+10.1109/ICRA57385.2026.11696999,,rejected in the 2.0 review
+10.1109/ICRA57385.2026.11696888,,rejected in the 2.0 review
+10.1109/ICRA57385.2026.11697276,,rejected in the 2.0 review
+10.1109/ICRA57385.2026.11695805,,rejected in the 2.0 review
+10.1109/ICRA57385.2026.11696342,,rejected in the 2.0 review
+10.1109/ICRA57385.2026.11697598,https://github.com/aveeslab/stream-to-act,changed in the 2.0 review
+10.1109/ICRA57385.2026.11696846,https://github.com/KIT-IRS/Roberto,not found automatically; link of the 2.0 review
+10.1109/ICRA57385.2026.11695799,,changed in the 2.0 review
+10.1109/ICRA57385.2026.11696514,,rejected in the 2.0 review
+10.1109/ICRA57385.2026.11695762,https://github.com/GoldenZephyr/heracles,changed in the 2.0 review
+10.1109/ICRA57385.2026.11696048,,rejected in the 2.0 review
+10.1109/ICRA57385.2026.11696082,,rejected in the 2.0 review
+10.1109/ICRA57385.2026.11696969,https://github.com/hhhaaaa/FR-CDNet,not found automatically; link of the 2.0 review
+10.1109/IROS.2016.7759083,https://github.com/humanoid-path-planner/hpp-core,not found automatically; link of the 2.0 review
+10.1109/IROS.2016.7759116,,rejected in the 2.0 review
+10.1109/IROS.2016.7759434,https://github.com/shangl/iros2016,not found automatically; link of the 2.0 review
+10.1109/IROS.2016.7759549,https://github.com/baggepinnen/PFSeamTracking.jl,not found automatically; link of the 2.0 review
+10.1109/IROS.2016.7759561,https://github.com/BCLab-UNM/iAnt-ARGoS,not found automatically; link of the 2.0 review
+10.1109/IROS.2016.7759804,,rejected in the 2.0 review
+10.1109/IROS.2016.7759842,https://github.com/pierriko/atlaas,not found automatically; link of the 2.0 review
+10.1109/IROS.2017.8202313,,rejected in the 2.0 review
+10.1109/IROS.2017.8206042,https://github.com/ethz-asl/cuckoo_time_translator,not found automatically; link of the 2.0 review
+10.1109/IROS.2017.8206107,https://github.com/3rdHand-project/PosturalFeedbackInterface,not found automatically; link of the 2.0 review
+10.1109/IROS.2017.8206112,https://github.com/wyqsnddd/singularityAnalysis,not found automatically; link of the 2.0 review
+10.1109/IROS.2017.8206140,https://github.com/alexandroid000/bounce,not found automatically; link of the 2.0 review
+10.1109/IROS.2017.8206245,https://github.com/StanfordVL/ARPL,not found automatically; link of the 2.0 review
+10.1109/IROS.2017.8206344,,rejected in the 2.0 review
+10.1109/IROS.2017.8206556,https://github.com/roboticslab-uc3m/textiles,not found automatically; link of the 2.0 review
+10.1109/IROS.2017.8206576,https://github.com/OpenPTrack/open_ptrack,not found automatically; link of the 2.0 review
+10.1109/IROS.2017.8206599,https://github.com/lounick/lwga,not found automatically; link of the 2.0 review
+10.1109/IROS.2018.8594310,https://gitlab.com/srrg-software/srrg_mapper2d,changed in the 2.0 review
+10.1109/IROS.2018.8594017,https://github.com/InsectRobotics/DynamicSynapseSimplifiedPublic,not found automatically; link of the 2.0 review
+10.1109/IROS.2018.8593524,,rejected in the 2.0 review
+10.1109/IROS.2018.8593858,https://github.com/ScazLab/HRC-model-set,not found automatically; link of the 2.0 review
+10.1109/IROS.2018.8593593,https://github.com/henferch/BAR-F,not found automatically; link of the 2.0 review
+10.1109/IROS.2018.8594018,https://github.com/mcgillmrl/robot_learning,not found automatically; link of the 2.0 review
+10.1109/IROS.2018.8593707,https://github.com/asymingt/deepdive,not found automatically; link of the 2.0 review
+10.1109/IROS.2018.8594105,https://github.com/fetchrobotics/fetch_grasp_suggestion,not found automatically; link of the 2.0 review
+10.1109/IROS.2018.8594241,https://github.com/rubanraj54/research-and-developement,not found automatically; link of the 2.0 review
+10.1109/IROS.2018.8594133,https://github.com/cairo-robotics/cairo-lfd,not found automatically; link of the 2.0 review
+10.1109/IROS.2018.8594004,,rejected in the 2.0 review
+10.1109/IROS.2018.8593510,https://github.com/microsoft/Frigatebird,not found automatically; link of the 2.0 review
+10.1109/IROS.2018.8594495,,rejected in the 2.0 review
+10.1109/IROS.2018.8594189,https://github.com/AIRLab-POLIMI/predictivebenchmarking,not found automatically; link of the 2.0 review
+10.1109/IROS.2018.8594462,https://github.com/ruffsl/PPAC_ROS2,not found automatically; link of the 2.0 review
+10.1109/IROS.2018.8593587,,rejected in the 2.0 review
+10.1109/IROS.2018.8594059,https://github.com/DolphinDSL/dolphin,not found automatically; link of the 2.0 review
+10.1109/IROS40897.2019.8967554,,rejected in the 2.0 review
+10.1109/IROS40897.2019.8967840,https://github.com/icsl-Jeon/traj_gen_vis,the paper's own is the one in 2.0
+10.1109/IROS40897.2019.8968596,https://github.com/gamleksi/affordance_gym,not found automatically; link of the 2.0 review
+10.1109/IROS40897.2019.8967582,,rejected in the 2.0 review
+10.1109/IROS40897.2019.8967568,https://github.com/zkytony/deep-semantic-mapping-iros19,not found automatically; link of the 2.0 review
+10.1109/IROS40897.2019.8968089,https://github.com/mayurj747/oraclenet-analysis,not found automatically; link of the 2.0 review
+10.1109/IROS40897.2019.8968095,,rejected in the 2.0 review
+10.1109/IROS40897.2019.8968554,,rejected in the 2.0 review
+10.1109/IROS40897.2019.8967814,https://github.com/xaldyz/dataflow-orbslam,not found automatically; link of the 2.0 review
+10.1109/IROS40897.2019.8968272,https://github.com/jiawei-mo/scale_optimization,not found automatically; link of the 2.0 review
+10.1109/IROS40897.2019.8968146,https://github.com/vincent341/T2FGAN,not found automatically; link of the 2.0 review
+10.1109/IROS45743.2020.9341653,https://github.com/rosflight/rosflight_firmware,not found automatically; link of the 2.0 review
+10.1109/IROS45743.2020.9341479,https://github.com/CenekAlbl/mvus,the paper's own is the one in 2.0
+10.1109/IROS45743.2020.9341556,,rejected in the 2.0 review
+10.1109/IROS45743.2020.9340790,https://github.com/hku-mars/decentralized_loam,not found automatically; link of the 2.0 review
+10.1109/IROS45743.2020.9340913,https://github.com/hhase/spinal-navigation-rl,not found automatically; link of the 2.0 review
+10.1109/IROS45743.2020.9341783,https://github.com/RGring/drl_local_planner_ros_stable_baselines,not found automatically; link of the 2.0 review
+10.1109/IROS45743.2020.9341440,https://github.com/EricssonResearch/scott-eu,not found automatically; link of the 2.0 review
+10.1109/IROS45743.2020.9340940,,rejected in the 2.0 review
+10.1109/IROS45743.2020.9340693,,rejected in the 2.0 review
+10.1109/IROS45743.2020.9341406,https://github.com/epan-utbm/utbm_robocar_dataset,the paper's own is the one in 2.0
+10.1109/IROS51168.2021.9636795,https://github.com/ApolloAuto/apollo,not found automatically; link of the 2.0 review
+10.1109/IROS51168.2021.9636444,https://github.com/monimoyb/LeadFollowRobots,not found automatically; link of the 2.0 review
+10.1109/IROS51168.2021.9635851,https://github.com/TAMS-Group/tams_tactile_sensor_array,not found automatically; link of the 2.0 review
+10.1109/IROS51168.2021.9636493,https://github.com/HIRO-group/ros_robotic_skin,not found automatically; link of the 2.0 review
+10.1109/IROS51168.2021.9636040,https://github.com/93won/mmp,not found automatically; link of the 2.0 review
+10.1109/IROS51168.2021.9636345,https://github.com/newdexterity/FMGinterface,not found automatically; link of the 2.0 review
+10.1109/IROS51168.2021.9636613,https://github.com/sphanit/CoHAN_Planner,not found automatically; link of the 2.0 review
+10.1109/IROS51168.2021.9636463,https://github.com/xupei0610/KDMA,not found automatically; link of the 2.0 review
+10.1109/IROS47612.2022.9982257,https://github.com/leggedrobotics/L3E,not found automatically; link of the 2.0 review
+10.1109/IROS47612.2022.9982282,https://github.com/AABL-Lab/IROS2022_CAIR,not found automatically; link of the 2.0 review
+10.1109/IROS47612.2022.9982088,https://github.com/KTH-RPL-Planiacs/stl_multiclass,not found automatically; link of the 2.0 review
+10.1109/IROS47612.2022.9982245,https://github.com/semroco/giskardpy,not found automatically; link of the 2.0 review
+10.1109/IROS47612.2022.9981949,https://gitlab.com/mhagenow/HIL_Obj_Registration,not found automatically; link of the 2.0 review
+10.1109/IROS47612.2022.9981510,https://github.com/xf-zhao/ManipulateSound,not found automatically; link of the 2.0 review
+10.1109/IROS47612.2022.9981246,,rejected in the 2.0 review
+10.1109/IROS47612.2022.9981552,https://github.com/ZJU-FAST-Lab/Auto-Param-Adaption,not found automatically; link of the 2.0 review
+10.1109/IROS47612.2022.9981866,https://github.com/TUI-NICR/nicr-grasping,not found automatically; link of the 2.0 review
+10.1109/IROS47612.2022.9981168,https://github.com/aau-cns/scampi_ks_mars_fusion,not found automatically; link of the 2.0 review
+10.1109/IROS47612.2022.9981200,https://github.com/shiftlab-nanodrone/sparse-gslam,not found automatically; link of the 2.0 review
+10.1109/IROS47612.2022.9982270,,rejected in the 2.0 review
+10.1109/IROS47612.2022.9982252,https://github.com/sabaak95/confusionDetection,not found automatically; link of the 2.0 review
+10.1109/IROS47612.2022.9981808,,rejected in the 2.0 review
+10.1109/IROS47612.2022.9981535,https://github.com/wubowen416/Controlling-the-Impression-of-Robots-via-GAN-based-Gesture-Generation,changed in the 2.0 review
+10.1109/IROS47612.2022.9982082,https://github.com/ros-acceleration/acceleration_firmware_kv260,not found automatically; link of the 2.0 review
+10.1109/IROS47612.2022.9981780,https://github.com/IntelligentControlSystems/bayesopt4ros,not found automatically; link of the 2.0 review
+10.1109/IROS47612.2022.9981491,https://github.com/versatran01/dso,changed in the 2.0 review
+10.1109/IROS47612.2022.9982129,https://github.com/ros-swg/turtlebot3_demo,not found automatically; link of the 2.0 review
+10.1109/IROS47612.2022.9981967,https://github.com/heli-sudoo/HKDMPC,not found automatically; link of the 2.0 review
+10.1109/IROS47612.2022.9982283,https://github.com/TRI-ML/HAICU,not found automatically; link of the 2.0 review
+10.1109/IROS47612.2022.9982264,https://github.com/SDURobotNav/slopeLO,not found automatically; link of the 2.0 review
+10.1109/IROS47612.2022.9982180,https://github.com/robotics-upo/Heuristic_path_planners,not found automatically; link of the 2.0 review
+10.1109/IROS47612.2022.9982018,https://github.com/aria-systems-group/K-CBS,not found automatically; link of the 2.0 review
+10.1109/IROS47612.2022.9981483,https://github.com/MikAmb95/IIWAFRI,not found automatically; link of the 2.0 review
+10.1109/IROS55552.2023.10342104,https://github.com/ZJU-FAST-Lab/Implicit-SDF-Planner,not found automatically; link of the 2.0 review
+10.1109/IROS55552.2023.10342074,,rejected in the 2.0 review
+10.1109/IROS55552.2023.10342275,https://github.com/ethz-asl/autolabel,not found automatically; link of the 2.0 review
+10.1109/IROS55552.2023.10342223,,rejected in the 2.0 review
+10.1109/IROS55552.2023.10342446,https://github.com/arc-l/mort,changed in the 2.0 review
+10.1109/IROS55552.2023.10341558,https://github.com/ZJU-FAST-Lab/uneven_planner,not found automatically; link of the 2.0 review
+10.1109/IROS55552.2023.10342304,https://github.com/sunhan1997/PanelPose,changed in the 2.0 review
+10.1109/IROS55552.2023.10341356,https://github.com/STAR-Center/o-eFMT,not found automatically; link of the 2.0 review
+10.1109/IROS55552.2023.10342193,https://github.com/introlab/egonoise,not found automatically; link of the 2.0 review
+10.1109/IROS55552.2023.10341624,https://github.com/wearable-motion-capture/arm-pose-estimation,not found automatically; link of the 2.0 review
+10.1109/IROS55552.2023.10341609,https://github.com/lofrienger/OneToMany_ToolSynSeg,not found automatically; link of the 2.0 review
+10.1109/IROS55552.2023.10342093,,rejected in the 2.0 review
+10.1109/IROS55552.2023.10341718,,rejected in the 2.0 review
+10.1109/IROS55552.2023.10342279,https://github.com/5G-ERA/signal_quality_network_application,not found automatically; link of the 2.0 review
+10.1109/IROS55552.2023.10341867,https://github.com/Muhayyuddin/visual-servoing,not found automatically; link of the 2.0 review
+10.1109/IROS55552.2023.10341556,https://github.com/RoboticSwarmControl/2023TiltMotionPlan,not found automatically; link of the 2.0 review
+10.1109/IROS55552.2023.10341488,https://github.com/clear-nus/llm-human-model,not found automatically; link of the 2.0 review
+10.1109/IROS55552.2023.10342149,https://github.com/Tsinghua-Space-Robot-Learning-Group/ESB-CPO,the paper's own is the one in 2.0
+10.1109/IROS55552.2023.10341850,https://github.com/caedoard/qdmc-cloth-manipulation,not found automatically; link of the 2.0 review
+10.1109/IROS55552.2023.10341993,https://github.com/KTH-RPL-Planiacs/STL-RT-RRTstar,not found automatically; link of the 2.0 review
+10.1109/IROS55552.2023.10342496,https://github.com/aria-systems-group/sym_quant_reactive_synth,not found automatically; link of the 2.0 review
+10.1109/IROS55552.2023.10341510,https://github.com/kevintsq/SwarmSearchSimulation,not found automatically; link of the 2.0 review
+10.1109/IROS55552.2023.10341717,https://github.com/epfl-lasa/autonomous_furniture,not found automatically; link of the 2.0 review
+10.1109/IROS55552.2023.10341567,,rejected in the 2.0 review
+10.1109/IROS55552.2023.10341481,https://github.com/chiuau/multiplan,not found automatically; link of the 2.0 review
+10.1109/IROS55552.2023.10341929,https://github.com/FocasLab/autonomous_exploration,changed in the 2.0 review
+10.1109/IROS55552.2023.10342111,,rejected in the 2.0 review
+10.1109/IROS55552.2023.10342392,https://github.com/ruiiu/DROC_Variance_Formula,not found automatically; link of the 2.0 review
+10.1109/IROS55552.2023.10341793,,rejected in the 2.0 review
+10.1109/IROS55552.2023.10342108,https://github.com/leggedrobotics/elevation_mapping_cupy,not found automatically; link of the 2.0 review
+10.1109/IROS55552.2023.10342407,https://github.com/rbccps-iisc/CORNET2.0,not found automatically; link of the 2.0 review
+10.1109/IROS55552.2023.10342495,,rejected in the 2.0 review
+10.1109/IROS55552.2023.10342152,https://github.com/Arena-Rosnav/arena-rosnav,the paper's own is the one in 2.0
+10.1109/IROS58592.2024.10802420,,rejected in the 2.0 review
+10.1109/IROS58592.2024.10802421,,rejected in the 2.0 review
+10.1109/IROS58592.2024.10802229,https://github.com/AIR-DISCOVER/Multi-alignment-Driving-Agent,changed in the 2.0 review
+10.1109/IROS58592.2024.10801584,https://gricad-gitlab.univ-grenoble-alpes.fr/dnn-safety/bam-ood,not found automatically; link of the 2.0 review
+10.1109/IROS58592.2024.10802222,https://github.com/herolab-uga/mr-aoc,not found automatically; link of the 2.0 review
+10.1109/IROS58592.2024.10802507,https://github.com/lisa-analyzer/lisa4ros2,not found automatically; link of the 2.0 review
+10.1109/IROS58592.2024.10802337,,rejected in the 2.0 review
+10.1109/IROS58592.2024.10802048,https://github.com/jacketdembys/iksolver,not found automatically; link of the 2.0 review
+10.1109/IROS58592.2024.10802365,https://github.com/open-rmf/rmf_reservation,not found automatically; link of the 2.0 review
+10.1109/IROS58592.2024.10801357,https://github.com/d1024choi/ProgressiveQueryRefineNet,changed in the 2.0 review
+10.1109/IROS58592.2024.10801581,https://github.com/wuphilipp/gello_software,not found automatically; link of the 2.0 review
+10.1109/IROS58592.2024.10802302,,rejected in the 2.0 review
+10.1109/IROS58592.2024.10801499,https://github.com/Living-With-Robots-Lab/ElevatorPanelFeatureDetection,not found automatically; link of the 2.0 review
+10.1109/IROS58592.2024.10802285,https://github.com/ethz-asl/predicate_learning,changed in the 2.0 review
+10.1109/IROS58592.2024.10802618,https://github.com/programminglove08/RobustnessVisualNav,not found automatically; link of the 2.0 review
+10.1109/IROS60139.2025.11246693,,rejected in the 2.0 review
+10.1109/IROS60139.2025.11247354,https://github.com/GreatenAnoymous/MonoDPT_grasp,changed in the 2.0 review
+10.1109/IROS60139.2025.11245809,https://github.com/TUI-NICR/DVEFormer,not found automatically; link of the 2.0 review
+10.1109/IROS60139.2025.11246014,,rejected in the 2.0 review
+10.1109/IROS60139.2025.11247342,https://github.com/xuxiaomei92/IROS2025,not found automatically; link of the 2.0 review
+10.1109/IROS60139.2025.11247204,https://github.com/sai-krishna-ghanta/3DS-SLAM,changed in the 2.0 review
+10.1109/IROS60139.2025.11246177,https://github.com/gist-ailab/JSL,changed in the 2.0 review
+10.1109/IROS60139.2025.11247218,https://github.com/VSLAM-LAB/VSLAM-LAB,changed in the 2.0 review
+10.1109/IROS60139.2025.11246895,https://github.com/Arena-Rosnav/arena-rosnav,not found automatically; link of the 2.0 review
+10.1109/IROS60139.2025.11246882,https://gitlab.iit.it/cognitiveInteraction/yoga-teacher-llm,not found automatically; link of the 2.0 review
+10.1109/IROS60139.2025.11246902,https://github.com/tunglm2203/plare,not found automatically; link of the 2.0 review
+10.1109/IROS60139.2025.11247491,,rejected in the 2.0 review
+10.1109/IROS60139.2025.11245805,https://github.com/cgchrfchscyrh/MixedTrafficControl_IROS,not found automatically; link of the 2.0 review
+10.1109/IROS60139.2025.11247102,,rejected in the 2.0 review
+10.1109/IROS60139.2025.11247355,https://github.com/convince-project/CGM-IROS2025,not found automatically; link of the 2.0 review
+10.1109/IROS60139.2025.11245907,https://github.com/narsimlukemsaram/ContactlessTransport,not found automatically; link of the 2.0 review
+10.1109/IROS60139.2025.11247434,https://github.com/GelSight-lab/TactileEstimateModulus,not found automatically; link of the 2.0 review
+10.1109/IROS60139.2025.11247593,,rejected in the 2.0 review
+10.1109/IROS61738.2026.11776618,https://github.com/sycamore-lab-EPFL/HSAC,not found automatically; link of the 2.0 review
+10.1109/IROS61738.2026.11777386,,rejected in the 2.0 review
+10.1109/IROS61738.2026.11776653,,rejected in the 2.0 review
+10.1109/IROS61738.2026.11777012,https://github.com/EmanuelSamir/safe-nav-smoke,not found automatically; link of the 2.0 review
+10.1109/IROS61738.2026.11777035,https://github.com/evahuman/EVA_Official,changed in the 2.0 review
+10.1109/IROS61738.2026.11777370,,rejected in the 2.0 review
+10.1109/IROS61738.2026.11776567,,rejected in the 2.0 review
+10.1109/IROS61738.2026.11776524,,rejected in the 2.0 review
+10.1109/IROS61738.2026.11777158,https://github.com/flowtouch/flowtouch,the paper's own is the one in 2.0
+10.1109/IROS61738.2026.11776437,https://github.com/CollaborativeRoboticsLab/gpsfsm-2026,not found automatically; link of the 2.0 review
+10.1109/IROS61738.2026.11776620,,rejected in the 2.0 review
+10.1109/IROS61738.2026.11776371,,rejected in the 2.0 review
+10.1109/IROS61738.2026.11777466,,rejected in the 2.0 review
+10.1109/IROS61738.2026.11776055,,rejected in the 2.0 review
+10.1109/IROS61738.2026.11777010,,rejected in the 2.0 review
+10.1109/LRA.2017.2714150,,rejected in the 2.0 review
+10.1109/LRA.2016.2645124,,rejected in the 2.0 review
+10.1109/LRA.2017.2653359,,rejected in the 2.0 review
+10.1109/LRA.2017.2661801,https://bitbucket.org/ramlab/ral_2016,not found automatically; link of the 2.0 review
+10.1109/LRA.2016.2626520,https://github.com/lis-epfl/SwarmSimulator,not found automatically; link of the 2.0 review
+10.1109/LRA.2018.2856542,https://gitlab.com/srrg-software/srrg_hbst,not found automatically; link of the 2.0 review
+10.1109/LRA.2018.2800109,,rejected in the 2.0 review
+10.1109/LRA.2018.2806439,https://github.com/saeedghsh/Map-Alignment-Nonrigid-Optimization-2D,not found automatically; link of the 2.0 review
+10.1109/LRA.2018.2792152,https://gitlab.cs.washington.edu/xkcd/re3-tensorflow,not found automatically; link of the 2.0 review
+10.1109/LRA.2018.2792694,https://gitlab.com/Simox/simox-cgal,not found automatically; link of the 2.0 review
+10.1109/LRA.2018.2794608,https://bitbucket.org/brentsc/infoplanner,not found automatically; link of the 2.0 review
+10.1109/LRA.2018.2794626,https://github.com/asilx/openease_robot_interface,not found automatically; link of the 2.0 review
+10.1109/LRA.2018.2794578,https://github.com/lounick/lwga,not found automatically; link of the 2.0 review
+10.1109/LRA.2019.2926680,https://github.com/dsaldana/modquad-firmware,not found automatically; link of the 2.0 review
+10.1109/LRA.2019.2927940,,rejected in the 2.0 review
+10.1109/LRA.2019.2928780,https://github.com/dledr/edr_daml,not found automatically; link of the 2.0 review
+10.1109/LRA.2019.2927953,https://github.com/CUHK-BRME/dvrk_gravity_comp_icra_ws,not found automatically; link of the 2.0 review
+10.1109/LRA.2019.2928212,,rejected in the 2.0 review
+10.1109/LRA.2019.2932570,https://github.com/AIRCAP/AIRCAP,not found automatically; link of the 2.0 review
+10.1109/LRA.2019.2900523,,rejected in the 2.0 review
+10.1109/LRA.2019.2899224,,rejected in the 2.0 review
+10.1109/LRA.2019.2891432,https://github.com/dlr1516/grd,not found automatically; link of the 2.0 review
+10.1109/LRA.2019.2895878,https://github.com/BerkeleyAutomation/gqcnn,changed in the 2.0 review
+10.1109/LRA.2018.2878604,,rejected in the 2.0 review
+10.1109/LRA.2020.3011351,https://github.com/hithmh/Actor-critic-with-stability-guarantee,not found automatically; link of the 2.0 review
+10.1109/LRA.2020.3012129,https://github.com/Huizerd/evolutionary,not found automatically; link of the 2.0 review
+10.1109/LRA.2020.3015180,https://github.com/jrl-umi3218/mc_rtc,not found automatically; link of the 2.0 review
+10.1109/LRA.2020.3015692,,rejected in the 2.0 review
+10.1109/LRA.2020.3010460,,rejected in the 2.0 review
+10.1109/LRA.2020.3002212,https://github.com/JeremyBYU/polylidar,not found automatically; link of the 2.0 review
+10.1109/LRA.2019.2963821,https://github.com/avkudr/visa-model-ctr,not found automatically; link of the 2.0 review
+10.1109/LRA.2020.2965418,,rejected in the 2.0 review
+10.1109/LRA.2020.2969170,,rejected in the 2.0 review
+10.1109/LRA.2020.2969921,,rejected in the 2.0 review
+10.1109/LRA.2020.2970682,https://github.com/hoangcuongbk80/Object-RPE,not found automatically; link of the 2.0 review
+10.1109/LRA.2020.2970619,https://github.com/ori-goals/lfd-min-human-effort,not found automatically; link of the 2.0 review
+10.1109/LRA.2020.2970665,https://github.com/cyb1212/SM-RAL,not found automatically; link of the 2.0 review
+10.1109/LRA.2020.2970944,https://bitbucket.org/RoboticsControlLab/davincimtmforcesensor,not found automatically; link of the 2.0 review
+10.1109/LRA.2020.2970685,,rejected in the 2.0 review
+10.1109/LRA.2020.2972893,https://github.com/teguhSL/memmo_for_trajopt_codes,not found automatically; link of the 2.0 review
+10.1109/LRA.2020.2974675,https://github.com/wanweiwei07/wrs,changed in the 2.0 review
+10.1109/LRA.2019.2945240,https://bitbucket.org/AlbertoDallaLibera/gip_kernel,changed in the 2.0 review
+10.1109/LRA.2021.3094557,https://github.com/pulver22/nbs_ros,changed in the 2.0 review
+10.1109/LRA.2021.3095513,https://github.com/martcram/hrc_pomdp,not found automatically; link of the 2.0 review
+10.1109/LRA.2021.3068709,,rejected in the 2.0 review
+10.1109/LRA.2021.3070253,,rejected in the 2.0 review
+10.1109/LRA.2021.3076962,https://github.com/NESTLab/SwarmMeshLibrary,not found automatically; link of the 2.0 review
+10.1109/LRA.2021.3080633,,rejected in the 2.0 review
+10.1109/LRA.2021.3087080,https://github.com/Liu-Yinlong/Globally-Optimal-Consensus-Maximization-for-Relative-Pose-Estimation-with-Known-Gravity-Direction,not found automatically; link of the 2.0 review
+10.1109/LRA.2021.3087442,https://github.com/hsp-iit/behavior-stack-example,not found automatically; link of the 2.0 review
+10.1109/LRA.2021.3084877,https://github.com/dli-sys/Pynamics_demo_for_compliant_fin_ral,not found automatically; link of the 2.0 review
+10.1109/LRA.2021.3091016,https://github.com/miche-sr/DistributedFleets,not found automatically; link of the 2.0 review
+10.1109/LRA.2020.3040134,https://github.com/mingu6/ProbFiltersVPR,not found automatically; link of the 2.0 review
+10.1109/LRA.2020.3045925,https://github.com/ApolloAuto/apollo,not found automatically; link of the 2.0 review
+10.1109/LRA.2020.3047775,https://github.com/ris-lab/dvio-homo,not found automatically; link of the 2.0 review
+10.1109/LRA.2021.3056352,https://github.com/uulm-mrm/motion_based_calibration,not found automatically; link of the 2.0 review
+10.1109/LRA.2021.3058927,,rejected in the 2.0 review
+10.1109/LRA.2021.3059567,https://github.com/wh200720041/intensity_slam,not found automatically; link of the 2.0 review
+10.1109/LRA.2021.3058874,https://github.com/albindgit/TC_DMP_constrainedVelAcc,not found automatically; link of the 2.0 review
+10.1109/LRA.2021.3061377,https://github.com/gestom/mbzirc_husky,not found automatically; link of the 2.0 review
+10.1109/LRA.2021.3062798,,rejected in the 2.0 review
+10.1109/LRA.2021.3056355,https://github.com/jordan-bird/Generational-Loop-GPT2,not found automatically; link of the 2.0 review
+10.1109/LRA.2021.3063989,https://github.com/roahmlab/reachability-based_trajectory_safeguard,the paper's own is the one in 2.0
+10.1109/LRA.2021.3068679,https://github.com/ctu-mrs/space_filling_forest_star,not found automatically; link of the 2.0 review
+10.1109/LRA.2020.3036597,https://github.com/wqynew/Enhanced-NeoNav,not found automatically; link of the 2.0 review
+10.1109/LRA.2022.3187536,https://github.com/AXINLETTER/FTTG,not found automatically; link of the 2.0 review
+10.1109/LRA.2022.3185385,,rejected in the 2.0 review
+10.1109/LRA.2022.3188101,,rejected in the 2.0 review
+10.1109/LRA.2022.3189959,,rejected in the 2.0 review
+10.1109/LRA.2022.3189166,https://github.com/leggedrobotics/swerve_steering,not found automatically; link of the 2.0 review
+10.1109/LRA.2022.3191037,https://github.com/ZJU-FAST-Lab/EDG-TEAM,not found automatically; link of the 2.0 review
+10.1109/LRA.2022.3190641,https://github.com/nlepora/digitac-design,the paper's own is the one in 2.0
+10.1109/LRA.2022.3191234,https://github.com/CORE-SNU/MPC-PEARL,not found automatically; link of the 2.0 review
+10.1109/LRA.2022.3185768,https://github.com/anshan-ar/DTT,not found automatically; link of the 2.0 review
+10.1109/LRA.2022.3191944,https://github.com/cambyse/po-rrt,not found automatically; link of the 2.0 review
+10.1109/LRA.2022.3190076,https://github.com/ivalab/mmf,not found automatically; link of the 2.0 review
+10.1109/LRA.2022.3193228,https://github.com/shareresearchteam/sonify_it,not found automatically; link of the 2.0 review
+10.1109/LRA.2022.3195192,,rejected in the 2.0 review
+10.1109/LRA.2022.3219022,,rejected in the 2.0 review
+10.1109/LRA.2022.3171727,https://github.com/url-kaist/Struct-MDC,changed in the 2.0 review
+10.1109/LRA.2022.3174367,,rejected in the 2.0 review
+10.1109/LRA.2022.3176087,https://github.com/utiasSTARS/tightly-coupled-SfM,not found automatically; link of the 2.0 review
+10.1109/LRA.2022.3177846,,rejected in the 2.0 review
+10.1109/LRA.2022.3184454,,rejected in the 2.0 review
+10.1109/LRA.2022.3186495,https://github.com/goldleaf3i/declutter-reconstruct,not found automatically; link of the 2.0 review
+10.1109/LRA.2022.3187270,https://github.com/wonderren/public_mosipp,not found automatically; link of the 2.0 review
+10.1109/LRA.2021.3140127,https://github.com/quintus0505/Lappland-Data-Collection,not found automatically; link of the 2.0 review
+10.1109/LRA.2022.3141221,https://github.com/sair-lab/AirCode,changed in the 2.0 review
+10.1109/LRA.2022.3142739,https://github.com/vectr-ucla/direct_lidar_odometry,not found automatically; link of the 2.0 review
+10.1109/LRA.2022.3145488,https://github.com/r-pad/OSSID_code,not found automatically; link of the 2.0 review
+10.1109/LRA.2022.3147332,https://github.com/tpet/rpz_planning,changed in the 2.0 review
+10.1109/LRA.2022.3144501,https://github.com/AdaCompNUS/GAMMA,not found automatically; link of the 2.0 review
+10.1109/LRA.2022.3146939,https://github.com/HappyBang-ai/EnTGAN,changed in the 2.0 review
+10.1109/LRA.2022.3146609,https://github.com/Stanford-NavLab/uwb-firmware,not found automatically; link of the 2.0 review
+10.1109/LRA.2022.3149307,https://github.com/CRL-Technion/tstar-epsilon,not found automatically; link of the 2.0 review
+10.1109/LRA.2022.3151396,https://github.com/karlji1021/Cheetah-Software,not found automatically; link of the 2.0 review
+10.1109/LRA.2022.3151162,https://github.com/AIRLab-POLIMI/slam_performance_modelling,not found automatically; link of the 2.0 review
+10.1109/LRA.2022.3151404,https://gitlab.iri.upc.edu/mobile_robotics/wolf_projects/wolf_lib/wolf,not found automatically; link of the 2.0 review
+10.1109/LRA.2022.3153699,https://github.com/LiuXuSIA/RamdomMappingMethod,not found automatically; link of the 2.0 review
+10.1109/LRA.2022.3155822,https://github.com/mukhe027/catkin_ws,not found automatically; link of the 2.0 review
+10.1109/LRA.2022.3156656,https://github.com/cuizhenxi8/RALMatlab,not found automatically; link of the 2.0 review
+10.1109/LRA.2021.3123375,https://github.com/nhoyh/hysteresis_compensation_ROS,not found automatically; link of the 2.0 review
+10.1109/LRA.2023.3324582,https://github.com/CommonRoad/commonroad-mpr,changed in the 2.0 review
+10.1109/LRA.2023.3327670,https://github.com/gira3d/gira3d-reconstruction,not found automatically; link of the 2.0 review
+10.1109/LRA.2023.3306996,https://github.com/reso1/MIP-MCPP,not found automatically; link of the 2.0 review
+10.1109/LRA.2023.3300251,https://github.com/caslab-vt/SP-metric-analysis,not found automatically; link of the 2.0 review
+10.1109/LRA.2023.3301290,,rejected in the 2.0 review
+10.1109/LRA.2023.3301272,https://github.com/SofaDefrost/SoftRobots.DesignOptimization,not found automatically; link of the 2.0 review
+10.1109/LRA.2023.3285510,https://github.com/davidpaulius/foon_api,the paper's own is the one in 2.0
+10.1109/LRA.2023.3287791,https://github.com/ctu-vras/depth_correction,not found automatically; link of the 2.0 review
+10.1109/LRA.2023.3268824,https://github.com/simon-lc/Silico.jl,the paper's own is the one in 2.0
+10.1109/LRA.2023.3280809,https://github.com/JuliaGameTheoreticPlanning/MCPTrajectoryGameSolver.jl,not found automatically; link of the 2.0 review
+10.1109/LRA.2023.3280806,https://github.com/dipaco/robot_wind_navigation,not found automatically; link of the 2.0 review
+10.1109/LRA.2023.3282382,,rejected in the 2.0 review
+10.1109/LRA.2023.3264750,https://github.com/ignaciotb/UWExploration,not found automatically; link of the 2.0 review
+10.1109/LRA.2023.3268598,https://github.com/SimonaGug/BT-from-planning-experts,not found automatically; link of the 2.0 review
+10.1109/LRA.2023.3257708,https://github.com/Curiosi-Orch/BAEM-Predictor,not found automatically; link of the 2.0 review
+10.1109/LRA.2023.3248378,https://github.com/ZJU-FAST-Lab/CertifiableMutualLocalization,not found automatically; link of the 2.0 review
+10.1109/LRA.2023.3248372,https://github.com/UM-iRaL/ral23-online-submodular-coordination,the paper's own is the one in 2.0
+10.1109/LRA.2022.3229236,https://github.com/Nicolinho/ACC,not found automatically; link of the 2.0 review
+10.1109/LRA.2023.3234815,https://github.com/LanrenzzzZ/ST2,not found automatically; link of the 2.0 review
+10.1109/LRA.2023.3234799,https://github.com/lar-unibo/DLO-WSL,not found automatically; link of the 2.0 review
+10.1109/LRA.2023.3236569,https://github.com/lge-robot-navi/X-MAS-Extremely-Large-Scale-Multi-Modal-Sensor-Dataset-for-Outdoor-Surveillance-in-Real-Environments,not found automatically; link of the 2.0 review
+10.1109/LRA.2022.3223556,https://github.com/PRBonn/hsmcl,not found automatically; link of the 2.0 review
+10.1109/LRA.2024.3478569,https://github.com/hiros-unipd/opensim_ik_solver,the paper's own is the one in 2.0
+10.1109/LRA.2024.3486233,,rejected in the 2.0 review
+10.1109/LRA.2024.3490402,,rejected in the 2.0 review
+10.1109/LRA.2024.3496334,https://github.com/rpl-cmu/rose,not found automatically; link of the 2.0 review
+10.1109/LRA.2024.3440094,https://github.com/YinghaoJia98/pplanner_released,not found automatically; link of the 2.0 review
+10.1109/LRA.2024.3440089,https://github.com/sparolab/solid,the paper's own is the one in 2.0
+10.1109/LRA.2024.3469816,https://github.com/jrl-umi3218/mc_rtc,not found automatically; link of the 2.0 review
+10.1109/LRA.2024.3451393,,rejected in the 2.0 review
+10.1109/LRA.2024.3475052,https://github.com/isri-aist/MujocoTactileSensorPlugin,not found automatically; link of the 2.0 review
+10.1109/LRA.2024.3475013,https://github.com/IDEAS-Lab-Purdue/GATAR,not found automatically; link of the 2.0 review
+10.1109/LRA.2024.3443589,https://github.com/DLARlab/EnergyOptimalGaitSelection,not found automatically; link of the 2.0 review
+10.1109/LRA.2024.3445633,,rejected in the 2.0 review
+10.1109/LRA.2024.3433749,https://github.com/LASER-Robotics/px4_firmware,not found automatically; link of the 2.0 review
+10.1109/LRA.2024.3455781,,rejected in the 2.0 review
+10.1109/LRA.2024.3430709,https://github.com/ADVRHumanoids/nn_laser_spot_tracking,not found automatically; link of the 2.0 review
+10.1109/LRA.2024.3438039,https://github.com/LorisR/OrientationControl,not found automatically; link of the 2.0 review
+10.1109/LRA.2024.3416070,https://github.com/HMCL-UNIST/ActiveMotionPlanning,not found automatically; link of the 2.0 review
+10.1109/LRA.2024.3401128,https://github.com/SunannnSun/damm,not found automatically; link of the 2.0 review
+10.1109/LRA.2024.3405810,https://github.com/MissMeriel/PreFixer,not found automatically; link of the 2.0 review
+10.1109/LRA.2024.3388855,https://github.com/tlhabich/sponge,changed in the 2.0 review
+10.1109/LRA.2024.3389813,,rejected in the 2.0 review
+10.1109/LRA.2024.3384037,https://github.com/liamreneroy/RL_audio,not found automatically; link of the 2.0 review
+10.1109/LRA.2024.3397531,,rejected in the 2.0 review
+10.1109/LRA.2024.3381482,https://github.com/Daniella1/urdf_files_dataset,the paper's own is the one in 2.0
+10.1109/LRA.2024.3364834,,rejected in the 2.0 review
+10.1109/LRA.2024.3360013,,rejected in the 2.0 review
+10.1109/LRA.2023.3341758,,rejected in the 2.0 review
+10.1109/LRA.2023.3342548,https://github.com/YZH-bot/RH-Map,not found automatically; link of the 2.0 review
+10.1109/LRA.2023.3346748,https://github.com/Joohwan-Seo/GIC_Learning_public,not found automatically; link of the 2.0 review
+10.1109/LRA.2023.3345695,https://gitlab.lrz.de/edm-project/edm-prototype,not found automatically; link of the 2.0 review
+10.1109/LRA.2023.3343629,https://github.com/Kshitizbansal/shenron-radar-simulator,changed in the 2.0 review
+10.1109/LRA.2023.3331897,https://github.com/tugayalperen/Gradient_following_firmware,not found automatically; link of the 2.0 review
+10.1109/LRA.2023.3333700,https://github.com/InkyuAn/MicPairTrain,not found automatically; link of the 2.0 review
+10.1109/LRA.2023.3333699,https://github.com/XianyiCheng/HiDex,the paper's own is the one in 2.0
+10.1109/LRA.2023.3334682,https://github.com/aosbgu/AOS-WebAPI,changed in the 2.0 review
+10.1109/LRA.2023.3335772,https://github.com/utiasDSL/ra_lan,not found automatically; link of the 2.0 review
+10.1109/LRA.2023.3337704,,rejected in the 2.0 review
+10.1109/LRA.2025.3627118,https://github.com/herolab-uga/SPACE-MAP,not found automatically; link of the 2.0 review
+10.1109/LRA.2025.3629991,,rejected in the 2.0 review
+10.1109/LRA.2025.3608655,https://collaborating.tuhh.de/e-1/robotic_needle_insertion,not found automatically; link of the 2.0 review
+10.1109/LRA.2025.3597485,,rejected in the 2.0 review
+10.1109/LRA.2025.3597864,https://github.com/secorolab/motion-spec-ral,not found automatically; link of the 2.0 review
+10.1109/LRA.2025.3598616,,rejected in the 2.0 review
+10.1109/LRA.2025.3601037,,rejected in the 2.0 review
+10.1109/LRA.2025.3604733,,rejected in the 2.0 review
+10.1109/LRA.2025.3592136,,rejected in the 2.0 review
+10.1109/LRA.2025.3592048,https://github.com/wondmgezahu/RAMP,not found automatically; link of the 2.0 review
+10.1109/LRA.2025.3570948,https://github.com/abhigoudar/spi_acte,not found automatically; link of the 2.0 review
+10.1109/LRA.2025.3573628,https://github.com/rvp-group/mad-ba,not found automatically; link of the 2.0 review
+10.1109/LRA.2025.3555886,https://github.com/aau-cns/CaRoSim,not found automatically; link of the 2.0 review
+10.1109/LRA.2025.3560883,https://github.com/Stblacq/mesh_planner,not found automatically; link of the 2.0 review
+10.1109/LRA.2025.3562369,,rejected in the 2.0 review
+10.1109/LRA.2025.3555940,https://github.com/amendb/HeterogeneousTrashCleanup,not found automatically; link of the 2.0 review
+10.1109/LRA.2025.3557235,https://github.com/IRVLab/poseiden,not found automatically; link of the 2.0 review
+10.1109/LRA.2025.3557751,https://github.com/YUJ0E/MARVEL,not found automatically; link of the 2.0 review
+10.1109/LRA.2025.3540380,https://github.com/schahzy/OpenAUV,not found automatically; link of the 2.0 review
+10.1109/LRA.2025.3540529,,rejected in the 2.0 review
+10.1109/LRA.2025.3540531,https://github.com/KubriksCodeTN/DPS,not found automatically; link of the 2.0 review
+10.1109/LRA.2025.3541376,,rejected in the 2.0 review
+10.1109/LRA.2025.3526448,https://github.com/Yuanzizizi/CCADRL,not found automatically; link of the 2.0 review
+10.1109/LRA.2025.3539092,https://github.com/Vanvitelli-Robotics/uclv_qs_pushing_matlab,not found automatically; link of the 2.0 review
+10.1109/LRA.2024.3518101,https://github.com/ZJU-FAST-Lab/FACT-Coordinate-Initialization,not found automatically; link of the 2.0 review
+10.1109/LRA.2024.3511434,,rejected in the 2.0 review
+10.1109/LRA.2024.3520922,https://github.com/JS-RML/Direct-Drive-Gripper-with-Swivel-Fingertips,not found automatically; link of the 2.0 review
+10.1109/LRA.2024.3522765,https://github.com/jrl-umi3218/mc_rtc,not found automatically; link of the 2.0 review
+10.1109/LRA.2024.3522756,https://github.com/epfl-lasa/PUCL_learning_constraint,not found automatically; link of the 2.0 review
+10.1109/LRA.2024.3523218,https://github.com/DezhongT/Jumping_Robot,not found automatically; link of the 2.0 review
+10.1109/LRA.2025.3526562,,rejected in the 2.0 review
+10.1109/LRA.2026.3728313,https://github.com/Stblacq/mesh_planner,not found automatically; link of the 2.0 review
+10.1109/LRA.2026.3711837,https://github.com/robotics-ETF/RPMPLv2,not found automatically; link of the 2.0 review
+10.1109/LRA.2026.3692328,https://github.com/leitianjian/sire,not found automatically; link of the 2.0 review
+10.1109/LRA.2026.3700428,https://github.com/yzpd/CORTO-Planner,not found automatically; link of the 2.0 review
+10.1109/LRA.2026.3682524,https://github.com/HaizhouZ/moto,not found automatically; link of the 2.0 review
+10.1109/LRA.2026.3664623,https://github.com/hanzy21/Equi-RO,not found automatically; link of the 2.0 review
+10.1109/LRA.2026.3668447,https://github.com/yifanxueseas/mmp_mcbf_control,not found automatically; link of the 2.0 review
+10.1109/LRA.2026.3653405,,rejected in the 2.0 review
+10.1109/LRA.2026.3653306,,rejected in the 2.0 review
+10.1109/LRA.2026.3655282,https://github.com/HITSZ-NRSL/Multi-Proxy,not found automatically; link of the 2.0 review
+10.1109/LRA.2025.3641147,https://github.com/IRSg-ARG/UAV_3d_reconstruction,not found automatically; link of the 2.0 review
+10.1109/LRA.2025.3643276,https://github.com/idra-lab/prolog_mdp,not found automatically; link of the 2.0 review
+10.1109/LRA.2025.3632091,https://github.com/lhriscu/PARLAM,not found automatically; link of the 2.0 review
+10.1109/MRA.2016.2546703,https://github.com/SMACproject/SMAC-IRP,not found automatically; link of the 2.0 review
+10.1109/MRA.2020.2979658,,rejected in the 2.0 review
+10.1109/MRA.2020.2979954,https://github.com/ADVRHumanoids/XBotControl,not found automatically; link of the 2.0 review
+10.1109/MRA.2021.3061951,,rejected in the 2.0 review
+10.1109/MRA.2022.3174699,https://github.com/DrewSingletary/manipulator_asif_ros,not found automatically; link of the 2.0 review
+10.1109/MRA.2021.3138384,https://github.com/EricVoll/spot-mr-core,not found automatically; link of the 2.0 review
+10.1109/MRA.2021.3128367,https://github.com/RoboStack/ros-noetic,the paper's own is the one in 2.0
+10.1109/MRA.2022.3225725,,rejected in the 2.0 review
+10.1109/MRA.2023.3336472,https://github.com/SmartArmStack/smart_arm_stack,the paper's own is the one in 2.0
+10.1109/MRA.2023.3336470,https://github.com/RobInLabUJI/turtlebot3_simulations,not found automatically; link of the 2.0 review
+10.1109/MRA.2023.3244429,https://github.com/Garrocho/HST,not found automatically; link of the 2.0 review
+10.1109/MRA.2024.3433109,https://gitlab.com/gafro/gafro,not found automatically; link of the 2.0 review
+10.1109/MRA.2025.3527291,https://github.com/utiasDSL/pycffirmware,the paper's own is the one in 2.0
+10.1109/MRA.2025.3543957,https://github.com/laiyuzhi/NMM-HRI,not found automatically; link of the 2.0 review
+10.1109/MRA.2025.3584341,https://github.com/ntu-aris/caric_mission,the paper's own is the one in 2.0
+10.1109/MRA.2025.3615262,https://gitlab.tue.nl/robotics-lab-public/glue-application,not found automatically; link of the 2.0 review
+10.1109/MRA.2025.3639796,https://github.com/OpenSourceDatabase/Robotics,not found automatically; link of the 2.0 review
+10.1109/MRA.2025.3631571,https://github.com/dfki-ric-underactuated-lab/double_pendulum,not found automatically; link of the 2.0 review
+10.1109/TRO.2017.2715342,https://github.com/guilhermelawless/pfuclt_omni_dataset,changed in the 2.0 review
+10.1109/TRO.2017.2705103,https://github.com/raulmur/ORB_SLAM2,not found automatically; link of the 2.0 review
+10.1109/TRO.2016.2623338,https://github.com/stephane-caron/tro-2016,the paper's own is the one in 2.0
+10.1109/TRO.2016.2623335,https://github.com/uzh-rpg/rpg_svo,not found automatically; link of the 2.0 review
+10.1109/TRO.2019.2914350,https://github.com/bip-team/humoto-module-wpg03-collaboration,not found automatically; link of the 2.0 review
+10.1109/TRO.2019.2909168,https://github.com/shichaoy/cube_slam,not found automatically; link of the 2.0 review
+10.1109/TRO.2020.2992987,https://github.com/stoutheo/HybridManip,not found automatically; link of the 2.0 review
+10.1109/TRO.2020.2994002,https://github.com/isarlab-department-engineering/DRL4TargetDrivenVN,not found automatically; link of the 2.0 review
+10.1109/TRO.2020.2964138,https://github.com/ivalab/GF_ORB_SLAM,not found automatically; link of the 2.0 review
+10.1109/TRO.2019.2943061,https://github.com/FWen/emc,changed in the 2.0 review
+10.1109/TRO.2021.3070975,https://github.com/aorthey/MotionExplorer,not found automatically; link of the 2.0 review
+10.1109/TRO.2021.3062306,https://github.com/lardemua/atom,not found automatically; link of the 2.0 review
+10.1109/TRO.2020.3045643,https://github.com/RViMLab/TRO2021-Dynamic-Modelling,not found automatically; link of the 2.0 review
+10.1109/TRO.2020.3043690,https://github.com/noether/paparazzi,not found automatically; link of the 2.0 review
+10.1109/TRO.2020.3033715,https://github.com/TheEngineRoom-UniGe/ANDOR,not found automatically; link of the 2.0 review
+10.1109/TRO.2022.3185831,https://github.com/thucyw/RPDNet,not found automatically; link of the 2.0 review
+10.1109/TRO.2022.3182503,https://github.com/HKUST-Aerial-Robotics/Omni-swarm,not found automatically; link of the 2.0 review
+10.1109/TRO.2022.3170281,https://github.com/ami-iit/mystica,not found automatically; link of the 2.0 review
+10.1109/TRO.2022.3161765,https://github.com/raaslab/distributed_resilient_target_tracking,not found automatically; link of the 2.0 review
+10.1109/TRO.2022.3158548,https://github.com/guanfengliu/closechain,not found automatically; link of the 2.0 review
+10.1109/TRO.2022.3155880,https://github.com/zarathustr/LibQPEP,not found automatically; link of the 2.0 review
+10.1109/TRO.2021.3140147,https://github.com/HKUST-RML/rockwalk,not found automatically; link of the 2.0 review
+10.1109/TRO.2021.3127388,,rejected in the 2.0 review
+10.1109/TRO.2021.3125863,https://github.com/miccol/TRO2021-code,not found automatically; link of the 2.0 review
+10.1109/TRO.2021.3120036,https://github.com/risqiutama/ti-slam,the paper's own is the one in 2.0
+10.1109/TRO.2021.3106832,https://github.com/malteschilling/cognitiveWalker,not found automatically; link of the 2.0 review
+10.1109/TRO.2021.3100156,https://github.com/mbrossar/SE2-3-,not found automatically; link of the 2.0 review
+10.1109/TRO.2021.3094157,,rejected in the 2.0 review
+10.1109/TRO.2021.3087317,https://github.com/SuhanNShetty/Ergodic_Exploration_using_Tensor_Train,the paper's own is the one in 2.0
+10.1109/TRO.2021.3078287,https://github.com/gogojjh/M-LOAM,not found automatically; link of the 2.0 review
+10.1109/TRO.2023.3311671,https://github.com/hku-mars/BALM,not found automatically; link of the 2.0 review
+10.1109/TRO.2023.3289597,https://github.com/rperezdattari/Stable-Motion-Primitives-via-Imitation-and-Contrastive-Learning,not found automatically; link of the 2.0 review
+10.1109/TRO.2023.3290300,,rejected in the 2.0 review
+10.1109/TRO.2023.3286069,https://github.com/jrl-umi3218/mc_rtc,not found automatically; link of the 2.0 review
+10.1109/TRO.2023.3288837,https://github.com/spykspeigel/aslr_to,not found automatically; link of the 2.0 review
+10.1109/TRO.2023.3284358,https://github.com/bostoncleek/ergodic_exploration,not found automatically; link of the 2.0 review
+10.1109/TRO.2023.3280597,,rejected in the 2.0 review
+10.1109/TRO.2023.3271568,https://github.com/MIT-SPARK/C-3PO,changed in the 2.0 review
+10.1109/TRO.2023.3266993,https://github.com/wonderren/public_pymcpf,not found automatically; link of the 2.0 review
+10.1109/TRO.2023.3258690,https://github.com/kei18/otimapp,not found automatically; link of the 2.0 review
+10.1109/TRO.2023.3245986,https://github.com/ExistentialRobotics/SSMI,not found automatically; link of the 2.0 review
+10.1109/TRO.2022.3228128,https://github.com/AlirezaPedram/IG-RRTstar,not found automatically; link of the 2.0 review
+10.1109/TRO.2022.3218992,https://github.com/FreeformRobotics/MISO_connection,not found automatically; link of the 2.0 review
+10.1109/TRO.2022.3216498,https://github.com/MarineRoboticsGroup/NF-iSAM,not found automatically; link of the 2.0 review
+10.1109/TRO.2024.3462931,https://github.com/T-Da-Vinci/M3Tac,changed in the 2.0 review
+10.1109/TRO.2024.3454430,https://github.com/MarineRoboticsGroup/cora,not found automatically; link of the 2.0 review
+10.1109/TRO.2024.3443699,https://github.com/rwth-irt/gnssFGO,not found automatically; link of the 2.0 review
+10.1109/TRO.2024.3434208,https://github.com/Simple-Robotics/contactbench,not found automatically; link of the 2.0 review
+10.1109/TRO.2024.3420800,,rejected in the 2.0 review
+10.1109/TRO.2024.3418550,,rejected in the 2.0 review
+10.1109/TRO.2024.3400838,,rejected in the 2.0 review
+10.1109/TRO.2024.3400938,https://github.com/WestlakeAerialRobotics/MAV6D,not found automatically; link of the 2.0 review
+10.1109/TRO.2024.3400941,https://github.com/thucyw/MS-VRO,not found automatically; link of the 2.0 review
+10.1109/TRO.2024.3371885,https://github.com/yuyangch/Motion_Compensated_LIO-SAM,not found automatically; link of the 2.0 review
+10.1109/TRO.2024.3355802,https://github.com/UNCCharlotte-CS-Robotics/LineCoverage-library,not found automatically; link of the 2.0 review
+10.1109/TRO.2024.3354176,https://github.com/baumanndominik/cme_based_classification_bounds,not found automatically; link of the 2.0 review
+10.1109/TRO.2023.3343994,https://github.com/smartslab/THOR,not found automatically; link of the 2.0 review
+10.1109/TRO.2023.3344033,https://github.com/JPanThiago/Mission-Oriented-Controller-AutoGen,not found automatically; link of the 2.0 review
+10.1109/TRO.2023.3335652,https://github.com/AjSat/spatial_V2,not found automatically; link of the 2.0 review
+10.1109/TRO.2023.3334647,https://gitlab.univ-nantes.fr/cosseroots/library/matlab,changed in the 2.0 review
+10.1109/TRO.2023.3323938,,rejected in the 2.0 review
+10.1109/TRO.2023.3323936,https://github.com/hku-mars/D-Map,not found automatically; link of the 2.0 review
+10.1109/TRO.2025.3626619,https://github.com/SYSU-HILAB/am-planner,not found automatically; link of the 2.0 review
+10.1109/TRO.2025.3619058,https://github.com/MI-BioLab/continual-learning-regions,not found automatically; link of the 2.0 review
+10.1109/TRO.2025.3587998,https://github.com/DAIRLab/dairlib,not found automatically; link of the 2.0 review
+10.1109/TRO.2025.3584557,https://github.com/roahmlab/armour,not found automatically; link of the 2.0 review
+10.1109/TRO.2025.3582816,https://github.com/aslali/lead-follow-cobot-simulation,not found automatically; link of the 2.0 review
+10.1109/TRO.2025.3582829,https://github.com/souljaboy764/mild-hri,changed in the 2.0 review
+10.1109/TRO.2025.3582812,https://github.com/grvcPerception/prob_mesh_mapping,not found automatically; link of the 2.0 review
+10.1109/TRO.2025.3577015,https://github.com/HITSZ-NRSL/terrain-aware-planning,not found automatically; link of the 2.0 review
+10.1109/TRO.2025.3577030,https://github.com/DLR-RM/PK-ROKED,not found automatically; link of the 2.0 review
+10.1109/TRO.2025.3554406,https://github.com/IbrahimSquared/accelerated-RS-planner,not found automatically; link of the 2.0 review
+10.1109/TRO.2025.3550771,,rejected in the 2.0 review
+10.1109/TRO.2025.3547266,https://github.com/PerceptionRobotique/VisualGyroscope,not found automatically; link of the 2.0 review
+10.1109/TRO.2025.3548528,https://github.com/CRL-Technion/IRIS-UU,not found automatically; link of the 2.0 review
+10.1109/TRO.2025.3544113,https://github.com/abonzini/GPUtil,not found automatically; link of the 2.0 review
+10.1109/TRO.2025.3542954,,rejected in the 2.0 review
+10.1109/TRO.2025.3539192,https://github.com/Data-Science-in-Mechanical-Engineering/hci-gibo,not found automatically; link of the 2.0 review
+10.1109/TRO.2025.3526295,https://github.com/ExistentialRobotics/ROAM,not found automatically; link of the 2.0 review
+10.1109/TRO.2024.3508053,https://github.com/QVPR/VPRSNN,not found automatically; link of the 2.0 review
+10.1109/TRO.2024.3502215,https://gitlab.com/roboticsNU/Teleoperation_haptic_AR,not found automatically; link of the 2.0 review
+10.1109/TRO.2026.3758955,https://github.com/sniklasbarth/rod-pinn,not found automatically; link of the 2.0 review
+10.1109/TRO.2026.3758954,,rejected in the 2.0 review
+10.1109/TRO.2026.3710426,https://github.com/Anonymous-0205/MA-APD,not found automatically; link of the 2.0 review
+10.1109/TRO.2026.3706555,,rejected in the 2.0 review
+10.1109/TRO.2026.3697171,https://github.com/zhenshan-bing/RL_Nermo,not found automatically; link of the 2.0 review
+10.1109/TRO.2026.3686265,https://github.com/neonpaw/hmrtp,not found automatically; link of the 2.0 review
+10.1109/TRO.2026.3677912,,rejected in the 2.0 review
+10.1109/TRO.2026.3666147,,rejected in the 2.0 review
+10.1109/TRO.2026.3663976,https://github.com/tichakornw/planning,not found automatically; link of the 2.0 review
+10.1109/TRO.2026.3658293,,rejected in the 2.0 review
+10.1109/TRO.2026.3653775,https://github.com/xu-yang16/rl_wbc,the paper's own is the one in 2.0
+10.1109/TRO.2026.3653854,https://github.com/bitcats/DRT-VI-OSTC,not found automatically; link of the 2.0 review
+10.1109/ICRA.2016.7487213,,"someone else's code, used or compared"
+10.1109/ICRA.2018.8462829,,dataset only
+10.1109/ICRA.2018.8460585,,"a tool or library, not this paper's code"
+10.1109/ICRA40945.2020.9196740,,dataset only
+10.1109/ICRA40945.2020.9197371,,"a tool or library, not this paper's code"
+10.1109/ICRA48506.2021.9561568,,"someone else's code, used or compared"
+10.1109/ICRA48506.2021.9561168,,dataset only
+10.1109/ICRA46639.2022.9811796,,"a tool or library, not this paper's code"
+10.1109/ICRA46639.2022.9811617,,dataset only
+10.1109/ICRA48891.2023.10160266,,"a tool or library, not this paper's code"
+10.1109/ICRA48891.2023.10161321,,"a tool or library, not this paper's code"
+10.1109/ICRA48891.2023.10160833,,"a tool or library, not this paper's code"
+10.1109/ICRA48891.2023.10161183,,dataset only
+10.1109/ICRA48891.2023.10161049,,supplement without code
+10.1109/ICRA48891.2023.10160692,,dataset only
+10.1109/ICRA57147.2024.10610719,,dataset only
+10.1109/ICRA55743.2025.11127986,,"a tool or library, not this paper's code"
+10.1109/ICRA55743.2025.11127286,,not a code repository
+10.1109/ICRA55743.2025.11128041,,dataset only
+10.1109/ICRA55743.2025.11127826,,"a tool or library, not this paper's code"
+10.1109/ICRA55743.2025.11127801,,"a tool or library, not this paper's code"
+10.1109/ICRA55743.2025.11128431,,not a code repository
+10.1109/ICRA55743.2025.11127406,,"someone else's code, used or compared"
+10.1109/IROS.2018.8593646,,"a tool or library, not this paper's code"
+10.1109/IROS.2018.8593722,,"a tool or library, not this paper's code"
+10.1109/IROS.2018.8593723,,dataset only
+10.1109/IROS40897.2019.8967747,,"a tool or library, not this paper's code"
+10.1109/IROS40897.2019.8967882,,dataset only
+10.1109/IROS45743.2020.9341798,,dataset only
+10.1109/IROS45743.2020.9340698,,not a code repository
+10.1109/IROS45743.2020.9340881,,not a code repository
+10.1109/IROS51168.2021.9636671,,dataset only
+10.1109/IROS51168.2021.9636551,,"a tool or library, not this paper's code"
+10.1109/IROS47612.2022.9981224,,dataset only
+10.1109/IROS47612.2022.9981916,,"someone else's code, used or compared"
+10.1109/IROS47612.2022.9982279,,dataset only
+10.1109/IROS47612.2022.9981219,,"someone else's code, used or compared"
+10.1109/IROS55552.2023.10342141,,supplement without code
+10.1109/IROS55552.2023.10342235,,dataset only
+10.1109/IROS55552.2023.10341601,,"a tool or library, not this paper's code"
+10.1109/IROS55552.2023.10341260,,"someone else's code, used or compared"
+10.1109/IROS58592.2024.10802080,,supplement without code
+10.1109/IROS58592.2024.10802382,,"someone else's code, used or compared"
+10.1109/IROS58592.2024.10802046,,dataset only
+10.1109/IROS60139.2025.11246136,,dataset only
+10.1109/IROS61738.2026.11777451,,dataset only
+10.1109/LRA.2016.2527830,,"someone else's code, used or compared"
+10.1109/LRA.2018.2848302,,"a tool or library, not this paper's code"
+10.1109/LRA.2018.2800085,,"someone else's code, used or compared"
+10.1109/LRA.2019.2932874,,dataset only
+10.1109/LRA.2019.2934710,,"someone else's code, used or compared"
+10.1109/LRA.2020.3010455,,"someone else's code, used or compared"
+10.1109/LRA.2020.3009073,,dataset only
+10.1109/LRA.2020.2969937,,supplement without code
+10.1109/LRA.2021.3057046,,"someone else's code, used or compared"
+10.1109/LRA.2021.3060413,,"someone else's code, used or compared"
+10.1109/LRA.2021.3060407,,"someone else's code, used or compared"
+10.1109/LRA.2022.3194313,,"someone else's code, used or compared"
+10.1109/LRA.2022.3176448,,dataset only
+10.1109/LRA.2022.3186757,,"a tool or library, not this paper's code"
+10.1109/LRA.2022.3187492,,"someone else's code, used or compared"
+10.1109/LRA.2021.3126347,,dataset only
+10.1109/LRA.2023.3330664,,dataset only
+10.1109/LRA.2023.3246384,,supplement without code
+10.1109/LRA.2023.3242872,,"someone else's code, used or compared"
+10.1109/LRA.2023.3234820,,"someone else's code, used or compared"
+10.1109/LRA.2022.3226030,,"someone else's code, used or compared"
+10.1109/LRA.2024.3495375,,dataset only
+10.1109/LRA.2024.3426374,,"a tool or library, not this paper's code"
+10.1109/LRA.2024.3376974,,dataset only
+10.1109/LRA.2024.3376975,,dataset only
+10.1109/LRA.2023.3335779,,"a tool or library, not this paper's code"
+10.1109/LRA.2023.3333693,,"someone else's code, used or compared"
+10.1109/LRA.2025.3597871,,"a tool or library, not this paper's code"
+10.1109/LRA.2025.3576071,,"someone else's code, used or compared"
+10.1109/LRA.2025.3560825,,supplement without code
+10.1109/LRA.2025.3565379,,dataset only
+10.1109/LRA.2025.3553354,,"someone else's code, used or compared"
+10.1109/LRA.2026.3726384,,dataset only
+10.1109/MRA.2024.3521995,,"a tool or library, not this paper's code"
+10.1109/TRO.2016.2544301,,"someone else's code, used or compared"
+10.1109/TRO.2023.3257541,,"someone else's code, used or compared"
+10.1109/TRO.2022.3198020,,"a tool or library, not this paper's code"
+10.1109/TRO.2024.3443696,,dataset only
+10.1109/TRO.2024.3508140,,"someone else's code, used or compared"
+10.1109/TRO.2026.3666139,,"someone else's code, used or compared"
+10.1109/ICRA.2019.8794071,,"a tool or library, not this paper's code"
+10.1109/TRO.2025.3554437,,"a tool or library, not this paper's code"
+10.1109/IROS.2017.8202247,https://github.com/lcas/online_learning,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/IROS.2017.8205949,https://github.com/STAR-Center/shecar,the paper names only the owner's page; this is its repository for the paper
+10.1109/IROS.2017.8206263,https://github.com/robotics-upo/siar_packages,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/IROS.2017.8206313,https://github.com/baceituno/LittleDog,the paper names only the owner's page; this is its repository for the paper
+10.1109/IROS.2017.8206316,https://github.com/donnydcy/LC,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/IROS.2018.8593859,https://github.com/laas/fire-rs-saop,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/IROS.2018.8594043,https://github.com/denniskrupke/holoROS,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/IROS40897.2019.8968062,https://github.com/manuellange/DLD,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/IROS40897.2019.8968140,https://github.com/azaganidis/se_ndt,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/IROS40897.2019.8968198,https://github.com/bli-tamu/LDRT,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/IROS40897.2019.8968465,https://github.com/tuw-robotics/tuw_multi_robot,the paper names the project on GitHub without its address
+10.1109/IROS40897.2019.8968514,https://github.com/rospix/rospix,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/IROS51168.2021.9636059,https://github.com/GrauleM/somo,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/IROS55552.2023.10342063,https://github.com/shatsss/competitive-ants,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/IROS55552.2023.10342252,https://github.com/introlab/t-top,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/LRA.2017.2652491,https://github.com/ipab-slmc/pronto-distro,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/LRA.2017.2700059,https://github.com/DiODeProject/KilobotArena,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/LRA.2019.2929986,https://github.com/HamlynRobotics/WSRender_V0.0,the paper names only the owner's page; this is its repository for the paper
+10.1109/LRA.2020.2994483,https://github.com/paul007pl/ECG,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/LRA.2020.3010721,https://github.com/leggedrobotics/perceptive_mpc,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/LRA.2022.3152701,https://github.com/WangHanfu/Multi-Robot-Path-Planning-with-Due-Times,the paper names only the owner's page; this is its repository for the paper
+10.1109/LRA.2022.3180439,https://github.com/roahmlab/sel_map,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/LRA.2022.3197905,https://github.com/Zuka98/eGPIS,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/LRA.2023.3238902,https://github.com/hku-mars/HBA,the repository in the paper (supplement only) links the code here
+10.1109/LRA.2023.3240372,https://github.com/wwenhongich/LIO-FUSION,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/LRA.2023.3293355,https://github.com/YuHuan1021/bat_planner,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/LRA.2024.3375290,https://github.com/RobotFormAndFunction/BuffaloBytes,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/LRA.2024.3397529,https://github.com/nriaziat/EMI-Hardened-Force-Sensor-PCB,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/LRA.2024.3505783,https://github.com/NathanWu7/TARS,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/LRA.2025.3549660,https://github.com/ami-iit/paper_sathuluri_2024_ral_sso-dt,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/LRA.2025.3565150,https://github.com/anthonytec2/EV-TTC,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/LRA.2018.2808368,https://github.com/SunggooJung/ADR_TX1,linked in the project page that the paper names
+10.1109/LRA.2025.3636030,https://github.com/LIO-Benchmark/LIO-Benchmark,linked in the project page that the paper names
+10.1109/IROS.2016.7759345,https://github.com/robotology/event-driven,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/LRA.2026.3701549,https://github.com/stack-of-tasks/pinocchio,"the paper's own code, named in the IEEE PDF; not picked automatically (new algorithms added to this library)"
+10.1109/LRA.2026.3678125,https://github.com/gbionics/jaxsim,"the paper's own code, named in the IEEE PDF; not picked automatically"
+10.1109/LRA.2018.2890449,https://github.com/chjohnkim/shallow_depth_insertion_deprecated,the paper names only the owner's page; this is its repository for the paper
+10.1109/LRA.2025.3562370,https://github.com/Multiplanet-Robot/Waliner-Lightweight-and-Resilient-Plugin-Mapping-Method-With-Wall-Features,the paper names only the owner's page; this is its repository for the paper
+10.1109/IROS.2018.8594434,https://github.com/iago-suarez/FSG,the repository in the paper (benchmark data) links the code here
+10.1109/LRA.2022.3186501,https://github.com/ShuoYangRobotics/legged-kinematics-calibration,address cut at a line break
+10.1109/ICRA.2016.7487712,,someone else's code
+10.1109/LRA.2017.2783400,,someone else's code
+10.1109/LRA.2018.2849882,,someone else's code
+10.1109/IROS47612.2022.9981983,,a tool or library
+10.1109/IROS58592.2024.10802203,,dataset only
+10.1109/LRA.2026.3717187,,dataset only
+10.1109/LRA.2023.3334979,,dataset only
+10.1109/LRA.2024.3518303,,dataset only
+10.1109/LRA.2020.3043167,,dataset only
+10.1109/LRA.2023.3264746,,dataset only
+10.1109/LRA.2023.3234802,,dataset only
+10.1109/IROS47612.2022.9981541,,dataset only
+10.1109/LRA.2025.3617725,,supplement without code
+10.1109/LRA.2025.3597898,,supplement without code
+10.1109/ICRA.2017.7989324,,from the project page of another work cited in the PDF
+10.1109/IROS51168.2021.9636023,,from the project page of another work cited in the PDF
+10.1109/IROS60139.2025.11246616,,from the project page of another work cited in the PDF
+10.1109/ICRA57147.2024.10610131,,from the project page of another work cited in the PDF
+10.1109/ICRA57147.2024.10610240,,from the project page of another work cited in the PDF
+10.1109/ICRA46639.2022.9812135,,someone else's code
+10.1109/ICRA48891.2023.10161544,,someone else's code
+10.1109/LRA.2020.2970622,,someone else's code
+10.1109/ICRA57385.2026.11696236,,someone else's code
+10.1109/ICRA40945.2020.9197298,,dataset only
+10.1109/IROS61738.2026.11776530,,dataset only
+10.1109/ICRA48891.2023.10160779,,dataset only
+10.1109/IROS40897.2019.8967642,,dataset only
+10.1109/ICRA.2019.8794293,,a tool or library
+10.1109/IROS.2018.8593951,,not a code repository
+10.1109/IROS47612.2022.9981678,,not a code repository
+10.1109/IROS40897.2019.8967784,https://github.com/jhu-lcsr/costar_plan,changed in the 2.0 review
+10.1109/IROS51168.2021.9636616,https://github.com/weihaosky/SMVmatching,another repository of the same project page
+10.1109/LRA.2020.3007440,https://github.com/Shathe/3D-MiniNet,another repository of the same project page
+10.1109/LRA.2022.3231520,https://bitbucket.org/robot-learning/prob_grasp_planner,another repository of the same project page
+10.1109/IROS.2016.7759429,,its project page only links the code of a later paper (AffordanceNet; ICRA 2018)
+10.1109/IROS.2017.8206484,,its project page only links the code of a later paper (AffordanceNet; ICRA 2018)
+10.1109/IROS58592.2024.10802513,,dataset only
+10.1109/IROS47612.2022.9982050,https://gitlab.com/fgi_nls/public/hd-map,address of a project in a GitLab subgroup; it had been cut short
+10.1109/LRA.2021.3137555,https://gitlab.com/BRAIN_Lab/public/grab,address of a project in a GitLab subgroup; it had been cut short
+10.1109/LRA.2023.3234773,https://gitlab.com/BRAIN_Lab/public/PBJC,address of a project in a GitLab subgroup; it had been cut short
+10.1109/LRA.2022.3191215,https://gitlab.com/ArmarX/skills/navigation,address of a project in a GitLab subgroup; it had been cut short
+10.1109/LRA.2022.3196158,https://gitlab.com/h2t/software/bimanualcategoryclassification,address of a project in a GitLab subgroup; it had been cut short
+10.1109/LRA.2022.3191795,https://gitlab.ciirc.cvut.cz/imr/expro/tiledyn2,address of a project in a GitLab subgroup; it had been cut short
+10.1109/LRA.2025.3554451,https://gitlab.kuleuven.be/detry-lab/public/arepo,address of a project in a GitLab subgroup; it had been cut short
+10.1109/IROS47612.2022.9982225,https://github.com/hku-mars/LiDAR_IMU_Init,name cut short in the abstract
+10.1109/ICRA55743.2025.11127599,https://github.com/arc-l/rvg,misspelled in the abstract (1 for l)
+10.1109/ICRA55743.2025.11127593,https://github.com/DLR-RM/fixture_generation,misspelled in the abstract (missing hyphen)
+10.1109/ICRA55743.2025.11128595,https://github.com/demirarikan/virtual-layer-retinal-surgery,misspelled in the abstract (I for l)
+10.1109/ICRA57147.2024.10611507,https://gitlab.kuleuven.be/detry-lab/public/robot-trajectron,address of a project in a GitLab subgroup; it had been cut short

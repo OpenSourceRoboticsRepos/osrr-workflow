@@ -1,78 +1,71 @@
-# OSRR workflow: source code in robotics papers (ICRA, IROS, RA-L, T-RO, RAM, 2015–2026)
+# OSRR workflow: source code in robotics papers (ICRA, IROS, RA-L, T-RO, RAM, 2016–2026)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24945690.svg)](https://doi.org/10.5281/zenodo.24945690)
 
-This repository holds the workflow and the results of a survey of the source code linked by
-robotics papers: all 44,277 papers of ICRA, IROS, T-RO and the RA Magazine (RAM) 2015–2026 and
-RA-L 2016–2026. **Workflow 2.0** (December 2026, folder `2.0/`) finds 9,235 papers that mention
-code, by an IEEE Xplore full-text search for code hosts and release phrases, the code statements
-of the abstracts, abstracts that link a project page with code, and, for RA-L, T-RO and ICRA and
-IROS 2026, the papers' arXiv versions. For each it looks for the link to the paper's own repository
-in the abstract, on the project page, in the arXiv record and in the arXiv or IEEE full text, with
-every pick checked by hand under four written rules; 6,483 papers (14.6%) link their code. For the
-papers that give no link and have no arXiv version, a GitHub search by title and author found the
-code of 308 more (`code_url_source` `github_search`, every match checked by hand, counted apart).
-The repositories are cloned and inspected for Docker, ROS and
-pixi.
+This repository holds the workflow and the results of a census of the source code linked by robotics
+papers: the 42,495 papers of ICRA, IROS, RA-L, T-RO and the RA Magazine (RAM) from 2016 to 2026. The
+workflow (3.0, December 2026) is meant to be easy to repeat:
 
-![Share of each year's papers that link their own code repository, by venue, 2015–2026 (workflow 2.0)](2.0/summary_2_0_chart.svg)
+1. **Count** the papers of each venue and year in IEEE Xplore.
+2. **Search** Xplore's full text and metadata for five terms: *github*, *gitlab*, *bitbucket*,
+   *sourceforge* and *sites.google.com*. They return 8,002 candidate papers.
+3. **Find the link** to each paper's own repository in its abstract, its arXiv version or its IEEE PDF.
+4. **Open the project pages** that the papers name, and look for the repository there.
+5. **Check the repository**: does it still exist, does it hold code, under which licence, how active is it.
 
-About a third of ICRA papers and a quarter of IROS papers linked their code by 2025, and the
-journals follow (T-RO 27% in 2025, RA-L 18% in 2024). The full tables are in `2.0/summary_2_0.md`.
+One script runs steps 3 to 5, and every hand decision is a line in one file with its reason. 5,824
+papers (13.7%) link their own repository, and for 5,233 of them it holds code today.
+
+![Share of each year's papers that link their own code repository, by venue, 2016–2026](3.0/summary_chart.svg)
+
+In 2025, 28.7% of ICRA papers, 21.9% of IROS papers, 21.8% of T-RO papers and 12.6% of RA-L papers link
+their code. These shares are lower bounds: Xplore's full-text index leaves out the first-page footnote,
+where many papers give the link, and in some years the numbered footnotes of ICRA and IROS papers too.
+Compare years with care.
 
 - **Browse the papers:** https://opensourceroboticsrepos.github.io/
 - **Copies of the repositories:** the forks and mirrors in this organization
-  ([OpenSourceRoboticsRepos](https://github.com/OpenSourceRoboticsRepos)), named
-  `<owner>__<repo>` and listed in `forks.tsv`; made from 2026-11-30 on, not kept in sync.
+  ([OpenSourceRoboticsRepos](https://github.com/OpenSourceRoboticsRepos)), named `<owner>__<repo>` and
+  listed in `forks.tsv`; made from 2026-11-30 on, not kept in sync.
 - **Paper:** E. Cervera, *Is the Source Code There, and Does It Run? Availability and
   Reproducibility in Robotics*, arXiv:2612.13548.
-
-The top-level `<CONF>/<YEAR>/` folders, `pipeline/` and `summary_2015_2026.md` hold the earlier
-workflow (1.x, November–December 2026), which started from the abstracts; it is kept for the record,
-and workflow 2.0 reuses its scripts and hand corrections.
 
 ## What is here
 
 | Path | Content |
 |---|---|
-| `2.0/` | Workflow 2.0: `workflow.md` (the steps), `pipeline/` (its scripts; `REVIEW_RULES_2.md`, the four rules of the link review), one folder per venue and year (`2.0/<CONF>/<YEAR>/`: the query exports without abstracts, the folder CSV, `curation.py` with the hand decisions), `summary_2_0.md`, `review_doubtful.md` (cases left open) |
-| `pipeline/` | The earlier workflow's shared scripts (also used by 2.0) and `pipeline/README.md`: every step, the rules, and how each source of links was added |
-| `summary_2015_2026.md` | Combined results of the earlier workflow's 59 folders, with notes and the known problems of the rules |
-| `<CONF>/<YEAR>/` | The earlier workflow, one folder per venue and year: `README.md` (hand corrections and results), `curation.py` (the hand-reviewed corrections the scripts read), the folder CSV, and the link lists (`website_repos.csv`, `pdf_links.csv`, `search_links.csv`, `page_code.csv`, `paper_code.csv`, `fulltext_code.csv`) |
-| `database/` | All workflow 2.0 rows in one CSV (`code_available_2015_2026.csv`) and the static paper browser (`web/`) |
+| `3.0/README.md` | The method: rules, repository states, accuracy, files |
+| `3.0/run.sh`, `3.0/pipeline/` | The scripts |
+| `3.0/searches/` | The Xplore search results (without abstracts) |
+| `3.0/papers.csv` | One row per candidate paper: link, where it was found, evidence, state of the repository |
+| `3.0/corrections.csv` | The hand decisions, one line per paper with the reason |
+| `3.0/summary.md`, `3.0/numbers.json` | The results |
+| `database/` | The database (`code_available_2016_2026.csv`) and the paper browser (`web/`) |
 | `forks.tsv` | Each repository and its copy in this organization |
-| `inbox/` | The lists of papers still without a link, the arXiv lookup and the GitHub search results |
-| `ICRA/2025/ICRA_2025_*`, `ICRA_vs_IROS_2025_*` | Hand-made reports on system requirements and research areas |
-| `CLAUDE.md` files | Working notes for the AI assistant (Claude Code) that ran most of the workflow under the author's supervision |
+| `inbox/replications.csv` | The results of the Docker replications |
 
-Start with `pipeline/README.md` for the method and `ICRA/2025/README.md` for the meaning of every
-column. The workflow was run and every match reviewed by hand in November–December 2026.
+Earlier versions of this repository, made with other workflows, are in its tags and in the older versions
+of the Zenodo archive.
 
 ## What is not here, and why
 
-- **IEEE Xplore exports and abstracts.** The paper records come from IEEE Xplore exports
-  (`<CONF>/<YEAR>/export*.csv`), which hold IEEE's copyrighted abstracts. They are left out, and the
-  CSVs here have no `Abstract` column; titles, authors, DOIs and the short sentence that shows a
-  paper's code status (`evidence`) are kept. To rerun the pipeline from step 1, export the records
-  of each venue and year from IEEE Xplore into its folder.
-- **The papers' PDFs** (IEEE's and arXiv's) and the Xplore pages saved for workflow 2.0, which were scanned for links (`pdf_links.csv` keeps
-  each link with a short excerpt around it).
-- **The saved project web pages** (`websites/`), which belong to their authors.
-- **The clones** of the repositories (`repos/`, over 200 GB of other people's code); the forks in
-  this organization are the public copies.
+- **IEEE's abstracts.** The CSVs have no `Abstract` column. To repeat the workflow, run the five searches
+  in IEEE Xplore and export the results again into `3.0/searches/`.
+- **The papers' PDFs** (IEEE's and arXiv's) and the **saved project pages**, which were read for links.
+- **The repositories** themselves: the forks in this organization are the public copies.
 
 ## Notes
 
-- Links whose `code_url_source` is `github_search` are **not given by the paper** (in workflow 2.0, step 10 searches only papers with no link and no arXiv version): the repository
-  has the paper's title in its README or description and is tied to an author, and was checked by
-  hand. They are counted apart from the authors' own links.
-- The data are as of the date in each file. Repositories change, move or disappear; the copies in
-  this organization are snapshots.
+- Most papers were read by the scripts and the final list includes 840 hand decisions. Many of these came
+  from an earlier, hand-reviewed version of this census (`3.0/README.md`, "Accuracy").
+- The data are as of 28 December 2026. Repositories change, move or disappear.
+- Docker, ROS and pixi use (`3.0/inspection.csv`, shown in the browser) was read from clones made in December
+  2026 and covers 5,339 of the 5,725 repositories.
 
 ## Licence
 
 - **Code** (`*.py`, `*.sh`, the paper browser): MIT licence, `LICENSE`.
-- **Data and documentation** (CSV, TSV, JSON, Markdown, LibreOffice and SVG files): Creative Commons
+- **Data and documentation** (CSV, TSV, JSON, Markdown and SVG files): Creative Commons
   Attribution 4.0 (CC BY 4.0), `LICENSE-DATA.md`.
 
 Both © 2026 Universitat Jaume I. Neither covers the papers' bibliographic records and the short
