@@ -45,5 +45,6 @@ version agreed were not read again, and the points above were set on half of the
 | `../database/code_available_2016_2026.csv` | the database behind the paper browser |
 | `replications_renamed.csv`, `pipeline/replication_stats.py` | replications of repositories that changed name; the replication numbers of the paper |
 
-`cache/`, the PDFs and the abstracts of the Xplore exports are not redistributed: to repeat the workflow, export the searches again (step 2), then `./run.sh`. The public files are enough to rebuild the results
+`cache/`, the PDFs and the abstracts of the Xplore exports are not redistributed: to repeat the workflow, export the searches again (step 2), then `./run.sh`. It needs Python 3 with pandas, requests,
+beautifulsoup4 and matplotlib, `pdftotext` (poppler-utils), and the GitHub command line `gh`, logged in. The public files are enough to rebuild the results
 from `papers.csv`: `python3 pipeline/export.py; python3 pipeline/summary.py > summary.md; python3 pipeline/plot.py`.

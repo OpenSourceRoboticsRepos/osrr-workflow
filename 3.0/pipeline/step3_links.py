@@ -13,10 +13,7 @@ import xml.etree.ElementTree as ET
 import pandas as pd
 from common import *
 import pdf_links as L
-sys.path.insert(0, P('..', 'pipeline'))
-cwd = os.getcwd()
-import find_arxiv as A                       # the arXiv title search of the earlier workflows (changes directory)
-os.chdir(cwd)
+import arxiv_match as A
 ARX = P('arxiv.csv')
 FIELDS = ['doi', 'status', 'arxiv_id', 'links', 'urls']
 
@@ -62,7 +59,7 @@ def pdf_index():
     for pat in ('arxiv_pdfs/*.pdf', 'ieee_pdfs/*.pdf', '../2.0/inbox/arxiv/*.pdf', '../inbox/arxiv*/**/*.pdf', '../2.0/*/*/pdfs/*.pdf', '../[IRT]*/*/pdfs/*.pdf'):
         for f in sorted(glob.glob(P(pat), recursive=True)):
             m = re.match(r'(\d{6,8})(_arXiv)?', os.path.basename(f))
-            if m: (ax if m.group(2) or 'arxiv' in f.split('OSRR', 1)[1].lower() else ie).setdefault(m.group(1), f)
+            if m: (ax if m.group(2) or 'arxiv' in os.path.relpath(f, P('..')).lower() else ie).setdefault(m.group(1), f)
     return ax, ie
 
 

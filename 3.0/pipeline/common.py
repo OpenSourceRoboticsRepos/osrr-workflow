@@ -4,6 +4,7 @@ import pandas as pd
 
 TOP = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))          # 3.0/
 P = lambda *a: os.path.join(TOP, *a)
+for _d in ('cache/pages', 'cache/text', 'arxiv_pdfs', 'ieee_pdfs'): os.makedirs(P(_d), exist_ok=True)   # not in the public copy
 VENUES = {'IEEE Robotics and Automation Letters': 'RAL', 'IEEE Transactions on Robotics': 'TRO',
           'IEEE Robotics & Automation Magazine': 'RAM'}
 OTHER_HOSTS = (r'gitee\.com|codeberg\.org|cau-git\.rz\.uni-kiel\.de|collaborating\.tuhh\.de|gitsvn-nt\.oru\.se|'
