@@ -6770,3 +6770,18 @@
 {"url": "https://gricad-gitlab.univ-grenoble-alpes.fr/dnn-safety/bam-ood", "state": "error", "note": "timeout", "checked": "2026-12-28"}
 {"url": "https://gitlab.lrz.de/edm-project/edm-prototype", "state": "error", "note": "timeout", "checked": "2026-12-28"}
 {"url": "https://gitlab.tuebingen.mpg.de/okoc/learning-control", "state": "error", "note": "timeout", "checked": "2026-12-28"}
+{"url": "https://git-amd.tuebingen.mpg.de/open-source/hand_tracking_dataset", "state": "error", "note": "le to access 'https://git-amd.tuebingen.mpg.de/open-source/hand_tracking_dataset/': server certificate verification failed. CAfile: none CRLfile: none", "checked": "2026-12-28"}
+{"url": "https://gitlab.umich.edu/iral-code/ral23-online-submodular-coordination", "state": "error", "note": "fatal: unable to access 'https://gitlab.umich.edu/iral-code/ral23-online-submodular-coordination/': Could not resolve host: gitlab.umich.edu", "checked": "2026-12-28"}
+{"url": "https://gitlab.engr.illinois.edu/hubris/mesrnn", "state": "error", "note": "timeout", "checked": "2026-12-28"}
+{"url": "https://gitlab.cc-asp.fraunhofer.de/hanikevi/contact_mpc", "state": "error", "note": "timeout", "checked": "2026-12-28"}
+{"url": "https://gitlab.lrz.de/tum-cps/timor-python", "state": "error", "note": "timeout", "checked": "2026-12-28"}
+{"url": "https://gricad-gitlab.univ-grenoble-alpes.fr/dnn-safety/m-hood", "state": "error", "note": "timeout", "checked": "2026-12-28"}
+{"url": "https://gitlab.tuebingen.mpg.de/okoc/learning-control", "state": "error", "note": "timeout", "checked": "2026-12-28"}
+{"url": "https://gitlab.lrz.de/tum-cps/mpr", "state": "error", "note": "timeout", "checked": "2026-12-28"}
+{"url": "https://gitlab.engr.illinois.edu/hubris/mesrnn", "state": "error", "note": "timeout", "checked": "2026-12-28"}
+{"url": "https://gricad-gitlab.univ-grenoble-alpes.fr/dnn-safety/bam-ood", "state": "error", "note": "timeout", "checked": "2026-12-28"}
+{"url": "https://gricad-gitlab.univ-grenoble-alpes.fr/dnn-safety/m-hood", "state": "error", "note": "timeout", "checked": "2026-12-28"}
+{"url": "https://gitlab.lrz.de/tum-cps/timor-python", "state": "error", "note": "timeout", "checked": "2026-12-28"}
+{"url": "https://gitlab.cc-asp.fraunhofer.de/hanikevi/contact_mpc", "state": "error", "note": "timeout", "checked": "2026-12-28"}
+{"url": "https://gitlab.lrz.de/edm-project/edm-prototype", "state": "error", "note": "timeout", "checked": "2026-12-28"}
+{"url": "https://gitlab.tuebingen.mpg.de/okoc/learning-control", "state": "error", "note": "timeout", "checked": "2026-12-28"}
