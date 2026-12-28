@@ -14,8 +14,11 @@ authors:
     given-names: Enric
     affiliation: Universitat Jaume I
 version: "3.0.0"
-doi: 10.5281/zenodo.24945690
+doi: 10.5281/zenodo.25728054
 identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25728054
+    description: "Version 3.0.0, archived on Zenodo"
   - type: doi
     value: 10.5281/zenodo.24945690
     description: "All versions (resolves to the latest)"
