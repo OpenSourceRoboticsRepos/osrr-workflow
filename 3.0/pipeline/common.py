@@ -33,7 +33,7 @@ def repo(url):
     return '' if NOT_REPO.search(u) or u.endswith('/') else u
 
 
-def candidates():
+def candidates(need_abstracts=False):
     """Step 2: the papers found by any of the searches (searches/<host>/*.csv), one row per DOI."""
     d = []
     for f in sorted(glob.glob(P('searches', '*', '*.csv'))):
@@ -41,7 +41,9 @@ def candidates():
     d = pd.concat(d)
     by = d.groupby('DOI').found_by.agg(lambda s: '+'.join(sorted(set(s))))
     d = d.drop_duplicates('DOI').copy(); d['found_by'] = d.DOI.map(by)
-    d = d[(d.Authors.str.strip() != '') | (d.Abstract.str.strip() != '')]                     # front matter
+    if 'Abstract' in d: d = d[(d.Authors.str.strip() != '') | (d.Abstract.str.strip() != '')]  # front matter
+    elif need_abstracts: raise SystemExit('Steps 3 and 4 read the abstracts, which the public copy leaves out: export the searches again from IEEE Xplore into searches/ (README.md).')
+    else: d = d[d.DOI.isin(pd.read_csv(P('papers.csv'), usecols=['DOI'], dtype=str).DOI)]      # the same papers, without the abstracts
     d['venue'] = d['Publication Title'].map(lambda t: VENUES.get(t) or ('IROS' if 'Intelligent Robots' in t else 'ICRA'))
     d['year'] = d['Publication Year']
     d['arnumber'] = d['PDF Link'].str.extract(r'arnumber=(\d+)')[0]

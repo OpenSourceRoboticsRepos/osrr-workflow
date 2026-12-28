@@ -72,7 +72,7 @@ def scan(job):
 
 
 def main():
-    C = candidates(); out = []; need = []
+    C = candidates(need_abstracts=True); out = []; need = []
     for _, r in C.iterrows():
         rp, st = abstract_links(r.Abstract)
         out += [(r.DOI, 'abstract', 'repo', u, '', '', '') for u in rp] + [(r.DOI, 'abstract', 'site', u, '', '', '') for u in st]

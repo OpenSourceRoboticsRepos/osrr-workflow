@@ -62,7 +62,7 @@ def parse(job):
 
 
 def main():
-    C = candidates().set_index('DOI'); k = pd.read_csv(P('links.csv'), dtype=str, keep_default_na=False) if os.path.isfile(P('links.csv')) else None
+    C = candidates(need_abstracts=True).set_index('DOI'); k = pd.read_csv(P('links.csv'), dtype=str, keep_default_na=False) if os.path.isfile(P('links.csv')) else None
     if '--source' in sys.argv:                                              # before links.csv exists: the abstracts
         from step3_links import abstract_links
         jobs = [(d, 'abstract', u) for d, a in C.Abstract.items() for r, s in [abstract_links(a)] if not r for u in s]
