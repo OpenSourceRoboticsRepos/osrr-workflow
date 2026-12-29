@@ -59,6 +59,9 @@ of the Zenodo archive.
 - Most papers were read by the scripts and the final list includes 840 hand decisions. Many of these came
   from an earlier, hand-reviewed version of this census (`3.0/README.md`, "Accuracy").
 - The data are as of 28 December 2026. Repositories change, move or disappear.
+- `3.0/github_search.csv` lists the repositories of 240 more candidate papers (and 24 doubtful ones, marked as
+  such), found by searching GitHub for the papers without a link: these links were found by search, not given by the
+  papers, and they are not counted in any number here.
 - Docker, ROS and pixi use (`3.0/inspection.csv`, shown in the browser) was read from clones made in December
   2026 and covers 5,339 of the 5,725 repositories.
 
