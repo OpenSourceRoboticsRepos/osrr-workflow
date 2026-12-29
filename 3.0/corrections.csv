@@ -839,3 +839,4 @@ doi,code_url,reason
 10.1109/ICRA55743.2025.11127593,https://github.com/DLR-RM/fixture_generation,misspelled in the abstract (missing hyphen)
 10.1109/ICRA55743.2025.11128595,https://github.com/demirarikan/virtual-layer-retinal-surgery,misspelled in the abstract (I for l)
 10.1109/ICRA57147.2024.10611507,https://gitlab.kuleuven.be/detry-lab/public/robot-trajectron,address of a project in a GitLab subgroup; it had been cut short
+10.1109/TRO.2024.3428430,https://github.com/nifunk/evetac_software,the project page links a design and a software repository: the one with code

@@ -1,8 +1,8 @@
 {
  "papers": 42495,
- "candidates": 8002,
- "linked": 5824,
- "code": 5233,
+ "candidates": 8020,
+ "linked": 5835,
+ "code": 5244,
  "venue": {
   "ICRA": {
    "papers": 13304,
@@ -27,9 +27,9 @@
   },
   "TRO": {
    "papers": 2437,
-   "candidates": 483,
-   "linked": 339,
-   "code": 316,
+   "candidates": 501,
+   "linked": 350,
+   "code": 327,
    "gone": 3
   },
   "RAM": {
@@ -64,58 +64,58 @@
   },
   "2019": {
    "papers": 2835,
-   "candidates": 355,
-   "linked": 215,
-   "code": 199,
+   "candidates": 356,
+   "linked": 216,
+   "code": 200,
    "gone": 7
   },
   "2020": {
    "papers": 3385,
-   "candidates": 390,
-   "linked": 270,
-   "code": 257,
+   "candidates": 391,
+   "linked": 271,
+   "code": 258,
    "gone": 4
   },
   "2021": {
    "papers": 3864,
-   "candidates": 563,
-   "linked": 429,
-   "code": 406,
+   "candidates": 566,
+   "linked": 431,
+   "code": 408,
    "gone": 9
   },
   "2022": {
    "papers": 4166,
-   "candidates": 975,
-   "linked": 706,
-   "code": 646,
+   "candidates": 976,
+   "linked": 707,
+   "code": 647,
    "gone": 16
   },
   "2023": {
    "papers": 4127,
-   "candidates": 1057,
-   "linked": 783,
-   "code": 718,
+   "candidates": 1059,
+   "linked": 784,
+   "code": 719,
    "gone": 15
   },
   "2024": {
    "papers": 5310,
-   "candidates": 1158,
-   "linked": 893,
-   "code": 790,
+   "candidates": 1162,
+   "linked": 895,
+   "code": 792,
    "gone": 23
   },
   "2025": {
    "papers": 5839,
-   "candidates": 1563,
-   "linked": 1198,
-   "code": 1063,
+   "candidates": 1567,
+   "linked": 1200,
+   "code": 1065,
    "gone": 21
   },
   "2026": {
    "papers": 5946,
-   "candidates": 1366,
-   "linked": 988,
-   "code": 852,
+   "candidates": 1368,
+   "linked": 989,
+   "code": 853,
    "gone": 30
   }
  },
@@ -310,54 +310,54 @@
   },
   "TRO 2019": {
    "papers": 146,
-   "linked": 11
+   "linked": 12
   },
   "TRO 2020": {
    "papers": 151,
-   "linked": 16
+   "linked": 17
   },
   "TRO 2021": {
    "papers": 180,
-   "linked": 23
+   "linked": 25
   },
   "TRO 2022": {
    "papers": 271,
-   "linked": 39
+   "linked": 40
   },
   "TRO 2023": {
    "papers": 317,
-   "linked": 51
+   "linked": 52
   },
   "TRO 2024": {
    "papers": 275,
-   "linked": 49
+   "linked": 51
   },
   "TRO 2025": {
    "papers": 372,
-   "linked": 81
+   "linked": 83
   },
   "TRO 2026": {
    "papers": 269,
-   "linked": 57
+   "linked": 58
   }
  },
  "found_by": {
   "bitbucket": 79,
   "github": 7253,
   "gitlab": 128,
-  "google_sites": 624,
+  "google_sites": 647,
   "sourceforge": 30
  },
  "found_only_by": {
-  "github": 7146,
-  "google_sites": 572,
+  "github": 7142,
+  "google_sites": 590,
   "gitlab": 103,
   "bitbucket": 58,
   "sourceforge": 15
  },
  "linked_only_by": {
-  "github": 5421,
-  "google_sites": 225,
+  "github": 5418,
+  "google_sites": 236,
   "gitlab": 66,
   "bitbucket": 36,
   "sourceforge": 1
@@ -372,19 +372,19 @@
    "RAM": 2
   },
   "project_page": {
-   "total": 1236,
+   "total": 1246,
    "ICRA": 615,
    "IROS": 396,
    "RAL": 184,
-   "TRO": 34,
+   "TRO": 44,
    "RAM": 7
   },
   "arxiv_record": {
-   "total": 221,
+   "total": 222,
    "ICRA": 37,
    "IROS": 38,
    "RAL": 118,
-   "TRO": 26,
+   "TRO": 27,
    "RAM": 2
   },
   "arxiv_pdf": {
@@ -404,9 +404,9 @@
    "RAM": 34
   }
  },
- "repos": 5725,
+ "repos": 5736,
  "state": {
-  "code": 5140,
+  "code": 5151,
   "no_code": 343,
   "gone": 143,
   "data": 42,
@@ -417,7 +417,7 @@
   "archive": 3
  },
  "paper_state": {
-  "code": 5233,
+  "code": 5244,
   "no_code": 345,
   "gone": 145,
   "data": 42,
@@ -428,54 +428,54 @@
   "archive": 3
  },
  "host": {
-  "github.com": 5613,
-  "gitlab": 74,
+  "github.com": 5623,
+  "gitlab": 75,
   "bitbucket.org": 35,
   "other": 3
  },
  "github_code": {
-  "repos": 5054,
-  "no_licence": 2483,
+  "repos": 5064,
+  "no_licence": 2488,
   "licences": {
-   "MIT": 1396,
-   "GPL-3.0": 384,
+   "MIT": 1399,
+   "GPL-3.0": 385,
    "Apache-2.0": 342,
-   "BSD-3-Clause": 251,
+   "BSD-3-Clause": 252,
    "GPL-2.0": 57,
    "BSD-2-Clause": 51
   },
   "archived": 61,
   "fork": 136,
-  "pushed_1y": 1371,
-  "not_3y": 1881,
+  "pushed_1y": 1370,
+  "not_3y": 1888,
   "release": 388,
   "stars_median": 14.0,
-  "stars_100": 788,
+  "stars_100": 790,
   "languages": {
-   "Python": 3108,
-   "C++": 1059,
-   "Jupyter Notebook": 324,
+   "Python": 3113,
+   "C++": 1060,
+   "Jupyter Notebook": 327,
    "MATLAB": 184,
-   "C": 73,
+   "C": 74,
    "": 51
   }
  },
  "renamed": 271,
  "soon": 118,
  "auto": {
-  "links": 5679,
-  "right": 5285,
+  "links": 5690,
+  "right": 5295,
   "precision": 0.931,
   "recall": 0.907,
-  "corrections": 840,
+  "corrections": 841,
   "rejected": 300,
-  "changed": 94,
+  "changed": 95,
   "added": 445
  },
  "read": {
-  "arxiv_found": 3909,
-  "arxiv_pdf": 3278,
-  "ieee_pdf": 2353,
+  "arxiv_found": 3922,
+  "arxiv_pdf": 3290,
+  "ieee_pdf": 2358,
   "none": 60
  },
  "inspected": {
@@ -493,8 +493,8 @@
   "pixi": 16
  },
  "forked": {
-  "papers": 5349,
-  "repos": 5271,
+  "papers": 5351,
+  "repos": 5273,
   "all": 6796
  },
  "replication": {

@@ -8,17 +8,17 @@ workflow (3.0, December 2026) is meant to be easy to repeat:
 
 1. **Count** the papers of each venue and year in IEEE Xplore.
 2. **Search** Xplore's full text and metadata for five terms: *github*, *gitlab*, *bitbucket*,
-   *sourceforge* and *sites.google.com*. They return 8,002 candidate papers.
+   *sourceforge* and *sites.google.com*. They return 8,020 candidate papers.
 3. **Find the link** to each paper's own repository in its abstract, its arXiv version or its IEEE PDF.
 4. **Open the project pages** that the papers name, and look for the repository there.
 5. **Check the repository**: does it still exist, does it hold code, under which licence, how active is it.
 
-One script runs steps 3 to 5, and every hand decision is a line in one file with its reason. 5,824
-papers (13.7%) link their own repository, and for 5,233 of them it holds code today.
+One script runs steps 3 to 5, and every hand decision is a line in one file with its reason. 5,835
+papers (13.7%) link their own repository, and for 5,244 of them it holds code today.
 
 ![Share of each year's papers that link their own code repository, by venue, 2016–2026](3.0/summary_chart.svg)
 
-In 2025, 28.7% of ICRA papers, 21.9% of IROS papers, 21.8% of T-RO papers and 12.6% of RA-L papers link
+In 2025, 28.7% of ICRA papers, 21.9% of IROS papers, 22.3% of T-RO papers and 12.6% of RA-L papers link
 their code. These shares are lower bounds: Xplore's full-text index leaves out the first-page footnote,
 where many papers give the link, and in some years the numbered footnotes of ICRA and IROS papers too.
 Compare years with care.
@@ -57,14 +57,14 @@ of the Zenodo archive.
 
 ## Notes
 
-- Most papers were read by the scripts and the final list includes 840 hand decisions. Many of these came
+- Most papers were read by the scripts and the final list includes 841 hand decisions. Many of these came
   from an earlier, hand-reviewed version of this census (`3.0/README.md`, "Accuracy").
-- The data are as of 28 December 2026. Repositories change, move or disappear.
+- The data are as of 29 December 2026. Repositories change, move or disappear.
 - `3.0/github_search.csv` lists the repositories of 240 more candidate papers (and 24 doubtful ones, marked as
   such), found by searching GitHub for the papers without a link: these links were found by search, not given by the
   papers, and they are not counted in any number here.
 - Docker, ROS and pixi use (`3.0/inspection.csv`, shown in the browser) was read from clones made in December
-  2026 and covers 5,339 of the 5,725 repositories.
+  2026 and covers 5,339 of the 5,736 repositories.
 
 ## Licence
 

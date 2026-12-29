@@ -5,9 +5,9 @@ title: "OSRR workflow: source code in robotics papers (ICRA, IROS, RA-L, T-RO, R
 abstract: >-
   A census of the source code linked by robotics papers: the 42,495 papers of ICRA, IROS,
   RA-L, T-RO and the IEEE Robotics & Automation Magazine from 2016 to 2026. Five IEEE Xplore
-  full-text searches return 8,002 candidate papers; scripts look for the link to each paper's
+  full-text searches return 8,020 candidate papers; scripts look for the link to each paper's
   own repository in the abstract, project page, arXiv version and IEEE PDF, with hand
-  corrections (5,824 papers link their code), and check the state of each repository (5,233
+  corrections (5,835 papers link their code), and check the state of each repository (5,244
   hold code today). It also holds the results of Docker replications of the repositories.
 authors:
   - family-names: Cervera

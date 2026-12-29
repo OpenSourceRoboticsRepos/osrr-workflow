@@ -4938,8 +4938,10 @@ doi,source,kind,url,score,context,after
 10.1109/MRA.2025.3642762,arxiv_abstract,site,https://github.com/ToyotaCRDL/MAPF-in-High-Density-Envs,,,
 10.1109/TRO.2020.2993215,arxiv_abstract,repo,https://github.com/HKUST-Aerial-Robotics/Teach-Repeat-Replan,,,
 10.1109/TRO.2020.2993215,arxiv_abstract,site,https://github.com/HKUST-Aerial-Robotics/Teach-Repeat-Replan,,,
+10.1109/TRO.2020.3006716,arxiv_abstract,site,https://sites.google.com/view/mpnet/home,,,
 10.1109/TRO.2020.3033695,arxiv_abstract,repo,https://github.com/MIT-SPARK/TEASER-plusplus,,,
 10.1109/TRO.2020.3033695,arxiv_abstract,site,https://github.com/MIT-SPARK/TEASER-plusplus,,,
+10.1109/TRO.2020.3043675,arxiv_abstract,site,https://sites.google.com/view/tactile-obj-dynamics,,,
 10.1109/TRO.2021.3050328,arxiv_abstract,repo,https://bitbucket.org/FangBai/cycleBasedPGO,,,
 10.1109/TRO.2021.3050328,arxiv_abstract,site,https://bitbucket.org/FangBai/cycleBasedPGO,,,
 10.1109/TRO.2021.3069132,arxiv_abstract,repo,https://github.com/wxmerkt/topological_memory_clustering,,,
@@ -4947,16 +4949,19 @@ doi,source,kind,url,score,context,after
 10.1109/TRO.2021.3071527,arxiv_abstract,repo,https://github.com/HKUST-Aerial-Robotics/Fast-Planner,,,
 10.1109/TRO.2021.3071527,arxiv_abstract,site,https://github.com/HKUST-Aerial-Robotics/Fast-Planner,,,
 10.1109/TRO.2021.3078287,arxiv_abstract,site,https://ram-lab.com/file/site/m-loam,,,
+10.1109/TRO.2021.3096070,arxiv_abstract,site,https://sites.google.com/view/compnetx/home,,,
 10.1109/TRO.2022.3184837,arxiv_abstract,site,https://www.merl.com/research/license/MC-PILCO,,,
 10.1109/TRO.2023.3250160,arxiv_abstract,repo,https://github.com/zackwoodruff/rolling_dynamics,,,
 10.1109/TRO.2023.3250160,arxiv_abstract,site,https://github.com/zackwoodruff/rolling_dynamics,,,
 10.1109/TRO.2022.3228130,arxiv_abstract,site,https://sites.google.com/view/learning-stable-koopman,,,
 10.1109/TRO.2023.3280597,arxiv_abstract,site,https://rhys-newbury.github.io/projects/6dof/,,,
 10.1109/TRO.2023.3284346,arxiv_abstract,site,http://mobile-rl.cs.uni-freiburg.de,,,
+10.1109/TRO.2023.3286074,arxiv_abstract,site,https://sites.google.com/view/k-vil,,,
 10.1109/TRO.2023.3321227,arxiv_abstract,repo,https://github.com/hku-mars/ImMesh,,,
 10.1109/TRO.2023.3321227,arxiv_abstract,site,https://github.com/hku-mars/ImMesh,,,
 10.1109/TRO.2022.3200546,arxiv_abstract,site,https://mingrui-yu.github.io/shape_control_DLO_2,,,
 10.1109/TRO.2023.3323936,arxiv_abstract,site,https://github.com/hku-mars/D-Map,,,
+10.1109/TRO.2023.3331596,arxiv_abstract,site,https://sites.google.com/view/tracking-servoing-approach,,,
 10.1109/TRO.2023.3335691,arxiv_abstract,site,https://sites.google.com/leggedrobotics.com/x-icp,,,
 10.1109/TRO.2024.3353081,arxiv_abstract,repo,https://github.com/xiaotan-git/sTLT,,,
 10.1109/TRO.2024.3353081,arxiv_abstract,site,https://github.com/xiaotan-git/sTLT,,,
@@ -4967,6 +4972,7 @@ doi,source,kind,url,score,context,after
 10.1109/TRO.2024.3386394,arxiv_abstract,site,https://chengine.github.io/catnips,,,
 10.1109/TRO.2024.3422052,arxiv_abstract,repo,https://github.com/LTU-RAI/ExplorationRRT,,,
 10.1109/TRO.2024.3422052,arxiv_abstract,site,https://github.com/LTU-RAI/ExplorationRRT,,,
+10.1109/TRO.2024.3428430,arxiv_abstract,site,https://sites.google.com/view/evetac,,,
 10.1109/TRO.2024.3463470,arxiv_abstract,repo,https://github.com/ZhengtongXu/LeTac-MPC,,,
 10.1109/TRO.2024.3463470,arxiv_abstract,site,https://github.com/ZhengtongXu/LeTac-MPC,,,
 10.1109/TRO.2024.3492375,arxiv_abstract,repo,https://github.com/facebookresearch/digit-design,,,
@@ -4976,8 +4982,11 @@ doi,source,kind,url,score,context,after
 10.1109/TRO.2025.3526102,arxiv_abstract,repo,https://github.com/hku-mars/EFOPT,,,
 10.1109/TRO.2025.3526102,arxiv_abstract,site,https://github.com/hku-mars/EFOPT,,,
 10.1109/TRO.2025.3532513,arxiv_abstract,site,https://sites.google.com/view/tactile-ergodic-control/,,,
+10.1109/TRO.2025.3539198,arxiv_abstract,repo,https://github.com/Yinmlmaoliang/zisvfm,,,
+10.1109/TRO.2025.3539198,arxiv_abstract,site,https://github.com/Yinmlmaoliang/zisvfm,,,
 10.1109/TRO.2025.3539171,arxiv_abstract,repo,https://github.com/sair-lab/AirSLAM,,,
 10.1109/TRO.2025.3539171,arxiv_abstract,site,https://github.com/sair-lab/AirSLAM,,,
+10.1109/TRO.2025.3543298,arxiv_abstract,site,https://sites.google.com/view/kernel-ergodic/,,,
 10.1109/TRO.2025.3546784,arxiv_abstract,site,http://cmrnext.cs.uni-freiburg.de,,,
 10.1109/TRO.2025.3551198,arxiv_abstract,site,https://mit-realm.github.io/radium/,,,
 10.1109/TRO.2025.3552348,arxiv_abstract,repo,https://github.com/chengine/splatnav,,,
@@ -4994,6 +5003,7 @@ doi,source,kind,url,score,context,after
 10.1109/TRO.2025.3577028,arxiv_abstract,repo,https://github.com/ghm0819/ERPoT,,,
 10.1109/TRO.2025.3577028,arxiv_abstract,site,https://github.com/ghm0819/ERPoT,,,
 10.1109/TRO.2025.3584559,arxiv_abstract,site,https://roahmlab.github.io/splanning,,,
+10.1109/TRO.2025.3601293,arxiv_abstract,site,https://sites.google.com/view/rfmp,,,
 10.1109/TRO.2025.3619042,arxiv_abstract,site,https://kin-zhang.github.io/HiMo,,,
 10.1109/TRO.2025.3633844,arxiv_abstract,site,https://dynamic.robots.ox.ac.uk/projects/silvr/,,,
 10.1109/TRO.2025.3641813,arxiv_abstract,repo,https://github.com/ACFR-RPG/DynOSAM,,,
@@ -5001,6 +5011,7 @@ doi,source,kind,url,score,context,after
 10.1109/TRO.2025.3644957,arxiv_abstract,site,https://sia-lab-git.github.io/One_Filter_to_Deploy_Them_All/,,,
 10.1109/TRO.2026.3658293,arxiv_abstract,site,https://xingxingzuo.github.io/flying_co_stereo,,,
 10.1109/TRO.2026.3672542,arxiv_abstract,site,https://ia-tigris.github.io,,,
+10.1109/TRO.2026.3677047,arxiv_abstract,site,https://sites.google.com/view/vln-game,,,
 10.1109/TRO.2026.3686184,arxiv_abstract,repo,https://github.com/OpenDriveLab/AgiBot-World,,,
 10.1109/TRO.2026.3686184,arxiv_abstract,site,https://github.com/OpenDriveLab/AgiBot-World,,,
 10.1109/TRO.2026.3701957,arxiv_abstract,repo,https://github.com/brytsknguyen/gptr,,,
@@ -17488,6 +17499,10 @@ doi,source,kind,url,score,context,after
 10.1109/TRO.2019.2922493,arxiv_pdf,read,,,,
 10.1109/TRO.2019.2922493,arxiv_pdf,repo,https://github.com/gsartoretti/Deep-SEA-Snake,3,earning rates of the Adam optimization step for the Actor/Critic networks. The full offline learning code and database used in this work is available online at https://github.com/gsartoretti/Deep-SEA-Snake. D. Experimental Validation In order to test the validity of,D. Experimental Validation In order to test the validity of
 10.1109/TRO.2019.2922493,arxiv_pdf,repo,https://github.com/gsartoretti/TRO2018-hexapodLearning,2,".e., the stochastic policy nearly always outputs a single certain action). The full code used for online learning and offline policy evaluation is available at https://github.com/gsartoretti/TRO2018-hexapodLearning. 3) Results: The distributed approach converged to a satisfa",3) Results: The distributed approach converged to a satisfa
+10.1109/TRO.2019.2923880,arxiv_pdf,read,,,,
+10.1109/TRO.2019.2923880,arxiv_pdf,repo,https://github.com/itseez/opencv,0,hyperlink on page 14,
+10.1109/TRO.2019.2923880,arxiv_pdf,repo,https://github.com/openai/roboschool,0,hyperlink on page 14,
+10.1109/TRO.2019.2923880,arxiv_pdf,site,https://sites.google.com/view/active-learning-koopman-op,,,
 10.1109/TRO.2019.2926390,arxiv_pdf,read,,,,
 10.1109/TRO.2019.2926390,arxiv_pdf,repo,https://github.com/WenchaoDing/kinodynamic,4,"j−1 , v̂j ) ∈ EH for j = 1, . . . , Q uniquely corresponds to an admissible control point placement π of Problem 1. 9 The corresponding script can be found at https://github.com/WenchaoDing/kinodynamic replanning.git. DING et al.: AN EFFICIENT B-SPLINE-BASED",replanning.git. DING et al.: AN EFFICIENT B-SPLINE-BASED
 10.1109/TRO.2019.2926390,arxiv_pdf,repo,https://github.com/WenchaoDing/kinodynamic_replanning,2,hyperlink on page 18,
@@ -17525,6 +17540,9 @@ doi,source,kind,url,score,context,after
 10.1109/TRO.2020.2974094,arxiv_pdf,repo,https://github.com/ucsdarclab/fastron,2,"Michael Yip are with the Department of Electrical and Computer Engineering, University of California San Diego, La Jolla, CA 92093 USA. {nrdas, yip}@ucsd.edu 1 https://github.com/ucsdarclab/fastron In this paper, we present a novel approach to collision de","In this paper, we present a novel approach to collision de"
 10.1109/TRO.2020.2974099,ieee_pdf,read,,,,
 10.1109/TRO.2020.2974099,ieee_pdf,repo,https://github.com/Shathe/MiniNet-v2,3,"blocks are shown in Table I, where the whole architecture is defined. The key ingredient and the core of MiniNet-v2 architecture is 1 Code [Online]. Available: https://github.com/Shathe/MiniNet-v2 Authorized licensed use limited to: Univ jaume I. Download",Authorized licensed use limited to: Univ jaume I. Download
+10.1109/TRO.2019.2959445,arxiv_pdf,read,,,,
+10.1109/TRO.2019.2959445,arxiv_pdf,repo,https://github.com/ikostrikov/pytorch-trpo,1,hyperlink on page 11,
+10.1109/TRO.2019.2959445,arxiv_pdf,site,https://sites.google.com/view/visionandtouch,,,
 10.1109/TRO.2020.2980161,ieee_pdf,read,,,,
 10.1109/TRO.2020.2991651,ieee_pdf,read,,,,
 10.1109/TRO.2020.2991651,ieee_pdf,repo,https://github.com/RViMLab/TRO2020-CTR-Model-Predictive-Control,2,"d on these assumptions, tube curvatures are calculated by  r 1 (s, t) = R1 (s, t)e3 1 1 1 R (s, t) = R (s, t)û (s, t) (1a) (1b) 1 [Online]. Available: http://www.github.com/RViMLab/TRO2020-CTRModel-Predictive-Control (1d) (1e) where superscript i = 1, . . . , N denotes the","(1d) (1e) where superscript i = 1, . . . , N denotes the"
@@ -17543,8 +17561,12 @@ doi,source,kind,url,score,context,after
 10.1109/TRO.2020.2992987,ieee_pdf,read,,,,
 10.1109/TRO.2020.2992987,ieee_pdf,repo,https://github.com/stoutheo/HybridManip,2,d on a 64-bit Intel Quad-Core i7 3.40GHz workstation with 16GB RAM. 4 An open-source repository with our HOLM implementation can be found [Online]. Available: https://github.com/stoutheo/HybridManip/tree/HOLMprimitives 5 Information about Rcs can be found [O,
 10.1109/TRO.2020.2992987,ieee_pdf,repo,https://github.com/HRI-EU/Rcs,2,"ntation can be found [Online]. Available: https://github.com/stoutheo/HybridManip/tree/HOLMprimitives 5 Information about Rcs can be found [Online]. Available: https://github.com/HRI-EU/Rcs IEEE TRANSACTIONS ON ROBOTICS, VOL. 36, NO. 5, OCTOBER 202","IEEE TRANSACTIONS ON ROBOTICS, VOL. 36, NO. 5, OCTOBER 202"
+10.1109/TRO.2020.3006716,arxiv_pdf,read,,,,
+10.1109/TRO.2020.3006716,arxiv_pdf,site,https://sites.google.com/view/mpnet/home,,,
 10.1109/TRO.2020.3010632,ieee_pdf,read,,,,
 10.1109/TRO.2020.3010632,ieee_pdf,repo,https://github.com/hungpham2511/toppra,1,"n floating-point joint coordinates. For BA, s is defined according to (9), and data are resampled via spline interpolation to a constant 1 [Online]. Available: https://github.com/hungpham2511/toppra Authorized licensed use limited to: Univ jaume I. Download",Authorized licensed use limited to: Univ jaume I. Download
+10.1109/TRO.2020.3010633,arxiv_pdf,read,,,,
+10.1109/TRO.2020.3010633,arxiv_pdf,site,https://sites.google.com/view/quat-kmp,,,
 10.1109/TRO.2020.3014036,ieee_pdf,read,,,,
 10.1109/TRO.2020.3014036,ieee_pdf,repo,https://gitlab.com/wanweiwei07/wrs_nedo,2,"ome Real-World Examples Using the Grasp Planner The proposed method is implemented as a plugin of an open-source project named wrs_nedo (available on Github at https://gitlab.com/wanweiwei07/wrs_nedo), where the goal is to build a system that conducts assembl",
 10.1109/TRO.2020.3018641,ieee_pdf,read,,,,
@@ -17569,6 +17591,8 @@ doi,source,kind,url,score,context,after
 10.1109/TRO.2020.3036623,arxiv_pdf,repo,https://github.com/ethz-asl/kalibr,1,4 to obtain the transformation from camera optical frame FC to the bodyfixed frame FB . 3 Supplementary video link: https://youtu.be/M7-cUsIyT o (40) (43) 4 https://github.com/ethz-asl/kalibr 8 IEEE TRANSACTIONS ON ROBOTICS 2020: PREPRINT VERSION,8 IEEE TRANSACTIONS ON ROBOTICS 2020: PREPRINT VERSION
 10.1109/TRO.2020.3043690,arxiv_pdf,read,,,,
 10.1109/TRO.2020.3043690,arxiv_pdf,repo,https://github.com/noether/paparazzi,1,"to change the heading, and uz is the guiding signal for the climbing velocity. In this section, we are going to show how to design the guiding signals uθ and 6 https://github.com/noether/paparazzi/tree/gvf advanced/sw/airborne/ modules/guidance/gvf paramet",
+10.1109/TRO.2020.3043675,arxiv_pdf,read,,,,
+10.1109/TRO.2020.3043675,arxiv_pdf,site,https://sites.google.com/view/tactile-obj-dynamics,,,
 10.1109/TRO.2021.3050328,arxiv_pdf,read,,,,
 10.1109/TRO.2021.3050328,arxiv_pdf,repo,https://bitbucket.org/FangBai/cycleBasedPGO,3,"University of Rome, Rome, Italy. (E-mail: fang.bai@yahoo.com; Fang.Bai@student.uts.edu.au; Teresa.VidalCalleja@uts.edu.au; Grisetti@diag.uniroma1.it). 1 Code: https://bitbucket.org/FangBai/cycleBasedPGO residual error of all constraints. PGO is then the task fi",residual error of all constraints. PGO is then the task fi
 10.1109/TRO.2021.3052078,ieee_pdf,read,,,,
@@ -17614,6 +17638,8 @@ doi,source,kind,url,score,context,after
 10.1109/TRO.2021.3080235,ieee_pdf,repo,https://github.com/carlosluisg/multiagent_planning,1,ound by then (see Fig. 9). Algorithms that do not satisfy this constraint allow replanning steps longer than δt 3 https://github.com/qwerty35/swarm_simulator 4 https://github.com/carlosluisg/multiagent_planning 5 https://github.com/sikang/mpl_ros Authorized licensed us,5 https://github.com/sikang/mpl_ros Authorized licensed us
 10.1109/TRO.2021.3080235,ieee_pdf,repo,https://github.com/qwerty35/swarm_simulator,0,keep executing in case no solution has been found by then (see Fig. 9). Algorithms that do not satisfy this constraint allow replanning steps longer than δt 3 https://github.com/qwerty35/swarm_simulator 4 https://github.com/carlosluisg/multiagent_planning 5 http,4 https://github.com/carlosluisg/multiagent_planning 5 http
 10.1109/TRO.2021.3080235,ieee_pdf,repo,https://github.com/sikang/mpl_ros,0,isfy this constraint allow replanning steps longer than δt 3 https://github.com/qwerty35/swarm_simulator 4 https://github.com/carlosluisg/multiagent_planning 5 https://github.com/sikang/mpl_ros Authorized licensed use limited to: Univ jaume I. Download,Authorized licensed use limited to: Univ jaume I. Download
+10.1109/TRO.2021.3096070,arxiv_pdf,read,,,,
+10.1109/TRO.2021.3096070,arxiv_pdf,site,https://sites.google.com/view/compnetx/home,,,
 10.1109/TRO.2021.3094157,arxiv_pdf,read,,,,
 10.1109/TRO.2021.3094157,arxiv_pdf,repo,https://github.com/britsknguyen/airsim,3,datasets that resemble the actual scenario with our UAV platform. The software packages needed to reconstruct the datasets for this experiment can be found at https://github.com/britsknguyen/airsim pathplanner. The Building 99 environment3 is used for this,pathplanner. The Building 99 environment3 is used for this
 10.1109/TRO.2021.3094157,arxiv_pdf,repo,https://github.com/HKUST-Aerial-Robotics/VINS-Fusion,1,"nd orientaion from groundtruth, and p̄k and R̄k are the position and orientation estimate from either OSL or VIRAL algorithm. The result is shown in Tab. II. 1 https://github.com/HKUST-Aerial-Robotics/VINS-Fusion 2 https://github.com/UZ-SLAMLab/ORB SLAM3 12 (a) V1 01 d",2 https://github.com/UZ-SLAMLab/ORB SLAM3 12 (a) V1 01 d
@@ -17850,6 +17876,9 @@ doi,source,kind,url,score,context,after
 10.1109/TRO.2023.3284362,arxiv_pdf,read,,,,
 10.1109/TRO.2023.3286115,ieee_pdf,read,,,,
 10.1109/TRO.2023.3286115,ieee_pdf,repo,https://github.com/manuelbonilla/pacman_bbox,1,"box, the gain threshold used to evaluate if a split has to be enforced, and the minimum number of points μb of the point cloud each box 1 [Online]. Available: https://github.com/manuelbonilla/pacman_bbox Authorized licensed use limited to: Univ jaume I. Download",Authorized licensed use limited to: Univ jaume I. Download
+10.1109/TRO.2023.3286071,ieee_pdf,read,,,,
+10.1109/TRO.2023.3286071,ieee_pdf,site,https://sites.google.com/view/visual-penalty,,,
+10.1109/TRO.2023.3286071,ieee_pdf,site,https://sites.google.com/view/visualtactilefusion,,,
 10.1109/TRO.2023.3286070,arxiv_pdf,read,,,,
 10.1109/TRO.2023.3286070,arxiv_pdf,repo,https://github.com/lasithagt/admm,3,"avoid instabilities resulting from low frequency control update rate [44], [89], we use a low-level force controller 4 The code implementation can be found at https://github.com/lasithagt/admm T steps Planning Thread st Plan Plan Delay Execution",T steps Planning Thread st Plan Plan Delay Execution
 10.1109/TRO.2023.3289587,arxiv_pdf,read,,,,
@@ -17868,6 +17897,8 @@ doi,source,kind,url,score,context,after
 10.1109/TRO.2023.3290449,ieee_pdf,repo,https://github.com/dotnet/roslyn,0,"ing a LiveBT controller. The control decisions by LiveBT are sent to the actuators for live actions, such as target pickup and movement. 4 [Online]. Available: https://github.com/dotnet/roslyn 5 [Online]. Available: https://www.behaviortree.dev/ 6 [Onl",5 [Online]. Available: https://www.behaviortree.dev/ 6 [Onl
 10.1109/TRO.2023.3290300,ieee_pdf,read,,,,
 10.1109/TRO.2023.3290300,ieee_pdf,repo,https://github.com/ZJU-IVI/RT-Less_10parts,2,demonstrated the effectiveness of our method in an industrial application for grasping tasks. The dataset and more information in this article can be found on https://github.com/ZJU-IVI/RT-Less_10parts. Our proposed method trains a specific network to estimate a,Our proposed method trains a specific network to estimate a
+10.1109/TRO.2023.3286074,arxiv_pdf,read,,,,
+10.1109/TRO.2023.3286074,arxiv_pdf,site,https://sites.google.com/view/k-vil,,,
 10.1109/TRO.2023.3286069,arxiv_pdf,read,,,,
 10.1109/TRO.2023.3286069,arxiv_pdf,site,https://jrl-umi3218.github.io/mc_rtc/index.html,,,
 10.1109/TRO.2023.3286069,arxiv_pdf,site,https://jrl-umi3218.github.io/mc,,,
@@ -17951,10 +17982,14 @@ doi,source,kind,url,score,context,after
 10.1109/TRO.2023.3323938,ieee_pdf,repo,https://github.com/MetaSLAM/AutoMerge_Server,0,hyperlink on page 20,
 10.1109/TRO.2023.3323938,ieee_pdf,repo,https://github.com/HKUST-Aerial-Robotics/A-LOAM,-1,takes the LOAM pose estimate and fuses it with the IMU measurements using a linear Kalman filter to obtain a high-rate delay-compensated 1 [Online]. Available: https://github.com/HKUST-Aerial-Robotics/A-LOAM Authorized licensed use limited to: Univ jaume I. Download,Authorized licensed use limited to: Univ jaume I. Download
 10.1109/TRO.2023.3323938,ieee_pdf,site,https://google.github.io/draco,,,
+10.1109/TRO.2023.3326318,ieee_pdf,read,,,,
+10.1109/TRO.2023.3326318,ieee_pdf,site,https://sites.google.com/view/buaa-evolver,,,
 10.1109/TRO.2023.3326922,arxiv_pdf,read,,,,
 10.1109/TRO.2023.3326922,arxiv_pdf,repo,https://github.com/pkicki/cnp-b,4,"nt tasks. iii. Finally, we demonstrate the practical feasibility of our novel planning technique in the Air Hockey hitting task 1 Code and data can be found at https://github.com/pkicki/cnp-b. ci (ζ(t), t) = 0 ∀t, ∀i ∈ {1, . . . , N } gj (ζ(t), t) ≤","ci (ζ(t), t) = 0 ∀t, ∀i ∈ {1, . . . , N } gj (ζ(t), t) ≤"
 10.1109/TRO.2023.3331064,arxiv_pdf,read,,,,
 10.1109/TRO.2023.3331064,arxiv_pdf,repo,https://github.com/RCL-NUS/NeuroMHE,2,"and reacting to disturbances has long been a The videos and source code of this work are available on focus of quadrotor research. Some early works [3], [12]– https://github.com/RCL-NUS/NeuroMHE. [15] proposed momentum-based estimators using a stable low",[15] proposed momentum-based estimators using a stable low
+10.1109/TRO.2023.3331596,arxiv_pdf,read,,,,
+10.1109/TRO.2023.3331596,arxiv_pdf,site,https://sites.google.com/view/tracking-servoing-approach,,,
 10.1109/TRO.2023.3332224,arxiv_pdf,read,,,,
 10.1109/TRO.2023.3333108,arxiv_pdf,read,,,,
 10.1109/TRO.2023.3333108,arxiv_pdf,repo,https://github.com/HeYijia/vio,0,"approximately constant within temporal sub-slices of 0.01s, and hence the overall sliding window is divided into 10 slices. The assumption shows sufficiently 1 https://github.com/HeYijia/vio data simulation 2 4 6 8 10 12 14 16 18 20 0 2",data simulation 2 4 6 8 10 12 14 16 18 20 0 2
@@ -18001,6 +18036,8 @@ doi,source,kind,url,score,context,after
 10.1109/TRO.2024.3351554,arxiv_pdf,repo,https://github.com/dojo-sim/ContactImplicitMPC.jl,2,"nown terrain; and is faster than real-time, see Table IV. The code, including a Julia implementation of the policy and all of the experiments, is available at: https://github.com/dojo-sim/ContactImplicitMPC.jl. 8 Fig. 5: Quadruped tracking a reference trajectory (red",8 Fig. 5: Quadruped tracking a reference trajectory (red
 10.1109/TRO.2024.3352969,ieee_pdf,read,,,,
 10.1109/TRO.2024.3352969,ieee_pdf,repo,https://github.com/eanswer/TactileSimulation,1,"64 GB memory using eight parallel environments, achieving a speed of 43 environment steps per second. For comparison, Xu et al.’s [14] 1 [Online]. Available: https://github.com/eanswer/TactileSimulation 2 [Online]. Available: https://github.com/eanswer/TactileSi",2 [Online]. Available: https://github.com/eanswer/TactileSi
+10.1109/TRO.2024.3353075,ieee_pdf,read,,,,
+10.1109/TRO.2024.3353075,ieee_pdf,site,https://sites.google.com/view/cablerouting,,,
 10.1109/TRO.2024.3353076,ieee_pdf,read,,,,
 10.1109/TRO.2024.3353076,ieee_pdf,repo,https://github.com/hku-mars/btc_descriptor,4,"d Technology, Shenzhen 518000, China (e-mail: hongxp@sustech.edu.cn). To share our findings and contribute to the community, we open-source our code on GitHub: https://github.com/hku-mars/btc_descriptor. Digital Object Identifier 10.1109/TRO.2024.3353076 Index T",Digital Object Identifier 10.1109/TRO.2024.3353076 Index T
 10.1109/TRO.2024.3353076,ieee_pdf,repo,https://github.com/hku-mars/btc_descriptor.1,2,"nt cloud maps collected at different times. The entire BTC implementation code, the map fusion system, and the complete SLAM system are open-sourced on GitHub: https://github.com/hku-mars/btc_descriptor.1 1 Our codes will be released once this work is accepted. 1",1 Our codes will be released once this work is accepted. 1
@@ -18127,6 +18164,10 @@ doi,source,kind,url,score,context,after
 10.1109/TRO.2024.3422050,ieee_pdf,repo,https://github.com/acolotti/equilibria-computation-in-ibvs,3,d of dimension 5 that separates the regions 4 The equations given to msolve for each case study as well as the list of all computed equilibria are available at https://github.com/acolotti/equilibriacomputation-in-ibvs. Authorized licensed use limited to: Univ jaume I. Download,Authorized licensed use limited to: Univ jaume I. Download
 10.1109/TRO.2024.3426368,arxiv_pdf,read,,,,
 10.1109/TRO.2024.3426368,arxiv_pdf,repo,https://github.com/MAPIRlab/Gas-Source-Localization,2,"ironments D and E are the scenarios for the two real world experiments. Environment D is a house, with similar characteristics to B and C. Environment E is a 1 https://github.com/MAPIRlab/Gas-Source-Localization 11 Fig. 9: (1) 3D models of the scenarios in which the e",11 Fig. 9: (1) 3D models of the scenarios in which the e
+10.1109/TRO.2024.3428430,arxiv_pdf,read,,,,
+10.1109/TRO.2024.3428430,arxiv_pdf,repo,https://gitlab.com/inivation/dv,0,hyperlink on page 20,
+10.1109/TRO.2024.3428430,arxiv_pdf,repo,https://github.com/gelsightinc/gsrobotics,0,hyperlink on page 20,
+10.1109/TRO.2024.3428430,arxiv_pdf,site,https://sites.google.com/view/evetac,,,
 10.1109/TRO.2024.3431829,arxiv_pdf,read,,,,
 10.1109/TRO.2024.3431829,arxiv_pdf,repo,https://github.com/CORE-Robotics-Lab/HetNet,3,"discuss our evaluation environments, baselines that we compare our proposed formulation against, and results. We provide a full implementation of our approach https://github.com/CORE-RoboticsLab/HetNet/tree/hetnet-ppo. 10 Fig. 6: Learning curves of training",
 10.1109/TRO.2024.3433868,ieee_pdf,read,,,,
@@ -18248,6 +18289,8 @@ doi,source,kind,url,score,context,after
 10.1109/TRO.2025.3539192,arxiv_pdf,repo,https://github.com/Data-Science-in-Mechanical-Engineering/hci-gibo,0,"ve functions, we sample the objective from a known GP prior. 2 The code of HCI-GIBO and S-HCI-GIBO is based on the code by Müller et al. [11] and available at https://github.com/Data-Science-in-MechanicalEngineering/hci-gibo. 9 EI-BO 4-dim. domain ARS CRBO GIBO 8-dim. domain HC",9 EI-BO 4-dim. domain ARS CRBO GIBO 8-dim. domain HC
 10.1109/TRO.2025.3539192,arxiv_pdf,repo,https://github.com/Data-Science-in-Mechanical-Engineering/franka_pendulum,0,hyperlink on page 12,
 10.1109/TRO.2025.3539192,arxiv_pdf,repo,https://github.com/ALRhub/fancy_gym,0,hyperlink on page 16,
+10.1109/TRO.2025.3543298,arxiv_pdf,read,,,,
+10.1109/TRO.2025.3543298,arxiv_pdf,site,https://sites.google.com/view/kernel-ergodic,,,
 10.1109/TRO.2025.3543296,ieee_pdf,read,,,,
 10.1109/TRO.2025.3543296,ieee_pdf,repo,https://github.com/HuangShifengHUST/AnaAp.PhyConst,2,youtu.be/AWCemjW69Bg Movie 6: Payload identification of a KUKA iiwa robot at configuration 3 (regular). https://youtu.be/vNEM5J2FWt0 APPENDIX B CODES AVAILABLE https://github.com/HuangShifengHUST/AnaAp.PhyConst. ExcitOptimi.DynIDen/tree/master,ExcitOptimi.DynIDen/tree/master
 10.1109/TRO.2025.3543296,ieee_pdf,repo,https://github.com/HuangShifengHUST/AnaAp.PhyConst.ExcitOptimi.DynIDen,1,hyperlink on page 19,
@@ -18376,6 +18419,8 @@ doi,source,kind,url,score,context,after
 10.1109/TRO.2025.3582821,arxiv_pdf,repo,https://github.com/franzesegiovanni/franka,1,or the problem are: • one global frame movement primitive is learned from a single demonstration and transported in the different object/goal configurations; 3 https://github.com/franzesegiovanni/franka human friendly controllers 12 1 2 3 4 5 D 1 2 3,human friendly controllers 12 1 2 3 4 5 D 1 2 3
 10.1109/TRO.2025.3582821,arxiv_pdf,repo,https://github.com/franzesegiovanni/franka_human_friendly_controllers,1,hyperlink on page 11,
 10.1109/TRO.2025.3582821,arxiv_pdf,repo,https://github.com/BatyaGG/Task-Parameterized-Gaussian-Mixture-Model,0,hyperlink on page 10,
+10.1109/TRO.2025.3582814,ieee_pdf,read,,,,
+10.1109/TRO.2025.3582814,ieee_pdf,site,https://sites.google.com/view/asrbc,,,
 10.1109/TRO.2025.3582817,ieee_pdf,read,,,,
 10.1109/TRO.2025.3582836,ieee_pdf,read,,,,
 10.1109/TRO.2025.3582836,ieee_pdf,repo,https://github.com/EduardoSebastianRodriguez/phMARL,2,"convergence of the training, where τ =0 n τmax is the maximum number of steps per episode. For the three scenarios and the four neural network architectures, 1 https://github.com/EduardoSebastianRodriguez/phMARL 2 https://youtu.be/pSzP3LBVyZg IEEE TRANSACTIONS ON ROBOTI",2 https://youtu.be/pSzP3LBVyZg IEEE TRANSACTIONS ON ROBOTI
@@ -18445,6 +18490,8 @@ doi,source,kind,url,score,context,after
 10.1109/TRO.2025.3600159,ieee_pdf,repo,https://github.com/Parker-Zhang/Shaping-CLF-MCBF,2,thod iteratively optimizes trajectories by exchanging future waypoints with 1 The source code for this implementation is available online. [Online]. Available: https://github.com/Parker-Zhang/Shaping-CLF-MCBF Authorized licensed use limited to: Univ jaume I. Download,Authorized licensed use limited to: Univ jaume I. Download
 10.1109/TRO.2025.3600162,ieee_pdf,read,,,,
 10.1109/TRO.2025.3600162,ieee_pdf,repo,https://github.com/rhw-Grant/2-Level-KMP-Project,2,"evaluation results are shown in Fig. 4, where the Pearson correlation coefficient is used to calculate the degree of deformation between 1 [Online]. Available: https://github.com/rhw-Grant/2-Level-KMP-Project Authorized licensed use limited to: Univ jaume I. Download",Authorized licensed use limited to: Univ jaume I. Download
+10.1109/TRO.2025.3601293,arxiv_pdf,read,,,,
+10.1109/TRO.2025.3601293,arxiv_pdf,site,https://sites.google.com/view/rfmp,,,
 10.1109/TRO.2025.3603551,ieee_pdf,read,,,,
 10.1109/TRO.2025.3603551,ieee_pdf,repo,https://github.com/uzh-rpg/hdvio2.0,3,"Terms—Aerial systems, learning robot dynamics, perception and autonomy, visual - inertial SLAM. MULTIMEDIA MATERIAL Video: https://youtu.be/wUaEp0YGpDM Code: https://github.com/uzh-rpg/hdvio2.0 I. INTRODUCTION ISUAL-INERTIAL odometry (VIO) is the standa",I. INTRODUCTION ISUAL-INERTIAL odometry (VIO) is the standa
 10.1109/TRO.2025.3603551,ieee_pdf,repo,https://github.com/uzh-rpg/rpg_svo_pro_open,-1,ely. The derivation of the covariance of the preintegrated terms is based on the error-state system [45] that describes the evolution of 1 [Online]. Available: https://github.com/uzh-rpg/rpg_svo_pro_open Authorized licensed use limited to: Univ jaume I. Download,Authorized licensed use limited to: Univ jaume I. Download
@@ -18604,6 +18651,9 @@ doi,source,kind,url,score,context,after
 10.1109/TRO.2026.3666139,arxiv_pdf,site,https://umautobots.github.io/loner,,,
 10.1109/TRO.2026.3666139,arxiv_pdf,site,https://vlis2022.github.io/nerf-slam-benchmark,,,
 10.1109/TRO.2026.3672529,arxiv_pdf,read,,,,
+10.1109/TRO.2026.3677047,arxiv_pdf,read,,,,
+10.1109/TRO.2026.3677047,arxiv_pdf,site,https://sites.google.com/view/vln-game,,,
+10.1109/TRO.2026.3677047,arxiv_pdf,site,https://sites.google.com/view/vlngame,,,
 10.1109/TRO.2026.3677010,arxiv_pdf,read,,,,
 10.1109/TRO.2026.3677077,arxiv_pdf,read,,,,
 10.1109/TRO.2026.3677077,arxiv_pdf,repo,https://github.com/fangwei123456/spikingjelly,1,"cts the 128-dimensional features into 50 dimensions. A spiking voting layer then aggregates the spiking activity of these 50 neurons, organized as 10 neurons 1 https://github.com/fangwei123456/spikingjelly IEEE TRANSACTIONS ON ROBOTICS, SUBMITTED 7 per class to","IEEE TRANSACTIONS ON ROBOTICS, SUBMITTED 7 per class to"
@@ -18745,3 +18795,5 @@ doi,source,kind,url,score,context,after
 10.1109/TRO.2026.3763891,ieee_pdf,read,,,,
 10.1109/TRO.2026.3766753,ieee_pdf,read,,,,
 10.1109/TRO.2026.3766753,ieee_pdf,repo,https://github.com/Lyt-USTB/fwmav-robust-nmpc,5,"the Department of Computing, Hong Kong Polytechnic University, Hong Kong SAR, China (e-mail: cyang@ieee.org). The source code of our framework is available at https://github.com/LytUSTB/fwmav-robust-nmpc. iD RG B ∈ SO(3) RB Wj ∈ SO(3) φ, θ, ψ ∈ R χj , ϕj , βj ∈","iD RG B ∈ SO(3) RB Wj ∈ SO(3) φ, θ, ψ ∈ R χj , ϕj , βj ∈"
+10.1109/TRO.2026.3768328,ieee_pdf,read,,,,
+10.1109/TRO.2026.3768328,ieee_pdf,site,https://sites.google.com/view/rcl-dp/project,,,

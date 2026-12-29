@@ -2760,26 +2760,35 @@ doi,source,site,status,repo,labelled,candidates
 10.1109/LRA.2026.3762844,arxiv_abstract,https://atarilab.github.io/faro.io/,ok,,False,
 10.1109/LRA.2026.3767431,arxiv_abstract,https://rpl-cmu.github.io/unrio/,ok,https://github.com/rpl-cmu/unrio,False,https://github.com/rpl-cmu/unrio
 10.1109/MRA.2025.3647246,arxiv_abstract,https://uiuckimlab.github.io/paprle-pages,ok,https://github.com/uiuckimlab/PAPRLE,True,https://github.com/uiuckimlab/PAPRLE https://github.com/ROBOTIS-GIT/open_manipulator
+10.1109/TRO.2020.3006716,arxiv_abstract,https://sites.google.com/view/mpnet/home,ok,https://github.com/ahq1993/MPNet,False,https://github.com/ahq1993/MPNet https://github.com/MiaoDragon/Hybrid-MPNet https://github.com/anthonysimeonov/baxter_mpnet_experiments https://github.com/anthonysimeonov/baxter_mpnet_ompl_docker https://github.com/MiaoDragon/CMPNet https://github.com/anthonysimeonov/baxter_moveit_experiments
+10.1109/TRO.2020.3043675,arxiv_abstract,https://sites.google.com/view/tactile-obj-dynamics,ok,,False,
 10.1109/TRO.2021.3078287,arxiv_abstract,https://ram-lab.com/file/site/m-loam,HTTP 404,,False,
+10.1109/TRO.2021.3096070,arxiv_abstract,https://sites.google.com/view/compnetx/home,ok,https://github.com/JiangengDong/CoMPNetX,True,https://github.com/JiangengDong/CoMPNetX
 10.1109/TRO.2022.3184837,arxiv_abstract,https://www.merl.com/research/license/MC-PILCO,ok,https://github.com/merlresearch/MC-PILCO,True,https://github.com/merlresearch/MC-PILCO
 10.1109/TRO.2022.3228130,arxiv_abstract,https://sites.google.com/view/learning-stable-koopman,ok,https://github.com/MurpheyLab/StableKoopmanOperators,False,https://github.com/MurpheyLab/StableKoopmanOperators https://github.com/giorgosmamakoukas/MemoryEfficientStableLDS
 10.1109/TRO.2023.3280597,arxiv_abstract,https://rhys-newbury.github.io/projects/6dof/,ok,,False,
 10.1109/TRO.2023.3284346,arxiv_abstract,http://mobile-rl.cs.uni-freiburg.de,ok,https://github.com/robot-learning-freiburg/mobile-rl,True,https://github.com/robot-learning-freiburg/mobile-rl
+10.1109/TRO.2023.3286074,arxiv_abstract,https://sites.google.com/view/k-vil,ok,https://gitlab.com/paper-code/kvil_public,True,https://gitlab.com/paper-code/kvil_public
 10.1109/TRO.2022.3200546,arxiv_abstract,https://mingrui-yu.github.io/shape_control_DLO_2,ok,https://github.com/Mingrui-Yu/shape_control_DLO_2,True,https://github.com/Mingrui-Yu/shape_control_DLO_2
+10.1109/TRO.2023.3331596,arxiv_abstract,https://sites.google.com/view/tracking-servoing-approach,ok,,False,
 10.1109/TRO.2023.3335691,arxiv_abstract,https://sites.google.com/leggedrobotics.com/x-icp,ok,,False,
 10.1109/TRO.2024.3386394,arxiv_abstract,https://chengine.github.io/catnips,ok,https://github.com/chengine/catnips,True,https://github.com/chengine/catnips
+10.1109/TRO.2024.3428430,arxiv_abstract,https://sites.google.com/view/evetac,ok,https://github.com/nifunk/evetac_design,False,https://github.com/nifunk/evetac_design https://github.com/nifunk/evetac_software
 10.1109/TRO.2025.3532513,arxiv_abstract,https://sites.google.com/view/tactile-ergodic-control/,ok,https://github.com/idiap/TactileErgodicExploration,False,https://github.com/idiap/TactileErgodicExploration
+10.1109/TRO.2025.3543298,arxiv_abstract,https://sites.google.com/view/kernel-ergodic/,ok,https://github.com/MurpheyLab/ergodic-control-sandbox,True,https://github.com/MurpheyLab/ergodic-control-sandbox
 10.1109/TRO.2025.3546784,arxiv_abstract,http://cmrnext.cs.uni-freiburg.de,ok,https://github.com/robot-learning-freiburg/CMRNext,True,https://github.com/robot-learning-freiburg/CMRNext
 10.1109/TRO.2025.3551198,arxiv_abstract,https://mit-realm.github.io/radium/,ok,https://github.com/MIT-REALM/radium_tro_24,True,https://github.com/MIT-REALM/radium_tro_24
 10.1109/TRO.2025.3552348,arxiv_abstract,https://chengine.github.io/splatnav/,ok,https://github.com/chengine/splatnav,True,https://github.com/chengine/splatnav
 10.1109/TRO.2025.3554252,arxiv_abstract,https://hanruihua.github.io/neupan_project/,ok,https://github.com/hanruihua/NeuPAN,True,https://github.com/hanruihua/NeuPAN
 10.1109/TRO.2025.3567477,arxiv_abstract,https://puzeliu.github.io/TRO-ATACOM,ok,,False,
 10.1109/TRO.2025.3584559,arxiv_abstract,https://roahmlab.github.io/splanning,ok,https://github.com/roahmlab/splanning,False,https://github.com/roahmlab/splanning
+10.1109/TRO.2025.3601293,arxiv_abstract,https://sites.google.com/view/rfmp,ok,,False,
 10.1109/TRO.2025.3619042,arxiv_abstract,https://kin-zhang.github.io/HiMo,ok,https://github.com/KTH-RPL/HiMo,True,https://github.com/KTH-RPL/HiMo
 10.1109/TRO.2025.3633844,arxiv_abstract,https://dynamic.robots.ox.ac.uk/projects/silvr/,ok,https://github.com/ori-drs/silvr,False,https://github.com/ori-drs/silvr https://github.com/ori-drs/oxford_spires_dataset
 10.1109/TRO.2025.3644957,arxiv_abstract,https://sia-lab-git.github.io/One_Filter_to_Deploy_Them_All/,ok,https://github.com/albertklin/observation-conditioned-reachability,True,https://github.com/albertklin/observation-conditioned-reachability
 10.1109/TRO.2026.3658293,arxiv_abstract,https://xingxingzuo.github.io/flying_co_stereo,ok,,False,
 10.1109/TRO.2026.3672542,arxiv_abstract,https://ia-tigris.github.io,ok,https://github.com/ia-tigris/ia-tigris,True,https://github.com/ia-tigris/ia-tigris
+10.1109/TRO.2026.3677047,arxiv_abstract,https://sites.google.com/view/vln-game,ok,https://github.com/ybgdgh/VLN-Game,True,https://github.com/ybgdgh/VLN-Game
 10.1109/TRO.2026.3706552,arxiv_abstract,https://rac-scaling-robot.github.io/,ok,,False,
 10.1109/TRO.2026.3714645,arxiv_abstract,https://leggedrobotics.github.io/holistic_fusion,ok,https://github.com/leggedrobotics/holistic_fusion,True,https://github.com/leggedrobotics/holistic_fusion
 10.1109/TRO.2026.3747611,arxiv_abstract,https://zhihaibi.github.io/Alore/,ok,https://github.com/Zhihaibi/ALORE_Legged_Manipulator,True,https://github.com/Zhihaibi/ALORE_Legged_Manipulator
@@ -4642,8 +4651,14 @@ doi,source,site,status,repo,labelled,candidates
 10.1109/TRO.2018.2853742,arxiv_pdf,https://iaslab-unipd.github.io/rgbd_calibration,ok,https://github.com/iaslab-unipd/rgbd_calibration,True,https://github.com/iaslab-unipd/rgbd_calibration https://github.com/tum-vision/dvo
 10.1109/TRO.2018.2853742,arxiv_pdf,https://iaslab-unipd.github.io/rgbd,HTTP 404,,False,
 10.1109/TRO.2019.2920078,arxiv_pdf,https://dqrobotics.github.io,ok,https://sourceforge.net/projects/dqrobotics,False,https://sourceforge.net/projects/dqrobotics https://github.com/dqrobotics/learning-dqrobotics-in-matlab https://github.com/dqrobotics/matlab https://github.com/dqrobotics/cpp https://github.com/dqrobotics/python
+10.1109/TRO.2019.2923880,arxiv_pdf,https://sites.google.com/view/active-learning-koopman-op,ok,https://github.com/i-abr/active-learning-koopman,True,https://github.com/i-abr/active-learning-koopman https://github.com/i-abr/mpc-koopman
+10.1109/TRO.2019.2959445,arxiv_pdf,https://sites.google.com/view/visionandtouch,ok,https://github.com/stanford-iprl-lab/multimodal_representation,True,https://github.com/stanford-iprl-lab/multimodal_representation
+10.1109/TRO.2020.3006716,arxiv_pdf,https://sites.google.com/view/mpnet/home,ok,https://github.com/ahq1993/MPNet,False,https://github.com/ahq1993/MPNet https://github.com/MiaoDragon/Hybrid-MPNet https://github.com/anthonysimeonov/baxter_mpnet_experiments https://github.com/anthonysimeonov/baxter_mpnet_ompl_docker https://github.com/MiaoDragon/CMPNet https://github.com/anthonysimeonov/baxter_moveit_experiments
+10.1109/TRO.2020.3010633,arxiv_pdf,https://sites.google.com/view/quat-kmp,ok,https://github.com/yanlongtu/robInfLib-matlab,True,https://github.com/yanlongtu/robInfLib-matlab
+10.1109/TRO.2020.3043675,arxiv_pdf,https://sites.google.com/view/tactile-obj-dynamics,ok,,False,
 10.1109/TRO.2021.3087317,arxiv_pdf,https://sites.google.com/view/ergodic-exploration,ok,https://github.com/SuhanNShetty/Ergodic_Exploration_using_Tensor_Train,True,https://github.com/SuhanNShetty/Ergodic_Exploration_using_Tensor_Train
 10.1109/TRO.2021.3087314,arxiv_pdf,https://sites.google.com/view/ieee-tro-flow,ok,https://github.com/flow-project/flow,True,https://github.com/flow-project/flow
+10.1109/TRO.2021.3096070,arxiv_pdf,https://sites.google.com/view/compnetx/home,ok,https://github.com/JiangengDong/CoMPNetX,True,https://github.com/JiangengDong/CoMPNetX
 10.1109/TRO.2021.3104238,ieee_pdf,https://jiefengsun.github.io/tca-tro.html,ok,https://github.com/jiefengsun/TCA_TRO,False,https://github.com/jiefengsun/TCA_TRO https://github.com/JohnDTill/ContinuumRobotExamples
 10.1109/TRO.2021.3111718,arxiv_pdf,https://ai-hri.github.io/2017,ok,,False,
 10.1109/TRO.2021.3120036,ieee_pdf,https://openslam-org.github.io/gmapping.html,ok,https://github.com/OpenSLAM-org/openslam_gmapping,True,https://github.com/OpenSLAM-org/openslam_gmapping
@@ -4670,13 +4685,19 @@ doi,source,site,status,repo,labelled,candidates
 10.1109/TRO.2023.3277282,arxiv_pdf,https://tloew.gitlab.io/geometric_algebra,ok,,False,
 10.1109/TRO.2023.3280597,arxiv_pdf,https://rhys-newbury.github.io/projects/6dof,ok,,False,
 10.1109/TRO.2023.3280597,arxiv_pdf,https://dougsm.github.io/egad,ok,https://github.com/dougsm/egad,True,https://github.com/dougsm/egad https://github.com/BerkeleyAutomation/dex-net https://github.com/dbespalov/reeb_graph https://github.com/dougsm/PyTorch-NEAT https://github.com/uber-research/PyTorch-NEAT https://github.com/kmammou/v-hacd https://github.com/dougsm/mvp_grasp
+10.1109/TRO.2023.3286071,ieee_pdf,https://sites.google.com/view/visual-penalty,sign-in,,False,
+10.1109/TRO.2023.3286071,ieee_pdf,https://sites.google.com/view/visualtactilefusion,sign-in,,False,
+10.1109/TRO.2023.3286074,arxiv_pdf,https://sites.google.com/view/k-vil,ok,https://gitlab.com/paper-code/kvil_public,True,https://gitlab.com/paper-code/kvil_public
 10.1109/TRO.2023.3286069,arxiv_pdf,https://jrl-umi3218.github.io/mc_rtc/index.html,ok,https://github.com/jrl-umi3218/mc_rtc,False,https://github.com/jrl-umi3218/mc_rtc
 10.1109/TRO.2023.3286069,arxiv_pdf,https://jrl-umi3218.github.io/mc,HTTP 404,,False,
 10.1109/TRO.2023.3304239,arxiv_pdf,https://huguesthomas.github.io/tro_2022_video.html,ok,,False,
 10.1109/TRO.2023.3311671,arxiv_pdf,https://hyhuang1995.github.io/bareg,ok,,False,
 10.1109/TRO.2022.3188163,arxiv_pdf,https://visual-action-planning.github.io/lsr-v2,ok,https://github.com/visual-action-planning/lsr-V2-code,True,https://github.com/visual-action-planning/lsr-V2-code
 10.1109/TRO.2023.3323938,ieee_pdf,https://google.github.io/draco,ok,https://github.com/google/draco,True,https://github.com/google/draco
+10.1109/TRO.2023.3326318,ieee_pdf,https://sites.google.com/view/buaa-evolver,ok,,False,
+10.1109/TRO.2023.3331596,arxiv_pdf,https://sites.google.com/view/tracking-servoing-approach,ok,,False,
 10.1109/TRO.2023.3335691,arxiv_pdf,https://sites.google.com/leggedrobotics.com/x-icp,ok,,False,
+10.1109/TRO.2024.3353075,ieee_pdf,https://sites.google.com/view/cablerouting,ok,https://github.com/charlesxu0124/CableRouting,False,https://github.com/charlesxu0124/CableRouting
 10.1109/TRO.2024.3354176,arxiv_pdf,https://baumanndominik.github.io,ok,,False,
 10.1109/TRO.2024.3365993,arxiv_pdf,https://frankaemika.github.io/docs/control,HTTP 404,,False,
 10.1109/TRO.2024.3381555,ieee_pdf,https://sites.google.com/view/suspended-payload,ok,https://github.com/HKUST-Aerial-Robotics/IMPACTOR,True,https://github.com/HKUST-Aerial-Robotics/IMPACTOR
@@ -4688,13 +4709,16 @@ doi,source,site,status,repo,labelled,candidates
 10.1109/TRO.2024.3420800,arxiv_pdf,https://frankaemika.github.io/docs/control_parameters.html#limits-for-panda,HTTP 404,,False,
 10.1109/TRO.2024.3420800,arxiv_pdf,https://jrl-umi3218.github.io/mc,HTTP 404,,False,
 10.1109/TRO.2024.3420800,arxiv_pdf,https://frankaemika.github.io/docs/control,HTTP 404,,False,
+10.1109/TRO.2024.3428430,arxiv_pdf,https://sites.google.com/view/evetac,ok,https://github.com/nifunk/evetac_design,False,https://github.com/nifunk/evetac_design https://github.com/nifunk/evetac_software
 10.1109/TRO.2024.3434168,arxiv_pdf,https://oxfordcontrol.github.io/ClarabelDocs/stable,ok,https://github.com/oxfordcontrol/ClarabelDocs,True,https://github.com/oxfordcontrol/ClarabelDocs https://github.com/oxfordcontrol/Clarabel.jl https://github.com/oxfordcontrol/Clarabel.rs https://github.com/JuliaDocs/Documenter.jl
 10.1109/TRO.2024.3463509,arxiv_pdf,https://libigl.github.io,ok,https://github.com/libigl/libigl,False,https://github.com/libigl/libigl https://github.com/libigl/libigl-example-project https://github.com/Crascit/DownloadProject
 10.1109/TRO.2024.3502198,ieee_pdf,https://cdcseacave.github.io/openMVS,HTTP 404,,False,
+10.1109/TRO.2025.3543298,arxiv_pdf,https://sites.google.com/view/kernel-ergodic,ok,https://github.com/MurpheyLab/ergodic-control-sandbox,True,https://github.com/MurpheyLab/ergodic-control-sandbox
 10.1109/TRO.2025.3554415,ieee_pdf,https://autodiff.github.io,ok,https://github.com/autodiff/autodiff,False,https://github.com/autodiff/autodiff
 10.1109/TRO.2025.3567476,arxiv_pdf,https://sites.google.com/view/lsmcpp,ok,https://github.com/reso1/LS-MCPP,True,https://github.com/reso1/LS-MCPP
 10.1109/TRO.2025.3567477,arxiv_pdf,https://puzeliu.github.io/TRO-ATACOM,ok,,False,
 10.1109/TRO.2025.3577107,ieee_pdf,https://simple-robotics.github.io,ok,,False,
+10.1109/TRO.2025.3582814,ieee_pdf,https://sites.google.com/view/asrbc,ok,,False,
 10.1109/TRO.2025.3584557,ieee_pdf,https://roahmlab.github.io/armour,ok,https://github.com/roahmlab/armour,False,https://github.com/roahmlab/armour https://github.com/user-attachments/assets
 10.1109/TRO.2025.3588452,ieee_pdf,https://jrl-umi3218.github.io/mc_rtc,ok,https://github.com/jrl-umi3218/mc_rtc,False,https://github.com/jrl-umi3218/mc_rtc
 10.1109/TRO.2025.3588448,ieee_pdf,https://robotll.github.io/LTDOM,ok,https://github.com/RobotLL/LTDOM,True,https://github.com/RobotLL/LTDOM
@@ -4703,6 +4727,7 @@ doi,source,site,status,repo,labelled,candidates
 10.1109/TRO.2025.3593087,ieee_pdf,https://quan-luu.github.io/protac-website,ok,https://github.com/Ho-lab-jaist/protac,True,https://github.com/Ho-lab-jaist/protac https://github.com/Ho-lab-jaist/taclink-control https://github.com/Ho-lab-jaist/SimTacLS
 10.1109/TRO.2025.3600135,arxiv_pdf,https://RGBlimp.github.io,ok,https://github.com/RGBlimp/RGBlimp-Q,True,https://github.com/RGBlimp/RGBlimp-Q https://github.com/mrdoob/three.js https://github.com/tschaub/gh-pages
 10.1109/TRO.2025.3600135,arxiv_pdf,https://rgblimp.github.io,ok,https://github.com/RGBlimp/RGBlimp-Q,True,https://github.com/RGBlimp/RGBlimp-Q https://github.com/mrdoob/three.js https://github.com/tschaub/gh-pages
+10.1109/TRO.2025.3601293,arxiv_pdf,https://sites.google.com/view/rfmp,ok,,False,
 10.1109/TRO.2025.3608701,ieee_pdf,https://cgirerd.github.io/tip_growing_robots.html,ok,,False,
 10.1109/TRO.2025.3613550,arxiv_pdf,https://commonroad.github.io/repair-to-drive,ok,https://github.com/CommonRoad/repair-to-drive,True,https://github.com/CommonRoad/repair-to-drive
 10.1109/TRO.2025.3613541,ieee_pdf,https://grasplikehuman.github.io,ok,,False,
@@ -4728,6 +4753,8 @@ doi,source,site,status,repo,labelled,candidates
 10.1109/TRO.2026.3666139,arxiv_pdf,https://edgarsucar.github.io/iMAP,ok,,False,
 10.1109/TRO.2026.3666139,arxiv_pdf,https://youmi-zym.github.io/projects/GO-SLAM,ok,https://github.com/youmi-zym/GO-SLAM,True,https://github.com/youmi-zym/GO-SLAM
 10.1109/TRO.2026.3666139,arxiv_pdf,https://zju3dv.github.io/tof_slam,ok,https://github.com/zju3dv/tof_slam,True,https://github.com/zju3dv/tof_slam
+10.1109/TRO.2026.3677047,arxiv_pdf,https://sites.google.com/view/vln-game,ok,https://github.com/ybgdgh/VLN-Game,True,https://github.com/ybgdgh/VLN-Game
+10.1109/TRO.2026.3677047,arxiv_pdf,https://sites.google.com/view/vlngame,sign-in,,False,
 10.1109/TRO.2026.3677912,arxiv_pdf,https://nail-hnu.github.io/eAP_dataset,ok,https://github.com/NAIL-HNU/eAP_dataset,True,https://github.com/NAIL-HNU/eAP_dataset
 10.1109/TRO.2026.3677912,arxiv_pdf,https://nail-hnu.github.io/eAP,HTTP 404,,False,
 10.1109/TRO.2026.3677912,ieee_pdf,https://nail-hnu.github.io/eAP_dataset,ok,https://github.com/NAIL-HNU/eAP_dataset,True,https://github.com/NAIL-HNU/eAP_dataset
@@ -4747,3 +4774,4 @@ doi,source,site,status,repo,labelled,candidates
 10.1109/TRO.2026.3758964,arxiv_pdf,https://dexremo.github.io,ok,,False,
 10.1109/TRO.2026.3760665,arxiv_pdf,https://wrld.github.io/surgtap-3d,ok,,False,
 10.1109/TRO.2026.3763897,arxiv_pdf,https://cccedric.github.io/poco,ok,,False,
+10.1109/TRO.2026.3768328,ieee_pdf,https://sites.google.com/view/rcl-dp/project,ok,,False,
