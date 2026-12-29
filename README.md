@@ -49,8 +49,9 @@ of the Zenodo archive.
 
 ## What is not here, and why
 
-- **IEEE's abstracts.** The CSVs have no `Abstract` column. To repeat the workflow, run the five searches
-  in IEEE Xplore and export the results again into `3.0/searches/`.
+- **IEEE's abstracts.** The CSVs have no `Abstract` column. To repeat the workflow, run
+  `3.0/run.sh --api`, which makes the five searches through the IEEE Xplore API (with a free key), or export
+  them again from IEEE Xplore into `3.0/searches/`.
 - **The papers' PDFs** (IEEE's and arXiv's) and the **saved project pages**, which were read for links.
 - **The repositories** themselves: the forks in this organization are the public copies.
 

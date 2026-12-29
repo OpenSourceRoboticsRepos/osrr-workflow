@@ -35,15 +35,15 @@ def repo(url):
 
 
 def candidates(need_abstracts=False):
-    """Step 2: the papers found by any of the searches (searches/<host>/*.csv), one row per DOI."""
+    """Step 2: the papers found by any of the searches (searches/<host>/*.csv, or the folder named in SEARCHES), one row per DOI."""
     d = []
-    for f in sorted(glob.glob(P('searches', '*', '*.csv'))):
+    for f in sorted(glob.glob(P(os.environ.get('SEARCHES', 'searches'), '*', '*.csv'))):
         x = pd.read_csv(f, dtype=str, keep_default_na=False, encoding='utf-8-sig'); x['found_by'] = f.split(os.sep)[-2]; d.append(x)
     d = pd.concat(d)
     by = d.groupby('DOI').found_by.agg(lambda s: '+'.join(sorted(set(s))))
     d = d.drop_duplicates('DOI').copy(); d['found_by'] = d.DOI.map(by)
     if 'Abstract' in d: d = d[(d.Authors.str.strip() != '') | (d.Abstract.str.strip() != '')]  # front matter
-    elif need_abstracts: raise SystemExit('Steps 3 and 4 read the abstracts, which the public copy leaves out: export the searches again from IEEE Xplore into searches/ (README.md).')
+    elif need_abstracts: raise SystemExit('Steps 3 and 4 read the abstracts, which the public copy leaves out: export the searches again from IEEE Xplore into searches/, or use its API: ./run.sh --api (README.md).')
     else: d = d[d.DOI.isin(pd.read_csv(P('papers.csv'), usecols=['DOI'], dtype=str).DOI)]      # the same papers, without the abstracts
     d['venue'] = d['Publication Title'].map(lambda t: VENUES.get(t) or ('IROS' if 'Intelligent Robots' in t else 'ICRA'))
     d['year'] = d['Publication Year']

@@ -30,7 +30,7 @@ def sources(p):
     hand = R('link_sources.csv').set_index('doi').source.to_dict(); out = []
     for d, u, a, c in zip(p.DOI, p.code_url, p.code_url_auto, p.source):
         w = s.get((d, key(u)))
-        out.append('' if not u else SRC[c] if u == a else min(w, key=ORDER.index) if w else hand[d])
+        out.append('' if not u else SRC[c] if u == a else min(w, key=ORDER.index) if w else hand.get(d, 'unknown'))   # unknown: a link of corrections.csv in a PDF that is not here
     return out
 
 

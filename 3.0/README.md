@@ -4,6 +4,7 @@ A simpler version of the survey, meant to be easy to repeat. Run on 2026-12-28.
 
 1. **Totals** (`totals.csv`): the papers of ICRA, IROS, RA-L, RAM and T-RO, 2016-2026, counted by hand in IEEE Xplore (table "IEEE Xplore data").
 2. **Candidates** (`searches/<host>/*.csv`): Xplore exports of the papers with github, gitlab, bitbucket, sourceforge or (added later the same day, `searches/google_sites/`) "sites.google.com" in "full text & metadata".
+   `pipeline/step2_search.py` makes the same searches through the IEEE Xplore API, with a free key (see "Searching with the API").
 3. **Links** (`pipeline/step3_links.py` -> `links.csv`): repositories and project pages in the abstract; in the arXiv version (abstract, comments, PDF); in the IEEE PDF, downloaded by hand.
 4. **Project pages** (`pipeline/step4_projects.py` -> `projects.csv`): the repository each page links.
 5. **Health** (`pipeline/health.py` -> `health.jsonl`): does the repository exist, does it hold code, licence, last push, archived, stars, releases.
@@ -32,6 +33,15 @@ The review changed 94 links, rejected 300 and added 445 that the scripts had not
 added links (reason "link of the 2.0 review") were already known from an earlier version of this census, whose links had been read by hand; the links on which the scripts and that
 version agreed were not read again, and the points above were set on half of the papers (the other half gave the same accuracy).
 
+## Searching with the API
+
+`./run.sh --api` does step 2 too, without exports by hand: `pipeline/step2_search.py` asks the IEEE Xplore API and writes `searches_api/`, which the next steps read instead of `searches/`.
+It needs a free key (https://developer.ieee.org, "Metadata Search") in the variable `XPLORE_API_KEY` or the file `~/.xplore_key`. The searches of 2016-2026 take 62 calls of the 200 a day that a
+key allows, and about 2 minutes; `--years 2027` searches other years. The answers are kept in `cache/xplore_api/`: delete it to search again. The API gives no PDFs, and the totals of step 1 are still counted by hand.
+
+Checked on 2026-12-29 against the exports: it returned 8,115 of their 8,119 results (the other 4 are early-access papers that Xplore has since moved to 2027) and 24 more, 23 T-RO papers
+missing from the export of "sites.google.com" and one added after the export. For the 7,998 candidates in both, the workflow chose the same repositories. The published results use the exports.
+
 ## Files
 
 | File | Content |
@@ -45,6 +55,6 @@ version agreed were not read again, and the points above were set on half of the
 | `../database/code_available_2016_2026.csv` | the database behind the paper browser |
 | `replications_renamed.csv`, `pipeline/replication_stats.py` | replications of repositories that changed name; the replication numbers of the paper |
 
-`cache/`, the PDFs and the abstracts of the Xplore exports are not redistributed: to repeat the workflow, export the searches again (step 2), then `./run.sh`. It needs Python 3 with pandas, requests,
+`cache/`, the PDFs and the abstracts of the Xplore exports are not redistributed: to repeat the workflow, export the searches again (step 2), then `./run.sh`, or use `./run.sh --api`. It needs Python 3 with pandas, requests,
 beautifulsoup4 and matplotlib, `pdftotext` (poppler-utils), and the GitHub command line `gh`, logged in. The public files are enough to rebuild the results
 from `papers.csv`: `python3 pipeline/export.py; python3 pipeline/summary.py > summary.md; python3 pipeline/plot.py`.

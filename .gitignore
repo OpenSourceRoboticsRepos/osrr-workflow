@@ -1,5 +1,6 @@
 # Not part of the public copy (see README.md)
 cache/
+searches_api/
 arxiv_pdfs/
 ieee_pdfs/
 *.pdf
